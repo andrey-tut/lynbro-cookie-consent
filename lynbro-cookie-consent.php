@@ -3,7 +3,7 @@
  * Plugin Name:       Lynbro Cookie Consent
  * Plugin URI:        https://plugins.lynbro.dk/lynbro-cookie-consent
  * Description:       Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy and Google Consent Mode v2 ready, with no pageview limits.
- * Version:           0.5.0
+ * Version:           0.7.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Lynbro
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LYNBRO_COOKIE_CONSENT_VERSION', '0.5.0' );
+define( 'LYNBRO_COOKIE_CONSENT_VERSION', '0.7.1' );
 define( 'LYNBRO_COOKIE_CONSENT_FILE', __FILE__ );
 define( 'LYNBRO_COOKIE_CONSENT_DIR', plugin_dir_path( __FILE__ ) );
 define( 'LYNBRO_COOKIE_CONSENT_URL', plugin_dir_url( __FILE__ ) );
@@ -156,11 +156,15 @@ register_deactivation_hook( __FILE__, 'lynbro_cookie_consent_deactivate' );
 function lynbro_cookie_consent_init() {
 	// Shared logic.
 	require_once LYNBRO_COOKIE_CONSENT_DIR . 'includes/options.php';
+	require_once LYNBRO_COOKIE_CONSENT_DIR . 'includes/network.php';
+	require_once LYNBRO_COOKIE_CONSENT_DIR . 'includes/detect.php';
+	require_once LYNBRO_COOKIE_CONSENT_DIR . 'includes/presets.php';
 	require_once LYNBRO_COOKIE_CONSENT_DIR . 'includes/languages.php';
 	require_once LYNBRO_COOKIE_CONSENT_DIR . 'includes/geo.php';
 	require_once LYNBRO_COOKIE_CONSENT_DIR . 'includes/tracker-catalog.php';
 	require_once LYNBRO_COOKIE_CONSENT_DIR . 'includes/script-blocker.php';
 	require_once LYNBRO_COOKIE_CONSENT_DIR . 'includes/shortcode.php';
+	require_once LYNBRO_COOKIE_CONSENT_DIR . 'includes/seo.php';
 	require_once LYNBRO_COOKIE_CONSENT_DIR . 'includes/consent-log.php';
 	require_once LYNBRO_COOKIE_CONSENT_DIR . 'includes/wp-consent-api.php';
 	require_once LYNBRO_COOKIE_CONSENT_DIR . 'includes/import-export.php';
@@ -176,6 +180,15 @@ function lynbro_cookie_consent_init() {
 	require_once LYNBRO_COOKIE_CONSENT_DIR . 'includes/auto-block.php';
 	require_once LYNBRO_COOKIE_CONSENT_DIR . 'includes/embeds.php';
 	require_once LYNBRO_COOKIE_CONSENT_DIR . 'includes/emoji.php';
+
+	if ( defined( 'WP_CLI' ) && WP_CLI ) {
+		require_once LYNBRO_COOKIE_CONSENT_DIR . 'includes/cli.php';
+	}
+	if ( is_multisite() && is_admin() ) {
+		// Network screen (its menu hook fires only in the network admin) and its
+		// form handler (admin-post.php runs outside the network admin).
+		require_once LYNBRO_COOKIE_CONSENT_DIR . 'admin/network-page.php';
+	}
 
 	// Admin settings + engagement (loaded after front-end so admin can reuse helpers).
 	if ( is_admin() ) {

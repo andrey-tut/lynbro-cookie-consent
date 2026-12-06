@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Lynbro Cookie Consent 0.4.0\n"
-"Report-Msgid-Bugs-To: https://plugins-wp.lynbro.dk/lynbro-cookie-consent\n"
-"POT-Creation-Date: 2026-06-03T00:00:00+00:00\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lynbro-cookie-consent\n"
+"POT-Creation-Date: 2026-12-01T07:35:39+00:00\n"
 "PO-Revision-Date: 2026-06-03 00:00+0000\n"
 "Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
 "Language-Team: Lynbro <support@lynbro.dk>\n"
@@ -17,530 +17,41 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Domain: lynbro-cookie-consent\n"
 
-#. translators: %s: number of seconds, e.g. 4.2.
-msgid "%s seconds (from banner shown to the visitor’s choice)."
-msgstr ""
-"%s δευτερόλεπτα (από την εμφάνιση του banner έως την επιλογή του επισκέπτη)."
+#. Plugin Name of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro Cookie Consent"
+msgstr "Lynbro Cookie Consent"
 
+#. Plugin URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
+msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
+
+#. Description of the plugin
+#: lynbro-cookie-consent.php
 msgid ""
-"A small icon-only button that lets visitors reopen the cookie settings after"
-" they have made a choice. It is automatically hidden while the banner or "
-"preferences dialog is open."
+"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
+" and Google Consent Mode v2 ready, with no pageview limits."
 msgstr ""
-"Ένα μικρό κουμπί μόνο με εικονίδιο που επιτρέπει στους επισκέπτες να "
-"ανοίγουν ξανά τις ρυθμίσεις cookie αφού έχουν κάνει μια επιλογή. "
-"Αποκρύπτεται αυτόματα όσο είναι ανοιχτό το banner ή το παράθυρο διαλόγου "
-"προτιμήσεων."
+"Δωρεάν, πολύγλωσσο, πλήρως παραμετροποιήσιμο banner συγκατάθεσης cookies — "
+"συμβατό με GDPR/ePrivacy και Google Consent Mode v2, χωρίς όριο προβολών "
+"σελίδας."
 
-msgid "About"
-msgstr "Σχετικά"
+#. Author of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro"
+msgstr "Lynbro"
 
+#. Author URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/about-tab.php:28
 msgid "About Lynbro Cookie Consent"
 msgstr "Σχετικά με το Lynbro Cookie Consent"
 
-msgid "Accept all"
-msgstr "Αποδοχή όλων"
-
-msgid "Accept button"
-msgstr "Κουμπί αποδοχής"
-
-msgid "Accept rate"
-msgstr "Ποσοστό αποδοχής"
-
-msgid "Accessible label"
-msgstr "Προσβάσιμη ετικέτα"
-
-msgid "Add a custom language"
-msgstr "Προσθήκη προσαρμοσμένης γλώσσας"
-
-msgid ""
-"Add a small language dropdown to the banner so visitors can switch language "
-"manually (their choice is remembered)."
-msgstr ""
-"Προσθέστε ένα μικρό αναπτυσσόμενο μενού γλώσσας στο banner, ώστε οι "
-"επισκέπτες να μπορούν να αλλάζουν γλώσσα χειροκίνητα (η επιλογή τους "
-"αποθηκεύεται)."
-
-msgid "Add your privacy policy link"
-msgstr "Προσθέστε τον σύνδεσμο προς την πολιτική απορρήτου σας"
-
-msgid "Additional CSS"
-msgstr "Πρόσθετο CSS"
-
-msgid ""
-"Allow the website to remember choices you make (such as language or region) "
-"to provide enhanced, personalized features."
-msgstr ""
-"Επιτρέπουν στον ιστότοπο να θυμάται τις επιλογές που κάνετε (όπως τη γλώσσα "
-"ή την περιοχή), ώστε να παρέχει βελτιωμένες, εξατομικευμένες λειτουργίες."
-
-msgid "Already downloaded on demand:"
-msgstr "Έχουν ήδη ληφθεί κατ’ απαίτηση:"
-
-msgid "Always allow %s"
-msgstr "Να επιτρέπεται πάντα το %s"
-
-msgid "Always on"
-msgstr "Πάντα ενεργό"
-
-msgid "Android"
-msgstr "Android"
-
-msgid "Anonymous statistics"
-msgstr "Ανώνυμα στατιστικά"
-
-msgid "Auto (follow visitor’s system)"
-msgstr "Αυτόματα (ακολουθεί το σύστημα του επισκέπτη)"
-
-msgid "Auto by region"
-msgstr "Αυτόματα ανά περιοχή"
-
-msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
-msgstr ""
-"Αυτόματα ανά περιοχή (opt-in στην ΕΕ, opt-out στις ΗΠΑ, στις υπόλοιπες "
-"περιοχές κατ’ επιλογή)"
-
-msgid ""
-"Auto uses the light colors by default and the dark colors when the visitor’s"
-" device prefers a dark color scheme."
-msgstr ""
-"Η αυτόματη επιλογή χρησιμοποιεί από προεπιλογή τα ανοιχτά χρώματα και τα "
-"σκούρα χρώματα όταν η συσκευή του επισκέπτη προτιμά σκούρο χρωματικό θέμα."
-
-msgid "Auto-block trackers"
-msgstr "Αυτόματος αποκλεισμός ιχνηλατών"
-
-msgid "Auto-detect visitor language"
-msgstr "Αυτόματη ανίχνευση της γλώσσας του επισκέπτη"
-
-msgid "Automatic tracker blocking"
-msgstr "Αυτόματος αποκλεισμός ιχνηλατών"
-
-msgid ""
-"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
-"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
-msgstr ""
-"Αποκλείστε αυτόματα γνωστούς ιχνηλάτες τρίτων (Google Analytics, GTM, Meta "
-"Pixel, Hotjar, Clarity και άλλους) μέχρι να δοθεί συγκατάθεση για την "
-"αντίστοιχη κατηγορία."
-
-msgid ""
-"Automatically show the banner in the visitor’s browser language when it is "
-"one of the offered languages."
-msgstr ""
-"Εμφανίστε αυτόματα το banner στη γλώσσα του προγράμματος περιήγησης του "
-"επισκέπτη, όταν είναι μία από τις προσφερόμενες γλώσσες."
-
-msgid "Average time to decision"
-msgstr "Μέσος χρόνος λήψης απόφασης"
-
-msgid "Background color"
-msgstr "Χρώμα φόντου"
-
-msgid "Banner background"
-msgstr "Φόντο του banner"
-
-msgid "Banner description"
-msgstr "Περιγραφή του banner"
-
-msgid "Banner max width (px)"
-msgstr "Μέγιστο πλάτος του banner (px)"
-
-msgid "Banner shown"
-msgstr "Το banner εμφανίστηκε"
-
-msgid "Banner text on background"
-msgstr "Κείμενο του banner στο φόντο"
-
-msgid "Banner title"
-msgstr "Τίτλος του banner"
-
-msgid ""
-"Base z-index for the banner, overlay, modal and floating button. Increase it"
-" if another element covers the banner; lower it if the banner covers "
-"something it should not."
-msgstr ""
-"Βασικό z-index για το banner, την επικάλυψη, το modal και το αιωρούμενο "
-"κουμπί. Αυξήστε το αν κάποιο άλλο στοιχείο καλύπτει το banner· μειώστε το αν"
-" το banner καλύπτει κάτι που δεν θα έπρεπε."
-
-msgid ""
-"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
-"translated default."
-msgstr ""
-"Επιτρέπεται βασική HTML: σύνδεσμοι, έντονη γραφή, πλάγια γραφή, αλλαγές "
-"γραμμής. Αφήστε το κενό για το μεταφρασμένο προεπιλεγμένο κείμενο."
-
-msgid "Benchmark sharing"
-msgstr "Κοινοποίηση συγκριτικών στοιχείων"
-
-msgid ""
-"Benchmark sharing is on. Your first comparison will appear here after the "
-"weekly report has run."
-msgstr ""
-"Η κοινοποίηση συγκριτικών στοιχείων είναι ενεργή. Η πρώτη σας σύγκριση θα "
-"εμφανιστεί εδώ μόλις εκτελεστεί η εβδομαδιαία αναφορά."
-
-msgid ""
-"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
-"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
-"\"allow\" button."
-msgstr ""
-"Αποκλείστε το ενσωματωμένο περιεχόμενο (YouTube, Vimeo, Google Maps, "
-"ενσωματώσεις από μέσα κοινωνικής δικτύωσης, reCAPTCHA και άλλα) μέχρι να "
-"δοθεί συγκατάθεση, εμφανίζοντας ένα καλαίσθητο πλαίσιο κράτησης θέσης με "
-"κουμπί «Να επιτρέπεται»."
-
-msgid "Blocking & Embeds"
-msgstr "Αποκλεισμός & ενσωματώσεις"
-
-msgid "Bottom bar"
-msgstr "Γραμμή στο κάτω μέρος"
-
-msgid "Bottom left"
-msgstr "Κάτω αριστερά"
-
-msgid "Bottom right"
-msgstr "Κάτω δεξιά"
-
-msgid "Box corner"
-msgstr "Γωνία πλαισίου"
-
-msgid "Browser languages"
-msgstr "Γλώσσες του προγράμματος περιήγησης"
-
-msgid "Button icon"
-msgstr "Εικονίδιο κουμπιού"
-
-msgid "Button text"
-msgstr "Κείμενο κουμπιού"
-
-msgid "Button text on Accept button"
-msgstr "Κείμενο του κουμπιού «Αποδοχή»"
-
-msgid "Button text on Reject button"
-msgstr "Κείμενο του κουμπιού «Απόρριψη»"
-
-msgid "CCPA / CPRA opt-out link"
-msgstr "Σύνδεσμος εξαίρεσης CCPA / CPRA"
-
-msgid "Categories"
-msgstr "Κατηγορίες"
-
-msgid "Category"
-msgstr "Κατηγορία"
-
-msgid "Category “%s” — description"
-msgstr "Κατηγορία «%s» — περιγραφή"
-
-msgid "Category “%s” — name"
-msgstr "Κατηγορία «%s» — όνομα"
-
-msgid "Center modal (with overlay)"
-msgstr "Κεντρικό αναδυόμενο παράθυρο (με επικάλυψη)"
-
-msgid "Choose language"
-msgstr "Επιλέξτε γλώσσα"
-
-msgid ""
-"Collect anonymous statistics (how many visitors accept, reject or open "
-"preferences). Fully aggregated and cookieless — no IP address or personal "
-"data is stored. Shown in the Statistics tab."
-msgstr ""
-"Συλλογή ανώνυμων στατιστικών (πόσοι επισκέπτες αποδέχονται, απορρίπτουν ή "
-"ανοίγουν τις προτιμήσεις). Πλήρως συγκεντρωτικά και χωρίς cookies — δεν "
-"αποθηκεύεται διεύθυνση IP ή προσωπικά δεδομένα. Εμφανίζονται στην καρτέλα "
-"«Στατιστικά»."
-
-msgid ""
-"Comma-separated page/post IDs where the banner should not be shown (e.g. "
-"landing pages)."
-msgstr ""
-"ID σελίδων/άρθρων, διαχωρισμένα με κόμμα, στα οποία δεν πρέπει να "
-"εμφανίζεται το banner (π.χ. σελίδες προορισμού)."
-
-msgid ""
-"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
-"plugin helps with compliance but does not constitute legal advice."
-msgstr ""
-"Ρυθμίστε το banner συγκατάθεσης για cookies για GDPR/ePrivacy και Google "
-"Consent Mode v2. Αυτό το πρόσθετο βοηθά στη συμμόρφωση, αλλά δεν αποτελεί "
-"νομική συμβουλή."
-
-msgid "Consent Log"
-msgstr "Αρχείο καταγραφής συγκατάθεσης"
-
-msgid "Consent Mode"
-msgstr "Λειτουργία συγκατάθεσης"
-
-msgid "Consent Mode v2"
-msgstr "Λειτουργία συγκατάθεσης v2"
-
-msgid "Consent logging is disabled."
-msgstr "Η καταγραφή συγκατάθεσης είναι απενεργοποιημένη."
-
-msgid "Consent mode"
-msgstr "Λειτουργία συγκατάθεσης"
-
-msgid "Content from %s is blocked"
-msgstr "Το περιεχόμενο από %s έχει αποκλειστεί"
-
-msgid "Cookie Consent"
-msgstr "Συγκατάθεση για cookies"
-
-msgid "Cookie settings"
-msgstr "Ρυθμίσεις cookies"
-
-msgid "Corner radius (px)"
-msgstr "Ακτίνα γωνίας (px)"
-
-msgid "Custom CSS"
-msgstr "Προσαρμοσμένο CSS"
-
-msgid "Dark"
-msgstr "Σκούρο"
-
-msgid "Dark colors"
-msgstr "Σκούρα χρώματα"
-
-msgid "Date (UTC)"
-msgstr "Ημερομηνία (UTC)"
-
-msgid "Design"
-msgstr "Σχεδίαση"
-
-msgid "Desktop"
-msgstr "Επιτραπέζιος υπολογιστής"
-
-msgid "Devices"
-msgstr "Συσκευές"
-
-msgid "Do Not Sell or Share My Personal Information"
-msgstr "Να μην πωλούνται ή κοινοποιούνται οι προσωπικές μου πληροφορίες"
-
-msgid "Download all settings as a JSON file to reuse on another site."
-msgstr ""
-"Λήψη όλων των ρυθμίσεων ως αρχείο JSON για επαναχρησιμοποίηση σε άλλον "
-"ιστότοπο."
-
-msgid "Edge offset (px)"
-msgstr "Απόσταση από την άκρη (px)"
-
-msgid "Edit texts per language"
-msgstr "Επεξεργασία κειμένων ανά γλώσσα"
-
-msgid "Embed consent category"
-msgstr "Κατηγορία συγκατάθεσης για ενσωματώσεις"
-
-msgid "Embed placeholders"
-msgstr "Πλαίσια κράτησης θέσης για ενσωματώσεις"
-
-msgid ""
-"Embeds are unblocked when the visitor grants this category (or clicks "
-"\"allow\" on the placeholder)."
-msgstr ""
-"Οι ενσωματώσεις αποδεσμεύονται όταν ο επισκέπτης δώσει συγκατάθεση για αυτήν"
-" την κατηγορία (ή κάνει κλικ στο \"Να επιτρέπεται\" στο πλαίσιο κράτησης "
-"θέσης)."
-
-msgid "Enable Google Consent Mode v2 signals"
-msgstr "Ενεργοποίηση σημάτων του Google Consent Mode v2"
-
-msgid "Enable this category"
-msgstr "Ενεργοποίηση αυτής της κατηγορίας"
-
-msgid "Engagement (last 30 days)"
-msgstr "Αλληλεπίδραση (τελευταίες 30 ημέρες)"
-
-msgid ""
-"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
-"owners find it. No pressure — only if you have a minute."
-msgstr ""
-"Σας αρέσει το Lynbro Cookie Consent; Μια σύντομη, ειλικρινής κριτική βοηθά "
-"άλλους ιδιοκτήτες ιστότοπων να το βρουν. Χωρίς πίεση — μόνο αν έχετε λίγο "
-"χρόνο."
-
-msgid ""
-"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
-"that is not bundled. After saving, fill in its texts below."
-msgstr ""
-"Εισαγάγετε έναν κωδικό τοπικής ρύθμισης του WordPress (για παράδειγμα pt_PT "
-"ή ca) για να προσφέρετε μια γλώσσα που δεν περιλαμβάνεται. Αφού "
-"αποθηκεύσετε, συμπληρώστε τα κείμενά της παρακάτω."
-
-msgid "Exclude pages/posts"
-msgstr "Εξαίρεση σελίδων/άρθρων"
-
-msgid "Export CSV"
-msgstr "Εξαγωγή CSV"
-
-msgid "Export settings"
-msgstr "Εξαγωγή ρυθμίσεων"
-
-msgid "Export settings (JSON)"
-msgstr "Εξαγωγή ρυθμίσεων (JSON)"
-
-msgid "Feedback"
-msgstr "Σχόλια"
-
-msgid "Feedback on this plugin"
-msgstr "Σχόλια για αυτό το πρόσθετο"
-
-msgid "Floating box (corner)"
-msgstr "Πλωτό πλαίσιο (γωνία)"
-
-msgid "Floating settings button"
-msgstr "Πλωτό κουμπί ρυθμίσεων"
-
-msgid "Gap from the screen edges for the floating box layout."
-msgstr "Απόσταση από τα άκρα της οθόνης για τη διάταξη αιωρούμενου πλαισίου."
-
-msgid "General"
-msgstr "Γενικά"
-
-msgid "Get support"
-msgstr "Λήψη υποστήριξης"
-
-msgid "Global Privacy Control (GPC)"
-msgstr "Global Privacy Control (GPC)"
-
-msgid "Good contrast (%s:1) — meets WCAG AA."
-msgstr "Καλή αντίθεση (%s:1) — πληροί το WCAG AA."
-
-msgid "Google Consent Mode v2"
-msgstr "Google Consent Mode v2"
-
-msgid ""
-"Have an idea, a problem or a request? Send it straight to the developers. "
-"This is entirely optional and only sent when you click Send."
-msgstr ""
-"Έχετε μια ιδέα, ένα πρόβλημα ή ένα αίτημα; Στείλτε το απευθείας στους "
-"προγραμματιστές. Αυτό είναι εντελώς προαιρετικό και αποστέλλεται μόνο όταν "
-"κάνετε κλικ στην «Αποστολή»."
-
-msgid ""
-"Help us understand how visitors interact with the website by collecting and "
-"reporting information anonymously."
-msgstr ""
-"Βοηθήστε μας να κατανοήσουμε πώς αλληλεπιδρούν οι επισκέπτες με τον "
-"ιστότοπο, συλλέγοντας και αναφέροντας πληροφορίες ανώνυμα."
-
-msgid ""
-"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
-"visitors with GPC are automatically opted out and shown a visible "
-"confirmation (required by California from 2026)."
-msgstr ""
-"Να γίνεται σεβαστό το σήμα Global Privacy Control του προγράμματος "
-"περιήγησης. Στη λειτουργία opt-out (ΗΠΑ/CCPA), οι επισκέπτες με GPC "
-"εξαιρούνται αυτόματα και τους εμφανίζεται ορατή επιβεβαίωση (απαιτείται από "
-"την Καλιφόρνια από το 2026)."
-
-msgid "Horizontal"
-msgstr "Οριζόντια"
-
-msgid "How you compare"
-msgstr "Πώς συγκρίνεστε"
-
-msgid "Icon"
-msgstr "Εικονίδιο"
-
-msgid "Icon color"
-msgstr "Χρώμα εικονιδίου"
-
-msgid "Idea for a new feature or plugin"
-msgstr "Ιδέα για νέα δυνατότητα ή πρόσθετο"
-
-msgid "Import settings"
-msgstr "Εισαγωγή ρυθμίσεων"
-
-msgid "Importing overwrites your current settings."
-msgstr "Η εισαγωγή αντικαθιστά τις τρέχουσες ρυθμίσεις σας."
-
-msgid ""
-"Increase this number whenever your cookie policy changes. Visitors will be "
-"asked to consent again."
-msgstr ""
-"Αυξήστε αυτόν τον αριθμό κάθε φορά που αλλάζει η πολιτική σας για τα "
-"cookies. Θα ζητηθεί από τους επισκέπτες να δώσουν ξανά συγκατάθεση."
-
-msgid "Installed version"
-msgstr "Εγκατεστημένη έκδοση"
-
-msgid "Invalid security token."
-msgstr "Μη έγκυρο διακριτικό ασφαλείας."
-
-msgid ""
-"It works out of the box with GDPR-ready defaults — an equal Reject button "
-"and non-essential cookies blocked until consent."
-msgstr ""
-"Λειτουργεί αμέσως με προεπιλογές έτοιμες για τον ΓΚΠΔ — κουμπί «Απόρριψη» "
-"ίσης προβολής και μη αναγκαία cookies αποκλεισμένα μέχρι να δοθεί "
-"συγκατάθεση."
-
-msgid "Language"
-msgstr "Γλώσσα"
-
-msgid "Language downloaded and activated."
-msgstr "Η γλώσσα λήφθηκε και ενεργοποιήθηκε."
-
-msgid "Language settings saved."
-msgstr "Οι ρυθμίσεις γλώσσας αποθηκεύτηκαν."
-
-msgid "Language switches"
-msgstr "Εναλλαγές γλώσσας"
-
-msgid "Languages"
-msgstr "Γλώσσες"
-
-msgid "Last 30 days"
-msgstr "Τελευταίες 30 ημέρες"
-
-msgid "Last 365 days"
-msgstr "Τελευταίες 365 ημέρες"
-
-msgid "Last 7 days"
-msgstr "Τελευταίες 7 ημέρες"
-
-msgid "Leave a review"
-msgstr "Αφήστε μια αξιολόγηση"
-
-msgid "Leave empty to use the Accept button color."
-msgstr "Αφήστε κενό για να χρησιμοποιηθεί το χρώμα του κουμπιού «Αποδοχή»."
-
-msgid "Leave empty to use the Button text color."
-msgstr "Αφήστε κενό για να χρησιμοποιηθεί το χρώμα του κειμένου του κουμπιού."
-
-msgid "Leave empty to use the translated default."
-msgstr "Αφήστε κενό για να χρησιμοποιηθεί η μεταφρασμένη προεπιλογή."
-
-msgid "Legal mode"
-msgstr "Νομική λειτουργία"
-
-msgid "Light"
-msgstr "Ανοιχτόχρωμο"
-
-msgid "Light colors"
-msgstr "Ανοιχτά χρώματα"
-
-msgid "Linux"
-msgstr "Linux"
-
-msgid "Live preview (updates as you change Design and General settings):"
-msgstr ""
-"Ζωντανή προεπισκόπηση (ενημερώνεται καθώς αλλάζετε τις ρυθμίσεις «Σχεδίαση» "
-"και «Γενικά»):"
-
-msgid "Load content from %s"
-msgstr "Φόρτωση περιεχομένου από %s"
-
-msgid "Local consent log"
-msgstr "Τοπικό αρχείο καταγραφής συγκατάθεσης"
-
-msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
-msgstr ""
-"Χαμηλή αντίθεση (%s:1). Στοχεύστε σε τουλάχιστον 4,5:1 για συμμόρφωση με το "
-"WCAG AA."
-
+#: admin/about-tab.php:30
 msgid ""
 "Lynbro Cookie Consent is a free, privacy-first cookie banner built by "
 "Lynbro. Our goal is a beautiful, genuinely multilingual, GDPR/ePrivacy-ready"
@@ -553,391 +64,104 @@ msgstr ""
 " «Απόρριψη» — και χωρίς όρια προβολών σελίδας, χωρίς paywall στα βασικά και "
 "χωρίς παρακολούθηση στο front-end."
 
-msgid "Manage opened"
-msgstr "Άνοιγμα διαχείρισης"
+#: admin/about-tab.php:35 includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Επισκεφθείτε το Lynbro"
 
-msgid "Manage preferences"
-msgstr "Διαχείριση προτιμήσεων"
-
-msgid "Manage-preferences button"
-msgstr "Κουμπί «Διαχείριση προτιμήσεων»"
-
-msgid "Marketing"
-msgstr "Μάρκετινγκ"
-
-msgid ""
-"Maximum width of the floating box and center modal. Set 0 to use the "
-"default."
-msgstr ""
-"Μέγιστο πλάτος του αιωρούμενου πλαισίου και του κεντρικού αναδυόμενου "
-"παραθύρου. Ορίστε 0 για να χρησιμοποιηθεί η προεπιλογή."
-
-msgid "Message"
-msgstr "Μήνυμα"
-
-msgid "Method"
-msgstr "Μέθοδος"
-
-msgid "Mobile"
-msgstr "Κινητό"
-
-msgid "Necessary"
-msgstr "Απαραίτητα"
-
-msgid ""
-"Necessary cookies are always active and cannot be disabled. Choose which "
-"optional categories visitors can control."
-msgstr ""
-"Τα απαραίτητα cookies είναι πάντα ενεργά και δεν μπορούν να "
-"απενεργοποιηθούν. Επιλέξτε ποιες προαιρετικές κατηγορίες μπορούν να ελέγχουν"
-" οι επισκέπτες."
-
-msgid ""
-"Need a language that is not bundled? Request it and we will generate it for "
-"your site. The translation file is stored in your uploads folder (never "
-"overwritten on update) and activated automatically."
-msgstr ""
-"Χρειάζεστε μια γλώσσα που δεν περιλαμβάνεται; Ζητήστε την και θα τη "
-"δημιουργήσουμε για τον ιστότοπό σας. Το αρχείο μετάφρασης αποθηκεύεται στον "
-"φάκελο uploads (δεν αντικαθίσταται ποτέ κατά την ενημέρωση) και "
-"ενεργοποιείται αυτόματα."
-
-msgid "No consent records yet."
-msgstr "Δεν υπάρχουν ακόμα εγγραφές συγκατάθεσης."
-
-msgid "No data yet."
-msgstr "Δεν υπάρχουν ακόμα δεδομένα."
-
-msgid "No file was uploaded."
-msgstr "Δεν μεταφορτώθηκε κανένα αρχείο."
-
-msgid "No thanks, don’t show this again"
-msgstr "Όχι, ευχαριστώ, μην το εμφανίσετε ξανά"
-
-msgid "Notice only"
-msgstr "Μόνο ειδοποίηση"
-
-msgid "Off"
-msgstr "Απενεργοποιημένο"
-
-msgid "Offered languages"
-msgstr "Διαθέσιμες γλώσσες"
-
-msgid "Offset from corner (px)"
-msgstr "Μετατόπιση από τη γωνία (px)"
-
-msgid "On"
-msgstr "Ενεργό"
-
-msgid "Once Weekly"
-msgstr "Μία φορά την εβδομάδα"
-
-msgid "Only if you would like a reply. Leave empty to send anonymously."
-msgstr "Μόνο αν θέλετε απάντηση. Αφήστε το κενό για να σταλεί ανώνυμα."
-
-msgid "Opacity"
-msgstr "Αδιαφάνεια"
-
-msgid "Operating systems"
-msgstr "Λειτουργικά συστήματα"
-
-msgid "Opt-in everywhere"
-msgstr "Συγκατάθεση παντού"
-
-msgid "Opt-in everywhere (GDPR — safest)"
-msgstr "Συγκατάθεση παντού (GDPR — η ασφαλέστερη επιλογή)"
-
-msgid "Opt-out everywhere"
-msgstr "Εξαίρεση παντού"
-
-msgid "Opt-out everywhere (CCPA style)"
-msgstr "Εξαίρεση παντού (κατά το πρότυπο CCPA)"
-
-msgid ""
-"Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
-"selectors."
-msgstr ""
-"Προαιρετικό CSS που προσαρτάται στο φύλλο στυλ του banner. Στοχεύστε τους "
-"επιλογείς .lynbro-cc."
-
-msgid "Other"
-msgstr "Άλλο"
-
-msgid ""
-"Override any banner text for a specific language. Leave a field empty to use"
-" the bundled translation (or the English default). Priority: your override →"
-" bundled translation → default."
-msgstr ""
-"Παρακάμψτε οποιοδήποτε κείμενο του banner για μια συγκεκριμένη γλώσσα. "
-"Αφήστε ένα πεδίο κενό για να χρησιμοποιηθεί η ενσωματωμένη μετάφραση (ή η "
-"προεπιλεγμένη αγγλική). Προτεραιότητα: η δική σας παράκαμψη → ενσωματωμένη "
-"μετάφραση → προεπιλογή."
-
-msgid "Overview"
-msgstr "Επισκόπηση"
-
-msgid "Period"
-msgstr "Περίοδος"
-
-msgid "Please choose a valid language code."
-msgstr "Παρακαλώ, επιλέξτε έναν έγκυρο κωδικό γλώσσας."
-
-msgid "Please enter a message before sending."
-msgstr "Παρακαλώ, εισαγάγετε ένα μήνυμα πριν από την αποστολή."
-
-msgid "Please upload a .json settings file."
-msgstr "Παρακαλώ, μεταφορτώστε ένα αρχείο ρυθμίσεων .json."
-
+#: admin/about-tab.php:38
 msgid "Plugin home page"
 msgstr "Αρχική σελίδα του πρόσθετου"
 
-msgid "Policy URL"
-msgstr "URL πολιτικής"
+#: admin/about-tab.php:41
+msgid "Get support"
+msgstr "Λήψη υποστήριξης"
 
-msgid "Policy version"
-msgstr "Έκδοση πολιτικής"
+#: admin/about-tab.php:44
+msgid "Leave a review"
+msgstr "Αφήστε μια αξιολόγηση"
 
-msgid "Position"
-msgstr "Θέση"
+#: admin/about-tab.php:48
+msgid "Version & updates"
+msgstr "Έκδοση & ενημερώσεις"
 
-msgid "Preferences"
-msgstr "Προτιμήσεις"
+#: admin/about-tab.php:51
+msgid "Installed version"
+msgstr "Εγκατεστημένη έκδοση"
 
-msgid "Privacy Policy & Terms"
-msgstr "Πολιτική απορρήτου και όροι"
+#: admin/about-tab.php:57
+msgid "Updates"
+msgstr "Ενημερώσεις"
 
-msgid "Privacy/Cookie policy URL"
-msgstr "URL πολιτικής απορρήτου/cookies"
-
+#: admin/about-tab.php:60
 msgid ""
-"Private, cookieless statistics stored only in your own database. They are "
-"fully aggregated — no IP address, no visitor identifier and no personal data"
-" is ever recorded. Because of that, these statistics do not by themselves "
-"require consent."
+"Updates are delivered automatically through WordPress.org — there is no "
+"custom updater and the free version never phones home."
 msgstr ""
-"Ιδιωτικά στατιστικά χωρίς cookie, αποθηκευμένα μόνο στη δική σας βάση "
-"δεδομένων. Είναι πλήρως συγκεντρωτικά — δεν καταγράφεται ποτέ διεύθυνση IP, "
-"αναγνωριστικό επισκέπτη ή προσωπικά δεδομένα. Εξαιτίας αυτού, αυτά τα "
-"στατιστικά δεν απαιτούν από μόνα τους συγκατάθεση."
+"Οι ενημερώσεις παρέχονται αυτόματα μέσω του WordPress.org — δεν υπάρχει "
+"προσαρμοσμένος μηχανισμός ενημέρωσης και η δωρεάν έκδοση δεν επικοινωνεί "
+"ποτέ με εξωτερικό διακομιστή."
 
-msgid "Read more"
-msgstr "Διαβάστε περισσότερα"
+#: admin/about-tab.php:62
+msgid "View changelog"
+msgstr "Προβολή ιστορικού αλλαγών"
 
-msgid "Recent consent records"
-msgstr "Πρόσφατες εγγραφές συγκατάθεσης"
-
+#: admin/about-tab.php:70
 msgid ""
-"Records older than this are deleted automatically. Set to 0 to keep records "
-"indefinitely."
+"This plugin helps with cookie compliance but does not constitute legal "
+"advice."
 msgstr ""
-"Οι εγγραφές που είναι παλαιότερες από αυτό το διάστημα διαγράφονται "
-"αυτόματα. Ορίστε το σε 0 για να διατηρούνται οι εγγραφές επ' αόριστον."
+"Αυτό το πρόσθετο βοηθά στη συμμόρφωση σχετικά με τα cookies, αλλά δεν "
+"αποτελεί νομική συμβουλή."
 
-msgid "Region"
-msgstr "Περιοχή"
-
-msgid ""
-"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
-"the safest opt-in model is used. No external geolocation API is called."
-msgstr ""
-"Η περιοχή εντοπίζεται από κεφαλίδες CDN/edge (π.χ. Cloudflare). Όταν είναι "
-"άγνωστη, χρησιμοποιείται το ασφαλέστερο μοντέλο opt-in. Δεν γίνεται κλήση σε"
-" εξωτερικό API γεωεντοπισμού."
-
-msgid ""
-"Register as the consent provider for the WP Consent API plugin and notify "
-"other plugins of the visitor’s choice (functional, preferences, statistics, "
-"marketing)."
-msgstr ""
-"Καταχωρίστε το πρόσθετο ως πάροχο συγκατάθεσης για το πρόσθετο WP Consent "
-"API και ειδοποιήστε άλλα πρόσθετα για την επιλογή του επισκέπτη "
-"(λειτουργικά, προτιμήσεις, στατιστικά, μάρκετινγκ)."
-
-msgid "Reject all"
-msgstr "Απόρριψη όλων"
-
-msgid "Reject button"
-msgstr "Κουμπί απόρριψης"
-
-msgid "Report a bug"
-msgstr "Αναφορά σφάλματος"
-
-msgid "Request a language"
-msgstr "Ζητήστε μια γλώσσα"
-
-msgid "Request this language"
-msgstr "Ζητήστε αυτήν τη γλώσσα"
-
-msgid ""
-"Required for the website to function and cannot be switched off. They are "
-"usually set in response to actions you make, such as setting privacy "
-"preferences or logging in."
-msgstr ""
-"Απαιτούνται για να λειτουργεί ο ιστότοπος και δεν μπορούν να "
-"απενεργοποιηθούν. Συνήθως ορίζονται ως απόκριση σε ενέργειες που κάνετε, "
-"όπως η ρύθμιση προτιμήσεων απορρήτου ή η σύνδεση."
-
-msgid ""
-"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
-"focus. Default is 0.55."
-msgstr ""
-"Διαφάνεια σε κατάσταση αδράνειας (0.2–1.0). Το κουμπί γίνεται πλήρως "
-"αδιαφανές κατά την τοποθέτηση του δείκτη επάνω του ή κατά την εστίαση. Η "
-"προεπιλογή είναι 0.55."
-
-msgid "Retention (days)"
-msgstr "Διατήρηση (ημέρες)"
-
-msgid "Round"
-msgstr "Στρογγυλό"
-
-msgid "Rounded"
-msgstr "Στρογγυλεμένο"
-
-msgid ""
-"Rounding of the banner, box and modal corners. Set 0 to use the default."
-msgstr ""
-"Στρογγυλοποίηση των γωνιών του μπάνερ, του πλαισίου και του αναδυόμενου "
-"παραθύρου. Ορίστε 0 για να χρησιμοποιηθεί η προεπιλογή."
-
-msgid "Save language settings"
-msgstr "Αποθήκευση ρυθμίσεων γλώσσας"
-
-msgid "Save preferences"
-msgstr "Αποθήκευση προτιμήσεων"
-
-msgid "Save-preferences button"
-msgstr "Κουμπί αποθήκευσης προτιμήσεων"
-
+#: admin/feedback-tab.php:26 admin/feedback-tab.php:74
 msgid "Send feedback"
 msgstr "Αποστολή σχολίων"
 
-#. translators: %s: link to the portal privacy/terms page.
+#: admin/feedback-tab.php:28
 msgid ""
-"Sends only the plugin name, version and language code to the Lynbro portal. "
-"See our %s."
+"Have an idea, a problem or a request? Send it straight to the developers. "
+"This is entirely optional and only sent when you click Send."
 msgstr ""
-"Στέλνει μόνο το όνομα του πρόσθετου, την έκδοση και τον κωδικό γλώσσας στην "
-"πύλη Lynbro. Δείτε την %s μας."
+"Έχετε μια ιδέα, ένα πρόβλημα ή ένα αίτημα; Στείλτε το απευθείας στους "
+"προγραμματιστές. Αυτό είναι εντελώς προαιρετικό και αποστέλλεται μόνο όταν "
+"κάνετε κλικ στην «Αποστολή»."
 
-msgid "Set"
-msgstr "Ορισμός"
+#: admin/feedback-tab.php:37
+msgid "Category"
+msgstr "Κατηγορία"
 
-msgid ""
-"Sets all consent signals to \"denied\" by default before consent, then "
-"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
-"ad_user_data, ad_personalization, functionality_storage, "
-"personalization_storage, security_storage)."
-msgstr ""
-"Ορίζει όλα τα σήματα συναίνεσης σε \"denied\" από προεπιλογή πριν δοθεί "
-"συναίνεση και, στη συνέχεια, τα ενημερώνει με βάση την επιλογή του επισκέπτη"
-" (ad_storage, analytics_storage, ad_user_data, ad_personalization, "
-"functionality_storage, personalization_storage, security_storage)."
+#: admin/feedback-tab.php:47
+msgid "Message"
+msgstr "Μήνυμα"
 
-msgid "Settings"
-msgstr "Ρυθμίσεις"
-
-msgid "Settings imported successfully."
-msgstr "Οι ρυθμίσεις εισήχθησαν με επιτυχία."
-
-msgid "Shape"
-msgstr "Σχήμα"
-
-msgid ""
-"Share anonymous statistics to help improve the plugin — and see how your "
-"accept rate compares to the average. Off by default. Sends only aggregated "
-"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
-"a week."
-msgstr ""
-"Κοινοποιήστε ανώνυμα στατιστικά για να βοηθήσετε στη βελτίωση του πρόσθετου "
-"— και δείτε πώς συγκρίνεται το ποσοστό αποδοχής σας με τον μέσο όρο. "
-"Απενεργοποιημένο από προεπιλογή. Στέλνει μόνο συγκεντρωτικά στοιχεία και τον"
-" τομέα του ιστότοπού σας (ποτέ διευθύνσεις IP επισκεπτών) στην πύλη Lynbro, "
-"μία φορά την εβδομάδα."
-
-msgid ""
-"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
-"mode."
-msgstr ""
-"Εμφάνιση συνδέσμου \"Μην πωλείτε ή κοινοποιείτε τις προσωπικές μου "
-"πληροφορίες\" σε λειτουργία εξαίρεσης."
-
-msgid "Show floating settings button on the site"
-msgstr "Εμφάνιση αιωρούμενου κουμπιού ρυθμίσεων στον ιστότοπο"
-
-msgid "Show language switcher"
-msgstr "Εμφάνιση εναλλαγέα γλώσσας"
-
-msgid ""
-"Show the cookie icon (recommended). When off, the accessible label is shown "
-"as a small text button instead."
-msgstr ""
-"Εμφάνιση του εικονιδίου cookie (συνιστάται). Όταν είναι απενεργοποιημένο, "
-"εμφανίζεται αντ' αυτού η προσβάσιμη ετικέτα ως μικρό κουμπί κειμένου."
-
-msgid "Size (px)"
-msgstr "Μέγεθος (px)"
-
-msgid ""
-"Sorry, that language could not be fetched right now. Please try again later."
-msgstr ""
-"Λυπούμαστε, δεν ήταν δυνατή η ανάκτηση αυτής της γλώσσας αυτήν τη στιγμή. "
-"Δοκιμάστε ξανά αργότερα."
-
-msgid "Sorry, the message could not be sent. Please try again later."
-msgstr ""
-"Λυπούμαστε, δεν ήταν δυνατή η αποστολή του μηνύματος. Δοκιμάστε ξανά "
-"αργότερα."
-
-msgid "Square"
-msgstr "Τετράγωνο"
-
-msgid "Stacking (z-index base)"
-msgstr "Στοίβαξη (βάση z-index)"
-
-msgid "Statistics"
-msgstr "Στατιστικά"
-
-msgid ""
-"Statistics are currently turned off. Enable “Collect anonymous statistics” "
-"in the General tab to start collecting aggregated numbers."
-msgstr ""
-"Τα στατιστικά είναι προς το παρόν απενεργοποιημένα. Ενεργοποιήστε την "
-"επιλογή «Συλλογή ανώνυμων στατιστικών» στην καρτέλα Γενικά για να ξεκινήσει "
-"η συλλογή συγκεντρωτικών στοιχείων."
-
-msgid "Statistics are disabled."
-msgstr "Τα στατιστικά είναι απενεργοποιημένα."
-
-msgid ""
-"Store a privacy-respecting proof of consent in your own database. No raw IP "
-"address is stored — only a salted, anonymised hash for de-duplication."
-msgstr ""
-"Αποθηκεύστε μια απόδειξη συγκατάθεσης που σέβεται το απόρρητο στη δική σας "
-"βάση δεδομένων. Δεν αποθηκεύεται ακατέργαστη διεύθυνση IP — μόνο ένα "
-"ανωνυμοποιημένο hash με salt για την αποφυγή διπλοεγγραφών."
-
-msgid "Tablet"
-msgstr "Tablet"
-
+#: admin/feedback-tab.php:51
 msgid "Tell us what you think, what is missing, or what went wrong…"
 msgstr "Πείτε μας τι πιστεύετε, τι λείπει ή τι πήγε στραβά…"
 
-msgid "Text color"
-msgstr "Χρώμα κειμένου"
+#: admin/feedback-tab.php:55
+msgid "Your email (optional)"
+msgstr "Το email σας (προαιρετικό)"
 
-msgid "Thank you! Your message was sent."
-msgstr "Ευχαριστούμε! Το μήνυμά σας στάλθηκε."
+#: admin/feedback-tab.php:59
+msgid "Only if you would like a reply. Leave empty to send anonymously."
+msgstr "Μόνο αν θέλετε απάντηση. Αφήστε το κενό για να σταλεί ανώνυμα."
 
-#. translators: %s: the average accept rate across opted-in sites.
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/feedback-tab.php:68
+#, php-format
 msgid ""
-"The average accept rate across opted-in sites is %s%%. Yours will show here "
-"once visitors start choosing."
+"Your message, the plugin version and your site domain are sent to the Lynbro"
+" portal. See our %s."
 msgstr ""
-"Το μέσο ποσοστό αποδοχής μεταξύ των ιστότοπων που έχουν δηλώσει συμμετοχή "
-"είναι %s%%. Το δικό σας ποσοστό θα εμφανιστεί εδώ μόλις οι επισκέπτες "
-"αρχίσουν να επιλέγουν."
+"Το μήνυμά σας, η έκδοση του πρόσθετου και ο τομέας του ιστότοπού σας "
+"αποστέλλονται στην πύλη Lynbro. Δείτε την %s μας."
 
+#: admin/feedback-tab.php:69 admin/languages-tab.php:224
+#: admin/settings.php:433
+msgid "Privacy Policy & Terms"
+msgstr "Πολιτική απορρήτου και όροι"
+
+#: admin/languages-tab.php:31
 msgid ""
 "The banner language follows a cache-safe cascade: the current page language "
 "(Polylang/WPML/TranslatePress), then your site language, then English. "
@@ -952,12 +176,42 @@ msgstr ""
 " στο πρόγραμμα περιήγησης του επισκέπτη, ώστε η προσωρινή μνήμη της σελίδας "
 "σας να μην επηρεάζεται ποτέ."
 
-msgid "The file does not contain valid Lynbro Cookie Consent settings."
-msgstr "Το αρχείο δεν περιέχει έγκυρες ρυθμίσεις του Lynbro Cookie Consent."
+#: admin/languages-tab.php:40
+msgid "Auto-detect visitor language"
+msgstr "Αυτόματη ανίχνευση της γλώσσας του επισκέπτη"
 
-msgid "Theme"
-msgstr "Θέμα"
+#: admin/languages-tab.php:44
+msgid ""
+"The banner speaks the language of the page. When the page language is not "
+"one of the offered languages, show the banner in the visitor’s browser "
+"language instead."
+msgstr ""
+"Το banner εμφανίζεται στη γλώσσα της σελίδας. Όταν η γλώσσα της σελίδας δεν "
+"είναι μία από τις διαθέσιμες γλώσσες, εμφανίστε το banner στη γλώσσα του "
+"προγράμματος περιήγησης του επισκέπτη."
 
+#: admin/languages-tab.php:49
+msgid "Show language switcher"
+msgstr "Εμφάνιση εναλλαγέα γλώσσας"
+
+#: admin/languages-tab.php:53
+msgid ""
+"Add a small language dropdown to the banner so visitors can switch language "
+"manually (their choice is remembered)."
+msgstr ""
+"Προσθέστε ένα μικρό αναπτυσσόμενο μενού γλώσσας στο banner, ώστε οι "
+"επισκέπτες να μπορούν να αλλάζουν γλώσσα χειροκίνητα (η επιλογή τους "
+"αποθηκεύεται)."
+
+#: admin/languages-tab.php:58 admin/languages-tab.php:61
+msgid "Offered languages"
+msgstr "Διαθέσιμες γλώσσες"
+
+#: admin/languages-tab.php:71
+msgid "site language"
+msgstr "γλώσσα του ιστότοπου"
+
+#: admin/languages-tab.php:78
 msgid ""
 "These are the languages prepared for browser auto-detection and the "
 "switcher. Languages with a bundled translation appear here automatically. "
@@ -968,20 +222,35 @@ msgstr ""
 "μετάφραση εμφανίζονται εδώ αυτόματα. Η γλώσσα του ιστότοπού σας "
 "περιλαμβάνεται πάντα."
 
-msgid ""
-"This complements manual script marking. All detection is local; no external "
-"request is made."
-msgstr ""
-"Αυτό συμπληρώνει τη μη αυτόματη επισήμανση των script. Όλη η ανίχνευση "
-"γίνεται τοπικά· δεν πραγματοποιείται κανένα εξωτερικό αίτημα."
+#: admin/languages-tab.php:83
+msgid "Add a custom language"
+msgstr "Προσθήκη προσαρμοσμένης γλώσσας"
 
+#: admin/languages-tab.php:88
 msgid ""
-"This plugin helps with cookie compliance but does not constitute legal "
-"advice."
+"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
+"that is not bundled. After saving, fill in its texts below."
 msgstr ""
-"Αυτό το πρόσθετο βοηθά στη συμμόρφωση σχετικά με τα cookies, αλλά δεν "
-"αποτελεί νομική συμβουλή."
+"Εισαγάγετε έναν κωδικό τοπικής ρύθμισης του WordPress (για παράδειγμα pt_PT "
+"ή ca) για να προσφέρετε μια γλώσσα που δεν περιλαμβάνεται. Αφού "
+"αποθηκεύσετε, συμπληρώστε τα κείμενά της παρακάτω."
 
+#: admin/languages-tab.php:94
+msgid "Edit texts per language"
+msgstr "Επεξεργασία κειμένων ανά γλώσσα"
+
+#: admin/languages-tab.php:96
+msgid ""
+"Override any banner text for a specific language. Leave a field empty to use"
+" the bundled translation (or the English default). Priority: your override →"
+" bundled translation → default."
+msgstr ""
+"Παρακάμψτε οποιοδήποτε κείμενο του banner για μια συγκεκριμένη γλώσσα. "
+"Αφήστε ένα πεδίο κενό για να χρησιμοποιηθεί η ενσωματωμένη μετάφραση (ή η "
+"προεπιλεγμένη αγγλική). Προτεραιότητα: η δική σας παράκαμψη → ενσωματωμένη "
+"μετάφραση → προεπιλογή."
+
+#: admin/languages-tab.php:147
 msgid ""
 "Tip: cookie/consent wording can have legal implications. Have the legal "
 "parts of any translation reviewed by a person familiar with your "
@@ -992,36 +261,830 @@ msgstr ""
 "μετάφρασης σε άτομο εξοικειωμένο με το ισχύον νομικό πλαίσιο στη δικαιοδοσία"
 " σας."
 
+#: admin/languages-tab.php:150
+msgid "Save language settings"
+msgstr "Αποθήκευση ρυθμίσεων γλώσσας"
+
+#: admin/languages-tab.php:189
+msgid "Request a language"
+msgstr "Ζητήστε μια γλώσσα"
+
+#: admin/languages-tab.php:191
 msgid ""
-"To view this content from %s, you need to accept the relevant cookies. The "
-"provider may set cookies and collect personal data."
+"Need a language that is not bundled? Request it and we will generate it for "
+"your site. The translation file is stored in your uploads folder (never "
+"overwritten on update) and activated automatically."
 msgstr ""
-"Για να δείτε αυτό το περιεχόμενο από το %s, πρέπει να αποδεχτείτε τα σχετικά"
-" cookies. Ο πάροχος ενδέχεται να τοποθετήσει cookies και να συλλέξει "
-"προσωπικά δεδομένα."
+"Χρειάζεστε μια γλώσσα που δεν περιλαμβάνεται; Ζητήστε την και θα τη "
+"δημιουργήσουμε για τον ιστότοπό σας. Το αρχείο μετάφρασης αποθηκεύεται στον "
+"φάκελο uploads (δεν αντικαθίσταται ποτέ κατά την ενημέρωση) και "
+"ενεργοποιείται αυτόματα."
 
-msgid "Today"
-msgstr "Σήμερα"
+#: admin/languages-tab.php:196
+msgid "Already downloaded on demand:"
+msgstr "Έχουν ήδη ληφθεί κατ’ απαίτηση:"
 
-msgid "Too many requests."
-msgstr "Πάρα πολλά αιτήματα."
+#: admin/languages-tab.php:212 admin/settings.php:1119
+msgid "Language"
+msgstr "Γλώσσα"
 
-msgid "Tools"
-msgstr "Εργαλεία"
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/languages-tab.php:223
+#, php-format
+msgid ""
+"Sends only the plugin name, version and language code to the Lynbro portal. "
+"See our %s."
+msgstr ""
+"Στέλνει μόνο το όνομα του πρόσθετου, την έκδοση και τον κωδικό γλώσσας στην "
+"πύλη Lynbro. Δείτε την %s μας."
 
+#: admin/languages-tab.php:231
+msgid "Request this language"
+msgstr "Ζητήστε αυτήν τη γλώσσα"
+
+#: admin/network-page.php:20 admin/network-page.php:282 admin/settings.php:251
+#: admin/settings.php:1118
+msgid "Categories"
+msgstr "Κατηγορίες"
+
+#: admin/network-page.php:20
+msgid "The ones set on the site"
+msgstr "Αυτά που έχουν οριστεί στον ιστότοπο"
+
+#: admin/network-page.php:20 admin/settings.php:757
+msgid "Only what the site really uses (no banner when nothing needs consent)"
+msgstr ""
+"Μόνο όσα χρησιμοποιεί πραγματικά ο ιστότοπος (χωρίς banner όταν δεν "
+"απαιτείται συγκατάθεση)"
+
+#: admin/network-page.php:21 admin/settings.php:769
+msgid "Texts"
+msgstr "Κείμενα"
+
+#: admin/network-page.php:21
+msgid "Plugin default or the site's own"
+msgstr "Προεπιλογή του πρόσθετου ή κείμενα του ίδιου του ιστότοπου"
+
+#: admin/network-page.php:21 admin/settings.php:773
+msgid "Short texts that name only what the site uses"
+msgstr "Σύντομα κείμενα που αναφέρουν μόνο όσα χρησιμοποιεί ο ιστότοπος"
+
+#: admin/network-page.php:22 admin/settings.php:344
+msgid "Consent mode"
+msgstr "Λειτουργία συγκατάθεσης"
+
+#: admin/network-page.php:23 admin/settings.php:455 admin/settings.php:639
+msgid "Position"
+msgstr "Θέση"
+
+#: admin/network-page.php:23 admin/settings.php:460
+msgid "Bottom bar"
+msgstr "Γραμμή στο κάτω μέρος"
+
+#: admin/network-page.php:23
+msgid "Box in a corner"
+msgstr "Πλαίσιο σε γωνία"
+
+#: admin/network-page.php:23
+msgid "Centered dialog"
+msgstr "Κεντραρισμένο παράθυρο διαλόγου"
+
+#: admin/network-page.php:23 admin/settings.php:461
 msgid "Top bar"
 msgstr "Επάνω γραμμή"
 
-msgid "Top left"
-msgstr "Επάνω αριστερά"
+#: admin/network-page.php:24
+msgid "Colour scheme"
+msgstr "Χρωματικός συνδυασμός"
 
+#: admin/network-page.php:24
+msgid "Like the site (theme colours)"
+msgstr "Όπως ο ιστότοπος (χρώματα θέματος)"
+
+#: admin/network-page.php:24 admin/settings.php:497
+msgid "Light"
+msgstr "Ανοιχτόχρωμο"
+
+#: admin/network-page.php:24 admin/settings.php:498
+msgid "Dark"
+msgstr "Σκούρο"
+
+#: admin/network-page.php:24
+msgid "Light or dark, as the visitor's device"
+msgstr "Φωτεινό ή σκοτεινό, ανάλογα με τη συσκευή του επισκέπτη"
+
+#: admin/network-page.php:25 admin/settings.php:538
+msgid "Font"
+msgstr "Γραμματοσειρά"
+
+#: admin/network-page.php:25 admin/settings.php:541
+msgid "As the page"
+msgstr "Όπως στη σελίδα"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme body font"
+msgstr "Γραμματοσειρά κυρίως κειμένου του θέματος"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme heading font"
+msgstr "Γραμματοσειρά επικεφαλίδων του θέματος"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "System font"
+msgstr "Γραμματοσειρά συστήματος"
+
+#: admin/network-page.php:26
+msgid "Title font"
+msgstr "Γραμματοσειρά τίτλου"
+
+#: admin/network-page.php:26
+msgid "As the text"
+msgstr "Όπως το κείμενο"
+
+#: admin/network-page.php:27
+msgid "Edge"
+msgstr "Άκρη"
+
+#: admin/network-page.php:27
+msgid "Shadow"
+msgstr "Σκιά"
+
+#: admin/network-page.php:27
+msgid "Line in the button colour"
+msgstr "Γραμμή στο χρώμα του κουμπιού"
+
+#: admin/network-page.php:27
+msgid "None"
+msgstr "Καμία"
+
+#: admin/network-page.php:28
+msgid "Line width (px)"
+msgstr "Πλάτος γραμμής (px)"
+
+#: admin/network-page.php:29
+msgid "Background"
+msgstr "Φόντο"
+
+#: admin/network-page.php:30
+msgid "Text"
+msgstr "Κείμενο"
+
+#: admin/network-page.php:31
+msgid "Allow button"
+msgstr "Κουμπί αποδοχής"
+
+#: admin/network-page.php:32
+msgid "Decline button (keep it like Allow)"
+msgstr "Κουμπί απόρριψης (ίδιο με την αποδοχή)"
+
+#: admin/network-page.php:33 admin/settings.php:583 admin/settings.php:608
+msgid "Button text"
+msgstr "Κείμενο κουμπιού"
+
+#: admin/network-page.php:34
+msgid "Background (dark)"
+msgstr "Φόντο (σκοτεινό)"
+
+#: admin/network-page.php:35
+msgid "Text (dark)"
+msgstr "Κείμενο (σκοτεινό)"
+
+#: admin/network-page.php:36
+msgid "Allow button (dark)"
+msgstr "Κουμπί αποδοχής (σκοτεινό)"
+
+#: admin/network-page.php:37
+msgid "Decline button (dark)"
+msgstr "Κουμπί απόρριψης (σκοτεινό)"
+
+#: admin/network-page.php:38
+msgid "Button text (dark)"
+msgstr "Κείμενο κουμπιού (σκοτεινό)"
+
+#: admin/network-page.php:39
+msgid "Banner corner radius (px, 0 = default)"
+msgstr "Ακτίνα γωνιών banner (px, 0 = προεπιλογή)"
+
+#: admin/network-page.php:40
+msgid "Button corner radius (px, -1 = as the banner/theme)"
+msgstr "Ακτίνα γωνιών κουμπιού (px, -1 = όπως στο banner/θέμα)"
+
+#: admin/network-page.php:41
+msgid "Box/dialog width (px, 0 = default)"
+msgstr "Πλάτος πλαισίου/παραθύρου διαλόγου (px, 0 = προεπιλογή)"
+
+#: admin/network-page.php:42
+msgid "Compact on phones (about a fifth of the screen)"
+msgstr "Συμπαγής εμφάνιση σε κινητά (περίπου το ένα πέμπτο της οθόνης)"
+
+#: admin/network-page.php:43
+msgid "Floating cookie button"
+msgstr "Αιωρούμενο κουμπί cookie"
+
+#: admin/network-page.php:55 admin/network-page.php:56 admin/settings.php:59
+#: admin/settings.php:60 admin/settings.php:263
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Συγκατάθεση για cookies"
+
+#: admin/network-page.php:93
+msgid "Sorry, you are not allowed to do that."
+msgstr "Λυπούμαστε, δεν σας επιτρέπεται να το κάνετε αυτό."
+
+#: admin/network-page.php:185 admin/network-page.php:282
+msgid "Set for this site"
+msgstr "Ορισμός για αυτόν τον ιστότοπο"
+
+#: admin/network-page.php:222
+msgid "Cookie Consent — network"
+msgstr "Συγκατάθεση για cookie — δίκτυο"
+
+#. translators: %d: number of sites
+#: admin/network-page.php:225
+#, php-format
+msgid "Saved. %d site changed."
+msgid_plural "Saved. %d sites changed."
+msgstr[0] "Αποθηκεύτηκε. Άλλαξε %d ιστότοπος."
+msgstr[1] "Αποθηκεύτηκε. Άλλαξαν %d ιστότοποι."
+
+#: admin/network-page.php:227
+msgid "Every site was checked again."
+msgstr "Όλοι οι ιστότοποι ελέγχθηκαν ξανά."
+
+#: admin/network-page.php:230
+msgid "Defaults for every site"
+msgstr "Προεπιλογές για κάθε ιστότοπο"
+
+#: admin/network-page.php:230
+msgid "Sites"
+msgstr "Ιστότοποι"
+
+#: admin/network-page.php:254
+msgid ""
+"Every site uses these values unless it has its own. Saving shows what "
+"changes on each site first."
+msgstr ""
+"Κάθε ιστότοπος χρησιμοποιεί αυτές τις τιμές, εκτός αν έχει δικές του. Κατά "
+"την αποθήκευση, εμφανίζονται πρώτα οι αλλαγές για κάθε ιστότοπο."
+
+#: admin/network-page.php:263
+msgid ""
+"Also make every site use these values (drops what sites set for them on "
+"their own screen)"
+msgstr ""
+"Εφαρμογή αυτών των τιμών σε κάθε ιστότοπο (αντικαθιστά τις τιμές που έχουν "
+"οριστεί ξεχωριστά από τους ιστότοπους)"
+
+#: admin/network-page.php:264 admin/network-page.php:327
+msgid "Show what changes"
+msgstr "Εμφάνιση αλλαγών"
+
+#: admin/network-page.php:279
+msgid "Check every site again (chat, video and maps, tags)"
+msgstr ""
+"Επανέλεγχος όλων των ιστοτόπων (συνομιλία, βίντεο και χάρτες, ετικέτες)"
+
+#: admin/network-page.php:282 admin/network-page.php:347
+msgid "Site"
+msgstr "Ιστότοπος"
+
+#: admin/network-page.php:282
+msgid "Banner"
+msgstr "Μπάνερ"
+
+#: admin/network-page.php:282
+msgid "Found"
+msgstr "Εντοπίστηκε"
+
+#: admin/network-page.php:297
+msgid "yes"
+msgstr "ναι"
+
+#: admin/network-page.php:297
+msgid "no"
+msgstr "όχι"
+
+#: admin/network-page.php:301
+msgid "Edit"
+msgstr "Επεξεργασία"
+
+#. translators: %s: site address
+#: admin/network-page.php:317
+#, php-format
+msgid "Set for %s"
+msgstr "Ορισμός για %s"
+
+#: admin/network-page.php:318
+msgid "Tick what this site sets itself; the rest follows the network."
+msgstr ""
+"Επιλέξτε τι ορίζει ο ίδιος αυτός ο ιστότοπος· για τα υπόλοιπα ισχύουν οι "
+"ρυθμίσεις του δικτύου."
+
+#: admin/network-page.php:339
+msgid "Nothing to apply."
+msgstr "Δεν υπάρχει κάτι για εφαρμογή."
+
+#: admin/network-page.php:343
+msgid "No site would change."
+msgstr "Δεν θα αλλάξει κανένας ιστότοπος."
+
+#. translators: %d: number of sites
+#: admin/network-page.php:346
+#, php-format
+msgid "%d site changes:"
+msgid_plural "%d sites change:"
+msgstr[0] "Αλλάζει %d ιστότοπος:"
+msgstr[1] "Αλλάζουν %d ιστότοποι:"
+
+#: admin/network-page.php:347
+msgid "Setting"
+msgstr "Ρύθμιση"
+
+#: admin/network-page.php:347
+msgid "Before"
+msgstr "Πριν"
+
+#: admin/network-page.php:347
+msgid "After"
+msgstr "Μετά"
+
+#: admin/network-page.php:360
+msgid "Apply"
+msgstr "Εφαρμογή"
+
+#: admin/network-page.php:361
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+#: admin/settings.php:104 admin/statistics-tab.php:119
+#: includes/languages.php:290 public/banner.php:702
+msgid "Accept all"
+msgstr "Αποδοχή όλων"
+
+#: admin/settings.php:105 admin/statistics-tab.php:120
+#: includes/languages.php:294 public/banner.php:693
+msgid "Reject all"
+msgstr "Απόρριψη όλων"
+
+#: admin/settings.php:106 includes/languages.php:298 public/banner.php:696
+msgid "Manage preferences"
+msgstr "Διαχείριση προτιμήσεων"
+
+#. translators: %s: WCAG contrast ratio, e.g. 3.1.
+#: admin/settings.php:108
+#, php-format
+msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
+msgstr ""
+"Χαμηλή αντίθεση (%s:1). Στοχεύστε σε τουλάχιστον 4,5:1 για συμμόρφωση με το "
+"WCAG AA."
+
+#. translators: %s: WCAG contrast ratio, e.g. 7.4.
+#: admin/settings.php:110
+#, php-format
+msgid "Good contrast (%s:1) — meets WCAG AA."
+msgstr "Καλή αντίθεση (%s:1) — πληροί το WCAG AA."
+
+#: admin/settings.php:111
+msgid "Banner text on background"
+msgstr "Κείμενο του banner στο φόντο"
+
+#: admin/settings.php:112
+msgid "Button text on Accept button"
+msgstr "Κείμενο του κουμπιού «Αποδοχή»"
+
+#: admin/settings.php:113
+msgid "Button text on Reject button"
+msgstr "Κείμενο του κουμπιού «Απόρριψη»"
+
+#: admin/settings.php:114
+msgid "Colours meet WCAG AA accessibility"
+msgstr "Τα χρώματα πληρούν τις απαιτήσεις προσβασιμότητας WCAG AA"
+
+#. translators: %s: number of colour pairs that fail the contrast check.
+#: admin/settings.php:116
+#, php-format
+msgid "Some colours have low contrast (%s) — see details."
+msgstr "Ορισμένα χρώματα έχουν χαμηλή αντίθεση (%s) — δείτε λεπτομέρειες."
+
+#: admin/settings.php:117
+msgid "Details"
+msgstr "Λεπτομέρειες"
+
+#: admin/settings.php:118
+msgid "Hide details"
+msgstr "Απόκρυψη λεπτομερειών"
+
+#: admin/settings.php:119
+msgid ""
+"Apply this design preset? It will overwrite your current Design settings "
+"(you can still review before saving)."
+msgstr ""
+"Να εφαρμοστεί αυτή η προεπιλογή σχεδίασης; Θα αντικαταστήσει τις τρέχουσες "
+"ρυθμίσεις Σχεδιασμού σας (μπορείτε ακόμη να τις ελέγξετε πριν από την "
+"αποθήκευση)."
+
+#: admin/settings.php:120
+msgid "Preset applied. Review the preview, then Save Changes to keep it."
+msgstr ""
+"Η προεπιλογή εφαρμόστηκε. Ελέγξτε την προεπισκόπηση και, στη συνέχεια, "
+"επιλέξτε Αποθήκευση αλλαγών για να τη διατηρήσετε."
+
+#: admin/settings.php:146
+msgid "Full-width bar at the bottom, light and neutral."
+msgstr "Γραμμή πλήρους πλάτους στο κάτω μέρος, ανοιχτόχρωμη και ουδέτερη."
+
+#: admin/settings.php:162
+msgid "Soft floating card in the bottom-right corner."
+msgstr "Απαλή αιωρούμενη κάρτα στην κάτω δεξιά γωνία."
+
+#: admin/settings.php:179
+msgid "Centered dialog with a dimmed overlay, dark theme."
+msgstr "Κεντραρισμένο παράθυρο διαλόγου με σκοτεινή επικάλυψη, σκούρο θέμα."
+
+#: admin/settings.php:195
+msgid "Slim, square bar pinned to the top of the page."
+msgstr ""
+"Λεπτή γραμμή με τετράγωνες γωνίες, καρφιτσωμένη στο επάνω μέρος της σελίδας."
+
+#: admin/settings.php:211
+msgid "Calm, low-contrast palette in a rounded corner box."
+msgstr "Ήρεμη παλέτα χαμηλής αντίθεσης σε πλαίσιο με στρογγυλεμένες γωνίες."
+
+#: admin/settings.php:242 includes/competitors.php:203
+#: includes/consent-log.php:406 includes/feedback.php:35
+#: includes/i18n-ondemand.php:90 includes/import-export.php:22
+#: includes/import-export.php:50 includes/languages.php:529
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+"Δεν έχετε επαρκή δικαιώματα για να αποκτήσετε πρόσβαση σε αυτήν τη σελίδα."
+
+#: admin/settings.php:249
+msgid "General"
+msgstr "Γενικά"
+
+#: admin/settings.php:250
+msgid "Design"
+msgstr "Σχεδίαση"
+
+#: admin/settings.php:252
+msgid "Blocking & Embeds"
+msgstr "Αποκλεισμός & ενσωματώσεις"
+
+#: admin/settings.php:253
+msgid "Languages"
+msgstr "Γλώσσες"
+
+#: admin/settings.php:254
+msgid "Consent Mode"
+msgstr "Λειτουργία συγκατάθεσης"
+
+#: admin/settings.php:255 admin/settings.php:411 includes/options.php:72
+#: includes/presets.php:213
+msgid "Statistics"
+msgstr "Στατιστικά"
+
+#: admin/settings.php:256
+msgid "Consent Log"
+msgstr "Αρχείο καταγραφής συγκατάθεσης"
+
+#: admin/settings.php:257
+msgid "Feedback"
+msgstr "Σχόλια"
+
+#: admin/settings.php:258 includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "Εργαλεία"
+
+#: admin/settings.php:259
+msgid "About"
+msgstr "Σχετικά"
+
+#: admin/settings.php:275
+msgid ""
+"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
+"plugin helps with compliance but does not constitute legal advice."
+msgstr ""
+"Ρυθμίστε το banner συγκατάθεσης για cookies για GDPR/ePrivacy και Google "
+"Consent Mode v2. Αυτό το πρόσθετο βοηθά στη συμμόρφωση, αλλά δεν αποτελεί "
+"νομική συμβουλή."
+
+#: admin/settings.php:293
+msgid "Live preview (updates as you change Design and General settings):"
+msgstr ""
+"Ζωντανή προεπισκόπηση (ενημερώνεται καθώς αλλάζετε τις ρυθμίσεις «Σχεδίαση» "
+"και «Γενικά»):"
+
+#: admin/settings.php:295
+msgid "Preview device width"
+msgstr "Πλάτος συσκευής στην προεπισκόπηση"
+
+#: admin/settings.php:296 admin/settings.php:298 admin/statistics-tab.php:67
+msgid "Desktop"
+msgstr "Επιτραπέζιος υπολογιστής"
+
+#: admin/settings.php:300 admin/settings.php:302 admin/statistics-tab.php:68
+msgid "Tablet"
+msgstr "Tablet"
+
+#: admin/settings.php:304 admin/settings.php:306 admin/statistics-tab.php:69
+msgid "Mobile"
+msgstr "Κινητό"
+
+#: admin/settings.php:330 includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "Προσβασιμότητα"
+
+#: admin/settings.php:349
+msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
+msgstr ""
+"Αυτόματα ανά περιοχή (opt-in στην ΕΕ, opt-out στις ΗΠΑ, στις υπόλοιπες "
+"περιοχές κατ’ επιλογή)"
+
+#: admin/settings.php:350
+msgid "Opt-in everywhere (GDPR — safest)"
+msgstr "Συγκατάθεση παντού (GDPR — η ασφαλέστερη επιλογή)"
+
+#: admin/settings.php:351
+msgid "Opt-out everywhere (CCPA style)"
+msgstr "Εξαίρεση παντού (κατά το πρότυπο CCPA)"
+
+#: admin/settings.php:352 admin/settings.php:1046
+msgid "Notice only"
+msgstr "Μόνο ειδοποίηση"
+
+#: admin/settings.php:359
+msgid ""
+"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
+"the safest opt-in model is used. No external geolocation API is called."
+msgstr ""
+"Η περιοχή εντοπίζεται από κεφαλίδες CDN/edge (π.χ. Cloudflare). Όταν είναι "
+"άγνωστη, χρησιμοποιείται το ασφαλέστερο μοντέλο opt-in. Δεν γίνεται κλήση σε"
+" εξωτερικό API γεωεντοπισμού."
+
+#: admin/settings.php:363
+msgid "Privacy/Cookie policy URL"
+msgstr "URL πολιτικής απορρήτου/cookies"
+
+#: admin/settings.php:372 includes/languages.php:283
+msgid "Banner title"
+msgstr "Τίτλος του banner"
+
+#: admin/settings.php:378
+msgid "Leave empty to use the translated default."
+msgstr "Αφήστε κενό για να χρησιμοποιηθεί η μεταφρασμένη προεπιλογή."
+
+#: admin/settings.php:382 includes/languages.php:287
+msgid "Banner description"
+msgstr "Περιγραφή του banner"
+
+#: admin/settings.php:387
+msgid ""
+"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
+"translated default."
+msgstr ""
+"Επιτρέπεται βασική HTML: σύνδεσμοι, έντονη γραφή, πλάγια γραφή, αλλαγές "
+"γραμμής. Αφήστε το κενό για το μεταφρασμένο προεπιλεγμένο κείμενο."
+
+#: admin/settings.php:391 admin/settings.php:1117
+msgid "Policy version"
+msgstr "Έκδοση πολιτικής"
+
+#: admin/settings.php:396
+msgid ""
+"Increase this number whenever your cookie policy changes. Visitors will be "
+"asked to consent again."
+msgstr ""
+"Αυξήστε αυτόν τον αριθμό κάθε φορά που αλλάζει η πολιτική σας για τα "
+"cookies. Θα ζητηθεί από τους επισκέπτες να δώσουν ξανά συγκατάθεση."
+
+#: admin/settings.php:400
+msgid "Exclude pages/posts"
+msgstr "Εξαίρεση σελίδων/άρθρων"
+
+#: admin/settings.php:406
+msgid ""
+"Comma-separated page/post IDs where the banner should not be shown (e.g. "
+"landing pages)."
+msgstr ""
+"ID σελίδων/άρθρων, διαχωρισμένα με κόμμα, στα οποία δεν πρέπει να "
+"εμφανίζεται το banner (π.χ. σελίδες προορισμού)."
+
+#: admin/settings.php:414
+msgid "Anonymous statistics"
+msgstr "Ανώνυμα στατιστικά"
+
+#: admin/settings.php:420
+msgid ""
+"Collect anonymous statistics (how many visitors accept, reject or open "
+"preferences). Fully aggregated and cookieless — no IP address or personal "
+"data is stored. Shown in the Statistics tab."
+msgstr ""
+"Συλλογή ανώνυμων στατιστικών (πόσοι επισκέπτες αποδέχονται, απορρίπτουν ή "
+"ανοίγουν τις προτιμήσεις). Πλήρως συγκεντρωτικά και χωρίς cookies — δεν "
+"αποθηκεύεται διεύθυνση IP ή προσωπικά δεδομένα. Εμφανίζονται στην καρτέλα "
+"«Στατιστικά»."
+
+#: admin/settings.php:425
+msgid "Benchmark sharing"
+msgstr "Κοινοποίηση συγκριτικών στοιχείων"
+
+#: admin/settings.php:430
+msgid ""
+"Share anonymous statistics to help improve the plugin — and see how your "
+"accept rate compares to the average. Off by default. Sends only aggregated "
+"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
+"a week."
+msgstr ""
+"Κοινοποιήστε ανώνυμα στατιστικά για να βοηθήσετε στη βελτίωση του πρόσθετου "
+"— και δείτε πώς συγκρίνεται το ποσοστό αποδοχής σας με τον μέσο όρο. "
+"Απενεργοποιημένο από προεπιλογή. Στέλνει μόνο συγκεντρωτικά στοιχεία και τον"
+" τομέα του ιστότοπού σας (ποτέ διευθύνσεις IP επισκεπτών) στην πύλη Lynbro, "
+"μία φορά την εβδομάδα."
+
+#: admin/settings.php:442
+msgid "Design presets"
+msgstr "Προεπιλογές σχεδίασης"
+
+#: admin/settings.php:443
+msgid ""
+"One-click starting points. Applying a preset fills the Design fields below "
+"and updates the live preview — review it, then Save Changes to keep it."
+msgstr ""
+"Σημεία εκκίνησης με ένα κλικ. Η εφαρμογή μιας προεπιλογής συμπληρώνει τα "
+"παρακάτω πεδία σχεδίασης και ενημερώνει τη ζωντανή προεπισκόπηση — ελέγξτε "
+"τη και, στη συνέχεια, επιλέξτε Αποθήκευση αλλαγών για να τη διατηρήσετε."
+
+#: admin/settings.php:462
+msgid "Floating box (corner)"
+msgstr "Πλωτό πλαίσιο (γωνία)"
+
+#: admin/settings.php:463
+msgid "Center modal (with overlay)"
+msgstr "Κεντρικό αναδυόμενο παράθυρο (με επικάλυψη)"
+
+#: admin/settings.php:473
+msgid "Box corner"
+msgstr "Γωνία πλαισίου"
+
+#: admin/settings.php:478 admin/settings.php:644
+msgid "Bottom right"
+msgstr "Κάτω δεξιά"
+
+#: admin/settings.php:479 admin/settings.php:645
+msgid "Bottom left"
+msgstr "Κάτω αριστερά"
+
+#: admin/settings.php:480 admin/settings.php:646
 msgid "Top right"
 msgstr "Πάνω δεξιά"
 
-#. translators: %d: total number of consent records.
-msgid "Total records: %d (showing the 50 most recent)."
-msgstr "Σύνολο εγγραφών: %d (εμφανίζονται οι 50 πιο πρόσφατες)."
+#: admin/settings.php:481 admin/settings.php:647
+msgid "Top left"
+msgstr "Επάνω αριστερά"
 
+#: admin/settings.php:488
+msgid "Used only when Position is \"Floating box\"."
+msgstr "Χρησιμοποιείται μόνο όταν η θέση είναι \"Αιωρούμενο πλαίσιο\"."
+
+#: admin/settings.php:492
+msgid "Theme"
+msgstr "Θέμα"
+
+#: admin/settings.php:499
+msgid "Auto (follow visitor’s system)"
+msgstr "Αυτόματα (ακολουθεί το σύστημα του επισκέπτη)"
+
+#: admin/settings.php:500
+msgid ""
+"Like the site (theme colours, font and corners; light and dark from the "
+"theme)"
+msgstr ""
+"Όπως στον ιστότοπο (χρώματα θέματος, γραμματοσειρά και γωνίες· φωτεινή και "
+"σκοτεινή εμφάνιση από το θέμα)"
+
+#: admin/settings.php:507
+msgid ""
+"Auto uses the light colors by default and the dark colors when the visitor’s"
+" device prefers a dark color scheme."
+msgstr ""
+"Η αυτόματη επιλογή χρησιμοποιεί από προεπιλογή τα ανοιχτά χρώματα και τα "
+"σκούρα χρώματα όταν η συσκευή του επισκέπτη προτιμά σκούρο χρωματικό θέμα."
+
+#: admin/settings.php:511
+msgid "Banner max width (px)"
+msgstr "Μέγιστο πλάτος του banner (px)"
+
+#: admin/settings.php:516
+msgid ""
+"Maximum width of the floating box and center modal. Set 0 to use the "
+"default."
+msgstr ""
+"Μέγιστο πλάτος του αιωρούμενου πλαισίου και του κεντρικού αναδυόμενου "
+"παραθύρου. Ορίστε 0 για να χρησιμοποιηθεί η προεπιλογή."
+
+#: admin/settings.php:520
+msgid "Corner radius (px)"
+msgstr "Ακτίνα γωνίας (px)"
+
+#: admin/settings.php:525
+msgid ""
+"Rounding of the banner, box and modal corners. Set 0 to use the default."
+msgstr ""
+"Στρογγυλοποίηση των γωνιών του μπάνερ, του πλαισίου και του αναδυόμενου "
+"παραθύρου. Ορίστε 0 για να χρησιμοποιηθεί η προεπιλογή."
+
+#: admin/settings.php:529
+msgid "Button corner radius (px)"
+msgstr "Ακτίνα γωνίας κουμπιού (px)"
+
+#: admin/settings.php:534
+msgid ""
+"-1 follows the banner (or the theme's buttons with the \"Like the site\" "
+"scheme)."
+msgstr ""
+"Το -1 ακολουθεί το μπάνερ (ή τα κουμπιά του θέματος με το χρωματικό "
+"συνδυασμό «Όπως στον ιστότοπο»)."
+
+#: admin/settings.php:548
+msgid "Phones"
+msgstr "Κινητά"
+
+#: admin/settings.php:552
+msgid "Compact: about a fifth of the screen, Decline and Allow side by side"
+msgstr ""
+"Συμπαγές: περίπου το ένα πέμπτο της οθόνης, με τα κουμπιά «Απόρριψη» και "
+"«Αποδοχή» δίπλα-δίπλα"
+
+#: admin/settings.php:556
+msgid "Edge offset (px)"
+msgstr "Απόσταση από την άκρη (px)"
+
+#: admin/settings.php:561
+msgid "Gap from the screen edges for the floating box layout."
+msgstr "Απόσταση από τα άκρα της οθόνης για τη διάταξη αιωρούμενου πλαισίου."
+
+#: admin/settings.php:565
+msgid "Stacking (z-index base)"
+msgstr "Στοίβαξη (βάση z-index)"
+
+#: admin/settings.php:570
+msgid ""
+"Base z-index for the banner, overlay, modal and floating button. Increase it"
+" if another element covers the banner; lower it if the banner covers "
+"something it should not."
+msgstr ""
+"Βασικό z-index για το banner, την επικάλυψη, το modal και το αιωρούμενο "
+"κουμπί. Αυξήστε το αν κάποιο άλλο στοιχείο καλύπτει το banner· μειώστε το αν"
+" το banner καλύπτει κάτι που δεν θα έπρεπε."
+
+#: admin/settings.php:575
+msgid "Light colors"
+msgstr "Ανοιχτά χρώματα"
+
+#: admin/settings.php:579 admin/settings.php:604
+msgid "Banner background"
+msgstr "Φόντο του banner"
+
+#: admin/settings.php:580 admin/settings.php:605
+msgid "Text color"
+msgstr "Χρώμα κειμένου"
+
+#: admin/settings.php:581 admin/settings.php:606 includes/languages.php:291
+msgid "Accept button"
+msgstr "Κουμπί αποδοχής"
+
+#: admin/settings.php:582 admin/settings.php:607 includes/languages.php:295
+msgid "Reject button"
+msgstr "Κουμπί απόρριψης"
+
+#: admin/settings.php:600
+msgid "Dark colors"
+msgstr "Σκούρα χρώματα"
+
+#: admin/settings.php:625
+msgid "Floating settings button"
+msgstr "Πλωτό κουμπί ρυθμίσεων"
+
+#: admin/settings.php:626
+msgid ""
+"A small icon-only button that lets visitors reopen the cookie settings after"
+" they have made a choice. It is automatically hidden while the banner or "
+"preferences dialog is open."
+msgstr ""
+"Ένα μικρό κουμπί μόνο με εικονίδιο που επιτρέπει στους επισκέπτες να "
+"ανοίγουν ξανά τις ρυθμίσεις cookie αφού έχουν κάνει μια επιλογή. "
+"Αποκρύπτεται αυτόματα όσο είναι ανοιχτό το banner ή το παράθυρο διαλόγου "
+"προτιμήσεων."
+
+#: admin/settings.php:629
+msgid "Visibility"
+msgstr "Ορατότητα"
+
+#: admin/settings.php:633
+msgid "Show floating settings button on the site"
+msgstr "Εμφάνιση αιωρούμενου κουμπιού ρυθμίσεων στον ιστότοπο"
+
+#: admin/settings.php:635
 msgid ""
 "Unchecking this hides the floating button completely — visitors will not see"
 " a way to reopen their cookie settings (unless you add the "
@@ -1032,17 +1095,76 @@ msgstr ""
 "cookie τους (εκτός αν προσθέσετε κάπου το shortcode "
 "[lynbro_cookie_settings])."
 
-msgid "Updates"
-msgstr "Ενημερώσεις"
+#: admin/settings.php:657
+msgid "Shape"
+msgstr "Σχήμα"
 
+#: admin/settings.php:662
+msgid "Round"
+msgstr "Στρογγυλό"
+
+#: admin/settings.php:663
+msgid "Rounded"
+msgstr "Στρογγυλεμένο"
+
+#: admin/settings.php:664
+msgid "Square"
+msgstr "Τετράγωνο"
+
+#: admin/settings.php:674
+msgid "Size (px)"
+msgstr "Μέγεθος (px)"
+
+#: admin/settings.php:679
+msgid "Width and height of the button (24–96). Default is 40."
+msgstr "Πλάτος και ύψος του κουμπιού (24–96). Η προεπιλογή είναι 40."
+
+#: admin/settings.php:683
+msgid "Offset from corner (px)"
+msgstr "Μετατόπιση από τη γωνία (px)"
+
+#: admin/settings.php:685
+msgid "Horizontal"
+msgstr "Οριζόντια"
+
+#: admin/settings.php:689
+msgid "Vertical"
+msgstr "Κατακόρυφα"
+
+#: admin/settings.php:696
+msgid "Background color"
+msgstr "Χρώμα φόντου"
+
+#: admin/settings.php:703
+msgid "Leave empty to use the Accept button color."
+msgstr "Αφήστε κενό για να χρησιμοποιηθεί το χρώμα του κουμπιού «Αποδοχή»."
+
+#: admin/settings.php:707
+msgid "Icon color"
+msgstr "Χρώμα εικονιδίου"
+
+#: admin/settings.php:714
+msgid "Leave empty to use the Button text color."
+msgstr "Αφήστε κενό για να χρησιμοποιηθεί το χρώμα του κειμένου του κουμπιού."
+
+#: admin/settings.php:718
+msgid "Opacity"
+msgstr "Αδιαφάνεια"
+
+#: admin/settings.php:723
 msgid ""
-"Updates are delivered automatically through WordPress.org — there is no "
-"custom updater and the free version never phones home."
+"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
+"focus. Default is 0.55."
 msgstr ""
-"Οι ενημερώσεις παρέχονται αυτόματα μέσω του WordPress.org — δεν υπάρχει "
-"προσαρμοσμένος μηχανισμός ενημέρωσης και η δωρεάν έκδοση δεν επικοινωνεί "
-"ποτέ με εξωτερικό διακομιστή."
+"Διαφάνεια σε κατάσταση αδράνειας (0.2–1.0). Το κουμπί γίνεται πλήρως "
+"αδιαφανές κατά την τοποθέτηση του δείκτη επάνω του ή κατά την εστίαση. Η "
+"προεπιλογή είναι 0.55."
 
+#: admin/settings.php:727
+msgid "Accessible label"
+msgstr "Προσβάσιμη ετικέτα"
+
+#: admin/settings.php:733
 msgid ""
 "Used as the tooltip and screen-reader label. Leave empty for the translated "
 "default."
@@ -1050,720 +1172,81 @@ msgstr ""
 "Χρησιμοποιείται ως κείμενο επεξήγησης και ετικέτα για αναγνώστες οθόνης. "
 "Αφήστε το κενό για την προεπιλεγμένη μετάφραση."
 
-msgid "Used only when Position is \"Floating box\"."
-msgstr "Χρησιμοποιείται μόνο όταν η θέση είναι \"Αιωρούμενο πλαίσιο\"."
+#: admin/settings.php:737
+msgid "Icon"
+msgstr "Εικονίδιο"
 
+#: admin/settings.php:741
 msgid ""
-"Used to track visitors across websites to display relevant advertising and "
-"measure campaign effectiveness."
+"Show the cookie icon (recommended). When off, the accessible label is shown "
+"as a small text button instead."
 msgstr ""
-"Χρησιμοποιείται για την παρακολούθηση επισκεπτών σε διάφορους ιστότοπους, "
-"ώστε να προβάλλονται σχετικές διαφημίσεις και να μετράται η "
-"αποτελεσματικότητα των καμπανιών."
+"Εμφάνιση του εικονιδίου cookie (συνιστάται). Όταν είναι απενεργοποιημένο, "
+"εμφανίζεται αντ' αυτού η προσβάσιμη ετικέτα ως μικρό κουμπί κειμένου."
 
-msgid "Version & updates"
-msgstr "Έκδοση & ενημερώσεις"
-
-msgid "Vertical"
-msgstr "Κατακόρυφα"
-
-msgid "View changelog"
-msgstr "Προβολή ιστορικού αλλαγών"
-
-msgid "Visibility"
-msgstr "Ορατότητα"
-
-msgid "Visit Lynbro"
-msgstr "Επισκεφθείτε το Lynbro"
-
-msgid "WP Consent API"
-msgstr "WP Consent API"
-
+#: admin/settings.php:750
 msgid ""
-"We detected a Global Privacy Control signal and automatically opted you out "
-"of non-essential cookies."
+"Necessary cookies are always active and cannot be disabled. Choose which "
+"optional categories visitors can control."
 msgstr ""
-"Εντοπίσαμε ένα σήμα Global Privacy Control και σας εξαιρέσαμε αυτόματα από "
-"τα μη απαραίτητα cookies."
+"Τα απαραίτητα cookies είναι πάντα ενεργά και δεν μπορούν να "
+"απενεργοποιηθούν. Επιλέξτε ποιες προαιρετικές κατηγορίες μπορούν να ελέγχουν"
+" οι επισκέπτες."
 
+#: admin/settings.php:753
+msgid "Which categories"
+msgstr "Ποιες κατηγορίες"
+
+#: admin/settings.php:756
+msgid "The ones ticked below"
+msgstr "Αυτές που επιλέγονται παρακάτω"
+
+#: admin/settings.php:765
+msgid "Found on this site:"
+msgstr "Εντοπίστηκαν σε αυτόν τον ιστότοπο:"
+
+#: admin/settings.php:765
+msgid "nothing that needs consent"
+msgstr "τίποτα που να απαιτεί συγκατάθεση"
+
+#: admin/settings.php:772
+msgid "Plugin default or your own"
+msgstr "Προεπιλογή πρόσθετου ή δικό σας κείμενο"
+
+#: admin/settings.php:784 includes/languages.php:318 public/banner.php:682
+msgid "Always on"
+msgstr "Πάντα ενεργό"
+
+#: admin/settings.php:792
+msgid "Enable this category"
+msgstr "Ενεργοποίηση αυτής της κατηγορίας"
+
+#: admin/settings.php:806
+msgid "Automatic tracker blocking"
+msgstr "Αυτόματος αποκλεισμός ιχνηλατών"
+
+#: admin/settings.php:810
 msgid ""
-"We use cookies to enhance your browsing experience, serve personalized "
-"content and analyze our traffic. You can accept all cookies, reject non-"
-"essential ones, or manage your preferences."
+"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
+"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
 msgstr ""
-"Χρησιμοποιούμε cookies για να βελτιώσουμε την εμπειρία περιήγησής σας, να "
-"παρέχουμε εξατομικευμένο περιεχόμενο και να αναλύουμε την επισκεψιμότητά "
-"μας. Μπορείτε να αποδεχτείτε όλα τα cookies, να απορρίψετε τα μη απαραίτητα "
-"ή να διαχειριστείτε τις προτιμήσεις σας."
+"Αποκλείστε αυτόματα γνωστούς ιχνηλάτες τρίτων (Google Analytics, GTM, Meta "
+"Pixel, Hotjar, Clarity και άλλους) μέχρι να δοθεί συγκατάθεση για την "
+"αντίστοιχη κατηγορία."
 
-msgid "We value your privacy"
-msgstr "Σεβόμαστε την ιδιωτικότητά σας"
-
-msgid "Width and height of the button (24–96). Default is 40."
-msgstr "Πλάτος και ύψος του κουμπιού (24–96). Η προεπιλογή είναι 40."
-
-msgid "Windows"
-msgstr "Windows"
-
-msgid "Write a review"
-msgstr "Γράψτε μια κριτική"
-
-msgid "Yesterday"
-msgstr "Χθες"
-
-msgid "You can still block your own scripts manually:"
-msgstr "Μπορείτε ακόμη να αποκλείσετε χειροκίνητα τα δικά σας scripts:"
-
-msgid "You do not have sufficient permissions to access this page."
-msgstr ""
-"Δεν έχετε επαρκή δικαιώματα για να αποκτήσετε πρόσβαση σε αυτήν τη σελίδα."
-
-#. translators: 1: this site's accept rate, 2: the average accept rate across
-#. opted-in sites.
+#: admin/settings.php:812
 msgid ""
-"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
-" sites is %2$s%%."
+"This complements manual script marking. All detection is local; no external "
+"request is made."
 msgstr ""
-"Το ποσοστό αποδοχής σας τις τελευταίες 7 ημέρες είναι %1$s%%. Ο μέσος όρος "
-"στους ιστότοπους που έχουν επιλέξει να συμμετέχουν είναι %2$s%%."
+"Αυτό συμπληρώνει τη μη αυτόματη επισήμανση των script. Όλη η ανίχνευση "
+"γίνεται τοπικά· δεν πραγματοποιείται κανένα εξωτερικό αίτημα."
 
-msgid "Your consent banner is live"
-msgstr "Το banner συγκατάθεσής σας είναι ενεργό"
-
-msgid "Your email (optional)"
-msgstr "Το email σας (προαιρετικό)"
-
-#. translators: %s: link to the portal privacy/terms page.
-msgid ""
-"Your message, the plugin version and your site domain are sent to the Lynbro"
-" portal. See our %s."
-msgstr ""
-"Το μήνυμά σας, η έκδοση του πρόσθετου και ο τομέας του ιστότοπού σας "
-"αποστέλλονται στην πύλη Lynbro. Δείτε την %s μας."
-
-msgid "\"Read more\" link"
-msgstr "Σύνδεσμος «Διαβάστε περισσότερα»"
-
-msgid "iOS"
-msgstr "iOS"
-
-msgid "macOS"
-msgstr "macOS"
-
-msgid "site language"
-msgstr "γλώσσα του ιστότοπου"
-
-msgid ""
-"Preparing your language… This can take about a minute the first time. It "
-"will be added automatically — you can keep working."
-msgstr ""
-"Προετοιμασία της γλώσσας σας… Αυτό μπορεί να χρειαστεί περίπου ένα λεπτό την"
-" πρώτη φορά. Θα προστεθεί αυτόματα — μπορείτε να συνεχίσετε την εργασία σας."
-
-#. %s: comma-separated list of language names.
-msgid "Language ready and activated: %s"
-msgstr "Η γλώσσα είναι έτοιμη και ενεργοποιήθηκε: %s"
-
-#. %s: comma-separated list of language names.
-msgid "Could not prepare: %s. Please try again later."
-msgstr "Δεν ήταν δυνατή η προετοιμασία: %s. Δοκιμάστε ξανά αργότερα."
-
-msgid "Accessibility"
-msgstr "Προσβασιμότητα"
-
-msgid ""
-"Apply this design preset? It will overwrite your current Design settings "
-"(you can still review before saving)."
-msgstr ""
-"Να εφαρμοστεί αυτή η προεπιλογή σχεδίασης; Θα αντικαταστήσει τις τρέχουσες "
-"ρυθμίσεις Σχεδιασμού σας (μπορείτε ακόμη να τις ελέγξετε πριν από την "
-"αποθήκευση)."
-
-msgid "Calm, low-contrast palette in a rounded corner box."
-msgstr "Ήρεμη παλέτα χαμηλής αντίθεσης σε πλαίσιο με στρογγυλεμένες γωνίες."
-
-msgid "Centered dialog with a dimmed overlay, dark theme."
-msgstr "Κεντραρισμένο παράθυρο διαλόγου με σκοτεινή επικάλυψη, σκούρο θέμα."
-
-msgid "Colours meet WCAG AA accessibility"
-msgstr "Τα χρώματα πληρούν τις απαιτήσεις προσβασιμότητας WCAG AA"
-
-msgid "Design presets"
-msgstr "Προεπιλογές σχεδίασης"
-
-msgid "Details"
-msgstr "Λεπτομέρειες"
-
-msgid "Full-width bar at the bottom, light and neutral."
-msgstr "Γραμμή πλήρους πλάτους στο κάτω μέρος, ανοιχτόχρωμη και ουδέτερη."
-
-msgid "Hide details"
-msgstr "Απόκρυψη λεπτομερειών"
-
-msgid ""
-"One-click starting points. Applying a preset fills the Design fields below "
-"and updates the live preview — review it, then Save Changes to keep it."
-msgstr ""
-"Σημεία εκκίνησης με ένα κλικ. Η εφαρμογή μιας προεπιλογής συμπληρώνει τα "
-"παρακάτω πεδία σχεδίασης και ενημερώνει τη ζωντανή προεπισκόπηση — ελέγξτε "
-"τη και, στη συνέχεια, επιλέξτε Αποθήκευση αλλαγών για να τη διατηρήσετε."
-
-msgid "Preset applied. Review the preview, then Save Changes to keep it."
-msgstr ""
-"Η προεπιλογή εφαρμόστηκε. Ελέγξτε την προεπισκόπηση και, στη συνέχεια, "
-"επιλέξτε Αποθήκευση αλλαγών για να τη διατηρήσετε."
-
-msgid "Preview device width"
-msgstr "Πλάτος συσκευής στην προεπισκόπηση"
-
-msgid "Slim, square bar pinned to the top of the page."
-msgstr ""
-"Λεπτή γραμμή με τετράγωνες γωνίες, καρφιτσωμένη στο επάνω μέρος της σελίδας."
-
-msgid "Soft floating card in the bottom-right corner."
-msgstr "Απαλή αιωρούμενη κάρτα στην κάτω δεξιά γωνία."
-
-msgid "Some colours have low contrast (%s) — see details."
-msgstr "Ορισμένα χρώματα έχουν χαμηλή αντίθεση (%s) — δείτε λεπτομέρειες."
-
-msgid "\"Always on\" badge on necessary cookies"
-msgstr "Σήμανση \"Πάντα ενεργό\" στα απαραίτητα cookies"
-
-msgid "Our plugins"
-msgstr "Τα πρόσθετά μας"
-
-msgid "Insufficient permissions."
-msgstr "Ανεπαρκή δικαιώματα."
-
-msgid "Lynbro plugins"
-msgstr "Lynbro plugins"
-
-msgid ""
-"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
-" credits, your data stays on your site."
-msgstr ""
-"Γενναιόδωρα, με προτεραιότητα το απόρρητο, WordPress πρόσθετα — φτιαγμένα "
-"στη Δανία. Δωρεάν βασικές λειτουργίες, χωρίς credits, τα δεδομένα σας "
-"παραμένουν στον ιστότοπό σας."
-
-msgid "More from Lynbro"
-msgstr "Περισσότερα από Lynbro"
-
-msgid ""
-"The rest of the suite. What is already on this site is marked; nothing "
-"installs without you asking for it."
-msgstr ""
-"Η υπόλοιπη σουίτα. Ό,τι υπάρχει ήδη σε αυτόν τον ιστότοπο είναι σημειωμένο· "
-"τίποτα δεν εγκαθίσταται χωρίς τη συγκατάθεσή σας."
-
-msgid "Active"
-msgstr "Ενεργό"
-
-msgid "Installed"
-msgstr "Εγκατεστημένο"
-
-msgid "On WordPress.org"
-msgstr "Στο WordPress.org"
-
-msgid "Coming soon"
-msgstr "Έρχεται σύντομα"
-
-msgid "Activate"
-msgstr "Ενεργοποίηση"
-
-msgid "Install now"
-msgstr "Εγκατάσταση τώρα"
-
-msgid "View on WordPress.org"
-msgstr "Δείτε στο WordPress.org"
-
-msgid "Learn more"
-msgstr "Μάθετε περισσότερα"
-
-msgid "About Lynbro"
-msgstr "Σχετικά με τη Lynbro"
-
-msgid ""
-"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
-"free cores — no credits, no paywalls on the essentials, your data on your "
-"own site. Made in Denmark."
-msgstr ""
-"Η Lynbro δημιουργεί πραγματικά δωρεάν, με προτεραιότητα το απόρρητο, "
-"WordPress πρόσθετα με γενναιόδωρες βασικές λειτουργίες — χωρίς credits, "
-"χωρίς paywalls στα βασικά, τα δεδομένα σας στον δικό σας ιστότοπο. "
-"Κατασκευασμένα στη Δανία."
-
-msgid "Suggest a feature or report a bug"
-msgstr "Προτείνετε μια λειτουργία ή αναφέρετε σφάλμα"
-
-msgid ""
-"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
-"nothing is sent from your site."
-msgstr ""
-"Η ανατροφοδότηση ανοίγει τον δημόσιο οδικό χάρτη μας στο plugins.lynbro.dk "
-"σε νέα καρτέλα — τίποτα δεν αποστέλλεται από τον ιστότοπό σας."
-
-msgid ""
-"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
-" this site)."
-msgstr ""
-"Κοινά στοιχεία Lynbro v%1$s, από %2$s (νεότερη από %3$d εκδόσεις σε αυτόν "
-"τον ιστότοπο)."
-
-msgid "Is %s doing its job?"
-msgstr "Κάνει το %s τη δουλειά του;"
-
-msgid ""
-"You have used it for a couple of weeks now. If it works for you, a short "
-"review on WordPress.org helps other site owners find it — honest ones, "
-"critical ones included."
-msgstr ""
-"Το χρησιμοποιείτε εδώ και μερικές εβδομάδες. Αν λειτουργεί για εσάς, μια "
-"σύντομη αξιολόγηση στο WordPress.org βοηθά άλλους διαχειριστές να το βρουν —"
-" και οι ειλικρινείς, ακόμα και οι κριτικές, μετράνε."
-
-msgid ""
-"You have used it for a couple of weeks now. If it works for you — or if "
-"something is missing — tell us on our public roadmap. That is how we decide "
-"what to build next."
-msgstr ""
-"Το χρησιμοποιείτε εδώ και μερικές εβδομάδες. Αν σας εξυπηρετεί — ή αν κάτι "
-"λείπει — πείτε μας στον δημόσιο οδικό χάρτη μας. Έτσι αποφασίζουμε τι θα "
-"αναπτύξουμε στη συνέχεια."
-
-msgid "(opens in a new tab)"
-msgstr "(ανοίγει σε νέα καρτέλα)"
-
-msgid "Share feedback"
-msgstr "Κοινοποιήστε σχόλια"
-
-msgid "Maybe later"
-msgstr "Ίσως αργότερα"
-
-msgid "Don't ask again"
-msgstr "Να μην ερωτηθώ ξανά"
-
-msgid "Something not working? Ask for help"
-msgstr "Κάτι δεν λειτουργεί; Ζητήστε βοήθεια"
-
-msgid "WooCommerce is active"
-msgstr "Το WooCommerce είναι ενεργό"
-
-msgid "a form plugin is active"
-msgstr "Ένα πρόσθετο φόρμας είναι ενεργό"
-
-msgid "the site is set up for Denmark"
-msgstr "Ο ιστότοπος έχει ρυθμιστεί για τη Δανία"
-
-msgid "comments are open"
-msgstr "Τα σχόλια είναι ανοιχτά"
-
-msgid "tracking tags are active"
-msgstr "Οι ετικέτες παρακολούθησης είναι ενεργές"
-
-msgid "visitors can create accounts"
-msgstr "Οι επισκέπτες μπορούν να δημιουργήσουν λογαριασμούς"
-
-msgid "Suggested because %l."
-msgstr "Προτείνεται επειδή %l."
-
-msgid "Suggested for this site"
-msgstr "Προτείνεται για αυτόν τον ιστότοπο"
-
-msgid "Hide suggestions"
-msgstr "Απόκρυψη προτάσεων"
-
-msgid ""
-"Other Lynbro plugins that fit what this site uses. Nothing is installed "
-"unless you click."
-msgstr ""
-"Άλλα Lynbro plugins που ταιριάζουν με ό,τι χρησιμοποιεί αυτός ο ιστότοπος. "
-"Τίποτα δεν εγκαθίσταται αν δεν κάνετε κλικ."
-
-msgid "All Lynbro plugins"
-msgstr "Όλα τα Lynbro plugins"
-
-msgid ""
-"Picked from what this site already uses — read on this site, nothing is sent"
-" anywhere."
-msgstr ""
-"Επιλεγμένα από ό,τι ήδη χρησιμοποιεί αυτός ο ιστότοπος — διαβάζονται τοπικά,"
-" τίποτα δεν αποστέλλεται αλλού."
-
-msgid ""
-"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
-"defaults. 100% local — nothing leaves your site."
-msgstr ""
-"Εξαγωγή των ρυθμίσεων αυτού του plugin ως αντίγραφο ασφαλείας JSON ή "
-"επαναφορά στις προεπιλογές. 100% τοπικά — τίποτα δεν φεύγει από τον ιστότοπό"
-" σας."
-
-msgid "Reset all settings to defaults?"
-msgstr "Επαναφορά όλων των ρυθμίσεων στις προεπιλογές;"
-
-msgid "Reset to defaults"
-msgstr "Επαναφορά στις προεπιλογές"
-
-msgid "Lynbro Cookie Consent"
-msgstr "Lynbro Cookie Consent"
-
-msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
-msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
-
-msgid ""
-"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
-" and Google Consent Mode v2 ready, with no pageview limits."
-msgstr ""
-"Δωρεάν, πολύγλωσσο, πλήρως παραμετροποιήσιμο banner συγκατάθεσης cookies — "
-"συμβατό με GDPR/ePrivacy και Google Consent Mode v2, χωρίς όριο προβολών "
-"σελίδας."
-
-msgid "Lynbro"
-msgstr "Lynbro"
-
-msgid "https://lynbro.dk"
-msgstr "https://lynbro.dk"
-
-msgid "Image Optimizer"
-msgstr "Βελτιστοποιητής Εικόνων"
-
-msgid ""
-"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
-"all on your own server."
-msgstr ""
-"Μετατροπή σε WebP και AVIF, αυτόματη προσαρμογή μεγάλων εικόνων και lazy-"
-"load — όλα στον δικό σας διακομιστή."
-
-msgid "AI Studio"
-msgstr "AI Studio"
-
-msgid ""
-"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
-" credits in between."
-msgstr ""
-"Γράψτε και εικονογραφήστε άρθρα με AI χρησιμοποιώντας το δικό σας OpenAI "
-"κλειδί — χωρίς μεσάζοντες, χωρίς credits."
-
-msgid "Analytics"
-msgstr "Αναλυτικά Στοιχεία"
-
-msgid ""
-"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
-"your database."
-msgstr ""
-"Αναλυτικά στοιχεία χωρίς cookies, φιλοξενούμενα τοπικά, με funnels. Τα "
-"δεδομένα επισκεπτών δεν φεύγουν ποτέ από τη βάση σας."
-
-msgid "Tags"
-msgstr "Ετικέτες"
-
-msgid ""
-"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
-"waits for consent."
-msgstr ""
-"GA4, Tag Manager, Google Ads, Meta Pixel και άλλα χωρίς κώδικα — κάθε "
-"ετικέτα περιμένει συγκατάθεση."
-
-msgid "Forms"
-msgstr "Φόρμες"
-
-msgid ""
-"Forms with entries saved for free and no cap, conditional logic checked "
-"server-side, and signed webhooks."
-msgstr ""
-"Φόρμες με δωρεάν αποθήκευση καταχωρήσεων χωρίς όριο, έλεγχο λογικής στον "
-"διακομιστή και υπογεγραμμένα webhooks."
-
-msgid "Verify"
-msgstr "Επαλήθευση"
-
-msgid ""
-"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
-" one-time code by e-mail or SMS."
-msgstr ""
-"Εντοπίστε λάθος email domains και λανθασμένους αριθμούς, και επιβεβαιώστε με"
-" κωδικό μιας χρήσης μέσω email ή SMS."
-
-msgid "Cache"
-msgstr "Cache"
-
-msgid ""
-"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
-"every purge verified against the cache itself."
-msgstr ""
-"Αξιόπιστη εκκαθάριση για nginx FastCGI cache και Redis object cache, με κάθε"
-" εκκαθάριση να επαληθεύεται."
-
-msgid "Translate"
-msgstr "Μετάφραση"
-
-msgid ""
-"Run your site in several languages, with machine translation on your own "
-"OpenAI key — nothing metered, nothing sold by the word."
-msgstr ""
-"Λειτουργήστε το site σας σε πολλές γλώσσες, με αυτόματη μετάφραση μέσω του "
-"δικού σας OpenAI κλειδιού — χωρίς χρεώσεις ανά λέξη."
-
-msgid "Shield"
-msgstr "Ασπίδα"
-
-msgid ""
-"Security headers, HTTPS with HSTS, a small firewall against injection probes"
-" and the hardening switches every site needs."
-msgstr ""
-"Κεφαλίδες ασφαλείας, HTTPS με HSTS, μικρό firewall κατά των επιθέσεων και "
-"βασικές ρυθμίσεις ενίσχυσης ασφαλείας."
-
-msgid "Anti-Spam"
-msgstr "Anti-Spam"
-
-msgid ""
-"Spam checks that run on your own server. No account, no subscription, every "
-"block says why — and a held message is never lost."
-msgstr ""
-"Έλεγχοι spam που εκτελούνται στον δικό σας διακομιστή. Χωρίς λογαριασμό, "
-"χωρίς συνδρομή, κάθε μπλοκάρισμα εξηγείται — και κανένα μήνυμα δεν χάνεται."
-
-msgid "Login Guard"
-msgstr "Φύλακας Σύνδεσης"
-
-msgid ""
-"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
-" three ways back in."
-msgstr ""
-"Μετακινήστε το wp-login.php, περιορίστε αποτυχημένες συνδέσεις και προσθέστε"
-" two-factor μέσω εφαρμογής — με τρεις τρόπους επαναφοράς."
-
-msgid ""
-"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
-" button and 35 languages."
-msgstr ""
-"Banner GDPR και ePrivacy με Consent Mode v2, εξίσου εμφανές κουμπί Απόρριψη "
-"και 35 γλώσσες."
-
-msgid "Activity Log"
-msgstr "Καταγραφή Δραστηριότητας"
-
-msgid ""
-"Who did what, when and from where — written down on your own server, "
-"searchable, exportable, and deleted on your schedule."
-msgstr ""
-"Ποιος έκανε τι, πότε και από πού — καταγράφεται στον δικό σας διακομιστή, με"
-" δυνατότητα αναζήτησης, εξαγωγής και διαγραφής με το πρόγραμμά σας."
-
-msgid "Data Retention"
-msgstr "Διατήρηση Δεδομένων"
-
-msgid ""
-"Find where personal data actually sits in your database, then delete it on a"
-" schedule — with a dry run before every deletion."
-msgstr ""
-"Βρείτε πού βρίσκονται τα προσωπικά δεδομένα στη βάση σας και διαγράψτε τα "
-"προγραμματισμένα — με δοκιμαστική διαγραφή πριν από κάθε ενέργεια."
-
-msgid ""
-"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
-"overlay, no page limit."
-msgstr ""
-"Σαρώστε κάθε σελίδα για WCAG 2.2 AA και διορθώστε ό,τι μπορεί να διορθωθεί "
-"με ασφάλεια. Χωρίς overlay, χωρίς όριο σελίδων."
-
-msgid "SEO"
-msgstr "SEO"
-
-msgid ""
-"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
-"phones home."
-msgstr ""
-"Απλό SEO με δωρεάν schema LocalBusiness, sitemaps και social cards. Τίποτα "
-"δεν στέλνεται εκτός."
-
-msgid "SMTP Mailer"
-msgstr "SMTP Mailer"
-
-msgid ""
-"WordPress email through your own SMTP server — with an email log, resend, a "
-"backup connection and failure alerts."
-msgstr ""
-"Αποστολή email WordPress μέσω του δικού σας SMTP server — με αρχείο email, "
-"επαναποστολή, εφεδρική σύνδεση και ειδοποιήσεις αποτυχίας."
-
-msgid "Social Feed"
-msgstr "Social Feed"
-
-msgid ""
-"An Instagram feed on your site without a Meta token stored in WordPress."
-msgstr ""
-"Instagram feed στο site σας χωρίς αποθήκευση Meta token στο WordPress."
-
-msgid "Reviews Cache"
-msgstr "Cache Κριτικών"
-
-msgid "Show your Google reviews without putting an API key in WordPress."
-msgstr ""
-"Εμφανίστε τις κριτικές Google χωρίς να αποθηκεύετε API key στο WordPress."
-
-msgid "Links"
-msgstr "Σύνδεσμοι"
-
-msgid ""
-"Find broken links and manage redirects on your own server, with the reason "
-"for every verdict."
-msgstr ""
-"Βρείτε χαλασμένους συνδέσμους και διαχειριστείτε ανακατευθύνσεις στον δικό "
-"σας διακομιστή, με αιτιολόγηση για κάθε αποτέλεσμα."
-
-msgid "Danadresse Autofill"
-msgstr "Danadresse Autofill"
-
-msgid ""
-"Danish address autocomplete and validation for WooCommerce, WPForms, "
-"Gravity, Fluent, Formidable and EDD."
-msgstr ""
-"Αυτόματη συμπλήρωση και επαλήθευση δανέζικης διεύθυνσης για WooCommerce, "
-"WPForms, Gravity, Fluent, Formidable και EDD."
-
-msgid "Soge Lookup"
-msgstr "Αναζήτηση Soge"
-
-msgid ""
-"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
-"number."
-msgstr ""
-"Αναζήτηση δανέζικων οχημάτων (DMR) και εταιρειών (CVR) με αριθμό πινακίδας, "
-"VIN ή CVR."
-
-msgid "CVR Checkout"
-msgstr "CVR Checkout"
-
-msgid ""
-"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
-" validation and an EAN/GLN field."
-msgstr ""
-"Δανέζικο B2B checkout για WooCommerce: αυτόματη συμπλήρωση εταιρείας CVR, "
-"επαλήθευση CVR/EU-VAT (VIES) και πεδίο EAN/GLN."
-
-msgid "Danish Shipping"
-msgstr "Δανέζικη Αποστολή"
-
-msgid ""
-"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
-"checkout, plus clean shipping methods."
-msgstr ""
-"Δωρεάν επιλογή σημείου παραλαβής για PostNord και GLS Δανίας στο checkout "
-"του WooCommerce, συν καθαρές μεθόδους αποστολής."
-
-msgid "API Auth"
-msgstr "API Auth"
-
-msgid ""
-"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
-"and a journal of refusals."
-msgstr ""
-"JSON Web Tokens για το REST API που μπορείτε να ανακαλέσετε, με scopes και "
-"αρχείο απορρίψεων."
-
-msgid ""
-"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
-"categories can be brought over. The banner texts here start from Lynbro's "
-"own, translated defaults."
-msgstr ""
-"Το Cookiebot διατηρεί τα κείμενα του banner στον λογαριασμό σας στο "
-"Cookiebot, επομένως μπορούν να μεταφερθούν μόνο οι κατηγορίες του. Τα "
-"κείμενα του banner εδώ βασίζονται στις προεπιλεγμένες μεταφράσεις της "
-"Lynbro."
-
-msgid ""
-"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
-"categories map to Preferences, Statistics and Marketing; set your texts on "
-"the Languages tab."
-msgstr ""
-"Το Borlabs Cookie διατηρεί τις ρυθμίσεις του σε δική του μορφή, η οποία δεν "
-"μπορεί να διαβαστεί. Οι κατηγορίες του αντιστοιχούν στις κατηγορίες "
-"Προτιμήσεις, Στατιστικά και Μάρκετινγκ· ορίστε τα κείμενά σας στην καρτέλα "
-"Γλώσσες."
-
-msgid "%s is active, so Lynbro Cookie Consent stays silent."
-msgstr ""
-"Το %s είναι ενεργό, επομένως το Lynbro Cookie Consent παραμένει ανενεργό."
-
-msgid ""
-"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
-"keeps no consent records while the other plugin is active."
-msgstr ""
-"Οι επισκέπτες βλέπουν ένα banner, όχι δύο: το δικό μας δεν εμφανίζεται, δεν "
-"αποκλείει σενάρια και δεν αποθηκεύει αρχεία συγκατάθεσης όσο είναι ενεργό το"
-" άλλο πρόσθετο."
-
-msgid "See what can be brought over"
-msgstr "Δείτε τι μπορεί να μεταφερθεί"
-
-msgid "Banner texts in: %s"
-msgstr "Κείμενα banner στο: %s"
-
-msgid "Categories: %s"
-msgstr "Κατηγορίες: %s"
-
-msgid "Policy link: %s"
-msgstr "Σύνδεσμος πολιτικής: %s"
-
-msgid "Bring over the texts and categories from %s"
-msgstr "Μεταφορά των κειμένων και των κατηγοριών από το %s"
-
-msgid ""
-"Nothing of the other plugin is changed. After bringing them over, check the "
-"result here, then deactivate the other plugin: our banner takes over from "
-"that moment."
-msgstr ""
-"Δεν αλλάζει τίποτα στο άλλο πρόσθετο. Μετά τη μεταφορά, ελέγξτε το "
-"αποτέλεσμα εδώ και, στη συνέχεια, απενεργοποιήστε το άλλο πρόσθετο: από "
-"εκείνη τη στιγμή αναλαμβάνει το δικό μας banner."
-
-msgid "Booking"
-msgstr "Κρατήσεις"
-
-msgid ""
-"Appointment booking for one business on your own server: services, staff, "
-"schedules, reminders and a one-click move from Amelia."
-msgstr ""
-"Κρατήσεις ραντεβού για μία επιχείρηση στον δικό σας διακομιστή: υπηρεσίες, "
-"προσωπικό, ωράρια, υπενθυμίσεις και μεταφορά με ένα κλικ από το Amelia."
-
-msgid "Contact Buttons"
-msgstr "Κουμπιά επικοινωνίας"
-
-msgid ""
-"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
-"load only when a visitor asks."
-msgstr ""
-"WhatsApp, Messenger, τηλέφωνο και ζωντανή συνομιλία σε ένα γρήγορο κουμπί — "
-"τα σενάρια συνομιλίας φορτώνονται μόνο όταν το ζητήσει ο επισκέπτης."
-
-msgid "Site Check"
-msgstr "Έλεγχος ιστότοπου"
-
-msgid ""
-"A free website check for your visitors: HTTPS, headers, cookies before "
-"consent, accessibility, SPF/DKIM/DMARC — report on screen."
-msgstr ""
-"Δωρεάν έλεγχος ιστότοπου για τους επισκέπτες σας: HTTPS, κεφαλίδες, cookies "
-"πριν από τη συγκατάθεση, προσβασιμότητα, SPF/DKIM/DMARC — αναφορά στην "
-"οθόνη."
-
-msgid "Newsletter"
-msgstr "Ενημερωτικό δελτίο"
-
-msgid ""
-"Self-hosted newsletters with safe sending: consent records, a test after the"
-" last edit and approval by typing the exact recipient count."
-msgstr ""
-"Ενημερωτικά δελτία με αυτοφιλοξενία και ασφαλή αποστολή: αρχεία "
-"συγκατάθεσης, δοκιμή μετά την τελευταία επεξεργασία και έγκριση με "
-"πληκτρολόγηση του ακριβούς αριθμού παραληπτών."
-
+#: admin/settings.php:816
 msgid "Emoji images from WordPress.org"
 msgstr "Εικόνες emoji από το WordPress.org"
 
+#: admin/settings.php:820
 msgid ""
 "Do not load emoji images from WordPress.org; visitors see emoji in their own"
 " device font."
@@ -1771,6 +1254,7 @@ msgstr ""
 "Να μη φορτώνονται εικόνες emoji από το WordPress.org· οι επισκέπτες βλέπουν "
 "τα emoji με τη γραμματοσειρά της συσκευής τους."
 
+#: admin/settings.php:822
 msgid ""
 "WordPress swaps emoji for images hosted on WordPress.org in browsers without"
 " an emoji font, which sends the visitor's IP address to WordPress.org before"
@@ -1782,48 +1266,63 @@ msgstr ""
 "οποιαδήποτε συγκατάθεση. Ενεργό από προεπιλογή· δεν επηρεάζονται ο "
 "διαχειριστής και ο επεξεργαστής."
 
-msgid "Remember the choice for (days)"
-msgstr "Να απομνημονεύεται η επιλογή για (ημέρες)"
+#: admin/settings.php:826
+msgid "Embed placeholders"
+msgstr "Πλαίσια κράτησης θέσης για ενσωματώσεις"
 
+#: admin/settings.php:830
 msgid ""
-"Accepting and rejecting are both remembered this long; after that the banner"
-" asks again. 1 to 365 days, 365 by default."
+"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
+"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
+"\"allow\" button."
 msgstr ""
-"Η αποδοχή και η απόρριψη απομνημονεύονται για αυτό το διάστημα· μετά, το "
-"banner θα εμφανιστεί ξανά. Από 1 έως 365 ημέρες, προεπιλογή: 365."
+"Αποκλείστε το ενσωματωμένο περιεχόμενο (YouTube, Vimeo, Google Maps, "
+"ενσωματώσεις από μέσα κοινωνικής δικτύωσης, reCAPTCHA και άλλα) μέχρι να "
+"δοθεί συγκατάθεση, εμφανίζοντας ένα καλαίσθητο πλαίσιο κράτησης θέσης με "
+"κουμπί «Να επιτρέπεται»."
 
+#: admin/settings.php:835
+msgid "Embed consent category"
+msgstr "Κατηγορία συγκατάθεσης για ενσωματώσεις"
+
+#: admin/settings.php:847
 msgid ""
-"The banner speaks the language of the page. When the page language is not "
-"one of the offered languages, show the banner in the visitor’s browser "
-"language instead."
+"Embeds are unblocked when the visitor grants this category (or clicks "
+"\"allow\" on the placeholder)."
 msgstr ""
-"Το banner εμφανίζεται στη γλώσσα της σελίδας. Όταν η γλώσσα της σελίδας δεν "
-"είναι μία από τις διαθέσιμες γλώσσες, εμφανίστε το banner στη γλώσσα του "
-"προγράμματος περιήγησης του επισκέπτη."
+"Οι ενσωματώσεις αποδεσμεύονται όταν ο επισκέπτης δώσει συγκατάθεση για αυτήν"
+" την κατηγορία (ή κάνει κλικ στο \"Να επιτρέπεται\" στο πλαίσιο κράτησης "
+"θέσης)."
 
-msgid "Show more"
-msgstr "Εμφάνιση περισσότερων"
+#: admin/settings.php:852
+msgid "You can still block your own scripts manually:"
+msgstr "Μπορείτε ακόμη να αποκλείσετε χειροκίνητα τα δικά σας scripts:"
 
-msgid "\"Show more\" toggle under the shortened text on phones"
-msgstr ""
-"Εναλλαγή «Εμφάνιση περισσότερων» κάτω από το συντομευμένο κείμενο στα κινητά"
+#: admin/settings.php:861
+msgid "Google Consent Mode v2"
+msgstr "Google Consent Mode v2"
 
-msgid "Show less"
-msgstr "Εμφάνιση λιγότερων"
+#: admin/settings.php:865
+msgid "Enable Google Consent Mode v2 signals"
+msgstr "Ενεργοποίηση σημάτων του Google Consent Mode v2"
 
-msgid "\"Show less\" toggle on phones"
-msgstr "Εναλλαγή «Εμφάνιση λιγότερων» στα κινητά"
-
+#: admin/settings.php:868
 msgid ""
-"Like the site (theme colours, font and corners; light and dark from the "
-"theme)"
+"Sets all consent signals to \"denied\" by default before consent, then "
+"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
+"ad_user_data, ad_personalization, functionality_storage, "
+"personalization_storage, security_storage)."
 msgstr ""
-"Όπως στον ιστότοπο (χρώματα θέματος, γραμματοσειρά και γωνίες· φωτεινή και "
-"σκοτεινή εμφάνιση από το θέμα)"
+"Ορίζει όλα τα σήματα συναίνεσης σε \"denied\" από προεπιλογή πριν δοθεί "
+"συναίνεση και, στη συνέχεια, τα ενημερώνει με βάση την επιλογή του επισκέπτη"
+" (ad_storage, analytics_storage, ad_user_data, ad_personalization, "
+"functionality_storage, personalization_storage, security_storage)."
 
+#: admin/settings.php:873
 msgid "Google tags before consent"
 msgstr "Ετικέτες Google πριν από τη συγκατάθεση"
 
+#: admin/settings.php:878
 msgid ""
 "Basic: Google Analytics, Tag Manager and Google Ads wait until the visitor "
 "consents (recommended)"
@@ -1831,6 +1330,7 @@ msgstr ""
 "Βασική λειτουργία: Το Google Analytics, το Tag Manager και το Google Ads "
 "περιμένουν μέχρι ο επισκέπτης να δώσει τη συγκατάθεσή του (συνιστάται)"
 
+#: admin/settings.php:882
 msgid ""
 "Advanced: Google tags load at once with every signal \"denied\" and send "
 "cookieless pings, which Google uses for conversion modelling"
@@ -1839,6 +1339,7 @@ msgstr ""
 "σε κατάσταση «denied» και στέλνουν αιτήματα χωρίς cookies, τα οποία η Google"
 " χρησιμοποιεί για τη μοντελοποίηση μετατροπών"
 
+#: admin/settings.php:885
 msgid ""
 "Advanced mode sets no Google cookies before consent, but the visitor’s "
 "browser does contact Google. Other trackers wait for consent in both modes."
@@ -1848,9 +1349,11 @@ msgstr ""
 "στις δύο λειτουργίες, οι άλλοι μηχανισμοί παρακολούθησης περιμένουν τη "
 "συγκατάθεση."
 
+#: admin/settings.php:889
 msgid "Microsoft consent signals"
 msgstr "Σήματα συγκατάθεσης της Microsoft"
 
+#: admin/settings.php:893
 msgid ""
 "Send the choice to Microsoft Advertising (UET Consent Mode) and Microsoft "
 "Clarity"
@@ -1858,6 +1361,7 @@ msgstr ""
 "Αποστολή της επιλογής στο Microsoft Advertising (UET Consent Mode) και στο "
 "Microsoft Clarity"
 
+#: admin/settings.php:895
 msgid ""
 "Microsoft requires these signals for visitors from the EEA, the UK and "
 "Switzerland. Both start as \"denied\" and follow the Marketing and "
@@ -1866,3 +1370,1499 @@ msgstr ""
 "Η Microsoft απαιτεί αυτά τα σήματα για επισκέπτες από τον ΕΟΧ, το Ηνωμένο "
 "Βασίλειο και την Ελβετία. Αρχικά, και τα δύο είναι σε κατάσταση «denied» και"
 " ακολουθούν τις κατηγορίες Μάρκετινγκ και Στατιστικά."
+
+#: admin/settings.php:899
+msgid "Remember the choice for (days)"
+msgstr "Να απομνημονεύεται η επιλογή για (ημέρες)"
+
+#: admin/settings.php:904
+msgid ""
+"Accepting and rejecting are both remembered this long; after that the banner"
+" asks again. 1 to 365 days, 365 by default."
+msgstr ""
+"Η αποδοχή και η απόρριψη απομνημονεύονται για αυτό το διάστημα· μετά, το "
+"banner θα εμφανιστεί ξανά. Από 1 έως 365 ημέρες, προεπιλογή: 365."
+
+#: admin/settings.php:908
+msgid "Global Privacy Control (GPC)"
+msgstr "Global Privacy Control (GPC)"
+
+#: admin/settings.php:912
+msgid ""
+"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
+"visitors with GPC are automatically opted out and shown a visible "
+"confirmation (required by California from 2026)."
+msgstr ""
+"Να γίνεται σεβαστό το σήμα Global Privacy Control του προγράμματος "
+"περιήγησης. Στη λειτουργία opt-out (ΗΠΑ/CCPA), οι επισκέπτες με GPC "
+"εξαιρούνται αυτόματα και τους εμφανίζεται ορατή επιβεβαίωση (απαιτείται από "
+"την Καλιφόρνια από το 2026)."
+
+#: admin/settings.php:917
+msgid "CCPA / CPRA opt-out link"
+msgstr "Σύνδεσμος εξαίρεσης CCPA / CPRA"
+
+#: admin/settings.php:921
+msgid ""
+"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
+"mode."
+msgstr ""
+"Εμφάνιση συνδέσμου \"Μην πωλείτε ή κοινοποιείτε τις προσωπικές μου "
+"πληροφορίες\" σε λειτουργία εξαίρεσης."
+
+#: admin/settings.php:926
+msgid "WP Consent API"
+msgstr "WP Consent API"
+
+#: admin/settings.php:930
+msgid ""
+"Register as the consent provider for the WP Consent API plugin and notify "
+"other plugins of the visitor’s choice (functional, preferences, statistics, "
+"marketing)."
+msgstr ""
+"Καταχωρίστε το πρόσθετο ως πάροχο συγκατάθεσης για το πρόσθετο WP Consent "
+"API και ειδοποιήστε άλλα πρόσθετα για την επιλογή του επισκέπτη "
+"(λειτουργικά, προτιμήσεις, στατιστικά, μάρκετινγκ)."
+
+#: admin/settings.php:947
+msgid "Local consent log"
+msgstr "Τοπικό αρχείο καταγραφής συγκατάθεσης"
+
+#: admin/settings.php:951
+msgid ""
+"Store a privacy-respecting proof of consent in your own database. No raw IP "
+"address is stored — only a salted, anonymised hash for de-duplication."
+msgstr ""
+"Αποθηκεύστε μια απόδειξη συγκατάθεσης που σέβεται το απόρρητο στη δική σας "
+"βάση δεδομένων. Δεν αποθηκεύεται ακατέργαστη διεύθυνση IP — μόνο ένα "
+"ανωνυμοποιημένο hash με salt για την αποφυγή διπλοεγγραφών."
+
+#: admin/settings.php:956
+msgid "Retention (days)"
+msgstr "Διατήρηση (ημέρες)"
+
+#: admin/settings.php:961
+msgid ""
+"Records older than this are deleted automatically. Set to 0 to keep records "
+"indefinitely."
+msgstr ""
+"Οι εγγραφές που είναι παλαιότερες από αυτό το διάστημα διαγράφονται "
+"αυτόματα. Ορίστε το σε 0 για να διατηρούνται οι εγγραφές επ' αόριστον."
+
+#: admin/settings.php:977
+msgid "Export settings"
+msgstr "Εξαγωγή ρυθμίσεων"
+
+#: admin/settings.php:978
+msgid "Download all settings as a JSON file to reuse on another site."
+msgstr ""
+"Λήψη όλων των ρυθμίσεων ως αρχείο JSON για επαναχρησιμοποίηση σε άλλον "
+"ιστότοπο."
+
+#: admin/settings.php:981 includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "Εξαγωγή ρυθμίσεων (JSON)"
+
+#: admin/settings.php:1005 admin/settings.php:1013
+msgid "Import settings"
+msgstr "Εισαγωγή ρυθμίσεων"
+
+#: admin/settings.php:1012
+msgid "Importing overwrites your current settings."
+msgstr "Η εισαγωγή αντικαθιστά τις τρέχουσες ρυθμίσεις σας."
+
+#: admin/settings.php:1043
+msgid "Auto by region"
+msgstr "Αυτόματα ανά περιοχή"
+
+#: admin/settings.php:1044
+msgid "Opt-in everywhere"
+msgstr "Συγκατάθεση παντού"
+
+#: admin/settings.php:1045
+msgid "Opt-out everywhere"
+msgstr "Εξαίρεση παντού"
+
+#: admin/settings.php:1058
+msgid "Your consent banner is live"
+msgstr "Το banner συγκατάθεσής σας είναι ενεργό"
+
+#: admin/settings.php:1059
+msgid ""
+"It works out of the box with GDPR-ready defaults — an equal Reject button "
+"and non-essential cookies blocked until consent."
+msgstr ""
+"Λειτουργεί αμέσως με προεπιλογές έτοιμες για τον ΓΚΠΔ — κουμπί «Απόρριψη» "
+"ίσης προβολής και μη αναγκαία cookies αποκλεισμένα μέχρι να δοθεί "
+"συγκατάθεση."
+
+#: admin/settings.php:1063
+msgid "Legal mode"
+msgstr "Νομική λειτουργία"
+
+#: admin/settings.php:1067
+msgid "Consent Mode v2"
+msgstr "Λειτουργία συγκατάθεσης v2"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "On"
+msgstr "Ενεργό"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "Off"
+msgstr "Απενεργοποιημένο"
+
+#: admin/settings.php:1071
+msgid "Auto-block trackers"
+msgstr "Αυτόματος αποκλεισμός ιχνηλατών"
+
+#: admin/settings.php:1075
+msgid "Policy URL"
+msgstr "URL πολιτικής"
+
+#: admin/settings.php:1077
+msgid "Set"
+msgstr "Ορισμός"
+
+#: admin/settings.php:1079
+msgid "Add your privacy policy link"
+msgstr "Προσθέστε τον σύνδεσμο προς την πολιτική απορρήτου σας"
+
+#: admin/settings.php:1099
+msgid "Recent consent records"
+msgstr "Πρόσφατες εγγραφές συγκατάθεσης"
+
+#. translators: %d: total number of consent records.
+#: admin/settings.php:1104
+#, php-format
+msgid "Total records: %d (showing the 50 most recent)."
+msgstr "Σύνολο εγγραφών: %d (εμφανίζονται οι 50 πιο πρόσφατες)."
+
+#: admin/settings.php:1109
+msgid "Export CSV"
+msgstr "Εξαγωγή CSV"
+
+#: admin/settings.php:1115
+msgid "Date (UTC)"
+msgstr "Ημερομηνία (UTC)"
+
+#: admin/settings.php:1116
+msgid "Method"
+msgstr "Μέθοδος"
+
+#: admin/settings.php:1120
+msgid "Region"
+msgstr "Περιοχή"
+
+#: admin/settings.php:1125
+msgid "No consent records yet."
+msgstr "Δεν υπάρχουν ακόμα εγγραφές συγκατάθεσης."
+
+#: admin/statistics-tab.php:27 admin/statistics-tab.php:174
+msgid "No data yet."
+msgstr "Δεν υπάρχουν ακόμα δεδομένα."
+
+#: admin/statistics-tab.php:59
+msgid "Today"
+msgstr "Σήμερα"
+
+#: admin/statistics-tab.php:60
+msgid "Yesterday"
+msgstr "Χθες"
+
+#: admin/statistics-tab.php:61
+msgid "Last 7 days"
+msgstr "Τελευταίες 7 ημέρες"
+
+#: admin/statistics-tab.php:62
+msgid "Last 30 days"
+msgstr "Τελευταίες 30 ημέρες"
+
+#: admin/statistics-tab.php:63
+msgid "Last 365 days"
+msgstr "Τελευταίες 365 ημέρες"
+
+#: admin/statistics-tab.php:72
+msgid "Windows"
+msgstr "Windows"
+
+#: admin/statistics-tab.php:73
+msgid "macOS"
+msgstr "macOS"
+
+#: admin/statistics-tab.php:74
+msgid "Linux"
+msgstr "Linux"
+
+#: admin/statistics-tab.php:75
+msgid "Android"
+msgstr "Android"
+
+#: admin/statistics-tab.php:76
+msgid "iOS"
+msgstr "iOS"
+
+#: admin/statistics-tab.php:77 admin/statistics-tab.php:197
+msgid "Other"
+msgstr "Άλλο"
+
+#: admin/statistics-tab.php:83
+msgid ""
+"Private, cookieless statistics stored only in your own database. They are "
+"fully aggregated — no IP address, no visitor identifier and no personal data"
+" is ever recorded. Because of that, these statistics do not by themselves "
+"require consent."
+msgstr ""
+"Ιδιωτικά στατιστικά χωρίς cookie, αποθηκευμένα μόνο στη δική σας βάση "
+"δεδομένων. Είναι πλήρως συγκεντρωτικά — δεν καταγράφεται ποτέ διεύθυνση IP, "
+"αναγνωριστικό επισκέπτη ή προσωπικά δεδομένα. Εξαιτίας αυτού, αυτά τα "
+"στατιστικά δεν απαιτούν από μόνα τους συγκατάθεση."
+
+#: admin/statistics-tab.php:88
+msgid ""
+"Statistics are currently turned off. Enable “Collect anonymous statistics” "
+"in the General tab to start collecting aggregated numbers."
+msgstr ""
+"Τα στατιστικά είναι προς το παρόν απενεργοποιημένα. Ενεργοποιήστε την "
+"επιλογή «Συλλογή ανώνυμων στατιστικών» στην καρτέλα Γενικά για να ξεκινήσει "
+"η συλλογή συγκεντρωτικών στοιχείων."
+
+#: admin/statistics-tab.php:113
+msgid "Overview"
+msgstr "Επισκόπηση"
+
+#: admin/statistics-tab.php:117
+msgid "Period"
+msgstr "Περίοδος"
+
+#: admin/statistics-tab.php:118
+msgid "Banner shown"
+msgstr "Το banner εμφανίστηκε"
+
+#: admin/statistics-tab.php:121
+msgid "Manage opened"
+msgstr "Άνοιγμα διαχείρισης"
+
+#: admin/statistics-tab.php:122
+msgid "Accept rate"
+msgstr "Ποσοστό αποδοχής"
+
+#: admin/statistics-tab.php:160
+msgid "Engagement (last 30 days)"
+msgstr "Αλληλεπίδραση (τελευταίες 30 ημέρες)"
+
+#: admin/statistics-tab.php:163
+msgid "Average time to decision"
+msgstr "Μέσος χρόνος λήψης απόφασης"
+
+#. translators: %s: number of seconds, e.g. 4.2.
+#: admin/statistics-tab.php:169
+#, php-format
+msgid "%s seconds (from banner shown to the visitor’s choice)."
+msgstr ""
+"%s δευτερόλεπτα (από την εμφάνιση του banner έως την επιλογή του επισκέπτη)."
+
+#: admin/statistics-tab.php:179
+msgid "Language switches"
+msgstr "Εναλλαγές γλώσσας"
+
+#: admin/statistics-tab.php:186
+msgid "Devices"
+msgstr "Συσκευές"
+
+#: admin/statistics-tab.php:190
+msgid "Operating systems"
+msgstr "Λειτουργικά συστήματα"
+
+#: admin/statistics-tab.php:194
+msgid "Browser languages"
+msgstr "Γλώσσες του προγράμματος περιήγησης"
+
+#: admin/statistics-tab.php:226
+msgid ""
+"Benchmark sharing is on. Your first comparison will appear here after the "
+"weekly report has run."
+msgstr ""
+"Η κοινοποίηση συγκριτικών στοιχείων είναι ενεργή. Η πρώτη σας σύγκριση θα "
+"εμφανιστεί εδώ μόλις εκτελεστεί η εβδομαδιαία αναφορά."
+
+#: admin/statistics-tab.php:238
+msgid "How you compare"
+msgstr "Πώς συγκρίνεστε"
+
+#. translators: 1: this site's accept rate, 2: the average accept rate across
+#. opted-in sites.
+#: admin/statistics-tab.php:244
+#, php-format
+msgid ""
+"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
+" sites is %2$s%%."
+msgstr ""
+"Το ποσοστό αποδοχής σας τις τελευταίες 7 ημέρες είναι %1$s%%. Ο μέσος όρος "
+"στους ιστότοπους που έχουν επιλέξει να συμμετέχουν είναι %2$s%%."
+
+#. translators: %s: the average accept rate across opted-in sites.
+#: admin/statistics-tab.php:253
+#, php-format
+msgid ""
+"The average accept rate across opted-in sites is %s%%. Yours will show here "
+"once visitors start choosing."
+msgstr ""
+"Το μέσο ποσοστό αποδοχής μεταξύ των ιστότοπων που έχουν δηλώσει συμμετοχή "
+"είναι %s%%. Το δικό σας ποσοστό θα εμφανιστεί εδώ μόλις οι επισκέπτες "
+"αρχίσουν να επιλέγουν."
+
+#: includes/competitors.php:166
+msgid ""
+"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
+"categories can be brought over. The banner texts here start from Lynbro's "
+"own, translated defaults."
+msgstr ""
+"Το Cookiebot διατηρεί τα κείμενα του banner στον λογαριασμό σας στο "
+"Cookiebot, επομένως μπορούν να μεταφερθούν μόνο οι κατηγορίες του. Τα "
+"κείμενα του banner εδώ βασίζονται στις προεπιλεγμένες μεταφράσεις της "
+"Lynbro."
+
+#: includes/competitors.php:168
+msgid ""
+"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
+"categories map to Preferences, Statistics and Marketing; set your texts on "
+"the Languages tab."
+msgstr ""
+"Το Borlabs Cookie διατηρεί τις ρυθμίσεις του σε δική του μορφή, η οποία δεν "
+"μπορεί να διαβαστεί. Οι κατηγορίες του αντιστοιχούν στις κατηγορίες "
+"Προτιμήσεις, Στατιστικά και Μάρκετινγκ· ορίστε τα κείμενά σας στην καρτέλα "
+"Γλώσσες."
+
+#. translators: %s: name of the other consent plugin, e.g. Complianz.
+#: includes/competitors.php:249
+#, php-format
+msgid "%s is active, so Lynbro Cookie Consent stays silent."
+msgstr ""
+"Το %s είναι ενεργό, επομένως το Lynbro Cookie Consent παραμένει ανενεργό."
+
+#: includes/competitors.php:251
+msgid ""
+"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
+"keeps no consent records while the other plugin is active."
+msgstr ""
+"Οι επισκέπτες βλέπουν ένα banner, όχι δύο: το δικό μας δεν εμφανίζεται, δεν "
+"αποκλείει σενάρια και δεν αποθηκεύει αρχεία συγκατάθεσης όσο είναι ενεργό το"
+" άλλο πρόσθετο."
+
+#: includes/competitors.php:254
+msgid "See what can be brought over"
+msgstr "Δείτε τι μπορεί να μεταφερθεί"
+
+#. translators: %s: list of languages.
+#: includes/competitors.php:268
+#, php-format
+msgid "Banner texts in: %s"
+msgstr "Κείμενα banner στο: %s"
+
+#. translators: %s: list of category keys.
+#: includes/competitors.php:272
+#, php-format
+msgid "Categories: %s"
+msgstr "Κατηγορίες: %s"
+
+#. translators: %s: address of the cookie or privacy policy.
+#: includes/competitors.php:276
+#, php-format
+msgid "Policy link: %s"
+msgstr "Σύνδεσμος πολιτικής: %s"
+
+#. translators: %s: name of the other consent plugin.
+#: includes/competitors.php:286
+#, php-format
+msgid "Bring over the texts and categories from %s"
+msgstr "Μεταφορά των κειμένων και των κατηγοριών από το %s"
+
+#: includes/competitors.php:288
+msgid ""
+"Nothing of the other plugin is changed. After bringing them over, check the "
+"result here, then deactivate the other plugin: our banner takes over from "
+"that moment."
+msgstr ""
+"Δεν αλλάζει τίποτα στο άλλο πρόσθετο. Μετά τη μεταφορά, ελέγξτε το "
+"αποτέλεσμα εδώ και, στη συνέχεια, απενεργοποιήστε το άλλο πρόσθετο: από "
+"εκείνη τη στιγμή αναλαμβάνει το δικό μας banner."
+
+#: includes/consent-log.php:205
+msgid "Consent logging is disabled."
+msgstr "Η καταγραφή συγκατάθεσης είναι απενεργοποιημένη."
+
+#: includes/consent-log.php:209 includes/stats.php:166
+msgid "Invalid security token."
+msgstr "Μη έγκυρο διακριτικό ασφαλείας."
+
+#: includes/consent-log.php:212
+msgid "Too many requests."
+msgstr "Πάρα πολλά αιτήματα."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:227
+#, php-format
+msgid "Content from %s is blocked"
+msgstr "Το περιεχόμενο από %s έχει αποκλειστεί"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:229
+#, php-format
+msgid ""
+"To view this content from %s, you need to accept the relevant cookies. The "
+"provider may set cookies and collect personal data."
+msgstr ""
+"Για να δείτε αυτό το περιεχόμενο από το %s, πρέπει να αποδεχτείτε τα σχετικά"
+" cookies. Ο πάροχος ενδέχεται να τοποθετήσει cookies και να συλλέξει "
+"προσωπικά δεδομένα."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:231
+#, php-format
+msgid "Load content from %s"
+msgstr "Φόρτωση περιεχομένου από %s"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:233
+#, php-format
+msgid "Always allow %s"
+msgstr "Να επιτρέπεται πάντα το %s"
+
+#: includes/feedback.php:22
+msgid "Feedback on this plugin"
+msgstr "Σχόλια για αυτό το πρόσθετο"
+
+#: includes/feedback.php:23
+msgid "Idea for a new feature or plugin"
+msgstr "Ιδέα για νέα δυνατότητα ή πρόσθετο"
+
+#: includes/feedback.php:24
+msgid "Report a bug"
+msgstr "Αναφορά σφάλματος"
+
+#: includes/feedback.php:124
+msgid "Thank you! Your message was sent."
+msgstr "Ευχαριστούμε! Το μήνυμά σας στάλθηκε."
+
+#: includes/feedback.php:125
+msgid "Please enter a message before sending."
+msgstr "Παρακαλώ, εισαγάγετε ένα μήνυμα πριν από την αποστολή."
+
+#: includes/feedback.php:126
+msgid "Sorry, the message could not be sent. Please try again later."
+msgstr ""
+"Λυπούμαστε, δεν ήταν δυνατή η αποστολή του μηνύματος. Δοκιμάστε ξανά "
+"αργότερα."
+
+#: includes/i18n-ondemand.php:370
+msgid "Language downloaded and activated."
+msgstr "Η γλώσσα λήφθηκε και ενεργοποιήθηκε."
+
+#: includes/i18n-ondemand.php:371
+msgid ""
+"Preparing your language… This can take about a minute the first time. It "
+"will be added automatically — you can keep working."
+msgstr ""
+"Προετοιμασία της γλώσσας σας… Αυτό μπορεί να χρειαστεί περίπου ένα λεπτό την"
+" πρώτη φορά. Θα προστεθεί αυτόματα — μπορείτε να συνεχίσετε την εργασία σας."
+
+#: includes/i18n-ondemand.php:372
+msgid ""
+"Sorry, that language could not be fetched right now. Please try again later."
+msgstr ""
+"Λυπούμαστε, δεν ήταν δυνατή η ανάκτηση αυτής της γλώσσας αυτήν τη στιγμή. "
+"Δοκιμάστε ξανά αργότερα."
+
+#: includes/i18n-ondemand.php:373
+msgid "Please choose a valid language code."
+msgstr "Παρακαλώ, επιλέξτε έναν έγκυρο κωδικό γλώσσας."
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:417
+#, php-format
+msgid "Language ready and activated: %s"
+msgstr "Η γλώσσα είναι έτοιμη και ενεργοποιήθηκε: %s"
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:429
+#, php-format
+msgid "Could not prepare: %s. Please try again later."
+msgstr "Δεν ήταν δυνατή η προετοιμασία: %s. Δοκιμάστε ξανά αργότερα."
+
+#: includes/import-export.php:102
+msgid "Settings imported successfully."
+msgstr "Οι ρυθμίσεις εισήχθησαν με επιτυχία."
+
+#: includes/import-export.php:103
+msgid "No file was uploaded."
+msgstr "Δεν μεταφορτώθηκε κανένα αρχείο."
+
+#: includes/import-export.php:104
+msgid "Please upload a .json settings file."
+msgstr "Παρακαλώ, μεταφορτώστε ένα αρχείο ρυθμίσεων .json."
+
+#: includes/import-export.php:105
+msgid "The file does not contain valid Lynbro Cookie Consent settings."
+msgstr "Το αρχείο δεν περιέχει έγκυρες ρυθμίσεις του Lynbro Cookie Consent."
+
+#: includes/languages.php:299
+msgid "Manage-preferences button"
+msgstr "Κουμπί «Διαχείριση προτιμήσεων»"
+
+#: includes/languages.php:302 public/banner.php:699
+msgid "Save preferences"
+msgstr "Αποθήκευση προτιμήσεων"
+
+#: includes/languages.php:303
+msgid "Save-preferences button"
+msgstr "Κουμπί αποθήκευσης προτιμήσεων"
+
+#: includes/languages.php:306 public/banner.php:648
+msgid "Read more"
+msgstr "Διαβάστε περισσότερα"
+
+#: includes/languages.php:307
+msgid "\"Read more\" link"
+msgstr "Σύνδεσμος «Διαβάστε περισσότερα»"
+
+#: includes/languages.php:310 public/banner.php:645
+msgid "Show more"
+msgstr "Εμφάνιση περισσότερων"
+
+#: includes/languages.php:311
+msgid "\"Show more\" toggle under the shortened text on phones"
+msgstr ""
+"Εναλλαγή «Εμφάνιση περισσότερων» κάτω από το συντομευμένο κείμενο στα κινητά"
+
+#: includes/languages.php:314
+msgid "Show less"
+msgstr "Εμφάνιση λιγότερων"
+
+#: includes/languages.php:315
+msgid "\"Show less\" toggle on phones"
+msgstr "Εναλλαγή «Εμφάνιση λιγότερων» στα κινητά"
+
+#: includes/languages.php:319
+msgid "\"Always on\" badge on necessary cookies"
+msgstr "Σήμανση \"Πάντα ενεργό\" στα απαραίτητα cookies"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:328
+#, php-format
+msgid "Category “%s” — name"
+msgstr "Κατηγορία «%s» — όνομα"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:333
+#, php-format
+msgid "Category “%s” — description"
+msgstr "Κατηγορία «%s» — περιγραφή"
+
+#: includes/languages.php:585
+msgid "Language settings saved."
+msgstr "Οι ρυθμίσεις γλώσσας αποθηκεύτηκαν."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "Τα πρόσθετά μας"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "Βελτιστοποιητής Εικόνων"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Μετατροπή σε WebP και AVIF, αυτόματη προσαρμογή μεγάλων εικόνων και lazy-"
+"load — όλα στον δικό σας διακομιστή."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "AI Studio"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Γράψτε και εικονογραφήστε άρθρα με AI χρησιμοποιώντας το δικό σας OpenAI "
+"κλειδί — χωρίς μεσάζοντες, χωρίς credits."
+
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "Αναλυτικά Στοιχεία"
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Αναλυτικά στοιχεία χωρίς cookies, φιλοξενούμενα τοπικά, με funnels. Τα "
+"δεδομένα επισκεπτών δεν φεύγουν ποτέ από τη βάση σας."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "Ετικέτες"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel και άλλα χωρίς κώδικα — κάθε "
+"ετικέτα περιμένει συγκατάθεση."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "Φόρμες"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Φόρμες με δωρεάν αποθήκευση καταχωρήσεων χωρίς όριο, έλεγχο λογικής στον "
+"διακομιστή και υπογεγραμμένα webhooks."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "Επαλήθευση"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Εντοπίστε λάθος email domains και λανθασμένους αριθμούς, και επιβεβαιώστε με"
+" κωδικό μιας χρήσης μέσω email ή SMS."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "Cache"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Αξιόπιστη εκκαθάριση για nginx FastCGI cache και Redis object cache, με κάθε"
+" εκκαθάριση να επαληθεύεται."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "Κρατήσεις"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Κρατήσεις ραντεβού για μία επιχείρηση στον δικό σας διακομιστή: υπηρεσίες, "
+"προσωπικό, ωράρια, υπενθυμίσεις και μεταφορά με ένα κλικ από το Amelia."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "Μετάφραση"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Λειτουργήστε το site σας σε πολλές γλώσσες, με αυτόματη μετάφραση μέσω του "
+"δικού σας OpenAI κλειδιού — χωρίς χρεώσεις ανά λέξη."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "Κουμπιά επικοινωνίας"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, τηλέφωνο και ζωντανή συνομιλία σε ένα γρήγορο κουμπί — "
+"τα σενάρια συνομιλίας φορτώνονται μόνο όταν το ζητήσει ο επισκέπτης."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "Ασπίδα"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Κεφαλίδες ασφαλείας, HTTPS με HSTS, μικρό firewall κατά των επιθέσεων και "
+"βασικές ρυθμίσεις ενίσχυσης ασφαλείας."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "Anti-Spam"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Έλεγχοι spam που εκτελούνται στον δικό σας διακομιστή. Χωρίς λογαριασμό, "
+"χωρίς συνδρομή, κάθε μπλοκάρισμα εξηγείται — και κανένα μήνυμα δεν χάνεται."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "Φύλακας Σύνδεσης"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"Μετακινήστε το wp-login.php, περιορίστε αποτυχημένες συνδέσεις και προσθέστε"
+" two-factor μέσω εφαρμογής — με τρεις τρόπους επαναφοράς."
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"Banner GDPR και ePrivacy με Consent Mode v2, εξίσου εμφανές κουμπί Απόρριψη "
+"και 35 γλώσσες."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "Καταγραφή Δραστηριότητας"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Ποιος έκανε τι, πότε και από πού — καταγράφεται στον δικό σας διακομιστή, με"
+" δυνατότητα αναζήτησης, εξαγωγής και διαγραφής με το πρόγραμμά σας."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "Διατήρηση Δεδομένων"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Βρείτε πού βρίσκονται τα προσωπικά δεδομένα στη βάση σας και διαγράψτε τα "
+"προγραμματισμένα — με δοκιμαστική διαγραφή πριν από κάθε ενέργεια."
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Σαρώστε κάθε σελίδα για WCAG 2.2 AA και διορθώστε ό,τι μπορεί να διορθωθεί "
+"με ασφάλεια. Χωρίς overlay, χωρίς όριο σελίδων."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "Έλεγχος ιστότοπου"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"Δωρεάν έλεγχος ιστότοπου για τους επισκέπτες σας: HTTPS, κεφαλίδες, cookies "
+"πριν από τη συγκατάθεση, προσβασιμότητα, SPF/DKIM/DMARC — αναφορά στην "
+"οθόνη."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Απλό SEO με δωρεάν schema LocalBusiness, sitemaps και social cards. Τίποτα "
+"δεν στέλνεται εκτός."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP Mailer"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"Αποστολή email WordPress μέσω του δικού σας SMTP server — με αρχείο email, "
+"επαναποστολή, εφεδρική σύνδεση και ειδοποιήσεις αποτυχίας."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "Ενημερωτικό δελτίο"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"Ενημερωτικά δελτία με αυτοφιλοξενία και ασφαλή αποστολή: αρχεία "
+"συγκατάθεσης, δοκιμή μετά την τελευταία επεξεργασία και έγκριση με "
+"πληκτρολόγηση του ακριβούς αριθμού παραληπτών."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "Social Feed"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr ""
+"Instagram feed στο site σας χωρίς αποθήκευση Meta token στο WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "Cache Κριτικών"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr ""
+"Εμφανίστε τις κριτικές Google χωρίς να αποθηκεύετε API key στο WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "Σύνδεσμοι"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Βρείτε χαλασμένους συνδέσμους και διαχειριστείτε ανακατευθύνσεις στον δικό "
+"σας διακομιστή, με αιτιολόγηση για κάθε αποτέλεσμα."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Danadresse Autofill"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"Αυτόματη συμπλήρωση και επαλήθευση δανέζικης διεύθυνσης για WooCommerce, "
+"WPForms, Gravity, Fluent, Formidable και EDD."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Αναζήτηση Soge"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Αναζήτηση δανέζικων οχημάτων (DMR) και εταιρειών (CVR) με αριθμό πινακίδας, "
+"VIN ή CVR."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR Checkout"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"Δανέζικο B2B checkout για WooCommerce: αυτόματη συμπλήρωση εταιρείας CVR, "
+"επαλήθευση CVR/EU-VAT (VIES) και πεδίο EAN/GLN."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "Δανέζικη Αποστολή"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Δωρεάν επιλογή σημείου παραλαβής για PostNord και GLS Δανίας στο checkout "
+"του WooCommerce, συν καθαρές μεθόδους αποστολής."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "API Auth"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON Web Tokens για το REST API που μπορείτε να ανακαλέσετε, με scopes και "
+"αρχείο απορρίψεων."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "Ανεπαρκή δικαιώματα."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Lynbro plugins"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Γενναιόδωρα, με προτεραιότητα το απόρρητο, WordPress πρόσθετα — φτιαγμένα "
+"στη Δανία. Δωρεάν βασικές λειτουργίες, χωρίς credits, τα δεδομένα σας "
+"παραμένουν στον ιστότοπό σας."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Περισσότερα από Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Η υπόλοιπη σουίτα. Ό,τι υπάρχει ήδη σε αυτόν τον ιστότοπο είναι σημειωμένο· "
+"τίποτα δεν εγκαθίσταται χωρίς τη συγκατάθεσή σας."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "Ενεργό"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "Εγκατεστημένο"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "Στο WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "Έρχεται σύντομα"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "Ενεργοποίηση"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "Εγκατάσταση τώρα"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "Δείτε στο WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "Μάθετε περισσότερα"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "Σχετικά με τη Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Η Lynbro δημιουργεί πραγματικά δωρεάν, με προτεραιότητα το απόρρητο, "
+"WordPress πρόσθετα με γενναιόδωρες βασικές λειτουργίες — χωρίς credits, "
+"χωρίς paywalls στα βασικά, τα δεδομένα σας στον δικό σας ιστότοπο. "
+"Κατασκευασμένα στη Δανία."
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "Προτείνετε μια λειτουργία ή αναφέρετε σφάλμα"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Η ανατροφοδότηση ανοίγει τον δημόσιο οδικό χάρτη μας στο plugins.lynbro.dk "
+"σε νέα καρτέλα — τίποτα δεν αποστέλλεται από τον ιστότοπό σας."
+
+#. translators: 1: version number, 2: plugin folder name, 3: number of
+#. distinct versions found.
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Κοινά στοιχεία Lynbro v%1$s, από %2$s (νεότερη από %3$d εκδόσεις σε αυτόν "
+"τον ιστότοπο)."
+
+#. translators: %s: plugin name.
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "Κάνει το %s τη δουλειά του;"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Το χρησιμοποιείτε εδώ και μερικές εβδομάδες. Αν λειτουργεί για εσάς, μια "
+"σύντομη αξιολόγηση στο WordPress.org βοηθά άλλους διαχειριστές να το βρουν —"
+" και οι ειλικρινείς, ακόμα και οι κριτικές, μετράνε."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Το χρησιμοποιείτε εδώ και μερικές εβδομάδες. Αν σας εξυπηρετεί — ή αν κάτι "
+"λείπει — πείτε μας στον δημόσιο οδικό χάρτη μας. Έτσι αποφασίζουμε τι θα "
+"αναπτύξουμε στη συνέχεια."
+
+#: includes/lynbro-core/lynbro-core.php:1361 includes/onboarding.php:114
+msgid "Write a review"
+msgstr "Γράψτε μια κριτική"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(ανοίγει σε νέα καρτέλα)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "Κοινοποιήστε σχόλια"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "Ίσως αργότερα"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "Να μην ερωτηθώ ξανά"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "Κάτι δεν λειτουργεί; Ζητήστε βοήθεια"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "Το WooCommerce είναι ενεργό"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "Ένα πρόσθετο φόρμας είναι ενεργό"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "Ο ιστότοπος έχει ρυθμιστεί για τη Δανία"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "Τα σχόλια είναι ανοιχτά"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "Οι ετικέτες παρακολούθησης είναι ενεργές"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "Οι επισκέπτες μπορούν να δημιουργήσουν λογαριασμούς"
+
+#. translators: %l: list of reasons, e.g. "WooCommerce is active and the site
+#. is set up for Denmark".
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "Προτείνεται επειδή %l."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "Προτείνεται για αυτόν τον ιστότοπο"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "Απόκρυψη προτάσεων"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Άλλα Lynbro plugins που ταιριάζουν με ό,τι χρησιμοποιεί αυτός ο ιστότοπος. "
+"Τίποτα δεν εγκαθίσταται αν δεν κάνετε κλικ."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "Όλα τα Lynbro plugins"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Επιλεγμένα από ό,τι ήδη χρησιμοποιεί αυτός ο ιστότοπος — διαβάζονται τοπικά,"
+" τίποτα δεν αποστέλλεται αλλού."
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Εξαγωγή των ρυθμίσεων αυτού του plugin ως αντίγραφο ασφαλείας JSON ή "
+"επαναφορά στις προεπιλογές. 100% τοπικά — τίποτα δεν φεύγει από τον ιστότοπό"
+" σας."
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "Επαναφορά όλων των ρυθμίσεων στις προεπιλογές;"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "Επαναφορά στις προεπιλογές"
+
+#: includes/onboarding.php:30 includes/presets.php:66
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+#: includes/onboarding.php:110
+msgid ""
+"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
+"owners find it. No pressure — only if you have a minute."
+msgstr ""
+"Σας αρέσει το Lynbro Cookie Consent; Μια σύντομη, ειλικρινής κριτική βοηθά "
+"άλλους ιδιοκτήτες ιστότοπων να το βρουν. Χωρίς πίεση — μόνο αν έχετε λίγο "
+"χρόνο."
+
+#: includes/onboarding.php:117
+msgid "No thanks, don’t show this again"
+msgstr "Όχι, ευχαριστώ, μην το εμφανίσετε ξανά"
+
+#: includes/options.php:60 includes/presets.php:204
+msgid "Necessary"
+msgstr "Απαραίτητα"
+
+#: includes/options.php:61
+msgid ""
+"Required for the website to function and cannot be switched off. They are "
+"usually set in response to actions you make, such as setting privacy "
+"preferences or logging in."
+msgstr ""
+"Απαιτούνται για να λειτουργεί ο ιστότοπος και δεν μπορούν να "
+"απενεργοποιηθούν. Συνήθως ορίζονται ως απόκριση σε ενέργειες που κάνετε, "
+"όπως η ρύθμιση προτιμήσεων απορρήτου ή η σύνδεση."
+
+#: includes/options.php:66
+msgid "Preferences"
+msgstr "Προτιμήσεις"
+
+#: includes/options.php:67
+msgid ""
+"Allow the website to remember choices you make (such as language or region) "
+"to provide enhanced, personalized features."
+msgstr ""
+"Επιτρέπουν στον ιστότοπο να θυμάται τις επιλογές που κάνετε (όπως τη γλώσσα "
+"ή την περιοχή), ώστε να παρέχει βελτιωμένες, εξατομικευμένες λειτουργίες."
+
+#: includes/options.php:73
+msgid ""
+"Help us understand how visitors interact with the website by collecting and "
+"reporting information anonymously."
+msgstr ""
+"Βοηθήστε μας να κατανοήσουμε πώς αλληλεπιδρούν οι επισκέπτες με τον "
+"ιστότοπο, συλλέγοντας και αναφέροντας πληροφορίες ανώνυμα."
+
+#: includes/options.php:78 includes/presets.php:212
+msgid "Marketing"
+msgstr "Μάρκετινγκ"
+
+#: includes/options.php:79
+msgid ""
+"Used to track visitors across websites to display relevant advertising and "
+"measure campaign effectiveness."
+msgstr ""
+"Χρησιμοποιείται για την παρακολούθηση επισκεπτών σε διάφορους ιστότοπους, "
+"ώστε να προβάλλονται σχετικές διαφημίσεις και να μετράται η "
+"αποτελεσματικότητα των καμπανιών."
+
+#: includes/options.php:287
+msgid "We value your privacy"
+msgstr "Σεβόμαστε την ιδιωτικότητά σας"
+
+#: includes/options.php:302
+msgid ""
+"We use cookies to enhance your browsing experience, serve personalized "
+"content and analyze our traffic. You can accept all cookies, reject non-"
+"essential ones, or manage your preferences."
+msgstr ""
+"Χρησιμοποιούμε cookies για να βελτιώσουμε την εμπειρία περιήγησής σας, να "
+"παρέχουμε εξατομικευμένο περιεχόμενο και να αναλύουμε την επισκεψιμότητά "
+"μας. Μπορείτε να αποδεχτείτε όλα τα cookies, να απορρίψετε τα μη απαραίτητα "
+"ή να διαχειριστείτε τις προτιμήσεις σας."
+
+#: includes/options.php:557 includes/presets.php:224 includes/shortcode.php:32
+msgid "Cookie settings"
+msgstr "Ρυθμίσεις cookies"
+
+#: includes/presets.php:56
+msgid ""
+"We only use cookies that the site needs to work and to remember your choices"
+" (such as language). Our visitor statistics are cookie-free and store "
+"nothing on your device. We do not use cookies for marketing or to follow you"
+" across other sites."
+msgstr ""
+"Χρησιμοποιούμε μόνο τα cookies που χρειάζεται ο ιστότοπος για να λειτουργεί "
+"και να θυμάται τις επιλογές σας (όπως τη γλώσσα). Τα στατιστικά επισκεπτών "
+"μας δεν χρησιμοποιούν cookies και δεν αποθηκεύουν τίποτα στη συσκευή σας. "
+"Δεν χρησιμοποιούμε cookies για μάρκετινγκ ή για να σας παρακολουθούμε σε "
+"άλλους ιστότοπους."
+
+#: includes/presets.php:57
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat, the provider sets its own cookies — only if you say yes. Our "
+"statistics are cookie-free."
+msgstr ""
+"Ο ιστότοπος λειτουργεί χωρίς cookies πέρα από τα απαραίτητα. Αν θέλετε να "
+"χρησιμοποιήσετε τη συνομιλία, ο πάροχος ορίζει τα δικά του cookies — μόνο αν"
+" συναινέσετε. Τα στατιστικά μας δεν χρησιμοποιούν cookies."
+
+#: includes/presets.php:58
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to "
+"watch videos and maps, the provider sets its own cookies — only if you say "
+"yes. Our statistics are cookie-free."
+msgstr ""
+"Ο ιστότοπος λειτουργεί χωρίς cookies πέρα από τα απαραίτητα. Αν θέλετε να "
+"δείτε βίντεο και χάρτες, οι πάροχοι ορίζουν τα δικά τους cookies — μόνο αν "
+"συναινέσετε. Τα στατιστικά μας δεν χρησιμοποιούν cookies."
+
+#: includes/presets.php:59
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat or watch videos and maps, the provider sets its own cookies — only"
+" if you say yes. Our statistics are cookie-free."
+msgstr ""
+"Ο ιστότοπος λειτουργεί χωρίς cookies πέρα από τα απαραίτητα. Αν θέλετε να "
+"χρησιμοποιήσετε τη συνομιλία ή να δείτε βίντεο και χάρτες, οι πάροχοι "
+"ορίζουν τα δικά τους cookies — μόνο αν συναινέσετε. Τα στατιστικά μας δεν "
+"χρησιμοποιούν cookies."
+
+#: includes/presets.php:62
+msgid "Cookies on this site"
+msgstr "Cookies σε αυτόν τον ιστότοπο"
+
+#: includes/presets.php:64
+msgid "Allow"
+msgstr "Αποδοχή"
+
+#: includes/presets.php:65
+msgid "Decline"
+msgstr "Απόρριψη"
+
+#: includes/presets.php:79 includes/presets.php:210
+msgid "Chat"
+msgstr "Συνομιλία"
+
+#: includes/presets.php:80
+msgid ""
+"The chat is run by an outside provider. It loads, and sets the provider's "
+"cookies, only when you allow it."
+msgstr ""
+"Η συνομιλία παρέχεται από τρίτο πάροχο. Φορτώνεται και ορίζει τα cookies του"
+" παρόχου μόνο αν το επιτρέψετε."
+
+#: includes/presets.php:83 includes/presets.php:211
+msgid "Content from others (video, maps)"
+msgstr "Περιεχόμενο τρίτων (βίντεο, χάρτες)"
+
+#: includes/presets.php:84
+msgid ""
+"Videos and maps come from their providers, who set their own cookies. They "
+"load only when you allow them; until then you see a placeholder."
+msgstr ""
+"Τα βίντεο και οι χάρτες παρέχονται από τους αντίστοιχους παρόχους, οι οποίοι"
+" ορίζουν τα δικά τους cookies. Φορτώνονται μόνο αν τα επιτρέψετε· μέχρι τότε"
+" εμφανίζεται ένα σύμβολο κράτησης θέσης."
+
+#: includes/presets.php:200
+msgid ""
+"This page lists what the site stores on your device and why. Cookies from "
+"outside services are set only after you allow them."
+msgstr ""
+"Σε αυτή τη σελίδα αναφέρονται όσα αποθηκεύει ο ιστότοπος στη συσκευή σας και"
+" ο λόγος. Τα cookies από εξωτερικές υπηρεσίες ορίζονται μόνο αφού "
+"συναινέσετε."
+
+#: includes/presets.php:205
+msgid "remembers your cookie choice; set only when you make one."
+msgstr ""
+"θυμάται την επιλογή σας για τα cookies· ορίζεται μόνο όταν κάνετε μια "
+"επιλογή."
+
+#: includes/presets.php:206
+msgid "remembers the language you chose; set only when you pick one."
+msgstr "θυμάται τη γλώσσα που επιλέξατε· ορίζεται μόνο όταν επιλέξετε γλώσσα."
+
+#: includes/presets.php:221
+msgid "only after you allow it."
+msgstr "μόνο αφού το επιτρέψετε."
+
+#: includes/stats.php:156
+msgid "Statistics are disabled."
+msgstr "Τα στατιστικά είναι απενεργοποιημένα."
+
+#: includes/telemetry.php:65
+msgid "Once Weekly"
+msgstr "Μία φορά την εβδομάδα"
+
+#: public/banner.php:184
+msgid ""
+"We detected a Global Privacy Control signal and automatically opted you out "
+"of non-essential cookies."
+msgstr ""
+"Εντοπίσαμε ένα σήμα Global Privacy Control και σας εξαιρέσαμε αυτόματα από "
+"τα μη απαραίτητα cookies."
+
+#: public/banner.php:185 public/banner.php:633
+msgid "Choose language"
+msgstr "Επιλέξτε γλώσσα"
+
+#: public/banner.php:659
+msgid "Do Not Sell or Share My Personal Information"
+msgstr "Να μην πωλούνται ή κοινοποιούνται οι προσωπικές μου πληροφορίες"
+
+msgid "Box only from screen width (px, 0 = always)"
+msgstr "Πλαίσιο μόνο από πλάτος οθόνης (px, 0 = πάντα)"
+
+msgid ""
+"On narrower screens the box becomes the bottom bar. For example 980: a box "
+"on desktops, the bar on tablets and phones."
+msgstr ""
+"Σε στενότερες οθόνες το πλαίσιο μετατρέπεται σε κάτω μπάρα. Για παράδειγμα, "
+"980: πλαίσιο σε επιτραπέζιους υπολογιστές, μπάρα σε tablet και τηλέφωνα."
+
+msgid "General texts (earlier versions)"
+msgstr "Γενικά κείμενα (παλαιότερες εκδόσεις)"
+
+msgid "Chat (%s)"
+msgstr "Συνομιλία (%s)"
+
+msgid "Statistics (%s)"
+msgstr "Στατιστικά (%s)"
+
+msgid ""
+"Counts visits and how the site is used. The provider loads, and sets its "
+"cookies, only when you allow it."
+msgstr ""
+"Καταγράφει τις επισκέψεις και τον τρόπο χρήσης του ιστοτόπου. Ο πάροχος "
+"φορτώνεται και ορίζει τα cookie του μόνο αν δώσετε τη συγκατάθεσή σας."
+
+msgid "Advertising and content from others (%s)"
+msgstr "Διαφημίσεις και περιεχόμενο τρίτων (%s)"
+
+msgid ""
+"Advertising services measure and show ads; videos and maps come from their "
+"providers. They load, and set their cookies, only when you allow them."
+msgstr ""
+"Οι υπηρεσίες διαφήμισης μετρούν και προβάλλουν διαφημίσεις· τα βίντεο και οι"
+" χάρτες παρέχονται από τους αντίστοιχους παρόχους. Φορτώνονται και ορίζουν "
+"τα cookie τους μόνο αν δώσετε τη συγκατάθεσή σας."
+
+msgid "Content from others (video, maps) — %s"
+msgstr "Περιεχόμενο τρίτων (βίντεο, χάρτες) — %s"
+
+msgid "The site works without cookies beyond the necessary ones."
+msgstr "Ο ιστότοπος λειτουργεί χωρίς cookie, πέρα από τα απολύτως απαραίτητα."
+
+msgid ""
+"If you want to use the chat or watch videos and maps, the provider sets its "
+"own cookies — only if you say yes."
+msgstr ""
+"Αν θέλετε να χρησιμοποιήσετε τη συνομιλία ή να παρακολουθήσετε βίντεο και "
+"χάρτες, ο πάροχος ορίζει τα δικά του cookie — μόνο αν συναινέσετε."
+
+msgid ""
+"If you want to use the chat, the provider sets its own cookies — only if you"
+" say yes."
+msgstr ""
+"Αν θέλετε να χρησιμοποιήσετε τη συνομιλία, ο πάροχος ορίζει τα δικά του "
+"cookie — μόνο αν συναινέσετε."
+
+msgid ""
+"If you want to watch videos and maps, the provider sets its own cookies — "
+"only if you say yes."
+msgstr ""
+"Αν θέλετε να παρακολουθήσετε βίντεο και χάρτες, ο πάροχος ορίζει τα δικά του"
+" cookie — μόνο αν συναινέσετε."
+
+msgid "Visitor statistics (%s) set cookies only if you allow them."
+msgstr ""
+"Τα στατιστικά επισκεπτών (%s) χρησιμοποιούν cookie μόνο αν δώσετε τη "
+"συγκατάθεσή σας."
+
+msgid "Advertising services (%s) set cookies only if you allow them."
+msgstr ""
+"Οι υπηρεσίες διαφήμισης (%s) χρησιμοποιούν cookie μόνο αν δώσετε τη "
+"συγκατάθεσή σας."
+
+msgid "Cookie declaration – %s"
+msgstr "Δήλωση cookies – %s"
+
+msgid ""
+"Which cookies %s uses, why, and how to change your consent. Without your "
+"consent, only necessary cookies are set."
+msgstr ""
+"Ποια cookies χρησιμοποιεί το %s, για ποιον λόγο και πώς μπορείτε να αλλάξετε"
+" τη συγκατάθεσή σας. Χωρίς τη συγκατάθεσή σας, ορίζονται μόνο τα απολύτως "
+"απαραίτητα cookies."
+
+msgid ""
+"Which cookies %s uses and why: only necessary ones that remember your cookie"
+" choice and language, set when you choose."
+msgstr ""
+"Ποια cookies χρησιμοποιεί το %s και γιατί: μόνο τα απολύτως απαραίτητα, τα "
+"οποία θυμούνται την επιλογή σας για τα cookies και τη γλώσσα σας και "
+"ορίζονται όταν κάνετε την επιλογή σας."
+
+#~ msgid "Additional CSS"
+#~ msgstr "Πρόσθετο CSS"
+
+#~ msgid ""
+#~ "Automatically show the banner in the visitor’s browser language when it is "
+#~ "one of the offered languages."
+#~ msgstr ""
+#~ "Εμφανίζει αυτόματα το banner στη γλώσσα του προγράμματος περιήγησης του "
+#~ "επισκέπτη, εφόσον αυτή είναι διαθέσιμη στις προσφερόμενες γλώσσες."
+
+#~ msgid "Button icon"
+#~ msgstr "Εικονίδιο κουμπιού"
+
+#~ msgid "Custom CSS"
+#~ msgstr "Προσαρμοσμένο CSS"
+
+#~ msgid ""
+#~ "Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
+#~ "selectors."
+#~ msgstr ""
+#~ "Προαιρετικό CSS που προστίθεται στο τέλος του φύλλου στυλ του banner. "
+#~ "Στοχεύστε τους επιλογείς .lynbro-cc."

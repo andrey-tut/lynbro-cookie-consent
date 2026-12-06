@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Lynbro Cookie Consent 0.4.0\n"
-"Report-Msgid-Bugs-To: https://soge.dk\n"
-"POT-Creation-Date: 2026-11-18 05:49+0100\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lynbro-cookie-consent\n"
+"POT-Creation-Date: 2026-12-01T07:35:39+00:00\n"
 "PO-Revision-Date: 2026-06-03 00:00+0000\n"
 "Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
 "Language-Team: Lynbro <support@lynbro.dk>\n"
@@ -16,6 +16,35 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Domain: lynbro-cookie-consent\n"
+
+#. Plugin Name of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro Cookie Consent"
+msgstr "Lynbro Cookie Consent"
+
+#. Plugin URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
+msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
+
+#. Description of the plugin
+#: lynbro-cookie-consent.php
+msgid ""
+"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
+" and Google Consent Mode v2 ready, with no pageview limits."
+msgstr ""
+"Gratis, flersproget og fuldt konfigurerbar cookie-samtykkebanner – klar til "
+"GDPR/ePrivacy og Google Consent Mode v2, uden sidevisningsbegrænsninger."
+
+#. Author of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro"
+msgstr "Lynbro"
+
+#. Author URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
 
 #: admin/about-tab.php:28
 msgid "About Lynbro Cookie Consent"
@@ -148,11 +177,12 @@ msgstr "Registrer den besøgendes sprog automatisk"
 
 #: admin/languages-tab.php:44
 msgid ""
-"Automatically show the banner in the visitor’s browser language when it is "
-"one of the offered languages."
+"The banner speaks the language of the page. When the page language is not "
+"one of the offered languages, show the banner in the visitor’s browser "
+"language instead."
 msgstr ""
-"Vis automatisk banneret på sproget i den besøgendes browser, når det er et "
-"af de tilbudte sprog."
+"Banneret bruger sidens sprog. Når sidens sprog ikke er et af de tilbudte "
+"sprog, vises banneret i den besøgendes browsersprog i stedet."
 
 #: admin/languages-tab.php:49
 msgid "Show language switcher"
@@ -243,7 +273,7 @@ msgstr ""
 msgid "Already downloaded on demand:"
 msgstr "Allerede hentet efter behov:"
 
-#: admin/languages-tab.php:212 admin/settings.php:1031
+#: admin/languages-tab.php:212 admin/settings.php:1126
 msgid "Language"
 msgstr "Sprog"
 
@@ -260,22 +290,321 @@ msgstr ""
 msgid "Request this language"
 msgstr "Anmod om dette sprog"
 
-#: admin/settings.php:59 admin/settings.php:60 admin/settings.php:263
+#: admin/network-page.php:20 admin/network-page.php:284 admin/settings.php:251
+#: admin/settings.php:1125
+msgid "Categories"
+msgstr "Kategorier"
+
+#: admin/network-page.php:20
+msgid "The ones set on the site"
+msgstr "Dem, der er valgt på siden"
+
+#: admin/network-page.php:20 admin/settings.php:764
+msgid "Only what the site really uses (no banner when nothing needs consent)"
+msgstr ""
+"Kun det, siden faktisk bruger (intet banner, når intet kræver samtykke)"
+
+#: admin/network-page.php:21 admin/settings.php:776
+msgid "Texts"
+msgstr "Tekster"
+
+#: admin/network-page.php:21 admin/settings.php:779
+msgid "Short texts that name only what the site uses"
+msgstr "Korte tekster, der kun nævner det, siden bruger"
+
+#: admin/network-page.php:22 admin/settings.php:344
+msgid "Consent mode"
+msgstr "Samtykketilstand"
+
+#: admin/network-page.php:23 admin/settings.php:455 admin/settings.php:646
+msgid "Position"
+msgstr "Placering"
+
+#: admin/network-page.php:23 admin/settings.php:460
+msgid "Bottom bar"
+msgstr "Bundbjælke"
+
+#: admin/network-page.php:23
+msgid "Box in a corner"
+msgstr "Boks i et hjørne"
+
+#: admin/network-page.php:23
+msgid "Centered dialog"
+msgstr "Centreret dialog"
+
+#: admin/network-page.php:23 admin/settings.php:461
+msgid "Top bar"
+msgstr "Topbjælke"
+
+#: admin/network-page.php:26
+msgid "Colour scheme"
+msgstr "Farveskema"
+
+#: admin/network-page.php:26
+msgid "Like the site (theme colours)"
+msgstr "Som siden (temaets farver)"
+
+#: admin/network-page.php:26 admin/settings.php:504
+msgid "Light"
+msgstr "Lys"
+
+#: admin/network-page.php:26 admin/settings.php:505
+msgid "Dark"
+msgstr "Mørk"
+
+#: admin/network-page.php:26
+msgid "Light or dark, as the visitor's device"
+msgstr "Lys eller mørk, som den besøgendes enhed"
+
+#: admin/network-page.php:27 admin/settings.php:545
+msgid "Font"
+msgstr "Skrifttype"
+
+#: admin/network-page.php:27 admin/settings.php:548
+msgid "As the page"
+msgstr "Som siden"
+
+#: admin/network-page.php:27 admin/network-page.php:28 admin/settings.php:548
+msgid "Theme body font"
+msgstr "Temaets brødtekst-skrift"
+
+#: admin/network-page.php:27 admin/network-page.php:28 admin/settings.php:548
+msgid "Theme heading font"
+msgstr "Temaets overskrift-skrift"
+
+#: admin/network-page.php:27 admin/network-page.php:28 admin/settings.php:548
+msgid "System font"
+msgstr "Systemskrift"
+
+#: admin/network-page.php:28
+msgid "Title font"
+msgstr "Skrifttype til titel"
+
+#: admin/network-page.php:28
+msgid "As the text"
+msgstr "Som teksten"
+
+#: admin/network-page.php:29
+msgid "Edge"
+msgstr "Kant"
+
+#: admin/network-page.php:29
+msgid "Shadow"
+msgstr "Skygge"
+
+#: admin/network-page.php:29
+msgid "Line in the button colour"
+msgstr "Linje i knappens farve"
+
+#: admin/network-page.php:29
+msgid "None"
+msgstr "Ingen"
+
+#: admin/network-page.php:30
+msgid "Line width (px)"
+msgstr "Linjebredde (px)"
+
+#: admin/network-page.php:31
+msgid "Background"
+msgstr "Baggrund"
+
+#: admin/network-page.php:32
+msgid "Text"
+msgstr "Tekst"
+
+#: admin/network-page.php:33
+msgid "Allow button"
+msgstr "Knappen Tillad"
+
+#: admin/network-page.php:34
+msgid "Decline button (keep it like Allow)"
+msgstr "Knappen Afvis (hold den som Tillad)"
+
+#: admin/network-page.php:35 admin/settings.php:590 admin/settings.php:615
+msgid "Button text"
+msgstr "Knaptekst"
+
+#: admin/network-page.php:36
+msgid "Background (dark)"
+msgstr "Baggrund (mørk)"
+
+#: admin/network-page.php:37
+msgid "Text (dark)"
+msgstr "Tekst (mørk)"
+
+#: admin/network-page.php:38
+msgid "Allow button (dark)"
+msgstr "Knappen Tillad (mørk)"
+
+#: admin/network-page.php:39
+msgid "Decline button (dark)"
+msgstr "Knappen Afvis (mørk)"
+
+#: admin/network-page.php:40
+msgid "Button text (dark)"
+msgstr "Knaptekst (mørk)"
+
+#: admin/network-page.php:41
+msgid "Banner corner radius (px, 0 = default)"
+msgstr "Bannerets hjørneradius (px, 0 = standard)"
+
+#: admin/network-page.php:42
+msgid "Button corner radius (px, -1 = as the banner/theme)"
+msgstr "Knappernes hjørneradius (px, -1 = som banneret/temaet)"
+
+#: admin/network-page.php:43
+msgid "Box/dialog width (px, 0 = default)"
+msgstr "Bredde på boks/dialog (px, 0 = standard)"
+
+#: admin/network-page.php:44
+msgid "Compact on phones (about a fifth of the screen)"
+msgstr "Kompakt på telefoner (ca. en femtedel af skærmen)"
+
+#: admin/network-page.php:45
+msgid "Floating cookie button"
+msgstr "Svævende cookie-knap"
+
+#: admin/network-page.php:57 admin/network-page.php:58 admin/settings.php:59
+#: admin/settings.php:60 admin/settings.php:263
 #: includes/lynbro-core/lynbro-core.php:519
 msgid "Cookie Consent"
 msgstr "Cookie-samtykke"
 
+#: admin/network-page.php:95
+msgid "Sorry, you are not allowed to do that."
+msgstr "Beklager, du har ikke tilladelse til det."
+
+#: admin/network-page.php:187 admin/network-page.php:284
+msgid "Set for this site"
+msgstr "Angiv for denne side"
+
+#: admin/network-page.php:224
+msgid "Cookie Consent — network"
+msgstr "Cookie Consent – netværk"
+
+#: admin/network-page.php:227
+#, php-format
+msgid "Saved. %d site changed."
+msgid_plural "Saved. %d sites changed."
+msgstr[0] "Gemt. %d side er ændret."
+msgstr[1] "Gemt. %d sider er ændret."
+
+#: admin/network-page.php:229
+msgid "Every site was checked again."
+msgstr "Alle sider er tjekket igen."
+
+#: admin/network-page.php:232
+msgid "Defaults for every site"
+msgstr "Standard for alle sider"
+
+#: admin/network-page.php:232
+msgid "Sites"
+msgstr "Sider"
+
+#: admin/network-page.php:256
+msgid ""
+"Every site uses these values unless it has its own. Saving shows what "
+"changes on each site first."
+msgstr ""
+"Alle sider bruger disse værdier, medmindre de har deres egne. Når du gemmer,"
+" vises først, hvad der ændres på hver side."
+
+#: admin/network-page.php:265
+msgid ""
+"Also make every site use these values (drops what sites set for them on "
+"their own screen)"
+msgstr ""
+"Få også alle sider til at bruge disse værdier (fjerner det, siderne selv har"
+" sat for dem)"
+
+#: admin/network-page.php:266 admin/network-page.php:329
+msgid "Show what changes"
+msgstr "Vis hvad der ændres"
+
+#: admin/network-page.php:281
+msgid "Check every site again (chat, video and maps, tags)"
+msgstr "Tjek alle sider igen (chat, video og kort, tags)"
+
+#: admin/network-page.php:284 admin/network-page.php:349
+msgid "Site"
+msgstr "Side"
+
+#: admin/network-page.php:284
+msgid "Banner"
+msgstr "Banner"
+
+#: admin/network-page.php:284
+msgid "Found"
+msgstr "Fundet"
+
+#: admin/network-page.php:299
+msgid "yes"
+msgstr "ja"
+
+#: admin/network-page.php:299
+msgid "no"
+msgstr "nej"
+
+#: admin/network-page.php:303
+msgid "Edit"
+msgstr "Rediger"
+
+#: admin/network-page.php:319
+#, php-format
+msgid "Set for %s"
+msgstr "Angivet for %s"
+
+#: admin/network-page.php:320
+msgid "Tick what this site sets itself; the rest follows the network."
+msgstr ""
+"Sæt flueben ved det, denne side selv bestemmer; resten følger netværket."
+
+#: admin/network-page.php:341
+msgid "Nothing to apply."
+msgstr "Intet at anvende."
+
+#: admin/network-page.php:345
+msgid "No site would change."
+msgstr "Ingen side ville blive ændret."
+
+#: admin/network-page.php:348
+#, php-format
+msgid "%d site changes:"
+msgid_plural "%d sites change:"
+msgstr[0] "%d side ændres:"
+msgstr[1] "%d sider ændres:"
+
+#: admin/network-page.php:349
+msgid "Setting"
+msgstr "Indstilling"
+
+#: admin/network-page.php:349
+msgid "Before"
+msgstr "Før"
+
+#: admin/network-page.php:349
+msgid "After"
+msgstr "Efter"
+
+#: admin/network-page.php:362
+msgid "Apply"
+msgstr "Anvend"
+
+#: admin/network-page.php:363
+msgid "Cancel"
+msgstr "Annuller"
+
 #: admin/settings.php:104 admin/statistics-tab.php:119
-#: includes/languages.php:290 public/banner.php:501
+#: includes/languages.php:290 public/banner.php:727
 msgid "Accept all"
 msgstr "Accepter alle"
 
 #: admin/settings.php:105 admin/statistics-tab.php:120
-#: includes/languages.php:294 public/banner.php:492
+#: includes/languages.php:294 public/banner.php:718
 msgid "Reject all"
 msgstr "Afvis alle"
 
-#: admin/settings.php:106 includes/languages.php:298 public/banner.php:495
+#: admin/settings.php:106 includes/languages.php:298 public/banner.php:721
 msgid "Manage preferences"
 msgstr "Administrer præferencer"
 
@@ -353,9 +682,9 @@ msgid "Calm, low-contrast palette in a rounded corner box."
 msgstr "Rolig palet med lav kontrast i en boks med afrundede hjørner."
 
 #: admin/settings.php:242 includes/competitors.php:203
-#: includes/consent-log.php:405 includes/feedback.php:35
+#: includes/consent-log.php:406 includes/feedback.php:35
 #: includes/i18n-ondemand.php:90 includes/import-export.php:22
-#: includes/import-export.php:50 includes/languages.php:519
+#: includes/import-export.php:50 includes/languages.php:536
 msgid "You do not have sufficient permissions to access this page."
 msgstr ""
 "Du har ikke tilstrækkelige rettigheder til at få adgang til denne side."
@@ -367,10 +696,6 @@ msgstr "Generelt"
 #: admin/settings.php:250
 msgid "Design"
 msgstr "Design"
-
-#: admin/settings.php:251 admin/settings.php:1030
-msgid "Categories"
-msgstr "Kategorier"
 
 #: admin/settings.php:252
 msgid "Blocking & Embeds"
@@ -385,6 +710,7 @@ msgid "Consent Mode"
 msgstr "Samtykketilstand"
 
 #: admin/settings.php:255 admin/settings.php:411 includes/options.php:72
+#: includes/presets.php:301
 msgid "Statistics"
 msgstr "Statistik"
 
@@ -439,10 +765,6 @@ msgstr "Mobil"
 msgid "Accessibility"
 msgstr "Tilgængelighed"
 
-#: admin/settings.php:344
-msgid "Consent mode"
-msgstr "Samtykketilstand"
-
 #: admin/settings.php:349
 msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
 msgstr ""
@@ -456,7 +778,7 @@ msgstr "Opt-in overalt (GDPR – sikrest)"
 msgid "Opt-out everywhere (CCPA style)"
 msgstr "Opt-out overalt (CCPA-stil)"
 
-#: admin/settings.php:352 admin/settings.php:958
+#: admin/settings.php:352 admin/settings.php:1053
 msgid "Notice only"
 msgstr "Kun meddelelse"
 
@@ -493,7 +815,7 @@ msgstr ""
 "Grundlæggende HTML er tilladt: links, fed skrift, kursiv og linjeskift. Lad "
 "feltet være tomt for at bruge den oversatte standardtekst."
 
-#: admin/settings.php:391 admin/settings.php:1029
+#: admin/settings.php:391 admin/settings.php:1124
 msgid "Policy version"
 msgstr "Politikversion"
 
@@ -560,18 +882,6 @@ msgstr ""
 "felterne under Design nedenfor, og den direkte forhåndsvisning opdateres – "
 "gennemgå den, og vælg derefter Gem ændringer for at beholde den."
 
-#: admin/settings.php:455 admin/settings.php:611
-msgid "Position"
-msgstr "Placering"
-
-#: admin/settings.php:460
-msgid "Bottom bar"
-msgstr "Bundbjælke"
-
-#: admin/settings.php:461
-msgid "Top bar"
-msgstr "Topbjælke"
-
 #: admin/settings.php:462
 msgid "Floating box (corner)"
 msgstr "Flydende boks (hjørne)"
@@ -580,23 +890,23 @@ msgstr "Flydende boks (hjørne)"
 msgid "Center modal (with overlay)"
 msgstr "Centreret modalvindue (med overlejring)"
 
-#: admin/settings.php:473
+#: admin/network-page.php:24 admin/settings.php:473
 msgid "Box corner"
 msgstr "Hjørneboks"
 
-#: admin/settings.php:478 admin/settings.php:616
+#: admin/network-page.php:24 admin/settings.php:478 admin/settings.php:651
 msgid "Bottom right"
 msgstr "Nederst til højre"
 
-#: admin/settings.php:479 admin/settings.php:617
+#: admin/network-page.php:24 admin/settings.php:479 admin/settings.php:652
 msgid "Bottom left"
 msgstr "Nederst til venstre"
 
-#: admin/settings.php:480 admin/settings.php:618
+#: admin/network-page.php:24 admin/settings.php:480 admin/settings.php:653
 msgid "Top right"
 msgstr "Øverst til højre"
 
-#: admin/settings.php:481 admin/settings.php:619
+#: admin/network-page.php:24 admin/settings.php:481 admin/settings.php:654
 msgid "Top left"
 msgstr "Øverst til venstre"
 
@@ -604,23 +914,23 @@ msgstr "Øverst til venstre"
 msgid "Used only when Position is \"Floating box\"."
 msgstr "Bruges kun, når placeringen er “Flydende boks”."
 
-#: admin/settings.php:492
+#: admin/settings.php:499
 msgid "Theme"
 msgstr "Tema"
 
-#: admin/settings.php:497
-msgid "Light"
-msgstr "Lys"
-
-#: admin/settings.php:498
-msgid "Dark"
-msgstr "Mørk"
-
-#: admin/settings.php:499
+#: admin/settings.php:506
 msgid "Auto (follow visitor’s system)"
 msgstr "Automatisk (følger den besøgendes system)"
 
-#: admin/settings.php:506
+#: admin/settings.php:507
+msgid ""
+"Like the site (theme colours, font and corners; light and dark from the "
+"theme)"
+msgstr ""
+"Som på webstedet (temafarver, skrifttype og hjørner; lyst og mørkt fra "
+"temaet)"
+
+#: admin/settings.php:514
 msgid ""
 "Auto uses the light colors by default and the dark colors when the visitor’s"
 " device prefers a dark color scheme."
@@ -628,11 +938,11 @@ msgstr ""
 "Automatisk bruger som standard de lyse farver og skifter til de mørke "
 "farver, når den besøgendes enhed foretrækker et mørkt farveskema."
 
-#: admin/settings.php:510
+#: admin/settings.php:518
 msgid "Banner max width (px)"
 msgstr "Bannerets maksimale bredde (px)"
 
-#: admin/settings.php:515
+#: admin/settings.php:523
 msgid ""
 "Maximum width of the floating box and center modal. Set 0 to use the "
 "default."
@@ -640,30 +950,48 @@ msgstr ""
 "Maksimal bredde på den flydende boks og den centrerede modal. Angiv 0 for at"
 " bruge standardværdien."
 
-#: admin/settings.php:519
+#: admin/settings.php:527
 msgid "Corner radius (px)"
 msgstr "Hjørneradius (px)"
 
-#: admin/settings.php:524
+#: admin/settings.php:532
 msgid ""
 "Rounding of the banner, box and modal corners. Set 0 to use the default."
 msgstr ""
 "Afrunding af hjørner på banner, boks og modalvindue. Angiv 0 for at bruge "
 "standardværdien."
 
-#: admin/settings.php:528
+#: admin/settings.php:536
+msgid "Button corner radius (px)"
+msgstr "Knappernes hjørneradius (px)"
+
+#: admin/settings.php:541
+msgid ""
+"-1 follows the banner (or the theme's buttons with the \"Like the site\" "
+"scheme)."
+msgstr "-1 følger banneret (eller temaets knapper med skemaet \"Som siden\")."
+
+#: admin/settings.php:555
+msgid "Phones"
+msgstr "Telefoner"
+
+#: admin/settings.php:559
+msgid "Compact: about a fifth of the screen, Decline and Allow side by side"
+msgstr "Kompakt: ca. en femtedel af skærmen, Afvis og Tillad side om side"
+
+#: admin/settings.php:563
 msgid "Edge offset (px)"
 msgstr "Afstand fra kant (px)"
 
-#: admin/settings.php:533
+#: admin/settings.php:568
 msgid "Gap from the screen edges for the floating box layout."
 msgstr "Afstand til skærmens kanter for layoutet med flydende boks."
 
-#: admin/settings.php:537
+#: admin/settings.php:572
 msgid "Stacking (z-index base)"
 msgstr "Lagdeling (basis for z-index)"
 
-#: admin/settings.php:542
+#: admin/settings.php:577
 msgid ""
 "Base z-index for the banner, overlay, modal and floating button. Increase it"
 " if another element covers the banner; lower it if the banner covers "
@@ -673,39 +1001,35 @@ msgstr ""
 "Forøg værdien, hvis et andet element dækker banneret; sænk den, hvis "
 "banneret dækker noget, det ikke bør."
 
-#: admin/settings.php:547
+#: admin/settings.php:582
 msgid "Light colors"
 msgstr "Lyse farver"
 
-#: admin/settings.php:551 admin/settings.php:576
+#: admin/settings.php:586 admin/settings.php:611
 msgid "Banner background"
 msgstr "Bannerets baggrund"
 
-#: admin/settings.php:552 admin/settings.php:577
+#: admin/settings.php:587 admin/settings.php:612
 msgid "Text color"
 msgstr "Tekstfarve"
 
-#: admin/settings.php:553 admin/settings.php:578 includes/languages.php:291
+#: admin/settings.php:588 admin/settings.php:613 includes/languages.php:291
 msgid "Accept button"
 msgstr "Accepter-knap"
 
-#: admin/settings.php:554 admin/settings.php:579 includes/languages.php:295
+#: admin/settings.php:589 admin/settings.php:614 includes/languages.php:295
 msgid "Reject button"
 msgstr "Afvis-knap"
 
-#: admin/settings.php:555 admin/settings.php:580
-msgid "Button text"
-msgstr "Knaptekst"
-
-#: admin/settings.php:572
+#: admin/settings.php:607
 msgid "Dark colors"
 msgstr "Mørke farver"
 
-#: admin/settings.php:597
+#: admin/settings.php:632
 msgid "Floating settings button"
 msgstr "Flydende indstillingsknap"
 
-#: admin/settings.php:598
+#: admin/settings.php:633
 msgid ""
 "A small icon-only button that lets visitors reopen the cookie settings after"
 " they have made a choice. It is automatically hidden while the banner or "
@@ -715,15 +1039,15 @@ msgstr ""
 "cookieindstillingerne igen, efter at de har truffet et valg. Den skjules "
 "automatisk, mens banneret eller præferencedialogen er åben."
 
-#: admin/settings.php:601
+#: admin/settings.php:636
 msgid "Visibility"
 msgstr "Synlighed"
 
-#: admin/settings.php:605
+#: admin/settings.php:640
 msgid "Show floating settings button on the site"
 msgstr "Vis en flydende indstillingsknap på webstedet"
 
-#: admin/settings.php:607
+#: admin/settings.php:642
 msgid ""
 "Unchecking this hides the floating button completely — visitors will not see"
 " a way to reopen their cookie settings (unless you add the "
@@ -733,63 +1057,63 @@ msgstr ""
 "ikke kunne se en måde at åbne deres cookieindstillinger igen på (medmindre "
 "du tilføjer kortkoden [lynbro_cookie_settings] et sted)."
 
-#: admin/settings.php:629
+#: admin/settings.php:664
 msgid "Shape"
 msgstr "Form"
 
-#: admin/settings.php:634
+#: admin/settings.php:669
 msgid "Round"
 msgstr "Rund"
 
-#: admin/settings.php:635
+#: admin/settings.php:670
 msgid "Rounded"
 msgstr "Afrundet"
 
-#: admin/settings.php:636
+#: admin/settings.php:671
 msgid "Square"
 msgstr "Firkantet"
 
-#: admin/settings.php:646
+#: admin/settings.php:681
 msgid "Size (px)"
 msgstr "Størrelse (px)"
 
-#: admin/settings.php:651
+#: admin/settings.php:686
 msgid "Width and height of the button (24–96). Default is 40."
 msgstr "Knappens bredde og højde (24–96). Standard er 40."
 
-#: admin/settings.php:655
+#: admin/settings.php:690
 msgid "Offset from corner (px)"
 msgstr "Forskydning fra hjørne (px)"
 
-#: admin/settings.php:657
+#: admin/settings.php:692
 msgid "Horizontal"
 msgstr "Vandret"
 
-#: admin/settings.php:661
+#: admin/settings.php:696
 msgid "Vertical"
 msgstr "Lodret"
 
-#: admin/settings.php:668
+#: admin/settings.php:703
 msgid "Background color"
 msgstr "Baggrundsfarve"
 
-#: admin/settings.php:675
+#: admin/settings.php:710
 msgid "Leave empty to use the Accept button color."
 msgstr "Lad feltet være tomt for at bruge farven på Acceptér-knappen."
 
-#: admin/settings.php:679
+#: admin/settings.php:714
 msgid "Icon color"
 msgstr "Ikonfarve"
 
-#: admin/settings.php:686
+#: admin/settings.php:721
 msgid "Leave empty to use the Button text color."
 msgstr "Lad feltet være tomt for at bruge farven på knapteksten."
 
-#: admin/settings.php:690
+#: admin/settings.php:725
 msgid "Opacity"
 msgstr "Opacitet"
 
-#: admin/settings.php:695
+#: admin/settings.php:730
 msgid ""
 "Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
 "focus. Default is 0.55."
@@ -797,11 +1121,11 @@ msgstr ""
 "Transparens i hviletilstand (0,2–1,0). Knappen bliver helt uigennemsigtig, "
 "når markøren holdes over den, eller når den er i fokus. Standard er 0,55."
 
-#: admin/settings.php:699
+#: admin/settings.php:734
 msgid "Accessible label"
 msgstr "Tilgængelighedsetiket"
 
-#: admin/settings.php:705
+#: admin/settings.php:740
 msgid ""
 "Used as the tooltip and screen-reader label. Leave empty for the translated "
 "default."
@@ -809,11 +1133,11 @@ msgstr ""
 "Bruges som værktøjstip og skærmlæseretiket. Lad feltet stå tomt for den "
 "oversatte standardværdi."
 
-#: admin/settings.php:709
+#: admin/settings.php:744
 msgid "Icon"
 msgstr "Ikon"
 
-#: admin/settings.php:713
+#: admin/settings.php:748
 msgid ""
 "Show the cookie icon (recommended). When off, the accessible label is shown "
 "as a small text button instead."
@@ -821,7 +1145,7 @@ msgstr ""
 "Vis cookieikonet (anbefales). Når det er slået fra, vises "
 "tilgængelighedsetiketten i stedet som en lille tekstknap."
 
-#: admin/settings.php:722
+#: admin/settings.php:757
 msgid ""
 "Necessary cookies are always active and cannot be disabled. Choose which "
 "optional categories visitors can control."
@@ -829,19 +1153,35 @@ msgstr ""
 "Nødvendige cookies er altid aktive og kan ikke deaktiveres. Vælg, hvilke "
 "valgfrie kategorier besøgende kan styre."
 
-#: admin/settings.php:731 includes/languages.php:310 public/banner.php:481
+#: admin/settings.php:760
+msgid "Which categories"
+msgstr "Hvilke kategorier"
+
+#: admin/settings.php:763
+msgid "The ones ticked below"
+msgstr "Dem, der er valgt nedenfor"
+
+#: admin/settings.php:772
+msgid "Found on this site:"
+msgstr "Fundet på denne side:"
+
+#: admin/settings.php:772
+msgid "nothing that needs consent"
+msgstr "intet, der kræver samtykke"
+
+#: admin/settings.php:791 includes/languages.php:318 public/banner.php:707
 msgid "Always on"
 msgstr "Altid aktiv"
 
-#: admin/settings.php:739
+#: admin/settings.php:799
 msgid "Enable this category"
 msgstr "Aktiver denne kategori"
 
-#: admin/settings.php:753
+#: admin/settings.php:813
 msgid "Automatic tracker blocking"
 msgstr "Automatisk blokering af trackere"
 
-#: admin/settings.php:757
+#: admin/settings.php:817
 msgid ""
 "Automatically block known third-party trackers (Google Analytics, GTM, Meta "
 "Pixel, Hotjar, Clarity, and more) until the matching category is granted."
@@ -850,7 +1190,7 @@ msgstr ""
 "Pixel, Hotjar, Clarity og flere), indtil der er givet samtykke til den "
 "tilhørende kategori."
 
-#: admin/settings.php:759
+#: admin/settings.php:819
 msgid ""
 "This complements manual script marking. All detection is local; no external "
 "request is made."
@@ -858,11 +1198,11 @@ msgstr ""
 "Dette supplerer manuel markering af scripts. Al registrering sker lokalt; "
 "der foretages ingen eksterne anmodninger."
 
-#: admin/settings.php:763
+#: admin/settings.php:823
 msgid "Emoji images from WordPress.org"
 msgstr "Emoji-billeder fra WordPress.org"
 
-#: admin/settings.php:767
+#: admin/settings.php:827
 msgid ""
 "Do not load emoji images from WordPress.org; visitors see emoji in their own"
 " device font."
@@ -870,7 +1210,7 @@ msgstr ""
 "Indlæs ikke emoji-billeder fra WordPress.org; besøgende ser emoji i "
 "skrifttypen på deres egen enhed."
 
-#: admin/settings.php:769
+#: admin/settings.php:829
 msgid ""
 "WordPress swaps emoji for images hosted on WordPress.org in browsers without"
 " an emoji font, which sends the visitor's IP address to WordPress.org before"
@@ -881,11 +1221,11 @@ msgstr ""
 "WordPress.org, før der er givet samtykke. Slået til som standard; "
 "administrationen og editoren påvirkes ikke."
 
-#: admin/settings.php:773
+#: admin/settings.php:833
 msgid "Embed placeholders"
 msgstr "Pladsholdere til indlejringer"
 
-#: admin/settings.php:777
+#: admin/settings.php:837
 msgid ""
 "Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
 "reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
@@ -895,11 +1235,11 @@ msgstr ""
 "sociale medier, reCAPTCHA m.m.), indtil der er givet samtykke, og vis en pæn"
 " pladsholder med en \"Tillad\"-knap."
 
-#: admin/settings.php:782
+#: admin/settings.php:842
 msgid "Embed consent category"
 msgstr "Samtykkekategori for indlejringer"
 
-#: admin/settings.php:794
+#: admin/settings.php:854
 msgid ""
 "Embeds are unblocked when the visitor grants this category (or clicks "
 "\"allow\" on the placeholder)."
@@ -907,19 +1247,19 @@ msgstr ""
 "Indlejringer låses op, når den besøgende giver samtykke til denne kategori "
 "(eller klikker på \"tillad\" på pladsholderen)."
 
-#: admin/settings.php:799
+#: admin/settings.php:859
 msgid "You can still block your own scripts manually:"
 msgstr "Du kan stadig blokere dine egne scripts manuelt:"
 
-#: admin/settings.php:808
+#: admin/settings.php:868
 msgid "Google Consent Mode v2"
 msgstr "Google Consent Mode v2"
 
-#: admin/settings.php:812
+#: admin/settings.php:872
 msgid "Enable Google Consent Mode v2 signals"
 msgstr "Aktiver signaler for Google Consent Mode v2"
 
-#: admin/settings.php:815
+#: admin/settings.php:875
 msgid ""
 "Sets all consent signals to \"denied\" by default before consent, then "
 "updates them based on the visitor’s choice (ad_storage, analytics_storage, "
@@ -931,11 +1271,75 @@ msgstr ""
 "(ad_storage, analytics_storage, ad_user_data, ad_personalization, "
 "functionality_storage, personalization_storage, security_storage)."
 
-#: admin/settings.php:820
+#: admin/settings.php:880
+msgid "Google tags before consent"
+msgstr "Google-tags før samtykke"
+
+#: admin/settings.php:885
+msgid ""
+"Basic: Google Analytics, Tag Manager and Google Ads wait until the visitor "
+"consents (recommended)"
+msgstr ""
+"Grundlæggende: Google Analytics, Tag Manager og Google Ads venter, indtil "
+"den besøgende giver samtykke (anbefales)"
+
+#: admin/settings.php:889
+msgid ""
+"Advanced: Google tags load at once with every signal \"denied\" and send "
+"cookieless pings, which Google uses for conversion modelling"
+msgstr ""
+"Avanceret: Google-tags indlæses med det samme med alle signaler sat til "
+"\"denied\" og sender cookieløse ping, som Google bruger til "
+"konverteringsmodellering"
+
+#: admin/settings.php:892
+msgid ""
+"Advanced mode sets no Google cookies before consent, but the visitor’s "
+"browser does contact Google. Other trackers wait for consent in both modes."
+msgstr ""
+"Avanceret tilstand sætter ingen Google-cookies før samtykke, men den "
+"besøgendes browser opretter stadig forbindelse til Google. Andre "
+"sporingstjenester venter på samtykke i begge tilstande."
+
+#: admin/settings.php:896
+msgid "Microsoft consent signals"
+msgstr "Microsofts samtykkesignaler"
+
+#: admin/settings.php:900
+msgid ""
+"Send the choice to Microsoft Advertising (UET Consent Mode) and Microsoft "
+"Clarity"
+msgstr ""
+"Send valget til Microsoft Advertising (UET Consent Mode) og Microsoft "
+"Clarity"
+
+#: admin/settings.php:902
+msgid ""
+"Microsoft requires these signals for visitors from the EEA, the UK and "
+"Switzerland. Both start as \"denied\" and follow the Marketing and "
+"Statistics categories."
+msgstr ""
+"Microsoft kræver disse signaler for besøgende fra EØS, Storbritannien og "
+"Schweiz. Begge starter som \"denied\" og følger kategorierne Markedsføring "
+"og Statistik."
+
+#: admin/settings.php:906
+msgid "Remember the choice for (days)"
+msgstr "Husk valget i (dage)"
+
+#: admin/settings.php:911
+msgid ""
+"Accepting and rejecting are both remembered this long; after that the banner"
+" asks again. 1 to 365 days, 365 by default."
+msgstr ""
+"Både accept og afvisning huskes i denne periode. Derefter spørger banneret "
+"igen. 1 til 365 dage, 365 som standard."
+
+#: admin/settings.php:915
 msgid "Global Privacy Control (GPC)"
 msgstr "Global Privacy Control (GPC)"
 
-#: admin/settings.php:824
+#: admin/settings.php:919
 msgid ""
 "Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
 "visitors with GPC are automatically opted out and shown a visible "
@@ -945,11 +1349,11 @@ msgstr ""
 "(US/CCPA) bliver besøgende med GPC automatisk frameldt og får vist en synlig"
 " bekræftelse (krævet af Californien fra 2026)."
 
-#: admin/settings.php:829
+#: admin/settings.php:924
 msgid "CCPA / CPRA opt-out link"
 msgstr "CCPA-/CPRA-fravalgslink"
 
-#: admin/settings.php:833
+#: admin/settings.php:928
 msgid ""
 "Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
 "mode."
@@ -957,11 +1361,11 @@ msgstr ""
 "Vis et link til \"Sælg eller del ikke mine personoplysninger\" i "
 "fravalgstilstand."
 
-#: admin/settings.php:838
+#: admin/settings.php:933
 msgid "WP Consent API"
 msgstr "WP Consent API"
 
-#: admin/settings.php:842
+#: admin/settings.php:937
 msgid ""
 "Register as the consent provider for the WP Consent API plugin and notify "
 "other plugins of the visitor’s choice (functional, preferences, statistics, "
@@ -971,11 +1375,11 @@ msgstr ""
 "underret andre plugins om den besøgendes valg (funktionelle, præferencer, "
 "statistik, markedsføring)."
 
-#: admin/settings.php:859
+#: admin/settings.php:954
 msgid "Local consent log"
 msgstr "Lokal samtykkelog"
 
-#: admin/settings.php:863
+#: admin/settings.php:958
 msgid ""
 "Store a privacy-respecting proof of consent in your own database. No raw IP "
 "address is stored — only a salted, anonymised hash for de-duplication."
@@ -984,11 +1388,11 @@ msgstr ""
 "gemmes ingen rå IP-adresse – kun en saltet, anonymiseret hashværdi for at "
 "undgå dubletter."
 
-#: admin/settings.php:868
+#: admin/settings.php:963
 msgid "Retention (days)"
 msgstr "Opbevaringsperiode (dage)"
 
-#: admin/settings.php:873
+#: admin/settings.php:968
 msgid ""
 "Records older than this are deleted automatically. Set to 0 to keep records "
 "indefinitely."
@@ -996,44 +1400,44 @@ msgstr ""
 "Registreringer, der er ældre end dette, slettes automatisk. Sæt til 0 for at"
 " gemme registreringer på ubestemt tid."
 
-#: admin/settings.php:889
+#: admin/settings.php:984
 msgid "Export settings"
 msgstr "Eksportér indstillinger"
 
-#: admin/settings.php:890
+#: admin/settings.php:985
 msgid "Download all settings as a JSON file to reuse on another site."
 msgstr ""
 "Download alle indstillinger som en JSON-fil til genbrug på et andet websted."
 
-#: admin/settings.php:893 includes/lynbro-core/lynbro-core.php:1649
+#: admin/settings.php:988 includes/lynbro-core/lynbro-core.php:1649
 msgid "Export settings (JSON)"
 msgstr "Eksportér indstillinger (JSON)"
 
-#: admin/settings.php:917 admin/settings.php:925
+#: admin/settings.php:1012 admin/settings.php:1020
 msgid "Import settings"
 msgstr "Importér indstillinger"
 
-#: admin/settings.php:924
+#: admin/settings.php:1019
 msgid "Importing overwrites your current settings."
 msgstr "Når du importerer, overskrives dine nuværende indstillinger."
 
-#: admin/settings.php:955
+#: admin/settings.php:1050
 msgid "Auto by region"
 msgstr "Automatisk efter region"
 
-#: admin/settings.php:956
+#: admin/settings.php:1051
 msgid "Opt-in everywhere"
 msgstr "Opt-in overalt"
 
-#: admin/settings.php:957
+#: admin/settings.php:1052
 msgid "Opt-out everywhere"
 msgstr "Opt-out overalt"
 
-#: admin/settings.php:970
+#: admin/settings.php:1065
 msgid "Your consent banner is live"
 msgstr "Dit samtykkebanner er aktivt"
 
-#: admin/settings.php:971
+#: admin/settings.php:1066
 msgid ""
 "It works out of the box with GDPR-ready defaults — an equal Reject button "
 "and non-essential cookies blocked until consent."
@@ -1042,64 +1446,64 @@ msgstr ""
 "Afvis-knap og blokering af ikke-nødvendige cookies, indtil der er givet "
 "samtykke."
 
-#: admin/settings.php:975
+#: admin/settings.php:1070
 msgid "Legal mode"
 msgstr "Juridisk tilstand"
 
-#: admin/settings.php:979
+#: admin/settings.php:1074
 msgid "Consent Mode v2"
 msgstr "Samtykketilstand v2"
 
-#: admin/settings.php:980 admin/settings.php:984
+#: admin/settings.php:1075 admin/settings.php:1079
 msgid "On"
 msgstr "Til"
 
-#: admin/settings.php:980 admin/settings.php:984
+#: admin/settings.php:1075 admin/settings.php:1079
 msgid "Off"
 msgstr "Fra"
 
-#: admin/settings.php:983
+#: admin/settings.php:1078
 msgid "Auto-block trackers"
 msgstr "Bloker trackere automatisk"
 
-#: admin/settings.php:987
+#: admin/settings.php:1082
 msgid "Policy URL"
 msgstr "URL til politik"
 
-#: admin/settings.php:989
+#: admin/settings.php:1084
 msgid "Set"
 msgstr "Indstil"
 
-#: admin/settings.php:991
+#: admin/settings.php:1086
 msgid "Add your privacy policy link"
 msgstr "Tilføj et link til din privatlivspolitik"
 
-#: admin/settings.php:1011
+#: admin/settings.php:1106
 msgid "Recent consent records"
 msgstr "Seneste samtykkeregistreringer"
 
-#: admin/settings.php:1016
+#: admin/settings.php:1111
 #, php-format
 msgid "Total records: %d (showing the 50 most recent)."
 msgstr "Poster i alt: %d (viser de 50 nyeste)."
 
-#: admin/settings.php:1021
+#: admin/settings.php:1116
 msgid "Export CSV"
 msgstr "Eksportér CSV"
 
-#: admin/settings.php:1027
+#: admin/settings.php:1122
 msgid "Date (UTC)"
 msgstr "Dato (UTC)"
 
-#: admin/settings.php:1028
+#: admin/settings.php:1123
 msgid "Method"
 msgstr "Metode"
 
-#: admin/settings.php:1032
+#: admin/settings.php:1127
 msgid "Region"
 msgstr "Region"
 
-#: admin/settings.php:1037
+#: admin/settings.php:1132
 msgid "No consent records yet."
 msgstr "Der er endnu ingen samtykkeregistreringer."
 
@@ -1318,24 +1722,24 @@ msgstr ""
 "skal du kontrollere resultatet her og derefter deaktivere det andet plugin. "
 "Vores banner overtager fra det øjeblik."
 
-#: includes/consent-log.php:204
+#: includes/consent-log.php:205
 msgid "Consent logging is disabled."
 msgstr "Samtykkelogning er deaktiveret."
 
-#: includes/consent-log.php:208 includes/stats.php:161
+#: includes/consent-log.php:209 includes/stats.php:166
 msgid "Invalid security token."
 msgstr "Ugyldigt sikkerhedstoken."
 
-#: includes/consent-log.php:211
+#: includes/consent-log.php:212
 msgid "Too many requests."
 msgstr "For mange forespørgsler."
 
-#: includes/embeds.php:194
+#: includes/embeds.php:227
 #, php-format
 msgid "Content from %s is blocked"
 msgstr "Indhold fra %s er blokeret"
 
-#: includes/embeds.php:196
+#: includes/embeds.php:229
 #, php-format
 msgid ""
 "To view this content from %s, you need to accept the relevant cookies. The "
@@ -1344,12 +1748,12 @@ msgstr ""
 "For at se dette indhold fra %s skal du acceptere de relevante cookies. "
 "Udbyderen kan placere cookies og indsamle personoplysninger."
 
-#: includes/embeds.php:198
+#: includes/embeds.php:231
 #, php-format
 msgid "Load content from %s"
 msgstr "Indlæs indhold fra %s"
 
-#: includes/embeds.php:200
+#: includes/embeds.php:233
 #, php-format
 msgid "Always allow %s"
 msgstr "Tillad altid %s"
@@ -1409,19 +1813,19 @@ msgstr "Sproget er klart og aktiveret: %s"
 msgid "Could not prepare: %s. Please try again later."
 msgstr "Kunne ikke forberede: %s. Prøv igen senere."
 
-#: includes/import-export.php:100
+#: includes/import-export.php:102
 msgid "Settings imported successfully."
 msgstr "Indstillingerne blev importeret."
 
-#: includes/import-export.php:101
+#: includes/import-export.php:103
 msgid "No file was uploaded."
 msgstr "Der blev ikke uploadet nogen fil."
 
-#: includes/import-export.php:102
+#: includes/import-export.php:104
 msgid "Please upload a .json settings file."
 msgstr "Upload en indstillingsfil i .json-format."
 
-#: includes/import-export.php:103
+#: includes/import-export.php:105
 msgid "The file does not contain valid Lynbro Cookie Consent settings."
 msgstr ""
 "Filen indeholder ikke gyldige indstillinger for Lynbro Cookie Consent."
@@ -1430,7 +1834,7 @@ msgstr ""
 msgid "Manage-preferences button"
 msgstr "Knappen Administrer præferencer"
 
-#: includes/languages.php:302 public/banner.php:498
+#: includes/languages.php:302 public/banner.php:724
 msgid "Save preferences"
 msgstr "Gem præferencer"
 
@@ -1438,7 +1842,7 @@ msgstr "Gem præferencer"
 msgid "Save-preferences button"
 msgstr "Knappen “Gem præferencer”"
 
-#: includes/languages.php:306 public/banner.php:447
+#: includes/languages.php:306 public/banner.php:673
 msgid "Read more"
 msgstr "Læs mere"
 
@@ -1446,21 +1850,37 @@ msgstr "Læs mere"
 msgid "\"Read more\" link"
 msgstr "\"Læs mere\"-link"
 
+#: includes/languages.php:310 public/banner.php:670
+msgid "Show more"
+msgstr "Vis mere"
+
 #: includes/languages.php:311
+msgid "\"Show more\" toggle under the shortened text on phones"
+msgstr "\"Vis mere\"-knap under den forkortede tekst på telefoner"
+
+#: includes/languages.php:314
+msgid "Show less"
+msgstr "Vis mindre"
+
+#: includes/languages.php:315
+msgid "\"Show less\" toggle on phones"
+msgstr "\"Vis mindre\"-knap på telefoner"
+
+#: includes/languages.php:319
 msgid "\"Always on\" badge on necessary cookies"
 msgstr "Mærket »Altid aktiv« på nødvendige cookies"
 
-#: includes/languages.php:320
+#: includes/languages.php:328
 #, php-format
 msgid "Category “%s” — name"
 msgstr "Kategori “%s” – navn"
 
-#: includes/languages.php:325
+#: includes/languages.php:333
 #, php-format
 msgid "Category “%s” — description"
 msgstr "Kategori “%s” – beskrivelse"
 
-#: includes/languages.php:575
+#: includes/languages.php:592
 msgid "Language settings saved."
 msgstr "Sprogindstillingerne er gemt."
 
@@ -2031,7 +2451,7 @@ msgstr "Nulstil alle indstillinger til standardindstillinger?"
 msgid "Reset to defaults"
 msgstr "Nulstil til standardindstillinger"
 
-#: includes/onboarding.php:30
+#: includes/onboarding.php:30 includes/presets.php:68
 msgid "Settings"
 msgstr "Indstillinger"
 
@@ -2047,7 +2467,7 @@ msgstr ""
 msgid "No thanks, don’t show this again"
 msgstr "Nej tak, vis ikke dette igen"
 
-#: includes/options.php:60
+#: includes/options.php:60 includes/presets.php:292
 msgid "Necessary"
 msgstr "Nødvendige"
 
@@ -2081,7 +2501,7 @@ msgstr ""
 "Hjælp os med at forstå, hvordan besøgende interagerer med webstedet ved at "
 "indsamle og rapportere oplysninger anonymt."
 
-#: includes/options.php:78
+#: includes/options.php:78 includes/presets.php:300
 msgid "Marketing"
 msgstr "Markedsføring"
 
@@ -2093,11 +2513,11 @@ msgstr ""
 "Bruges til at spore besøgende på tværs af websteder for at vise relevante "
 "annoncer og måle kampagners effektivitet."
 
-#: includes/options.php:252
+#: includes/options.php:289
 msgid "We value your privacy"
 msgstr "Vi værner om dit privatliv"
 
-#: includes/options.php:265
+#: includes/options.php:305
 msgid ""
 "We use cookies to enhance your browsing experience, serve personalized "
 "content and analyze our traffic. You can accept all cookies, reject non-"
@@ -2107,11 +2527,109 @@ msgstr ""
 "tilpasset indhold og analysere vores trafik. Du kan acceptere alle cookies, "
 "afvise ikke-nødvendige cookies eller administrere dine præferencer."
 
-#: includes/options.php:500 includes/shortcode.php:32
+#: includes/options.php:561 includes/presets.php:312 includes/shortcode.php:32
 msgid "Cookie settings"
 msgstr "Cookieindstillinger"
 
-#: includes/stats.php:151
+#: includes/presets.php:58
+msgid ""
+"We only use cookies that the site needs to work and to remember your choices"
+" (such as language). Our visitor statistics are cookie-free and store "
+"nothing on your device. We do not use cookies for marketing or to follow you"
+" across other sites."
+msgstr ""
+"Vi bruger kun cookies, der er nødvendige for, at siden virker og husker dine"
+" valg (fx sprog). Vores besøgsstatistik er cookiefri og gemmer intet på din "
+"enhed. Vi bruger ikke cookies til markedsføring eller til at følge dig på "
+"andre sider."
+
+#: includes/presets.php:59
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat, the provider sets its own cookies — only if you say yes. Our "
+"statistics are cookie-free."
+msgstr ""
+"Siden virker uden cookies ud over de nødvendige. Hvis du vil bruge chatten, "
+"sætter udbyderen sine egne cookies – det sker kun, hvis du siger ja. Vores "
+"statistik er cookiefri."
+
+#: includes/presets.php:60
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to "
+"watch videos and maps, the provider sets its own cookies — only if you say "
+"yes. Our statistics are cookie-free."
+msgstr ""
+"Siden virker uden cookies ud over de nødvendige. Hvis du vil se videoer og "
+"kort, sætter udbyderen sine egne cookies – det sker kun, hvis du siger ja. "
+"Vores statistik er cookiefri."
+
+#: includes/presets.php:61
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat or watch videos and maps, the provider sets its own cookies — only"
+" if you say yes. Our statistics are cookie-free."
+msgstr ""
+"Siden virker uden cookies ud over de nødvendige. Hvis du vil bruge chatten "
+"eller se videoer og kort, sætter udbyderen sine egne cookies – det sker kun,"
+" hvis du siger ja. Vores statistik er cookiefri."
+
+#: includes/presets.php:64
+msgid "Cookies on this site"
+msgstr "Cookies på siden"
+
+#: includes/presets.php:66
+msgid "Allow"
+msgstr "Tillad"
+
+#: includes/presets.php:67
+msgid "Decline"
+msgstr "Afvis"
+
+#: includes/presets.php:298
+msgid "Chat"
+msgstr "Chat"
+
+#: includes/presets.php:89
+msgid ""
+"The chat is run by an outside provider. It loads, and sets the provider's "
+"cookies, only when you allow it."
+msgstr ""
+"Chatten drives af en ekstern udbyder. Den indlæses og sætter udbyderens "
+"cookies, kun når du tillader det."
+
+#: includes/presets.php:299
+msgid "Content from others (video, maps)"
+msgstr "Indhold fra andre (video, kort)"
+
+#: includes/presets.php:103
+msgid ""
+"Videos and maps come from their providers, who set their own cookies. They "
+"load only when you allow them; until then you see a placeholder."
+msgstr ""
+"Videoer og kort kommer fra deres udbydere, som sætter deres egne cookies. De"
+" indlæses kun, når du tillader det; indtil da ser du en pladsholder."
+
+#: includes/presets.php:288
+msgid ""
+"This page lists what the site stores on your device and why. Cookies from "
+"outside services are set only after you allow them."
+msgstr ""
+"Her kan du se, hvad siden gemmer på din enhed og hvorfor. Cookies fra "
+"eksterne tjenester sættes først, når du har tilladt dem."
+
+#: includes/presets.php:293
+msgid "remembers your cookie choice; set only when you make one."
+msgstr "husker dit cookievalg; sættes kun, når du træffer et."
+
+#: includes/presets.php:294
+msgid "remembers the language you chose; set only when you pick one."
+msgstr "husker det sprog, du har valgt; sættes kun, når du vælger et."
+
+#: includes/presets.php:309
+msgid "only after you allow it."
+msgstr "kun når du har tilladt det."
+
+#: includes/stats.php:156
 msgid "Statistics are disabled."
 msgstr "Statistik er deaktiveret."
 
@@ -2119,7 +2637,7 @@ msgstr "Statistik er deaktiveret."
 msgid "Once Weekly"
 msgstr "Én gang om ugen"
 
-#: public/banner.php:111
+#: public/banner.php:188
 msgid ""
 "We detected a Global Privacy Control signal and automatically opted you out "
 "of non-essential cookies."
@@ -2127,124 +2645,129 @@ msgstr ""
 "Vi registrerede et Global Privacy Control-signal og fravalgte automatisk "
 "ikke-nødvendige cookies for dig."
 
-#: public/banner.php:112 public/banner.php:437
+#: public/banner.php:189 public/banner.php:658
 msgid "Choose language"
 msgstr "Vælg sprog"
 
-#: public/banner.php:458
+#: public/banner.php:684
 msgid "Do Not Sell or Share My Personal Information"
 msgstr "Sælg eller del ikke mine personoplysninger"
 
-#. Plugin Name of the plugin
-#: lynbro-cookie-consent.php
-msgid "Lynbro Cookie Consent"
-msgstr "Lynbro Cookie Consent"
+#: admin/network-page.php:25 admin/settings.php:492
+msgid "Box only from screen width (px, 0 = always)"
+msgstr "Vis kun som boks fra skærmbredde (px, 0 = altid)"
 
-#. Plugin URI of the plugin
-#: lynbro-cookie-consent.php
-msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
-msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
-
-#. Description of the plugin
-#: lynbro-cookie-consent.php
+#: admin/settings.php:495
 msgid ""
-"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
-" and Google Consent Mode v2 ready, with no pageview limits."
+"On narrower screens the box becomes the bottom bar. For example 980: a box "
+"on desktops, the bar on tablets and phones."
 msgstr ""
-"Gratis, flersproget og fuldt konfigurerbar cookie-samtykkebanner – klar til "
-"GDPR/ePrivacy og Google Consent Mode v2, uden sidevisningsbegrænsninger."
+"På smallere skærme bliver boksen til en bundbjælke. For eksempel 980: en "
+"boks på stationære computere og en bjælke på tablets og telefoner."
 
-#. Author of the plugin
-#: lynbro-cookie-consent.php
-msgid "Lynbro"
-msgstr "Lynbro"
+#: admin/network-page.php:21 admin/settings.php:780
+msgid "General texts (earlier versions)"
+msgstr "Generelle tekster (tidligere versioner)"
 
-#. Author URI of the plugin
-#: lynbro-cookie-consent.php
-msgid "https://lynbro.dk"
-msgstr "https://lynbro.dk"
+#: includes/presets.php:88
+#, php-format
+msgid "Chat (%s)"
+msgstr "Chat (%s)"
 
-msgid "Remember the choice for (days)"
-msgstr "Husk valget i (dage)"
+#: includes/presets.php:93
+#, php-format
+msgid "Statistics (%s)"
+msgstr "Statistik (%s)"
 
+#: includes/presets.php:94
 msgid ""
-"Accepting and rejecting are both remembered this long; after that the banner"
-" asks again. 1 to 365 days, 365 by default."
+"Counts visits and how the site is used. The provider loads, and sets its "
+"cookies, only when you allow it."
 msgstr ""
-"Både accept og afvisning huskes i denne periode. Derefter spørger banneret "
-"igen. 1 til 365 dage, 365 som standard."
+"Tæller besøg, og hvordan siden bruges. Udbyderen indlæses og sætter sine "
+"cookies, kun når du tillader det."
 
+#: includes/presets.php:98
+#, php-format
+msgid "Advertising and content from others (%s)"
+msgstr "Annoncer og indhold fra andre (%s)"
+
+#: includes/presets.php:99
 msgid ""
-"The banner speaks the language of the page. When the page language is not "
-"one of the offered languages, show the banner in the visitor’s browser "
-"language instead."
+"Advertising services measure and show ads; videos and maps come from their "
+"providers. They load, and set their cookies, only when you allow them."
 msgstr ""
-"Banneret bruger sidens sprog. Når sidens sprog ikke er et af de tilbudte "
-"sprog, vises banneret i den besøgendes browsersprog i stedet."
+"Annoncetjenester måler og viser annoncer; videoer og kort kommer fra deres "
+"udbydere. De indlæses og sætter deres cookies, kun når du tillader det."
 
-msgid "Show more"
-msgstr "Vis mere"
+#: includes/presets.php:102
+#, php-format
+msgid "Content from others (video, maps) — %s"
+msgstr "Indhold fra andre (video, kort) – %s"
 
-msgid "\"Show more\" toggle under the shortened text on phones"
-msgstr "\"Vis mere\"-knap under den forkortede tekst på telefoner"
+#: includes/presets.php:134
+msgid "The site works without cookies beyond the necessary ones."
+msgstr "Siden virker uden cookies ud over de nødvendige."
 
-msgid "Show less"
-msgstr "Vis mindre"
-
-msgid "\"Show less\" toggle on phones"
-msgstr "\"Vis mindre\"-knap på telefoner"
-
+#: includes/presets.php:138
 msgid ""
-"Like the site (theme colours, font and corners; light and dark from the "
-"theme)"
+"If you want to use the chat or watch videos and maps, the provider sets its "
+"own cookies — only if you say yes."
 msgstr ""
-"Som på webstedet (temafarver, skrifttype og hjørner; lyst og mørkt fra "
-"temaet)"
+"Hvis du vil bruge chatten eller se videoer og kort, sætter udbyderen sine "
+"egne cookies – det sker kun, hvis du siger ja."
 
-msgid "Google tags before consent"
-msgstr "Google-tags før samtykke"
-
+#: includes/presets.php:140
 msgid ""
-"Basic: Google Analytics, Tag Manager and Google Ads wait until the visitor "
-"consents (recommended)"
+"If you want to use the chat, the provider sets its own cookies — only if you"
+" say yes."
 msgstr ""
-"Grundlæggende: Google Analytics, Tag Manager og Google Ads venter, indtil "
-"den besøgende giver samtykke (anbefales)"
+"Hvis du vil bruge chatten, sætter udbyderen sine egne cookies – det sker "
+"kun, hvis du siger ja."
 
+#: includes/presets.php:142
 msgid ""
-"Advanced: Google tags load at once with every signal \"denied\" and send "
-"cookieless pings, which Google uses for conversion modelling"
+"If you want to watch videos and maps, the provider sets its own cookies — "
+"only if you say yes."
 msgstr ""
-"Avanceret: Google-tags indlæses med det samme med alle signaler sat til "
-"\"denied\" og sender cookieløse ping, som Google bruger til "
-"konverteringsmodellering"
+"Hvis du vil se videoer og kort, sætter udbyderen sine egne cookies – det "
+"sker kun, hvis du siger ja."
 
-msgid ""
-"Advanced mode sets no Google cookies before consent, but the visitor’s "
-"browser does contact Google. Other trackers wait for consent in both modes."
-msgstr ""
-"Avanceret tilstand sætter ingen Google-cookies før samtykke, men den "
-"besøgendes browser opretter stadig forbindelse til Google. Andre "
-"sporingstjenester venter på samtykke i begge tilstande."
+#: includes/presets.php:146
+#, php-format
+msgid "Visitor statistics (%s) set cookies only if you allow them."
+msgstr "Besøgsstatistik (%s) sætter kun cookies, hvis du tillader det."
 
-msgid "Microsoft consent signals"
-msgstr "Microsofts samtykkesignaler"
+#: includes/presets.php:150
+#, php-format
+msgid "Advertising services (%s) set cookies only if you allow them."
+msgstr "Annoncetjenester (%s) sætter kun cookies, hvis du tillader det."
+
+msgid "Cookie declaration – %s"
+msgstr "Cookies – %s"
 
 msgid ""
-"Send the choice to Microsoft Advertising (UET Consent Mode) and Microsoft "
-"Clarity"
-msgstr ""
-"Send valget til Microsoft Advertising (UET Consent Mode) og Microsoft "
-"Clarity"
+"Which cookies %s uses, why, and how to change your consent. Without your "
+"consent, only necessary cookies are set."
+msgstr "Hvilke cookies %s bruger, hvorfor, og hvordan du ændrer dit samtykke. Uden samtykke sættes kun nødvendige cookies."
 
 msgid ""
-"Microsoft requires these signals for visitors from the EEA, the UK and "
-"Switzerland. Both start as \"denied\" and follow the Marketing and "
-"Statistics categories."
-msgstr ""
-"Microsoft kræver disse signaler for besøgende fra EØS, Storbritannien og "
-"Schweiz. Begge starter som \"denied\" og følger kategorierne Markedsføring "
-"og Statistik."
+"Which cookies %s uses and why: only necessary ones that remember your cookie"
+" choice and language, set when you choose."
+msgstr "Hvilke cookies %s bruger og hvorfor: kun nødvendige, der husker dit cookievalg og dit sprog, når du selv vælger."
+
+#~ msgid "Plugin default or the site's own"
+#~ msgstr "Pluginstandard eller webstedets egen"
+
+#~ msgid "Plugin default or your own"
+#~ msgstr "Pluginstandard eller din egen"
+
+#~ msgid ""
+#~ "Automatically show the banner in the visitor’s browser language when it is "
+#~ "one of the offered languages."
+#~ msgstr ""
+#~ "Vis automatisk banneret på den besøgendes browsersprog, hvis det er blandt "
+#~ "de tilbudte sprog."
 
 #~ msgid "Additional CSS"
 #~ msgstr "Yderligere CSS"
@@ -2259,5 +2782,5 @@ msgstr ""
 #~ "Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
 #~ "selectors."
 #~ msgstr ""
-#~ "Valgfri CSS, der tilføjes til bannerets stilark. Brug .lynbro-cc-"
-#~ "selektorerne."
+#~ "Valgfri CSS, der tilføjes til bannerets typografiark. Brug selektorerne "
+#~ ".lynbro-cc."

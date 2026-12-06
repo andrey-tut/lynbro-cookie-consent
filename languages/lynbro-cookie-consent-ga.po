@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Lynbro Cookie Consent 0.4.0\n"
-"Report-Msgid-Bugs-To: https://plugins-wp.lynbro.dk/lynbro-cookie-consent\n"
-"POT-Creation-Date: 2026-06-03T00:00:00+00:00\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lynbro-cookie-consent\n"
+"POT-Creation-Date: 2026-12-01T07:35:39+00:00\n"
 "PO-Revision-Date: 2026-06-03 00:00+0000\n"
 "Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
 "Language-Team: Lynbro <support@lynbro.dk>\n"
@@ -17,527 +17,41 @@ msgstr ""
 "Plural-Forms: nplurals=5; plural=(n==1 ? 0 : n==2 ? 1 : n<7 ? 2 : n<11 ? 3 : 4);\n"
 "X-Domain: lynbro-cookie-consent\n"
 
-#. translators: %s: number of seconds, e.g. 4.2.
-msgid "%s seconds (from banner shown to the visitor’s choice)."
-msgstr ""
-"%s soicind (ón uair a thaispeántar an meirge go dtí rogha an chuairteora)."
+#. Plugin Name of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro Cookie Consent"
+msgstr "Lynbro Cookie Consent"
 
+#. Plugin URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
+msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
+
+#. Description of the plugin
+#: lynbro-cookie-consent.php
 msgid ""
-"A small icon-only button that lets visitors reopen the cookie settings after"
-" they have made a choice. It is automatically hidden while the banner or "
-"preferences dialog is open."
+"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
+" and Google Consent Mode v2 ready, with no pageview limits."
 msgstr ""
-"Cnaipe beag le deilbhín amháin a ligeann do chuairteoirí socruithe na "
-"bhfianán a athoscailt tar éis dóibh rogha a dhéanamh. Cuirtear i bhfolach go"
-" huathoibríoch é fad atá an meirge nó dialóg na sainroghanna ar oscailt."
+"Meirge toilithe fianán saor in aisce, ilteangach, go hiomlán inúsáidte — "
+"réidh do GDPR/ePrivacy agus Google Consent Mode v2, gan teorainn ar amharc "
+"leathanaigh."
 
-msgid "About"
-msgstr "Maidir le"
+#. Author of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro"
+msgstr "Lynbro"
 
+#. Author URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/about-tab.php:28
 msgid "About Lynbro Cookie Consent"
 msgstr "Maidir le Lynbro Cookie Consent"
 
-msgid "Accept all"
-msgstr "Glac le gach ceann"
-
-msgid "Accept button"
-msgstr "Cnaipe glactha"
-
-msgid "Accept rate"
-msgstr "Ráta glactha"
-
-msgid "Accessible label"
-msgstr "Lipéad inrochtana"
-
-msgid "Add a custom language"
-msgstr "Cuir teanga shaincheaptha leis"
-
-msgid ""
-"Add a small language dropdown to the banner so visitors can switch language "
-"manually (their choice is remembered)."
-msgstr ""
-"Cuir roghchlár beag anuas teanga leis an meirge ionas gur féidir le "
-"cuairteoirí an teanga a athrú de láimh (cuimhneofar ar a rogha)."
-
-msgid "Add your privacy policy link"
-msgstr "Cuir nasc le do pholasaí príobháideachais leis"
-
-msgid "Additional CSS"
-msgstr "CSS breise"
-
-msgid ""
-"Allow the website to remember choices you make (such as language or region) "
-"to provide enhanced, personalized features."
-msgstr ""
-"Lig don suíomh gréasáin cuimhneamh ar na roghanna a dhéanann tú (amhail "
-"teanga nó réigiún) chun gnéithe feabhsaithe pearsantaithe a chur ar fáil."
-
-msgid "Already downloaded on demand:"
-msgstr "Íoslódáilte ar éileamh cheana:"
-
-msgid "Always allow %s"
-msgstr "Ceadaigh %s i gcónaí"
-
-msgid "Always on"
-msgstr "Ar siúl i gcónaí"
-
-msgid "Android"
-msgstr "Android"
-
-msgid "Anonymous statistics"
-msgstr "Staitisticí anaithnide"
-
-msgid "Auto (follow visitor’s system)"
-msgstr "Uathoibríoch (de réir chóras an chuairteora)"
-
-msgid "Auto by region"
-msgstr "Uathoibríoch de réir réigiúin"
-
-msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
-msgstr ""
-"Uathoibríoch de réir réigiúin (roghnú isteach san AE, roghnú amach sna Stáit"
-" Aontaithe, an chuid eile de réir rogha)"
-
-msgid ""
-"Auto uses the light colors by default and the dark colors when the visitor’s"
-" device prefers a dark color scheme."
-msgstr ""
-"Úsáideann an mód uathoibríoch na dathanna geala de réir réamhshocraithe agus"
-" na dathanna dorcha nuair is fearr le gléas an chuairteora scéim dathanna "
-"dorcha."
-
-msgid "Auto-block trackers"
-msgstr "Cuir bac go huathoibríoch ar lorgairí"
-
-msgid "Auto-detect visitor language"
-msgstr "Braith teanga an chuairteora go huathoibríoch"
-
-msgid "Automatic tracker blocking"
-msgstr "Blocáil uathoibríoch rianairí"
-
-msgid ""
-"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
-"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
-msgstr ""
-"Cuir bac go huathoibríoch ar rianairí aitheanta ó thríú páirtithe (Google "
-"Analytics, GTM, Meta Pixel, Hotjar, Clarity, agus eile) go dtí go dtugtar "
-"cead don chatagóir chomhfhreagrach."
-
-msgid ""
-"Automatically show the banner in the visitor’s browser language when it is "
-"one of the offered languages."
-msgstr ""
-"Taispeáin an mheirge go huathoibríoch i dteanga bhrabhsálaí an chuairteora "
-"nuair atá sí ar cheann de na teangacha a thairgtear."
-
-msgid "Average time to decision"
-msgstr "Meán-am go dtí cinneadh"
-
-msgid "Background color"
-msgstr "Dath cúlra"
-
-msgid "Banner background"
-msgstr "Cúlra na meirge"
-
-msgid "Banner description"
-msgstr "Cur síos na meirge"
-
-msgid "Banner max width (px)"
-msgstr "Uasleithead na meirge (px)"
-
-msgid "Banner shown"
-msgstr "Meirge taispeánta"
-
-msgid "Banner text on background"
-msgstr "Téacs na meirge ar an gcúlra"
-
-msgid "Banner title"
-msgstr "Teideal na meirge"
-
-msgid ""
-"Base z-index for the banner, overlay, modal and floating button. Increase it"
-" if another element covers the banner; lower it if the banner covers "
-"something it should not."
-msgstr ""
-"Bun-z-index don mheirge, don fhorleagan, don mhódal agus don chnaipe ar "
-"snámh. Méadaigh é má chlúdaíonn eilimint eile an mheirge; ísligh é má "
-"chlúdaíonn an mheirge rud nár cheart don mheirge a chlúdach."
-
-msgid ""
-"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
-"translated default."
-msgstr ""
-"Ceadaítear HTML bunúsach: naisc, cló trom, cló iodálach, bristí líne. Fág "
-"folamh é chun an réamhshocrú aistrithe a úsáid."
-
-msgid "Benchmark sharing"
-msgstr "Comhroinnt tagarmharcála"
-
-msgid ""
-"Benchmark sharing is on. Your first comparison will appear here after the "
-"weekly report has run."
-msgstr ""
-"Tá comhroinnt tagarmharcála cumasaithe. Beidh do chéad chomparáid le "
-"feiceáil anseo tar éis don tuarascáil sheachtainiúil rith."
-
-msgid ""
-"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
-"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
-"\"allow\" button."
-msgstr ""
-"Cuir bac ar inneachar leabaithe (YouTube, Vimeo, Google Maps, leabuithe "
-"sóisialta, reCAPTCHA, agus eile) go dtí go dtugtar toiliú, agus taispeáin "
-"áitshealbhóir néata le cnaipe \"ceadaigh\"."
-
-msgid "Blocking & Embeds"
-msgstr "Blocáil agus leabuithe"
-
-msgid "Bottom bar"
-msgstr "Barra ag an mbun"
-
-msgid "Bottom left"
-msgstr "Ag bun ar chlé"
-
-msgid "Bottom right"
-msgstr "Ag bun ar dheis"
-
-msgid "Box corner"
-msgstr "Cúinne an bhosca"
-
-msgid "Browser languages"
-msgstr "Teangacha an bhrabhsálaí"
-
-msgid "Button icon"
-msgstr "Deilbhín an chnaipe"
-
-msgid "Button text"
-msgstr "Téacs an chnaipe"
-
-msgid "Button text on Accept button"
-msgstr "Téacs ar an gcnaipe Glac"
-
-msgid "Button text on Reject button"
-msgstr "Téacs ar an gcnaipe Diúltaigh"
-
-msgid "CCPA / CPRA opt-out link"
-msgstr "Nasc rogha diúltaithe CCPA / CPRA"
-
-msgid "Categories"
-msgstr "Catagóirí"
-
-msgid "Category"
-msgstr "Catagóir"
-
-msgid "Category “%s” — description"
-msgstr "Catagóir “%s” — tuairisc"
-
-msgid "Category “%s” — name"
-msgstr "Catagóir “%s” — ainm"
-
-msgid "Center modal (with overlay)"
-msgstr "Módal sa lár (le forleagan)"
-
-msgid "Choose language"
-msgstr "Roghnaigh teanga"
-
-msgid ""
-"Collect anonymous statistics (how many visitors accept, reject or open "
-"preferences). Fully aggregated and cookieless — no IP address or personal "
-"data is stored. Shown in the Statistics tab."
-msgstr ""
-"Bailigh staitisticí gan ainm (cé mhéad cuairteoir a ghlacann, a dhiúltaíonn "
-"nó a osclaíonn na sainroghanna). Go hiomlán comhiomlánaithe agus gan fianáin"
-" — ní stóráiltear aon seoladh IP ná sonraí pearsanta. Taispeántar iad sa "
-"chluaisín Staitisticí."
-
-msgid ""
-"Comma-separated page/post IDs where the banner should not be shown (e.g. "
-"landing pages)."
-msgstr ""
-"Aitheantais leathanaigh/postálacha, scartha le camóga, nach dtaispeánfar an "
-"meirge orthu (m.sh. leathanaigh tuirlingthe)."
-
-msgid ""
-"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
-"plugin helps with compliance but does not constitute legal advice."
-msgstr ""
-"Cumraigh do mheirge thoilithe fianán le haghaidh GDPR/ePrivacy agus Google "
-"Consent Mode v2. Cabhraíonn an breiseán seo le comhlíonadh, ach ní comhairle"
-" dlí atá ann."
-
-msgid "Consent Log"
-msgstr "Loga toilithe"
-
-msgid "Consent Mode"
-msgstr "Mód toilithe"
-
-msgid "Consent Mode v2"
-msgstr "Mód toilithe v2"
-
-msgid "Consent logging is disabled."
-msgstr "Tá logáil toilithe díchumasaithe."
-
-msgid "Consent mode"
-msgstr "modh toilithe"
-
-msgid "Content from %s is blocked"
-msgstr "Tá bac ar ábhar ó %s"
-
-msgid "Cookie Consent"
-msgstr "Toiliú le fianáin"
-
-msgid "Cookie settings"
-msgstr "Socruithe fianán"
-
-msgid "Corner radius (px)"
-msgstr "Ga na gcúinní (px)"
-
-msgid "Custom CSS"
-msgstr "CSS saincheaptha"
-
-msgid "Dark"
-msgstr "Dorcha"
-
-msgid "Dark colors"
-msgstr "Dathanna dorcha"
-
-msgid "Date (UTC)"
-msgstr "Dáta (UTC)"
-
-msgid "Design"
-msgstr "Dearadh"
-
-msgid "Desktop"
-msgstr "Ríomhaire deisce"
-
-msgid "Devices"
-msgstr "Gléasanna"
-
-msgid "Do Not Sell or Share My Personal Information"
-msgstr "Ná díol ná comhroinn mo chuid faisnéise pearsanta"
-
-msgid "Download all settings as a JSON file to reuse on another site."
-msgstr "Íoslódáil gach socrú mar chomhad JSON le hathúsáid ar shuíomh eile."
-
-msgid "Edge offset (px)"
-msgstr "Fritháireamh ón imeall (px)"
-
-msgid "Edit texts per language"
-msgstr "Cuir téacsanna in eagar de réir teanga"
-
-msgid "Embed consent category"
-msgstr "Catagóir toilithe do leabuithe"
-
-msgid "Embed placeholders"
-msgstr "Ionadchoinneálaithe le haghaidh leabuithe"
-
-msgid ""
-"Embeds are unblocked when the visitor grants this category (or clicks "
-"\"allow\" on the placeholder)."
-msgstr ""
-"Baintear an bac de leabuithe nuair a thugann an cuairteoir toiliú don "
-"chatagóir seo (nó nuair a chliceáiltear \"ceadaigh\" ar an "
-"ionadchoinneálaí)."
-
-msgid "Enable Google Consent Mode v2 signals"
-msgstr "Cumasaigh comharthaí Google Consent Mode v2"
-
-msgid "Enable this category"
-msgstr "Cumasaigh an chatagóir seo"
-
-msgid "Engagement (last 30 days)"
-msgstr "Rannpháirtíocht (30 lá anuas)"
-
-msgid ""
-"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
-"owners find it. No pressure — only if you have a minute."
-msgstr ""
-"An dtaitníonn Lynbro Cookie Consent leat? Cabhraíonn léirmheas gearr macánta"
-" le húinéirí suíomhanna eile é a aimsiú. Gan aon bhrú — más féidir leat "
-"nóiméad a spáráil."
-
-msgid ""
-"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
-"that is not bundled. After saving, fill in its texts below."
-msgstr ""
-"Cuir isteach cód logchaighdeáin WordPress (mar shampla pt_PT nó ca) chun "
-"teanga nach bhfuil san áireamh a thairiscint. Tar éis duit é a shábháil, "
-"líon isteach na téacsanna di thíos."
-
-msgid "Exclude pages/posts"
-msgstr "Leathanaigh/ailt a eisiamh"
-
-msgid "Export CSV"
-msgstr "CSV a easpórtáil"
-
-msgid "Export settings"
-msgstr "Socruithe a easpórtáil"
-
-msgid "Export settings (JSON)"
-msgstr "Socruithe a easpórtáil (JSON)"
-
-msgid "Feedback"
-msgstr "Aiseolas"
-
-msgid "Feedback on this plugin"
-msgstr "Aiseolas ar an mbreiseán seo"
-
-msgid "Floating box (corner)"
-msgstr "Bosca ar snámh (cúinne)"
-
-msgid "Floating settings button"
-msgstr "Cnaipe socruithe ar snámh"
-
-msgid "Gap from the screen edges for the floating box layout."
-msgstr "Bearna ó imill an scáileáin don leagan amach i mbosca ar snámh."
-
-msgid "General"
-msgstr "Ginearálta"
-
-msgid "Get support"
-msgstr "Faigh tacaíocht"
-
-msgid "Global Privacy Control (GPC)"
-msgstr "Rialú Príobháideachais Domhanda (GPC)"
-
-msgid "Good contrast (%s:1) — meets WCAG AA."
-msgstr "Codarsnacht mhaith (%s:1) — comhlíonann sí WCAG AA."
-
-msgid "Google Consent Mode v2"
-msgstr "Google Consent Mode v2"
-
-msgid ""
-"Have an idea, a problem or a request? Send it straight to the developers. "
-"This is entirely optional and only sent when you click Send."
-msgstr ""
-"An bhfuil smaoineamh, fadhb nó iarratas agat? Seol díreach chuig na "
-"forbróirí é. Tá sé seo roghnach go hiomlán agus ní sheoltar é ach nuair a "
-"chliceálann tú Seol."
-
-msgid ""
-"Help us understand how visitors interact with the website by collecting and "
-"reporting information anonymously."
-msgstr ""
-"Cabhraigh linn tuiscint a fháil ar an gcaoi a n-idirghníomhaíonn cuairteoirí"
-" leis an suíomh gréasáin trí fhaisnéis a bhailiú agus a thuairisciú go "
-"hanaithnid."
-
-msgid ""
-"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
-"visitors with GPC are automatically opted out and shown a visible "
-"confirmation (required by California from 2026)."
-msgstr ""
-"Tabhair aitheantas do chomhartha an Rialaithe Príobháideachais Dhomhanda "
-"(GPC) sa bhrabhsálaí. Sa mhód diúltaithe (SAM/CCPA), cuirtear rogha "
-"diúltaithe i bhfeidhm go huathoibríoch do chuairteoirí a bhfuil GPC acu agus"
-" taispeántar deimhniú infheicthe dóibh (riachtanach i gCalifornia ó 2026)."
-
-msgid "Horizontal"
-msgstr "Cothrománach"
-
-msgid "How you compare"
-msgstr "Mar a sheasann tú i gcomparáid"
-
-msgid "Icon"
-msgstr "Deilbhín"
-
-msgid "Icon color"
-msgstr "Dath an deilbhín"
-
-msgid "Idea for a new feature or plugin"
-msgstr "Smaoineamh ar ghné nua nó ar bhreiseán nua"
-
-msgid "Import settings"
-msgstr "Iompórtáil socruithe"
-
-msgid "Importing overwrites your current settings."
-msgstr "Déanfaidh iompórtáil do shocruithe reatha a fhorscríobh."
-
-msgid ""
-"Increase this number whenever your cookie policy changes. Visitors will be "
-"asked to consent again."
-msgstr ""
-"Méadaigh an uimhir seo aon uair a athraíonn do bheartas fianán. Iarrfar ar "
-"chuairteoirí toil a thabhairt arís."
-
-msgid "Installed version"
-msgstr "Leagan suiteáilte"
-
-msgid "Invalid security token."
-msgstr "Comhartha slándála neamhbhailí."
-
-msgid ""
-"It works out of the box with GDPR-ready defaults — an equal Reject button "
-"and non-essential cookies blocked until consent."
-msgstr ""
-"Oibríonn sé láithreach le réamhshocruithe atá réidh don GDPR — cnaipe "
-"Diúltaigh ar comhchéim agus fianáin neamhriachtanacha blocáilte go dtí go "
-"dtugtar toiliú."
-
-msgid "Language"
-msgstr "Teanga"
-
-msgid "Language downloaded and activated."
-msgstr "Íoslódáladh agus gníomhachtaíodh an teanga."
-
-msgid "Language settings saved."
-msgstr "Sábháladh socruithe teanga."
-
-msgid "Language switches"
-msgstr "Lasca teanga"
-
-msgid "Languages"
-msgstr "Teangacha"
-
-msgid "Last 30 days"
-msgstr "Na 30 lá seo caite"
-
-msgid "Last 365 days"
-msgstr "Na 365 lá seo caite"
-
-msgid "Last 7 days"
-msgstr "Na 7 lá seo caite"
-
-msgid "Leave a review"
-msgstr "Fág léirmheas uait"
-
-msgid "Leave empty to use the Accept button color."
-msgstr "Fág bán é chun dath an chnaipe Glac a úsáid."
-
-msgid "Leave empty to use the Button text color."
-msgstr "Fág bán é chun dath téacs an chnaipe a úsáid."
-
-msgid "Leave empty to use the translated default."
-msgstr "Fág bán é chun an réamhshocrú aistrithe a úsáid."
-
-msgid "Legal mode"
-msgstr "Mód dlíthiúil"
-
-msgid "Light"
-msgstr "Éadrom"
-
-msgid "Light colors"
-msgstr "Dathanna éadroma"
-
-msgid "Linux"
-msgstr "Linux"
-
-msgid "Live preview (updates as you change Design and General settings):"
-msgstr ""
-"Réamhamharc beo (nuashonraítear é de réir mar a athraíonn tú na socruithe "
-"Dearaidh agus Ginearálta):"
-
-msgid "Load content from %s"
-msgstr "Luchtaigh ábhar ó %s"
-
-msgid "Local consent log"
-msgstr "Loga toilithe áitiúil"
-
-msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
-msgstr ""
-"Codarsnacht íseal (%s:1). Dírigh ar 4.5:1 ar a laghad chun WCAG AA a "
-"chomhlíonadh."
-
+#: admin/about-tab.php:30
 msgid ""
 "Lynbro Cookie Consent is a free, privacy-first cookie banner built by "
 "Lynbro. Our goal is a beautiful, genuinely multilingual, GDPR/ePrivacy-ready"
@@ -551,393 +65,106 @@ msgstr ""
 "gan balla íocaíochta ar na bunriachtanais, agus gan aon rianú ar an taobh "
 "tosaigh."
 
-msgid "Manage opened"
-msgstr "Osclaíodh an painéal bainistithe"
+#: admin/about-tab.php:35 includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Tabhair cuairt ar Lynbro"
 
-msgid "Manage preferences"
-msgstr "Bainistigh sainroghanna"
+#: admin/about-tab.php:38
+msgid "Plugin home page"
+msgstr "Leathanach baile an bhreiseáin"
 
-msgid "Manage-preferences button"
-msgstr "Cnaipe “Bainistigh sainroghanna”"
+#: admin/about-tab.php:41
+msgid "Get support"
+msgstr "Faigh tacaíocht"
 
-msgid "Marketing"
-msgstr "Margaíocht"
+#: admin/about-tab.php:44
+msgid "Leave a review"
+msgstr "Fág léirmheas uait"
 
+#: admin/about-tab.php:48
+msgid "Version & updates"
+msgstr "Leagan agus nuashonruithe"
+
+#: admin/about-tab.php:51
+msgid "Installed version"
+msgstr "Leagan suiteáilte"
+
+#: admin/about-tab.php:57
+msgid "Updates"
+msgstr "Nuashonruithe"
+
+#: admin/about-tab.php:60
 msgid ""
-"Maximum width of the floating box and center modal. Set 0 to use the "
-"default."
+"Updates are delivered automatically through WordPress.org — there is no "
+"custom updater and the free version never phones home."
 msgstr ""
-"An leithead uasta don bhosca ar snámh agus don mhódal láir. Socraigh 0 chun "
-"an réamhshocrú a úsáid."
+"Seachadtar nuashonruithe go huathoibríoch trí WordPress.org — níl aon "
+"nuashonraitheoir saincheaptha ann agus ní dhéanann an leagan saor in aisce "
+"“glaoch abhaile” riamh."
 
+#: admin/about-tab.php:62
+msgid "View changelog"
+msgstr "Féach ar loga na n-athruithe"
+
+#: admin/about-tab.php:70
+msgid ""
+"This plugin helps with cookie compliance but does not constitute legal "
+"advice."
+msgstr ""
+"Cuidíonn an breiseán seo le comhlíonadh maidir le fianáin, ach ní comhairle "
+"dlí é."
+
+#: admin/feedback-tab.php:26 admin/feedback-tab.php:74
+msgid "Send feedback"
+msgstr "Seol aiseolas"
+
+#: admin/feedback-tab.php:28
+msgid ""
+"Have an idea, a problem or a request? Send it straight to the developers. "
+"This is entirely optional and only sent when you click Send."
+msgstr ""
+"An bhfuil smaoineamh, fadhb nó iarratas agat? Seol díreach chuig na "
+"forbróirí é. Tá sé seo roghnach go hiomlán agus ní sheoltar é ach nuair a "
+"chliceálann tú Seol."
+
+#: admin/feedback-tab.php:37
+msgid "Category"
+msgstr "Catagóir"
+
+#: admin/feedback-tab.php:47
 msgid "Message"
 msgstr "Teachtaireacht"
 
-msgid "Method"
-msgstr "Modh"
+#: admin/feedback-tab.php:51
+msgid "Tell us what you think, what is missing, or what went wrong…"
+msgstr "Inis dúinn do bharúil, cad atá in easnamh, nó cad a chuaigh mícheart…"
 
-msgid "Mobile"
-msgstr "Soghluaiste"
+#: admin/feedback-tab.php:55
+msgid "Your email (optional)"
+msgstr "Do ríomhphost (roghnach)"
 
-msgid "Necessary"
-msgstr "Riachtanach"
-
-msgid ""
-"Necessary cookies are always active and cannot be disabled. Choose which "
-"optional categories visitors can control."
-msgstr ""
-"Bíonn fianáin riachtanacha gníomhach i gcónaí agus ní féidir iad a "
-"dhíchumasú. Roghnaigh cé na catagóirí roghnacha is féidir le cuairteoirí a "
-"rialú."
-
-msgid ""
-"Need a language that is not bundled? Request it and we will generate it for "
-"your site. The translation file is stored in your uploads folder (never "
-"overwritten on update) and activated automatically."
-msgstr ""
-"An bhfuil teanga uait nach bhfuil san áireamh? Iarr í agus ginfimid í do do "
-"shuíomh. Stóráiltear an comhad aistriúcháin i d’fhillteán uaslódálacha (ní "
-"fhorscríobhtar riamh é le linn nuashonraithe) agus cuirtear i ngníomh go "
-"huathoibríoch é."
-
-msgid "No consent records yet."
-msgstr "Níl aon taifid toilithe ann fós."
-
-msgid "No data yet."
-msgstr "Níl aon sonraí ann fós."
-
-msgid "No file was uploaded."
-msgstr "Níor uaslódáladh aon chomhad."
-
-msgid "No thanks, don’t show this again"
-msgstr "Níl, go raibh maith agat, ná taispeáin é seo arís"
-
-msgid "Notice only"
-msgstr "Fógra amháin"
-
-msgid "Off"
-msgstr "Múchta"
-
-msgid "Offered languages"
-msgstr "Teangacha ar fáil"
-
-msgid "Offset from corner (px)"
-msgstr "Fritháireamh ón gcúinne (px)"
-
-msgid "On"
-msgstr "Ar siúl"
-
-msgid "Once Weekly"
-msgstr "Uair sa tseachtain"
-
+#: admin/feedback-tab.php:59
 msgid "Only if you would like a reply. Leave empty to send anonymously."
 msgstr ""
 "Ná líon isteach é ach amháin más mian leat freagra. Fág folamh é le seoladh "
 "gan ainm."
 
-msgid "Opacity"
-msgstr "Teimhneacht"
-
-msgid "Operating systems"
-msgstr "Córais oibriúcháin"
-
-msgid "Opt-in everywhere"
-msgstr "Rogha isteach i ngach áit"
-
-msgid "Opt-in everywhere (GDPR — safest)"
-msgstr "Rogha isteach i ngach áit (GDPR — an rogha is sábháilte)"
-
-msgid "Opt-out everywhere"
-msgstr "Rogha an diúltaithe i ngach áit"
-
-msgid "Opt-out everywhere (CCPA style)"
-msgstr "Rogha an diúltaithe i ngach áit (stíl CCPA)"
-
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/feedback-tab.php:68
+#, php-format
 msgid ""
-"Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
-"selectors."
+"Your message, the plugin version and your site domain are sent to the Lynbro"
+" portal. See our %s."
 msgstr ""
-"CSS roghnach a chuirtear le stílbhileog an mheirge. Dírigh ar na roghnóirí "
-".lynbro-cc."
+"Seoltar do theachtaireacht, leagan an bhreiseáin agus fearann do shuímh "
+"chuig tairseach Lynbro. Féach ar ár %s."
 
-msgid "Other"
-msgstr "Eile"
-
-msgid ""
-"Override any banner text for a specific language. Leave a field empty to use"
-" the bundled translation (or the English default). Priority: your override →"
-" bundled translation → default."
-msgstr ""
-"Sáraigh aon téacs ar an meirge do theanga ar leith. Fág réimse folamh chun "
-"an t-aistriúchán ionsuite a úsáid (nó an réamhshocrú Béarla). Tosaíocht: do "
-"leagan saincheaptha → aistriúchán ionsuite → réamhshocrú."
-
-msgid "Overview"
-msgstr "Forbhreathnú"
-
-msgid "Period"
-msgstr "Tréimhse"
-
-msgid "Please choose a valid language code."
-msgstr "Roghnaigh cód teanga bailí, le do thoil."
-
-msgid "Please enter a message before sending."
-msgstr "Cuir teachtaireacht isteach sula seolfaidh tú í, le do thoil."
-
-msgid "Please upload a .json settings file."
-msgstr "Uaslódáil comhad socruithe .json, le do thoil."
-
-msgid "Plugin home page"
-msgstr "Leathanach baile an bhreiseáin"
-
-msgid "Policy URL"
-msgstr "URL an pholasaí"
-
-msgid "Policy version"
-msgstr "Leagan an pholasaí"
-
-msgid "Position"
-msgstr "Suíomh"
-
-msgid "Preferences"
-msgstr "Sainroghanna"
-
+#: admin/feedback-tab.php:69 admin/languages-tab.php:224
+#: admin/settings.php:433
 msgid "Privacy Policy & Terms"
 msgstr "Polasaí Príobháideachais & Téarmaí"
 
-msgid "Privacy/Cookie policy URL"
-msgstr "URL an pholasaí príobháideachais/fianán"
-
-msgid ""
-"Private, cookieless statistics stored only in your own database. They are "
-"fully aggregated — no IP address, no visitor identifier and no personal data"
-" is ever recorded. Because of that, these statistics do not by themselves "
-"require consent."
-msgstr ""
-"Staitisticí príobháideacha gan fianáin, a stóráiltear i do bhunachar sonraí "
-"féin amháin. Déantar iad a chomhiomlánú go hiomlán — ní thaifeadtar seoladh "
-"IP, aitheantóir cuairteora ná aon sonraí pearsanta riamh. Dá bhrí sin, ní "
-"éilíonn na staitisticí seo toiliú astu féin."
-
-msgid "Read more"
-msgstr "Léigh tuilleadh"
-
-msgid "Recent consent records"
-msgstr "Taifid toilithe le déanaí"
-
-msgid ""
-"Records older than this are deleted automatically. Set to 0 to keep records "
-"indefinitely."
-msgstr ""
-"Scriostar taifid níos sine ná seo go huathoibríoch. Socraigh go 0 chun "
-"taifid a choinneáil gan teorainn."
-
-msgid "Region"
-msgstr "Réigiún"
-
-msgid ""
-"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
-"the safest opt-in model is used. No external geolocation API is called."
-msgstr ""
-"Aimsítear an réigiún ó cheanntásca CDN/imeall (m.sh. Cloudflare). Nuair nach"
-" eol é, úsáidtear an tsamhail toilithe roimh ré is sábháilte. Ní dhéantar "
-"glao ar aon API geoshuímh seachtrach."
-
-msgid ""
-"Register as the consent provider for the WP Consent API plugin and notify "
-"other plugins of the visitor’s choice (functional, preferences, statistics, "
-"marketing)."
-msgstr ""
-"Cláraigh mar sholáthraí toilithe don bhreiseán WP Consent API agus cuir "
-"breiseáin eile ar an eolas faoi rogha an chuairteora (feidhmiúil, "
-"sainroghanna, staitisticí, margaíocht)."
-
-msgid "Reject all"
-msgstr "Diúltaigh do gach ceann"
-
-msgid "Reject button"
-msgstr "Cnaipe diúltaithe"
-
-msgid "Report a bug"
-msgstr "Tuairiscigh fabht"
-
-msgid "Request a language"
-msgstr "Iarr teanga"
-
-msgid "Request this language"
-msgstr "Iarr an teanga seo"
-
-msgid ""
-"Required for the website to function and cannot be switched off. They are "
-"usually set in response to actions you make, such as setting privacy "
-"preferences or logging in."
-msgstr ""
-"Tá siad riachtanach le go bhfeidhmeoidh an suíomh gréasáin agus ní féidir "
-"iad a mhúchadh. De ghnáth, socraítear iad mar fhreagairt ar ghníomhartha a "
-"dhéanann tú, amhail sainroghanna príobháideachais a shocrú nó logáil "
-"isteach."
-
-msgid ""
-"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
-"focus. Default is 0.55."
-msgstr ""
-"Trédhearcacht i staid scíthe (0.2–1.0). Éiríonn an cnaipe go hiomlán "
-"teimhneach nuair atá an cúrsóir os a chionn nó nuair atá fócas air. Is é "
-"0.55 an réamhshocrú."
-
-msgid "Retention (days)"
-msgstr "Coinneáil (laethanta)"
-
-msgid "Round"
-msgstr "Cruinn"
-
-msgid "Rounded"
-msgstr "Slánaithe"
-
-msgid ""
-"Rounding of the banner, box and modal corners. Set 0 to use the default."
-msgstr ""
-"Slánú choirnéil an mheirgí, an bhosca agus an mhódail. Socraigh 0 chun an "
-"réamhshocrú a úsáid."
-
-msgid "Save language settings"
-msgstr "Sábháil socruithe teanga"
-
-msgid "Save preferences"
-msgstr "Sábháil sainroghanna"
-
-msgid "Save-preferences button"
-msgstr "Cnaipe Sábháil sainroghanna"
-
-msgid "Send feedback"
-msgstr "Seol aiseolas"
-
-#. translators: %s: link to the portal privacy/terms page.
-msgid ""
-"Sends only the plugin name, version and language code to the Lynbro portal. "
-"See our %s."
-msgstr ""
-"Ní sheolann sé ach ainm an bhreiseáin, an leagan agus an cód teanga chuig "
-"tairseach Lynbro. Féach ar ár %s."
-
-msgid "Set"
-msgstr "Socraigh"
-
-msgid ""
-"Sets all consent signals to \"denied\" by default before consent, then "
-"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
-"ad_user_data, ad_personalization, functionality_storage, "
-"personalization_storage, security_storage)."
-msgstr ""
-"Socraíonn sé gach comhartha toilithe go \"denied\" de réir réamhshocraithe "
-"roimh thoiliú, agus ansin nuashonraíonn sé iad bunaithe ar rogha an "
-"chuairteora (ad_storage, analytics_storage, ad_user_data, "
-"ad_personalization, functionality_storage, personalization_storage, "
-"security_storage)."
-
-msgid "Settings"
-msgstr "Socruithe"
-
-msgid "Settings imported successfully."
-msgstr "Iompórtáladh na socruithe go rathúil."
-
-msgid "Shape"
-msgstr "Cruth"
-
-msgid ""
-"Share anonymous statistics to help improve the plugin — and see how your "
-"accept rate compares to the average. Off by default. Sends only aggregated "
-"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
-"a week."
-msgstr ""
-"Comhroinn staitisticí gan ainm chun cabhrú leis an mbreiseán a fheabhsú — "
-"agus féach conas a sheasann do ráta glactha i gcomparáid leis an meán. As de"
-" réir réamhshocraithe. Ní sheolann sé ach uimhreacha comhiomlánaithe agus "
-"fearann do shuímh (ní sheoltar seoltaí IP cuairteoirí riamh) chuig tairseach"
-" Lynbro, uair sa tseachtain."
-
-msgid ""
-"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
-"mode."
-msgstr ""
-"Taispeáin nasc “Ná díol ná roinn mo chuid faisnéise pearsanta” sa mhód rogha"
-" an diúltaithe."
-
-msgid "Show floating settings button on the site"
-msgstr "Taispeáin cnaipe socruithe ar snámh ar an suíomh"
-
-msgid "Show language switcher"
-msgstr "Taispeáin roghnóir teanga"
-
-msgid ""
-"Show the cookie icon (recommended). When off, the accessible label is shown "
-"as a small text button instead."
-msgstr ""
-"Taispeáin an deilbhín fianán (molta). Nuair atá sé múchta, taispeántar an "
-"lipéad inrochtana mar chnaipe beag téacs ina áit."
-
-msgid "Size (px)"
-msgstr "Méid (px)"
-
-msgid ""
-"Sorry, that language could not be fetched right now. Please try again later."
-msgstr ""
-"Ár leithscéal, ní fhéadfaí an teanga sin a fháil faoi láthair. Déan iarracht"
-" eile níos déanaí."
-
-msgid "Sorry, the message could not be sent. Please try again later."
-msgstr ""
-"Ár leithscéal, ní fhéadfaí an teachtaireacht a sheoladh. Déan iarracht eile "
-"níos déanaí."
-
-msgid "Square"
-msgstr "Cearnógach"
-
-msgid "Stacking (z-index base)"
-msgstr "Cruachadh (bonn z-index)"
-
-msgid "Statistics"
-msgstr "Staitisticí"
-
-msgid ""
-"Statistics are currently turned off. Enable “Collect anonymous statistics” "
-"in the General tab to start collecting aggregated numbers."
-msgstr ""
-"Tá staitisticí múchta faoi láthair. Cumasaigh “Bailigh staitisticí "
-"anaithnide” sa chluaisín Ginearálta chun tosú ar uimhreacha comhiomlánaithe "
-"a bhailiú."
-
-msgid "Statistics are disabled."
-msgstr "Tá staitisticí díchumasaithe."
-
-msgid ""
-"Store a privacy-respecting proof of consent in your own database. No raw IP "
-"address is stored — only a salted, anonymised hash for de-duplication."
-msgstr ""
-"Stóráil cruthúnas ar thoiliú a thugann meas ar phríobháideachas i do "
-"bhunachar sonraí féin. Ní stóráiltear aon seoladh IP amh — ní stóráiltear "
-"ach hais shaillte, anaithnidithe le haghaidh dí-dhúblála."
-
-msgid "Tablet"
-msgstr "Táibléad"
-
-msgid "Tell us what you think, what is missing, or what went wrong…"
-msgstr "Inis dúinn do bharúil, cad atá in easnamh, nó cad a chuaigh mícheart…"
-
-msgid "Text color"
-msgstr "Dath an téacs"
-
-msgid "Thank you! Your message was sent."
-msgstr "Go raibh maith agat! Seoladh do theachtaireacht."
-
-#. translators: %s: the average accept rate across opted-in sites.
-msgid ""
-"The average accept rate across opted-in sites is %s%%. Yours will show here "
-"once visitors start choosing."
-msgstr ""
-"Is é %s%% an meánráta glactha ar fud na suíomhanna a ghlac páirt. "
-"Taispeánfar do ráta féin anseo nuair a thosóidh cuairteoirí ag roghnú."
-
+#: admin/languages-tab.php:31
 msgid ""
 "The banner language follows a cache-safe cascade: the current page language "
 "(Polylang/WPML/TranslatePress), then your site language, then English. "
@@ -950,12 +177,41 @@ msgstr ""
 "roghnach sa mheirge go hiomlán i mbrabhsálaí an chuairteora, mar sin ní "
 "bhíonn aon tionchar riamh ar thaisce do leathanaigh."
 
-msgid "The file does not contain valid Lynbro Cookie Consent settings."
-msgstr "Níl socruithe bailí Lynbro Cookie Consent sa chomhad seo."
+#: admin/languages-tab.php:40
+msgid "Auto-detect visitor language"
+msgstr "Braith teanga an chuairteora go huathoibríoch"
 
-msgid "Theme"
-msgstr "Téama"
+#: admin/languages-tab.php:44
+msgid ""
+"The banner speaks the language of the page. When the page language is not "
+"one of the offered languages, show the banner in the visitor’s browser "
+"language instead."
+msgstr ""
+"Labhraíonn an bhratach teanga an leathanaigh. Mura bhfuil teanga an "
+"leathanaigh ar cheann de na teangacha a thairgtear, taispeáin an bhratach i "
+"dteanga an bhrabhsálaí atá ag an gcuairteoir ina háit."
 
+#: admin/languages-tab.php:49
+msgid "Show language switcher"
+msgstr "Taispeáin roghnóir teanga"
+
+#: admin/languages-tab.php:53
+msgid ""
+"Add a small language dropdown to the banner so visitors can switch language "
+"manually (their choice is remembered)."
+msgstr ""
+"Cuir roghchlár beag anuas teanga leis an meirge ionas gur féidir le "
+"cuairteoirí an teanga a athrú de láimh (cuimhneofar ar a rogha)."
+
+#: admin/languages-tab.php:58 admin/languages-tab.php:61
+msgid "Offered languages"
+msgstr "Teangacha ar fáil"
+
+#: admin/languages-tab.php:71
+msgid "site language"
+msgstr "teanga an tsuímh"
+
+#: admin/languages-tab.php:78
 msgid ""
 "These are the languages prepared for browser auto-detection and the "
 "switcher. Languages with a bundled translation appear here automatically. "
@@ -966,20 +222,34 @@ msgstr ""
 "bhfuil aistriúchán cuachta acu. Cuirtear teanga do shuímh san áireamh i "
 "gcónaí."
 
-msgid ""
-"This complements manual script marking. All detection is local; no external "
-"request is made."
-msgstr ""
-"Comhlánaíonn sé seo marcáil scripteanna de láimh. Déantar an bhrath go "
-"háitiúil; ní dhéantar aon iarratas seachtrach."
+#: admin/languages-tab.php:83
+msgid "Add a custom language"
+msgstr "Cuir teanga shaincheaptha leis"
 
+#: admin/languages-tab.php:88
 msgid ""
-"This plugin helps with cookie compliance but does not constitute legal "
-"advice."
+"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
+"that is not bundled. After saving, fill in its texts below."
 msgstr ""
-"Cuidíonn an breiseán seo le comhlíonadh maidir le fianáin, ach ní comhairle "
-"dlí é."
+"Cuir isteach cód logchaighdeáin WordPress (mar shampla pt_PT nó ca) chun "
+"teanga nach bhfuil san áireamh a thairiscint. Tar éis duit é a shábháil, "
+"líon isteach na téacsanna di thíos."
 
+#: admin/languages-tab.php:94
+msgid "Edit texts per language"
+msgstr "Cuir téacsanna in eagar de réir teanga"
+
+#: admin/languages-tab.php:96
+msgid ""
+"Override any banner text for a specific language. Leave a field empty to use"
+" the bundled translation (or the English default). Priority: your override →"
+" bundled translation → default."
+msgstr ""
+"Sáraigh aon téacs ar an meirge do theanga ar leith. Fág réimse folamh chun "
+"an t-aistriúchán ionsuite a úsáid (nó an réamhshocrú Béarla). Tosaíocht: do "
+"leagan saincheaptha → aistriúchán ionsuite → réamhshocrú."
+
+#: admin/languages-tab.php:147
 msgid ""
 "Tip: cookie/consent wording can have legal implications. Have the legal "
 "parts of any translation reviewed by a person familiar with your "
@@ -989,36 +259,837 @@ msgstr ""
 "fianáin/toiliú. Iarr ar dhuine atá eolach ar do dhlínse athbhreithniú a "
 "dhéanamh ar na codanna dlí d’aon aistriúchán."
 
+#: admin/languages-tab.php:150
+msgid "Save language settings"
+msgstr "Sábháil socruithe teanga"
+
+#: admin/languages-tab.php:189
+msgid "Request a language"
+msgstr "Iarr teanga"
+
+#: admin/languages-tab.php:191
 msgid ""
-"To view this content from %s, you need to accept the relevant cookies. The "
-"provider may set cookies and collect personal data."
+"Need a language that is not bundled? Request it and we will generate it for "
+"your site. The translation file is stored in your uploads folder (never "
+"overwritten on update) and activated automatically."
 msgstr ""
-"Chun an t-ábhar seo ó %s a fheiceáil, ní mór duit glacadh leis na fianáin "
-"ábhartha. Féadfaidh an soláthraí fianáin a shocrú agus sonraí pearsanta a "
-"bhailiú."
+"An bhfuil teanga uait nach bhfuil san áireamh? Iarr í agus ginfimid í do do "
+"shuíomh. Stóráiltear an comhad aistriúcháin i d’fhillteán uaslódálacha (ní "
+"fhorscríobhtar riamh é le linn nuashonraithe) agus cuirtear i ngníomh go "
+"huathoibríoch é."
 
-msgid "Today"
-msgstr "Inniu"
+#: admin/languages-tab.php:196
+msgid "Already downloaded on demand:"
+msgstr "Íoslódáilte ar éileamh cheana:"
 
-msgid "Too many requests."
-msgstr "An iomarca iarratas."
+#: admin/languages-tab.php:212 admin/settings.php:1119
+msgid "Language"
+msgstr "Teanga"
 
-msgid "Tools"
-msgstr "Uirlisí"
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/languages-tab.php:223
+#, php-format
+msgid ""
+"Sends only the plugin name, version and language code to the Lynbro portal. "
+"See our %s."
+msgstr ""
+"Ní sheolann sé ach ainm an bhreiseáin, an leagan agus an cód teanga chuig "
+"tairseach Lynbro. Féach ar ár %s."
 
+#: admin/languages-tab.php:231
+msgid "Request this language"
+msgstr "Iarr an teanga seo"
+
+#: admin/network-page.php:20 admin/network-page.php:282 admin/settings.php:251
+#: admin/settings.php:1118
+msgid "Categories"
+msgstr "Catagóirí"
+
+#: admin/network-page.php:20
+msgid "The ones set on the site"
+msgstr "Na cinn atá socraithe ar an suíomh"
+
+#: admin/network-page.php:20 admin/settings.php:757
+msgid "Only what the site really uses (no banner when nothing needs consent)"
+msgstr ""
+"Na rudaí amháin a úsáideann an suíomh i ndáiríre (gan meirge nuair nach "
+"bhfuil toiliú ag teastáil)"
+
+#: admin/network-page.php:21 admin/settings.php:769
+msgid "Texts"
+msgstr "Téacsanna"
+
+#: admin/network-page.php:21
+msgid "Plugin default or the site's own"
+msgstr "Réamhshocrú an bhreiseáin nó téacsanna an tsuímh féin"
+
+#: admin/network-page.php:21 admin/settings.php:773
+msgid "Short texts that name only what the site uses"
+msgstr "Téacsanna gearra nach n-ainmníonn ach na rudaí a úsáideann an suíomh"
+
+#: admin/network-page.php:22 admin/settings.php:344
+msgid "Consent mode"
+msgstr "modh toilithe"
+
+#: admin/network-page.php:23 admin/settings.php:455 admin/settings.php:639
+msgid "Position"
+msgstr "Suíomh"
+
+#: admin/network-page.php:23 admin/settings.php:460
+msgid "Bottom bar"
+msgstr "Barra ag an mbun"
+
+#: admin/network-page.php:23
+msgid "Box in a corner"
+msgstr "Bosca i gcúinne"
+
+#: admin/network-page.php:23
+msgid "Centered dialog"
+msgstr "Dialóg sa lár"
+
+#: admin/network-page.php:23 admin/settings.php:461
 msgid "Top bar"
 msgstr "Barra uachtarach"
 
-msgid "Top left"
-msgstr "Barr ar chlé"
+#: admin/network-page.php:24
+msgid "Colour scheme"
+msgstr "Scéim dathanna"
 
+#: admin/network-page.php:24
+msgid "Like the site (theme colours)"
+msgstr "Cosúil leis an suíomh (dathanna an téama)"
+
+#: admin/network-page.php:24 admin/settings.php:497
+msgid "Light"
+msgstr "Éadrom"
+
+#: admin/network-page.php:24 admin/settings.php:498
+msgid "Dark"
+msgstr "Dorcha"
+
+#: admin/network-page.php:24
+msgid "Light or dark, as the visitor's device"
+msgstr "Éadrom nó dorcha, de réir ghléas an chuairteora"
+
+#: admin/network-page.php:25 admin/settings.php:538
+msgid "Font"
+msgstr "Cló"
+
+#: admin/network-page.php:25 admin/settings.php:541
+msgid "As the page"
+msgstr "Mar atá ar an leathanach"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme body font"
+msgstr "Cló coirp an téama"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme heading font"
+msgstr "Cló ceannteidil an téama"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "System font"
+msgstr "Cló córais"
+
+#: admin/network-page.php:26
+msgid "Title font"
+msgstr "Cló teidil"
+
+#: admin/network-page.php:26
+msgid "As the text"
+msgstr "Cosúil leis an téacs"
+
+#: admin/network-page.php:27
+msgid "Edge"
+msgstr "Imeall"
+
+#: admin/network-page.php:27
+msgid "Shadow"
+msgstr "Scáth"
+
+#: admin/network-page.php:27
+msgid "Line in the button colour"
+msgstr "Líne ar dhath an chnaipe"
+
+#: admin/network-page.php:27
+msgid "None"
+msgstr "Dada"
+
+#: admin/network-page.php:28
+msgid "Line width (px)"
+msgstr "Leithead na líne (px)"
+
+#: admin/network-page.php:29
+msgid "Background"
+msgstr "Cúlra"
+
+#: admin/network-page.php:30
+msgid "Text"
+msgstr "Téacs"
+
+#: admin/network-page.php:31
+msgid "Allow button"
+msgstr "Cnaipe Ceadaigh"
+
+#: admin/network-page.php:32
+msgid "Decline button (keep it like Allow)"
+msgstr "Cnaipe Diúltaigh (coinnigh cosúil le Ceadaigh)"
+
+#: admin/network-page.php:33 admin/settings.php:583 admin/settings.php:608
+msgid "Button text"
+msgstr "Téacs an chnaipe"
+
+#: admin/network-page.php:34
+msgid "Background (dark)"
+msgstr "Cúlra (dorcha)"
+
+#: admin/network-page.php:35
+msgid "Text (dark)"
+msgstr "Téacs (dorcha)"
+
+#: admin/network-page.php:36
+msgid "Allow button (dark)"
+msgstr "Cnaipe Ceadaigh (dorcha)"
+
+#: admin/network-page.php:37
+msgid "Decline button (dark)"
+msgstr "Cnaipe Diúltaigh (dorcha)"
+
+#: admin/network-page.php:38
+msgid "Button text (dark)"
+msgstr "Téacs an chnaipe (dorcha)"
+
+#: admin/network-page.php:39
+msgid "Banner corner radius (px, 0 = default)"
+msgstr "Ga choirnéil an mheirge (px, 0 = réamhshocrú)"
+
+#: admin/network-page.php:40
+msgid "Button corner radius (px, -1 = as the banner/theme)"
+msgstr "Ga choirnéil an chnaipe (px, -1 = mar atá ar an meirge/an téama)"
+
+#: admin/network-page.php:41
+msgid "Box/dialog width (px, 0 = default)"
+msgstr "Leithead an bhosca/na dialóige (px, 0 = réamhshocrú)"
+
+#: admin/network-page.php:42
+msgid "Compact on phones (about a fifth of the screen)"
+msgstr "Dlúth ar fhóin (thart ar an gcúigiú cuid den scáileán)"
+
+#: admin/network-page.php:43
+msgid "Floating cookie button"
+msgstr "Cnaipe fianán ar snámh"
+
+#: admin/network-page.php:55 admin/network-page.php:56 admin/settings.php:59
+#: admin/settings.php:60 admin/settings.php:263
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Toiliú le fianáin"
+
+#: admin/network-page.php:93
+msgid "Sorry, you are not allowed to do that."
+msgstr "Ár leithscéal, níl cead agat é sin a dhéanamh."
+
+#: admin/network-page.php:185 admin/network-page.php:282
+msgid "Set for this site"
+msgstr "Socraigh don suíomh seo"
+
+#: admin/network-page.php:222
+msgid "Cookie Consent — network"
+msgstr "Toiliú le fianáin — líonra"
+
+#. translators: %d: number of sites
+#: admin/network-page.php:225
+#, php-format
+msgid "Saved. %d site changed."
+msgid_plural "Saved. %d sites changed."
+msgstr[0] "Sábháilte. Athraíodh %d suíomh."
+msgstr[1] "Sábháilte. Athraíodh %d suíomh."
+msgstr[2] "Sábháilte. Athraíodh %d suíomh."
+msgstr[3] "Sábháilte. Athraíodh %d suíomh."
+msgstr[4] "Sábháilte. Athraíodh %d suíomh."
+
+#: admin/network-page.php:227
+msgid "Every site was checked again."
+msgstr "Seiceáladh gach suíomh arís."
+
+#: admin/network-page.php:230
+msgid "Defaults for every site"
+msgstr "Réamhshocruithe do gach suíomh"
+
+#: admin/network-page.php:230
+msgid "Sites"
+msgstr "Suíomhanna"
+
+#: admin/network-page.php:254
+msgid ""
+"Every site uses these values unless it has its own. Saving shows what "
+"changes on each site first."
+msgstr ""
+"Úsáideann gach suíomh na luachanna seo mura bhfuil a luachanna féin aige. "
+"Taispeánfar na hathruithe ar gach suíomh sula sábhálfar iad."
+
+#: admin/network-page.php:263
+msgid ""
+"Also make every site use these values (drops what sites set for them on "
+"their own screen)"
+msgstr ""
+"Cuir ar gach suíomh na luachanna seo a úsáid freisin (cuirtear luachanna a "
+"shocraigh suíomhanna ar a scáileán féin as feidhm)"
+
+#: admin/network-page.php:264 admin/network-page.php:327
+msgid "Show what changes"
+msgstr "Taispeáin na hathruithe"
+
+#: admin/network-page.php:279
+msgid "Check every site again (chat, video and maps, tags)"
+msgstr ""
+"Seiceáil gach suíomh arís (comhrá, físeán agus léarscáileanna, clibeanna)"
+
+#: admin/network-page.php:282 admin/network-page.php:347
+msgid "Site"
+msgstr "Suíomh"
+
+#: admin/network-page.php:282
+msgid "Banner"
+msgstr "Meirge"
+
+#: admin/network-page.php:282
+msgid "Found"
+msgstr "Aimsíodh"
+
+#: admin/network-page.php:297
+msgid "yes"
+msgstr "tá"
+
+#: admin/network-page.php:297
+msgid "no"
+msgstr "níl"
+
+#: admin/network-page.php:301
+msgid "Edit"
+msgstr "Cuir in eagar"
+
+#. translators: %s: site address
+#: admin/network-page.php:317
+#, php-format
+msgid "Set for %s"
+msgstr "Socraigh do %s"
+
+#: admin/network-page.php:318
+msgid "Tick what this site sets itself; the rest follows the network."
+msgstr ""
+"Cuir tic leis an méid a shocraíonn an suíomh seo dó féin; leanfaidh an chuid"
+" eile an líonra."
+
+#: admin/network-page.php:339
+msgid "Nothing to apply."
+msgstr "Níl aon rud le cur i bhfeidhm."
+
+#: admin/network-page.php:343
+msgid "No site would change."
+msgstr "Ní athródh aon suíomh."
+
+#. translators: %d: number of sites
+#: admin/network-page.php:346
+#, php-format
+msgid "%d site changes:"
+msgid_plural "%d sites change:"
+msgstr[0] "%d athrú suímh:"
+msgstr[1] "%d athrú suímh:"
+msgstr[2] "%d athrú suímh:"
+msgstr[3] "%d athrú suímh:"
+msgstr[4] "%d athrú suímh:"
+
+#: admin/network-page.php:347
+msgid "Setting"
+msgstr "Socrú"
+
+#: admin/network-page.php:347
+msgid "Before"
+msgstr "Roimhe"
+
+#: admin/network-page.php:347
+msgid "After"
+msgstr "Ina dhiaidh"
+
+#: admin/network-page.php:360
+msgid "Apply"
+msgstr "Cuir i bhfeidhm"
+
+#: admin/network-page.php:361
+msgid "Cancel"
+msgstr "Cealaigh"
+
+#: admin/settings.php:104 admin/statistics-tab.php:119
+#: includes/languages.php:290 public/banner.php:702
+msgid "Accept all"
+msgstr "Glac le gach ceann"
+
+#: admin/settings.php:105 admin/statistics-tab.php:120
+#: includes/languages.php:294 public/banner.php:693
+msgid "Reject all"
+msgstr "Diúltaigh do gach ceann"
+
+#: admin/settings.php:106 includes/languages.php:298 public/banner.php:696
+msgid "Manage preferences"
+msgstr "Bainistigh sainroghanna"
+
+#. translators: %s: WCAG contrast ratio, e.g. 3.1.
+#: admin/settings.php:108
+#, php-format
+msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
+msgstr ""
+"Codarsnacht íseal (%s:1). Dírigh ar 4.5:1 ar a laghad chun WCAG AA a "
+"chomhlíonadh."
+
+#. translators: %s: WCAG contrast ratio, e.g. 7.4.
+#: admin/settings.php:110
+#, php-format
+msgid "Good contrast (%s:1) — meets WCAG AA."
+msgstr "Codarsnacht mhaith (%s:1) — comhlíonann sí WCAG AA."
+
+#: admin/settings.php:111
+msgid "Banner text on background"
+msgstr "Téacs na meirge ar an gcúlra"
+
+#: admin/settings.php:112
+msgid "Button text on Accept button"
+msgstr "Téacs ar an gcnaipe Glac"
+
+#: admin/settings.php:113
+msgid "Button text on Reject button"
+msgstr "Téacs ar an gcnaipe Diúltaigh"
+
+#: admin/settings.php:114
+msgid "Colours meet WCAG AA accessibility"
+msgstr "Comhlíonann na dathanna caighdeáin inrochtaineachta WCAG AA"
+
+#. translators: %s: number of colour pairs that fail the contrast check.
+#: admin/settings.php:116
+#, php-format
+msgid "Some colours have low contrast (%s) — see details."
+msgstr "Tá codarsnacht íseal ag roinnt dathanna (%s) — féach na sonraí."
+
+#: admin/settings.php:117
+msgid "Details"
+msgstr "Mionsonraí"
+
+#: admin/settings.php:118
+msgid "Hide details"
+msgstr "Folaigh na mionsonraí"
+
+#: admin/settings.php:119
+msgid ""
+"Apply this design preset? It will overwrite your current Design settings "
+"(you can still review before saving)."
+msgstr ""
+"An bhfuil tú ag iarraidh an réamhshocrú dearaidh seo a chur i bhfeidhm? "
+"Forscríobhfaidh sé do shocruithe Dearaidh reatha (is féidir leat iad a "
+"athbhreithniú fós sula sábhálfaidh tú)."
+
+#: admin/settings.php:120
+msgid "Preset applied. Review the preview, then Save Changes to keep it."
+msgstr ""
+"Cuireadh an réamhshocrú i bhfeidhm. Athbhreithnigh an réamhamharc, ansin "
+"roghnaigh Sábháil na hAthruithe chun é a choinneáil."
+
+#: admin/settings.php:146
+msgid "Full-width bar at the bottom, light and neutral."
+msgstr "Barra lánleithid ag bun an leathanaigh, éadrom agus neodrach."
+
+#: admin/settings.php:162
+msgid "Soft floating card in the bottom-right corner."
+msgstr "Cárta bog ar snámh sa chúinne íochtarach ar dheis."
+
+#: admin/settings.php:179
+msgid "Centered dialog with a dimmed overlay, dark theme."
+msgstr "Dialóg lárnaithe le forleagan maolaithe, téama dorcha."
+
+#: admin/settings.php:195
+msgid "Slim, square bar pinned to the top of the page."
+msgstr ""
+"Barra caol, le coirnéil chearnacha, greamaithe de bharr an leathanaigh."
+
+#: admin/settings.php:211
+msgid "Calm, low-contrast palette in a rounded corner box."
+msgstr "Pailéad socair, ísealchodarsnachta i mbosca le coirnéil chruinne."
+
+#: admin/settings.php:242 includes/competitors.php:203
+#: includes/consent-log.php:406 includes/feedback.php:35
+#: includes/i18n-ondemand.php:90 includes/import-export.php:22
+#: includes/import-export.php:50 includes/languages.php:529
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+"Níl ceadanna leordhóthanacha agat chun rochtain a fháil ar an leathanach "
+"seo."
+
+#: admin/settings.php:249
+msgid "General"
+msgstr "Ginearálta"
+
+#: admin/settings.php:250
+msgid "Design"
+msgstr "Dearadh"
+
+#: admin/settings.php:252
+msgid "Blocking & Embeds"
+msgstr "Blocáil agus leabuithe"
+
+#: admin/settings.php:253
+msgid "Languages"
+msgstr "Teangacha"
+
+#: admin/settings.php:254
+msgid "Consent Mode"
+msgstr "Mód toilithe"
+
+#: admin/settings.php:255 admin/settings.php:411 includes/options.php:72
+#: includes/presets.php:213
+msgid "Statistics"
+msgstr "Staitisticí"
+
+#: admin/settings.php:256
+msgid "Consent Log"
+msgstr "Loga toilithe"
+
+#: admin/settings.php:257
+msgid "Feedback"
+msgstr "Aiseolas"
+
+#: admin/settings.php:258 includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "Uirlisí"
+
+#: admin/settings.php:259
+msgid "About"
+msgstr "Maidir le"
+
+#: admin/settings.php:275
+msgid ""
+"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
+"plugin helps with compliance but does not constitute legal advice."
+msgstr ""
+"Cumraigh do mheirge thoilithe fianán le haghaidh GDPR/ePrivacy agus Google "
+"Consent Mode v2. Cabhraíonn an breiseán seo le comhlíonadh, ach ní comhairle"
+" dlí atá ann."
+
+#: admin/settings.php:293
+msgid "Live preview (updates as you change Design and General settings):"
+msgstr ""
+"Réamhamharc beo (nuashonraítear é de réir mar a athraíonn tú na socruithe "
+"Dearaidh agus Ginearálta):"
+
+#: admin/settings.php:295
+msgid "Preview device width"
+msgstr "Leithead an ghléis sa réamhamharc"
+
+#: admin/settings.php:296 admin/settings.php:298 admin/statistics-tab.php:67
+msgid "Desktop"
+msgstr "Ríomhaire deisce"
+
+#: admin/settings.php:300 admin/settings.php:302 admin/statistics-tab.php:68
+msgid "Tablet"
+msgstr "Táibléad"
+
+#: admin/settings.php:304 admin/settings.php:306 admin/statistics-tab.php:69
+msgid "Mobile"
+msgstr "Soghluaiste"
+
+#: admin/settings.php:330 includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "Inrochtaineacht"
+
+#: admin/settings.php:349
+msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
+msgstr ""
+"Uathoibríoch de réir réigiúin (roghnú isteach san AE, roghnú amach sna Stáit"
+" Aontaithe, an chuid eile de réir rogha)"
+
+#: admin/settings.php:350
+msgid "Opt-in everywhere (GDPR — safest)"
+msgstr "Rogha isteach i ngach áit (GDPR — an rogha is sábháilte)"
+
+#: admin/settings.php:351
+msgid "Opt-out everywhere (CCPA style)"
+msgstr "Rogha an diúltaithe i ngach áit (stíl CCPA)"
+
+#: admin/settings.php:352 admin/settings.php:1046
+msgid "Notice only"
+msgstr "Fógra amháin"
+
+#: admin/settings.php:359
+msgid ""
+"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
+"the safest opt-in model is used. No external geolocation API is called."
+msgstr ""
+"Aimsítear an réigiún ó cheanntásca CDN/imeall (m.sh. Cloudflare). Nuair nach"
+" eol é, úsáidtear an tsamhail toilithe roimh ré is sábháilte. Ní dhéantar "
+"glao ar aon API geoshuímh seachtrach."
+
+#: admin/settings.php:363
+msgid "Privacy/Cookie policy URL"
+msgstr "URL an pholasaí príobháideachais/fianán"
+
+#: admin/settings.php:372 includes/languages.php:283
+msgid "Banner title"
+msgstr "Teideal na meirge"
+
+#: admin/settings.php:378
+msgid "Leave empty to use the translated default."
+msgstr "Fág bán é chun an réamhshocrú aistrithe a úsáid."
+
+#: admin/settings.php:382 includes/languages.php:287
+msgid "Banner description"
+msgstr "Cur síos na meirge"
+
+#: admin/settings.php:387
+msgid ""
+"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
+"translated default."
+msgstr ""
+"Ceadaítear HTML bunúsach: naisc, cló trom, cló iodálach, bristí líne. Fág "
+"folamh é chun an réamhshocrú aistrithe a úsáid."
+
+#: admin/settings.php:391 admin/settings.php:1117
+msgid "Policy version"
+msgstr "Leagan an pholasaí"
+
+#: admin/settings.php:396
+msgid ""
+"Increase this number whenever your cookie policy changes. Visitors will be "
+"asked to consent again."
+msgstr ""
+"Méadaigh an uimhir seo aon uair a athraíonn do bheartas fianán. Iarrfar ar "
+"chuairteoirí toil a thabhairt arís."
+
+#: admin/settings.php:400
+msgid "Exclude pages/posts"
+msgstr "Leathanaigh/ailt a eisiamh"
+
+#: admin/settings.php:406
+msgid ""
+"Comma-separated page/post IDs where the banner should not be shown (e.g. "
+"landing pages)."
+msgstr ""
+"Aitheantais leathanaigh/postálacha, scartha le camóga, nach dtaispeánfar an "
+"meirge orthu (m.sh. leathanaigh tuirlingthe)."
+
+#: admin/settings.php:414
+msgid "Anonymous statistics"
+msgstr "Staitisticí anaithnide"
+
+#: admin/settings.php:420
+msgid ""
+"Collect anonymous statistics (how many visitors accept, reject or open "
+"preferences). Fully aggregated and cookieless — no IP address or personal "
+"data is stored. Shown in the Statistics tab."
+msgstr ""
+"Bailigh staitisticí gan ainm (cé mhéad cuairteoir a ghlacann, a dhiúltaíonn "
+"nó a osclaíonn na sainroghanna). Go hiomlán comhiomlánaithe agus gan fianáin"
+" — ní stóráiltear aon seoladh IP ná sonraí pearsanta. Taispeántar iad sa "
+"chluaisín Staitisticí."
+
+#: admin/settings.php:425
+msgid "Benchmark sharing"
+msgstr "Comhroinnt tagarmharcála"
+
+#: admin/settings.php:430
+msgid ""
+"Share anonymous statistics to help improve the plugin — and see how your "
+"accept rate compares to the average. Off by default. Sends only aggregated "
+"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
+"a week."
+msgstr ""
+"Comhroinn staitisticí gan ainm chun cabhrú leis an mbreiseán a fheabhsú — "
+"agus féach conas a sheasann do ráta glactha i gcomparáid leis an meán. As de"
+" réir réamhshocraithe. Ní sheolann sé ach uimhreacha comhiomlánaithe agus "
+"fearann do shuímh (ní sheoltar seoltaí IP cuairteoirí riamh) chuig tairseach"
+" Lynbro, uair sa tseachtain."
+
+#: admin/settings.php:442
+msgid "Design presets"
+msgstr "Réamhshocruithe dearaidh"
+
+#: admin/settings.php:443
+msgid ""
+"One-click starting points. Applying a preset fills the Design fields below "
+"and updates the live preview — review it, then Save Changes to keep it."
+msgstr ""
+"Pointí tosaigh le haon chliceáil. Nuair a chuirtear réamhshocrú i bhfeidhm, "
+"líontar na réimsí Dearaidh thíos agus nuashonraítear an réamhamharc beo — "
+"athbhreithnigh é, ansin roghnaigh Sábháil na hAthruithe chun é a choinneáil."
+
+#: admin/settings.php:462
+msgid "Floating box (corner)"
+msgstr "Bosca ar snámh (cúinne)"
+
+#: admin/settings.php:463
+msgid "Center modal (with overlay)"
+msgstr "Módal sa lár (le forleagan)"
+
+#: admin/settings.php:473
+msgid "Box corner"
+msgstr "Cúinne an bhosca"
+
+#: admin/settings.php:478 admin/settings.php:644
+msgid "Bottom right"
+msgstr "Ag bun ar dheis"
+
+#: admin/settings.php:479 admin/settings.php:645
+msgid "Bottom left"
+msgstr "Ag bun ar chlé"
+
+#: admin/settings.php:480 admin/settings.php:646
 msgid "Top right"
 msgstr "Barr ar dheis"
 
-#. translators: %d: total number of consent records.
-msgid "Total records: %d (showing the 50 most recent)."
-msgstr "Líon iomlán na dtaifead: %d (na 50 is déanaí á dtaispeáint)."
+#: admin/settings.php:481 admin/settings.php:647
+msgid "Top left"
+msgstr "Barr ar chlé"
 
+#: admin/settings.php:488
+msgid "Used only when Position is \"Floating box\"."
+msgstr "Ní úsáidtear é ach nuair is \"Bosca snámhach\" an Suíomh."
+
+#: admin/settings.php:492
+msgid "Theme"
+msgstr "Téama"
+
+#: admin/settings.php:499
+msgid "Auto (follow visitor’s system)"
+msgstr "Uathoibríoch (de réir chóras an chuairteora)"
+
+#: admin/settings.php:500
+msgid ""
+"Like the site (theme colours, font and corners; light and dark from the "
+"theme)"
+msgstr ""
+"Meaitseáil leis an suíomh (dathanna an téama, cló agus coirnéil; éadrom agus"
+" dorcha ón téama)"
+
+#: admin/settings.php:507
+msgid ""
+"Auto uses the light colors by default and the dark colors when the visitor’s"
+" device prefers a dark color scheme."
+msgstr ""
+"Úsáideann an mód uathoibríoch na dathanna geala de réir réamhshocraithe agus"
+" na dathanna dorcha nuair is fearr le gléas an chuairteora scéim dathanna "
+"dorcha."
+
+#: admin/settings.php:511
+msgid "Banner max width (px)"
+msgstr "Uasleithead na meirge (px)"
+
+#: admin/settings.php:516
+msgid ""
+"Maximum width of the floating box and center modal. Set 0 to use the "
+"default."
+msgstr ""
+"An leithead uasta don bhosca ar snámh agus don mhódal láir. Socraigh 0 chun "
+"an réamhshocrú a úsáid."
+
+#: admin/settings.php:520
+msgid "Corner radius (px)"
+msgstr "Ga na gcúinní (px)"
+
+#: admin/settings.php:525
+msgid ""
+"Rounding of the banner, box and modal corners. Set 0 to use the default."
+msgstr ""
+"Slánú choirnéil an mheirgí, an bhosca agus an mhódail. Socraigh 0 chun an "
+"réamhshocrú a úsáid."
+
+#: admin/settings.php:529
+msgid "Button corner radius (px)"
+msgstr "Ga cúinne an chnaipe (px)"
+
+#: admin/settings.php:534
+msgid ""
+"-1 follows the banner (or the theme's buttons with the \"Like the site\" "
+"scheme)."
+msgstr ""
+"Leanann -1 an meirge (nó cnaipí an téama leis an scéim “Cosúil leis an "
+"suíomh”)."
+
+#: admin/settings.php:548
+msgid "Phones"
+msgstr "Fóin"
+
+#: admin/settings.php:552
+msgid "Compact: about a fifth of the screen, Decline and Allow side by side"
+msgstr ""
+"Dlúth: thart ar an gcúigiú cuid den scáileán; Diúltaigh agus Ceadaigh taobh "
+"le taobh"
+
+#: admin/settings.php:556
+msgid "Edge offset (px)"
+msgstr "Fritháireamh ón imeall (px)"
+
+#: admin/settings.php:561
+msgid "Gap from the screen edges for the floating box layout."
+msgstr "Bearna ó imill an scáileáin don leagan amach i mbosca ar snámh."
+
+#: admin/settings.php:565
+msgid "Stacking (z-index base)"
+msgstr "Cruachadh (bonn z-index)"
+
+#: admin/settings.php:570
+msgid ""
+"Base z-index for the banner, overlay, modal and floating button. Increase it"
+" if another element covers the banner; lower it if the banner covers "
+"something it should not."
+msgstr ""
+"Bun-z-index don mheirge, don fhorleagan, don mhódal agus don chnaipe ar "
+"snámh. Méadaigh é má chlúdaíonn eilimint eile an mheirge; ísligh é má "
+"chlúdaíonn an mheirge rud nár cheart don mheirge a chlúdach."
+
+#: admin/settings.php:575
+msgid "Light colors"
+msgstr "Dathanna éadroma"
+
+#: admin/settings.php:579 admin/settings.php:604
+msgid "Banner background"
+msgstr "Cúlra na meirge"
+
+#: admin/settings.php:580 admin/settings.php:605
+msgid "Text color"
+msgstr "Dath an téacs"
+
+#: admin/settings.php:581 admin/settings.php:606 includes/languages.php:291
+msgid "Accept button"
+msgstr "Cnaipe glactha"
+
+#: admin/settings.php:582 admin/settings.php:607 includes/languages.php:295
+msgid "Reject button"
+msgstr "Cnaipe diúltaithe"
+
+#: admin/settings.php:600
+msgid "Dark colors"
+msgstr "Dathanna dorcha"
+
+#: admin/settings.php:625
+msgid "Floating settings button"
+msgstr "Cnaipe socruithe ar snámh"
+
+#: admin/settings.php:626
+msgid ""
+"A small icon-only button that lets visitors reopen the cookie settings after"
+" they have made a choice. It is automatically hidden while the banner or "
+"preferences dialog is open."
+msgstr ""
+"Cnaipe beag le deilbhín amháin a ligeann do chuairteoirí socruithe na "
+"bhfianán a athoscailt tar éis dóibh rogha a dhéanamh. Cuirtear i bhfolach go"
+" huathoibríoch é fad atá an meirge nó dialóg na sainroghanna ar oscailt."
+
+#: admin/settings.php:629
+msgid "Visibility"
+msgstr "Infheictheacht"
+
+#: admin/settings.php:633
+msgid "Show floating settings button on the site"
+msgstr "Taispeáin cnaipe socruithe ar snámh ar an suíomh"
+
+#: admin/settings.php:635
 msgid ""
 "Unchecking this hides the floating button completely — visitors will not see"
 " a way to reopen their cookie settings (unless you add the "
@@ -1028,17 +1099,76 @@ msgstr ""
 "— ní fheicfidh cuairteoirí aon bhealach chun a socruithe fianán a oscailt "
 "arís (mura gcuireann tú an gearrchód [lynbro_cookie_settings] áit éigin)."
 
-msgid "Updates"
-msgstr "Nuashonruithe"
+#: admin/settings.php:657
+msgid "Shape"
+msgstr "Cruth"
 
+#: admin/settings.php:662
+msgid "Round"
+msgstr "Cruinn"
+
+#: admin/settings.php:663
+msgid "Rounded"
+msgstr "Slánaithe"
+
+#: admin/settings.php:664
+msgid "Square"
+msgstr "Cearnógach"
+
+#: admin/settings.php:674
+msgid "Size (px)"
+msgstr "Méid (px)"
+
+#: admin/settings.php:679
+msgid "Width and height of the button (24–96). Default is 40."
+msgstr "Leithead agus airde an chnaipe (24–96). Is é 40 an réamhshocrú."
+
+#: admin/settings.php:683
+msgid "Offset from corner (px)"
+msgstr "Fritháireamh ón gcúinne (px)"
+
+#: admin/settings.php:685
+msgid "Horizontal"
+msgstr "Cothrománach"
+
+#: admin/settings.php:689
+msgid "Vertical"
+msgstr "Ingearach"
+
+#: admin/settings.php:696
+msgid "Background color"
+msgstr "Dath cúlra"
+
+#: admin/settings.php:703
+msgid "Leave empty to use the Accept button color."
+msgstr "Fág bán é chun dath an chnaipe Glac a úsáid."
+
+#: admin/settings.php:707
+msgid "Icon color"
+msgstr "Dath an deilbhín"
+
+#: admin/settings.php:714
+msgid "Leave empty to use the Button text color."
+msgstr "Fág bán é chun dath téacs an chnaipe a úsáid."
+
+#: admin/settings.php:718
+msgid "Opacity"
+msgstr "Teimhneacht"
+
+#: admin/settings.php:723
 msgid ""
-"Updates are delivered automatically through WordPress.org — there is no "
-"custom updater and the free version never phones home."
+"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
+"focus. Default is 0.55."
 msgstr ""
-"Seachadtar nuashonruithe go huathoibríoch trí WordPress.org — níl aon "
-"nuashonraitheoir saincheaptha ann agus ní dhéanann an leagan saor in aisce "
-"“glaoch abhaile” riamh."
+"Trédhearcacht i staid scíthe (0.2–1.0). Éiríonn an cnaipe go hiomlán "
+"teimhneach nuair atá an cúrsóir os a chionn nó nuair atá fócas air. Is é "
+"0.55 an réamhshocrú."
 
+#: admin/settings.php:727
+msgid "Accessible label"
+msgstr "Lipéad inrochtana"
+
+#: admin/settings.php:733
 msgid ""
 "Used as the tooltip and screen-reader label. Leave empty for the translated "
 "default."
@@ -1046,716 +1176,81 @@ msgstr ""
 "Úsáidtear é mar an leid uirlise agus mar lipéad léitheora scáileáin. Fág "
 "folamh é don réamhshocrú aistrithe."
 
-msgid "Used only when Position is \"Floating box\"."
-msgstr "Ní úsáidtear é ach nuair is \"Bosca snámhach\" an Suíomh."
+#: admin/settings.php:737
+msgid "Icon"
+msgstr "Deilbhín"
 
+#: admin/settings.php:741
 msgid ""
-"Used to track visitors across websites to display relevant advertising and "
-"measure campaign effectiveness."
+"Show the cookie icon (recommended). When off, the accessible label is shown "
+"as a small text button instead."
 msgstr ""
-"Úsáidtear é chun cuairteoirí a rianú ar fud suíomhanna gréasáin chun "
-"fógraíocht ábhartha a thaispeáint agus éifeachtacht feachtas a thomhas."
+"Taispeáin an deilbhín fianán (molta). Nuair atá sé múchta, taispeántar an "
+"lipéad inrochtana mar chnaipe beag téacs ina áit."
 
-msgid "Version & updates"
-msgstr "Leagan agus nuashonruithe"
-
-msgid "Vertical"
-msgstr "Ingearach"
-
-msgid "View changelog"
-msgstr "Féach ar loga na n-athruithe"
-
-msgid "Visibility"
-msgstr "Infheictheacht"
-
-msgid "Visit Lynbro"
-msgstr "Tabhair cuairt ar Lynbro"
-
-msgid "WP Consent API"
-msgstr "API Toilithe WP"
-
+#: admin/settings.php:750
 msgid ""
-"We detected a Global Privacy Control signal and automatically opted you out "
-"of non-essential cookies."
+"Necessary cookies are always active and cannot be disabled. Choose which "
+"optional categories visitors can control."
 msgstr ""
-"Bhraith muid comhartha Rialaithe Príobháideachais Dhomhanda agus diúltaíodh "
-"go huathoibríoch d’fhianáin neamhriachtanacha ar do shon."
+"Bíonn fianáin riachtanacha gníomhach i gcónaí agus ní féidir iad a "
+"dhíchumasú. Roghnaigh cé na catagóirí roghnacha is féidir le cuairteoirí a "
+"rialú."
 
+#: admin/settings.php:753
+msgid "Which categories"
+msgstr "Cé na catagóirí"
+
+#: admin/settings.php:756
+msgid "The ones ticked below"
+msgstr "Na cinn a bhfuil tic leo thíos"
+
+#: admin/settings.php:765
+msgid "Found on this site:"
+msgstr "Aimsíodh ar an suíomh seo:"
+
+#: admin/settings.php:765
+msgid "nothing that needs consent"
+msgstr "níl aon rud ann a dteastaíonn toiliú ina leith"
+
+#: admin/settings.php:772
+msgid "Plugin default or your own"
+msgstr "Réamhshocrú an bhreiseáin nó do rogha féin"
+
+#: admin/settings.php:784 includes/languages.php:318 public/banner.php:682
+msgid "Always on"
+msgstr "Ar siúl i gcónaí"
+
+#: admin/settings.php:792
+msgid "Enable this category"
+msgstr "Cumasaigh an chatagóir seo"
+
+#: admin/settings.php:806
+msgid "Automatic tracker blocking"
+msgstr "Blocáil uathoibríoch rianairí"
+
+#: admin/settings.php:810
 msgid ""
-"We use cookies to enhance your browsing experience, serve personalized "
-"content and analyze our traffic. You can accept all cookies, reject non-"
-"essential ones, or manage your preferences."
+"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
+"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
 msgstr ""
-"Úsáidimid fianáin chun d’eispéireas brabhsála a fheabhsú, ábhar "
-"pearsantaithe a chur ar fáil agus ár dtrácht a anailísiú. Is féidir leat "
-"glacadh le gach fianán, na cinn neamhriachtanacha a dhiúltú, nó do "
-"shainroghanna a bhainistiú."
+"Cuir bac go huathoibríoch ar rianairí aitheanta ó thríú páirtithe (Google "
+"Analytics, GTM, Meta Pixel, Hotjar, Clarity, agus eile) go dtí go dtugtar "
+"cead don chatagóir chomhfhreagrach."
 
-msgid "We value your privacy"
-msgstr "Is mór againn do phríobháideachas"
-
-msgid "Width and height of the button (24–96). Default is 40."
-msgstr "Leithead agus airde an chnaipe (24–96). Is é 40 an réamhshocrú."
-
-msgid "Windows"
-msgstr "Windows"
-
-msgid "Write a review"
-msgstr "Scríobh léirmheas"
-
-msgid "Yesterday"
-msgstr "Inné"
-
-msgid "You can still block your own scripts manually:"
-msgstr "Is féidir leat do chuid scripteanna féin a bhlocáil de láimh fós:"
-
-msgid "You do not have sufficient permissions to access this page."
-msgstr ""
-"Níl ceadanna leordhóthanacha agat chun rochtain a fháil ar an leathanach "
-"seo."
-
-#. translators: 1: this site's accept rate, 2: the average accept rate across
-#. opted-in sites.
+#: admin/settings.php:812
 msgid ""
-"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
-" sites is %2$s%%."
+"This complements manual script marking. All detection is local; no external "
+"request is made."
 msgstr ""
-"Is é do ráta glactha le 7 lá anuas ná %1$s%%. Is é an meán ar fud na "
-"suíomhanna a roghnaigh páirt a ghlacadh ná %2$s%%."
+"Comhlánaíonn sé seo marcáil scripteanna de láimh. Déantar an bhrath go "
+"háitiúil; ní dhéantar aon iarratas seachtrach."
 
-msgid "Your consent banner is live"
-msgstr "Tá do mheirge toilithe i bhfeidhm"
-
-msgid "Your email (optional)"
-msgstr "Do ríomhphost (roghnach)"
-
-#. translators: %s: link to the portal privacy/terms page.
-msgid ""
-"Your message, the plugin version and your site domain are sent to the Lynbro"
-" portal. See our %s."
-msgstr ""
-"Seoltar do theachtaireacht, leagan an bhreiseáin agus fearann do shuímh "
-"chuig tairseach Lynbro. Féach ar ár %s."
-
-msgid "\"Read more\" link"
-msgstr "Nasc \"Léigh tuilleadh\""
-
-msgid "iOS"
-msgstr "iOS"
-
-msgid "macOS"
-msgstr "macOS"
-
-msgid "site language"
-msgstr "teanga an tsuímh"
-
-msgid ""
-"Preparing your language… This can take about a minute the first time. It "
-"will be added automatically — you can keep working."
-msgstr ""
-"Tá do theanga á hullmhú… Seans go dtógfaidh sé seo thart ar nóiméad an chéad"
-" uair. Cuirfear í leis go huathoibríoch — is féidir leat leanúint ar aghaidh"
-" ag obair."
-
-#. %s: comma-separated list of language names.
-msgid "Language ready and activated: %s"
-msgstr "Tá an teanga réidh agus gníomhachtaithe: %s"
-
-#. %s: comma-separated list of language names.
-msgid "Could not prepare: %s. Please try again later."
-msgstr "Níorbh fhéidir é a ullmhú: %s. Bain triail eile as níos déanaí."
-
-msgid "Accessibility"
-msgstr "Inrochtaineacht"
-
-msgid ""
-"Apply this design preset? It will overwrite your current Design settings "
-"(you can still review before saving)."
-msgstr ""
-"An bhfuil tú ag iarraidh an réamhshocrú dearaidh seo a chur i bhfeidhm? "
-"Forscríobhfaidh sé do shocruithe Dearaidh reatha (is féidir leat iad a "
-"athbhreithniú fós sula sábhálfaidh tú)."
-
-msgid "Calm, low-contrast palette in a rounded corner box."
-msgstr "Pailéad socair, ísealchodarsnachta i mbosca le coirnéil chruinne."
-
-msgid "Centered dialog with a dimmed overlay, dark theme."
-msgstr "Dialóg lárnaithe le forleagan maolaithe, téama dorcha."
-
-msgid "Colours meet WCAG AA accessibility"
-msgstr "Comhlíonann na dathanna caighdeáin inrochtaineachta WCAG AA"
-
-msgid "Design presets"
-msgstr "Réamhshocruithe dearaidh"
-
-msgid "Details"
-msgstr "Mionsonraí"
-
-msgid "Full-width bar at the bottom, light and neutral."
-msgstr "Barra lánleithid ag bun an leathanaigh, éadrom agus neodrach."
-
-msgid "Hide details"
-msgstr "Folaigh na mionsonraí"
-
-msgid ""
-"One-click starting points. Applying a preset fills the Design fields below "
-"and updates the live preview — review it, then Save Changes to keep it."
-msgstr ""
-"Pointí tosaigh le haon chliceáil. Nuair a chuirtear réamhshocrú i bhfeidhm, "
-"líontar na réimsí Dearaidh thíos agus nuashonraítear an réamhamharc beo — "
-"athbhreithnigh é, ansin roghnaigh Sábháil na hAthruithe chun é a choinneáil."
-
-msgid "Preset applied. Review the preview, then Save Changes to keep it."
-msgstr ""
-"Cuireadh an réamhshocrú i bhfeidhm. Athbhreithnigh an réamhamharc, ansin "
-"roghnaigh Sábháil na hAthruithe chun é a choinneáil."
-
-msgid "Preview device width"
-msgstr "Leithead an ghléis sa réamhamharc"
-
-msgid "Slim, square bar pinned to the top of the page."
-msgstr ""
-"Barra caol, le coirnéil chearnacha, greamaithe de bharr an leathanaigh."
-
-msgid "Soft floating card in the bottom-right corner."
-msgstr "Cárta bog ar snámh sa chúinne íochtarach ar dheis."
-
-msgid "Some colours have low contrast (%s) — see details."
-msgstr "Tá codarsnacht íseal ag roinnt dathanna (%s) — féach na sonraí."
-
-msgid "\"Always on\" badge on necessary cookies"
-msgstr "Suaitheantas \"I gcónaí ar siúl\" ar fhianáin riachtanacha"
-
-msgid "Our plugins"
-msgstr "Ár mbreiseáin"
-
-msgid "Insufficient permissions."
-msgstr "Níl ceadanna leordhóthanacha agat."
-
-msgid "Lynbro plugins"
-msgstr "Breiseáin Lynbro"
-
-msgid ""
-"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
-" credits, your data stays on your site."
-msgstr ""
-"Breiseáin WordPress flaithiúla, príobháideacht ar dtús — tógtha sa "
-"Danmhairg. Croí-shamhlacha saor in aisce, gan creidiúintí, fanann do shonraí"
-" ar do shuíomh."
-
-msgid "More from Lynbro"
-msgstr "Tuilleadh ó Lynbro"
-
-msgid ""
-"The rest of the suite. What is already on this site is marked; nothing "
-"installs without you asking for it."
-msgstr ""
-"An chuid eile den tsraith. Tá marc ar a bhfuil cheana ar an suíomh seo; ní "
-"shuiteáiltear tada gan do chead."
-
-msgid "Active"
-msgstr "Gníomhach"
-
-msgid "Installed"
-msgstr "Suiteáilte"
-
-msgid "On WordPress.org"
-msgstr "Ar WordPress.org"
-
-msgid "Coming soon"
-msgstr "Ag teacht go luath"
-
-msgid "Activate"
-msgstr "Gníomhachtaigh"
-
-msgid "Install now"
-msgstr "Suiteáil anois"
-
-msgid "View on WordPress.org"
-msgstr "Féach ar WordPress.org"
-
-msgid "Learn more"
-msgstr "Tuilleadh eolais"
-
-msgid "About Lynbro"
-msgstr "Maidir le Lynbro"
-
-msgid ""
-"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
-"free cores — no credits, no paywalls on the essentials, your data on your "
-"own site. Made in Denmark."
-msgstr ""
-"Tógann Lynbro breiseáin WordPress fíor-saor, príobháideacht ar dtús le croí-"
-"shamhlacha flaithiúla — gan creidiúintí, gan ballaí pá ar na bunrudaí, do "
-"shonraí ar do shuíomh féin. Déanta sa Danmhairg."
-
-msgid "Suggest a feature or report a bug"
-msgstr "Mol gné nó tuairiscigh fabht"
-
-msgid ""
-"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
-"nothing is sent from your site."
-msgstr ""
-"Osclaíonn aiseolas ár mbóthar poiblí ar plugins.lynbro.dk i gcluaisín nua — "
-"ní sheoltar tada ó do shuíomh."
-
-msgid ""
-"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
-" this site)."
-msgstr ""
-"Comhpháirteanna roinnte Lynbro v%1$s, soláthraithe ag %2$s (is nuaí de %3$d "
-"leagan ar an suíomh seo)."
-
-msgid "Is %s doing its job?"
-msgstr "An bhfuil %s ag déanamh a chuid oibre?"
-
-msgid ""
-"You have used it for a couple of weeks now. If it works for you, a short "
-"review on WordPress.org helps other site owners find it — honest ones, "
-"critical ones included."
-msgstr ""
-"Tá sé in úsáid agat le cúpla seachtain anois. Má oibríonn sé duit, "
-"cabhraíonn léirmheas gairid ar WordPress.org le húinéirí eile é a aimsiú — "
-"fiú léirmheasanna macánta, criticiúla."
-
-msgid ""
-"You have used it for a couple of weeks now. If it works for you — or if "
-"something is missing — tell us on our public roadmap. That is how we decide "
-"what to build next."
-msgstr ""
-"Tá sé in úsáid agat le cúpla seachtain anois. Má oibríonn sé duit — nó má tá"
-" rud éigin ar iarraidh — inis dúinn ar ár mbóthar poiblí. Sin mar a "
-"roghnaímid cad a thógfaimid ina dhiaidh seo."
-
-msgid "(opens in a new tab)"
-msgstr "(osclaíonn i gcluaisín nua)"
-
-msgid "Share feedback"
-msgstr "Roinn aiseolas"
-
-msgid "Maybe later"
-msgstr "B'fhéidir níos déanaí"
-
-msgid "Don't ask again"
-msgstr "Ná fiafraigh arís"
-
-msgid "Something not working? Ask for help"
-msgstr "Rud éigin nach bhfuil ag obair? Iarr cabhair"
-
-msgid "WooCommerce is active"
-msgstr "Tá WooCommerce gníomhach"
-
-msgid "a form plugin is active"
-msgstr "tá breiseán foirme gníomhach"
-
-msgid "the site is set up for Denmark"
-msgstr "tá an suíomh socraithe don Danmhairg"
-
-msgid "comments are open"
-msgstr "tá tuairimí oscailte"
-
-msgid "tracking tags are active"
-msgstr "tá clibeanna rianaithe gníomhach"
-
-msgid "visitors can create accounts"
-msgstr "is féidir le cuairteoirí cuntais a chruthú"
-
-msgid "Suggested because %l."
-msgstr "Moladh mar gheall ar %l."
-
-msgid "Suggested for this site"
-msgstr "Moladh don suíomh seo"
-
-msgid "Hide suggestions"
-msgstr "Folaigh moltaí"
-
-msgid ""
-"Other Lynbro plugins that fit what this site uses. Nothing is installed "
-"unless you click."
-msgstr ""
-"Breiseáin eile Lynbro a oireann don méid a úsáideann an suíomh seo. Ní "
-"shuiteáiltear tada mura gcliceálann tú."
-
-msgid "All Lynbro plugins"
-msgstr "Gach breiseán Lynbro"
-
-msgid ""
-"Picked from what this site already uses — read on this site, nothing is sent"
-" anywhere."
-msgstr ""
-"Roghnaithe as an méid atá in úsáid cheana ar an suíomh seo — léite ar an "
-"suíomh seo, ní sheoltar tada áit ar bith eile."
-
-msgid ""
-"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
-"defaults. 100% local — nothing leaves your site."
-msgstr ""
-"Easpórtáil socruithe an bhreiseáin seo mar chúltaca JSON, nó athshocraigh "
-"iad go réamhshocruithe. 100% logánta — ní fhágann aon sonraí do shuíomh."
-
-msgid "Reset all settings to defaults?"
-msgstr "Athshocrú gach socrú go réamhshocruithe?"
-
-msgid "Reset to defaults"
-msgstr "Athshocraigh go réamhshocruithe"
-
-msgid "Lynbro Cookie Consent"
-msgstr "Lynbro Cookie Consent"
-
-msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
-msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
-
-msgid ""
-"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
-" and Google Consent Mode v2 ready, with no pageview limits."
-msgstr ""
-"Meirge toilithe fianán saor in aisce, ilteangach, go hiomlán inúsáidte — "
-"réidh do GDPR/ePrivacy agus Google Consent Mode v2, gan teorainn ar amharc "
-"leathanaigh."
-
-msgid "Lynbro"
-msgstr "Lynbro"
-
-msgid "https://lynbro.dk"
-msgstr "https://lynbro.dk"
-
-msgid "Image Optimizer"
-msgstr "Optamú Íomhá"
-
-msgid ""
-"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
-"all on your own server."
-msgstr ""
-"Tiontaigh go WebP agus AVIF, athraigh íomhánna ró-mhóra agus luchtú "
-"leisciúil — go léir ar do fhreastalaí féin."
-
-msgid "AI Studio"
-msgstr "Stiúideo AI"
-
-msgid ""
-"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
-" credits in between."
-msgstr ""
-"Scríobh agus maisigh poist le AI ar do eochair OpenAI féin — ar chostas, gan"
-" aon chreidmheasanna idir eatarthu."
-
-msgid "Analytics"
-msgstr "Anailísíocht"
-
-msgid ""
-"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
-"your database."
-msgstr ""
-"Anailísíocht féin-óstáilte, gan fianáin, le tonnadóirí. Ní fhágann sonraí "
-"cuairteoirí do bhunachar sonraí riamh."
-
-msgid "Tags"
-msgstr "Clibeanna"
-
-msgid ""
-"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
-"waits for consent."
-msgstr ""
-"GA4, Tag Manager, Google Ads, Meta Pixel agus níos mó gan cód — fanann gach "
-"clib le toiliú."
-
-msgid "Forms"
-msgstr "Foirmeacha"
-
-msgid ""
-"Forms with entries saved for free and no cap, conditional logic checked "
-"server-side, and signed webhooks."
-msgstr ""
-"Foirm le hiontrálacha sábháilte saor in aisce gan teorainn, loighic "
-"choinníollach ar an bhfreastalaí, agus webhooks sínithe."
-
-msgid "Verify"
-msgstr "Fíoraigh"
-
-msgid ""
-"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
-" one-time code by e-mail or SMS."
-msgstr ""
-"Gabh fearainn ríomhphoist mílitrithe agus uimhreacha gutháin míchearta, agus"
-" deimhnigh le cód aon-uaire trí ríomhphost nó SMS."
-
-msgid "Cache"
-msgstr "Taisce"
-
-msgid ""
-"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
-"every purge verified against the cache itself."
-msgstr ""
-"Glanadh iontaofa do thaisce nginx FastCGI agus taisce réada Redis, le gach "
-"glanadh fíoraithe i gcoinne na taisce féin."
-
-msgid "Translate"
-msgstr "Aistrigh"
-
-msgid ""
-"Run your site in several languages, with machine translation on your own "
-"OpenAI key — nothing metered, nothing sold by the word."
-msgstr ""
-"Rith do shuíomh i roinnt teangacha, le haistriúchán meaisín ar do eochair "
-"OpenAI féin — gan méadracht, gan díol focal."
-
-msgid "Shield"
-msgstr "Sciath"
-
-msgid ""
-"Security headers, HTTPS with HSTS, a small firewall against injection probes"
-" and the hardening switches every site needs."
-msgstr ""
-"Ceanntásca slándála, HTTPS le HSTS, balla dóiteáin beag i gcoinne ionsaithe "
-"agus na lasca cruaite atá riachtanach do gach suíomh."
-
-msgid "Anti-Spam"
-msgstr "Frith-Spam"
-
-msgid ""
-"Spam checks that run on your own server. No account, no subscription, every "
-"block says why — and a held message is never lost."
-msgstr ""
-"Seiceálacha spam ar do fhreastalaí féin. Gan cuntas, gan síntiús, míníonn "
-"gach bloc cén fáth — agus ní chailltear teachtaireacht ar bith atá "
-"coinnithe."
-
-msgid "Login Guard"
-msgstr "Garda Logála Isteach"
-
-msgid ""
-"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
-" three ways back in."
-msgstr ""
-"Bog wp-login.php, teorainnigh logálacha isteach teipthe agus cuir dhá-"
-"fhachtóir bunaithe ar aip leis — le trí bhealach isteach ar ais."
-
-msgid ""
-"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
-" button and 35 languages."
-msgstr ""
-"Meirge GDPR agus ePrivacy le Consent Mode v2, cnaipe Diúltaigh chomh "
-"feiceálach céanna agus 35 teanga."
-
-msgid "Activity Log"
-msgstr "Log Gníomhaíochta"
-
-msgid ""
-"Who did what, when and from where — written down on your own server, "
-"searchable, exportable, and deleted on your schedule."
-msgstr ""
-"Cé a rinne cad, cathain agus ó cá háit — scríofa ar do fhreastalaí féin, in-"
-"innéanta, in-easpórtáilte, agus scriosta de réir do sceidil."
-
-msgid "Data Retention"
-msgstr "Coinneáil Sonraí"
-
-msgid ""
-"Find where personal data actually sits in your database, then delete it on a"
-" schedule — with a dry run before every deletion."
-msgstr ""
-"Aimsigh cá bhfuil sonraí pearsanta i do bhunachar sonraí, ansin scrios de "
-"réir sceidil — le rith tirim roimh gach scriosadh."
-
-msgid ""
-"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
-"overlay, no page limit."
-msgstr ""
-"Scanáil gach leathanach i gcoinne WCAG 2.2 AA agus ceartaigh cad is féidir a"
-" cheartú go sábháilte. Gan forleagan, gan teorainn leathanach."
-
-msgid "SEO"
-msgstr "Sinsearach"
-
-msgid ""
-"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
-"phones home."
-msgstr ""
-"Sinsearach éadrom le scéimre LocalBusiness saor in aisce, léarscáileanna "
-"suímh agus cártaí sóisialta. Ní sheoltar sonraí abhaile."
-
-msgid "SMTP Mailer"
-msgstr "Seoltóir SMTP"
-
-msgid ""
-"WordPress email through your own SMTP server — with an email log, resend, a "
-"backup connection and failure alerts."
-msgstr ""
-"Ríomhphost WordPress trí do fhreastalaí SMTP féin — le log r-phoist, "
-"athsheoladh, nasc cúltaca agus foláirimh teipe."
-
-msgid "Social Feed"
-msgstr "Fotha Sóisialta"
-
-msgid ""
-"An Instagram feed on your site without a Meta token stored in WordPress."
-msgstr ""
-"Fotha Instagram ar do shuíomh gan aon chomhartha Meta stóráilte i WordPress."
-
-msgid "Reviews Cache"
-msgstr "Taisce Léirmheasanna"
-
-msgid "Show your Google reviews without putting an API key in WordPress."
-msgstr "Taispeáin do léirmheasanna Google gan eochair API a chur i WordPress."
-
-msgid "Links"
-msgstr "Naisc"
-
-msgid ""
-"Find broken links and manage redirects on your own server, with the reason "
-"for every verdict."
-msgstr ""
-"Aimsigh naisc bhriste agus bainistigh atreoruithe ar do fhreastalaí féin, le"
-" cúis gach cinneadh."
-
-msgid "Danadresse Autofill"
-msgstr "Uathlíonadh Danadresse"
-
-msgid ""
-"Danish address autocomplete and validation for WooCommerce, WPForms, "
-"Gravity, Fluent, Formidable and EDD."
-msgstr ""
-"Uathchomhlánú agus bailíochtú seoltaí Danmhairge do WooCommerce, WPForms, "
-"Gravity, Fluent, Formidable agus EDD."
-
-msgid "Soge Lookup"
-msgstr "Cuardach Soge"
-
-msgid ""
-"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
-"number."
-msgstr ""
-"Cuardaigh feithiclí Danmhargacha (DMR) agus cuideachtaí (CVR) de réir uimhir"
-" chláraithe, VIN nó CVR."
-
-msgid "CVR Checkout"
-msgstr "Seiceáil CVR"
-
-msgid ""
-"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
-" validation and an EAN/GLN field."
-msgstr ""
-"Seiceáil B2B Danmhargach do WooCommerce: réamhlíonadh cuideachta CVR, "
-"bailíochtú CVR/EU-VAT (VIES) agus réimse EAN/GLN."
-
-msgid "Danish Shipping"
-msgstr "Loingseoireacht Danmhargach"
-
-msgid ""
-"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
-"checkout, plus clean shipping methods."
-msgstr ""
-"Roghnú pointe bailithe saor in aisce do PostNord agus GLS Denmark ag an "
-"tseiceáil amach WooCommerce, móide modhanna loingseoireachta glana."
-
-msgid "API Auth"
-msgstr "Fíordheimhniú API"
-
-msgid ""
-"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
-"and a journal of refusals."
-msgstr ""
-"Tóicinn Gréasáin JSON don REST API is féidir leat a chur ar ceal i ndáiríre,"
-" le scóip agus dialann diúltaithe."
-
-msgid ""
-"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
-"categories can be brought over. The banner texts here start from Lynbro's "
-"own, translated defaults."
-msgstr ""
-"Coinníonn Cookiebot téacsanna a bhrataí i do chuntas Cookiebot, mar sin ní "
-"féidir ach na catagóirí a aistriú. Tosaíonn na téacsanna brataí anseo ó na "
-"réamhshocruithe aistrithe féin de chuid Lynbro."
-
-msgid ""
-"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
-"categories map to Preferences, Statistics and Marketing; set your texts on "
-"the Languages tab."
-msgstr ""
-"Coinníonn Borlabs Cookie a shocruithe ina fhormáid féin, nach léitear. "
-"Freagraíonn a chatagóirí do Roghanna, Staitisticí agus Margaíocht; socraigh "
-"do théacsanna sa chluaisín Teangacha."
-
-msgid "%s is active, so Lynbro Cookie Consent stays silent."
-msgstr "Tá %s gníomhach, mar sin fanann Lynbro Cookie Consent ina thost."
-
-msgid ""
-"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
-"keeps no consent records while the other plugin is active."
-msgstr ""
-"Ní fheiceann cuairteoirí ach bratach amháin, ní dhá cheann: ní thaispeántar "
-"ár gceann féin, ní bhacann sé aon scripteanna agus ní choinníonn sé taifid "
-"toilithe fad atá an breiseán eile gníomhach."
-
-msgid "See what can be brought over"
-msgstr "Féach cad is féidir a aistriú"
-
-msgid "Banner texts in: %s"
-msgstr "Téacsanna brataí in: %s"
-
-msgid "Categories: %s"
-msgstr "Catagóirí: %s"
-
-msgid "Policy link: %s"
-msgstr "Nasc chuig an mbeartas: %s"
-
-msgid "Bring over the texts and categories from %s"
-msgstr "Aistrigh na téacsanna agus na catagóirí ó %s"
-
-msgid ""
-"Nothing of the other plugin is changed. After bringing them over, check the "
-"result here, then deactivate the other plugin: our banner takes over from "
-"that moment."
-msgstr ""
-"Ní athraítear aon rud sa bhreiseán eile. Tar éis duit iad a aistriú, "
-"seiceáil an toradh anseo, ansin díghníomhachtaigh an breiseán eile: "
-"glacfaidh ár mbratach seilbh air ón bpointe sin."
-
-msgid "Booking"
-msgstr "Áirithintí"
-
-msgid ""
-"Appointment booking for one business on your own server: services, staff, "
-"schedules, reminders and a one-click move from Amelia."
-msgstr ""
-"Áirithintí coinne do ghnólacht amháin ar do fhreastalaí féin: seirbhísí, "
-"foireann, sceidil, meabhrúcháin agus aistriú aon chliceáil ó Amelia."
-
-msgid "Contact Buttons"
-msgstr "Cnaipí Teagmhála"
-
-msgid ""
-"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
-"load only when a visitor asks."
-msgstr ""
-"WhatsApp, Messenger, teileafón agus comhrá beo in aon chnaipe tapa amháin — "
-"ní lódáiltear scripteanna comhrá go dtí go n-iarrann cuairteoir iad."
-
-msgid "Site Check"
-msgstr "Seiceáil Suímh"
-
-msgid ""
-"A free website check for your visitors: HTTPS, headers, cookies before "
-"consent, accessibility, SPF/DKIM/DMARC — report on screen."
-msgstr ""
-"Seiceáil láithreáin ghréasáin saor in aisce do do chuairteoirí: HTTPS, "
-"ceanntásca, fianáin roimh thoiliú, inrochtaineacht, SPF/DKIM/DMARC — "
-"tuairisc ar an scáileán."
-
-msgid "Newsletter"
-msgstr "Nuachtlitir"
-
-msgid ""
-"Self-hosted newsletters with safe sending: consent records, a test after the"
-" last edit and approval by typing the exact recipient count."
-msgstr ""
-"Nuachtlitreacha féinóstáilte le seoladh slán: taifid toilithe, tástáil tar "
-"éis na heagarthóireachta deireanaí agus ceadú tríd an líon cruinn "
-"faighteoirí a chlóscríobh."
-
+#: admin/settings.php:816
 msgid "Emoji images from WordPress.org"
 msgstr "Íomhánna emoji ó WordPress.org"
 
+#: admin/settings.php:820
 msgid ""
 "Do not load emoji images from WordPress.org; visitors see emoji in their own"
 " device font."
@@ -1763,6 +1258,7 @@ msgstr ""
 "Ná lódáil íomhánna emoji ó WordPress.org; feicfidh cuairteoirí emoji i gcló "
 "a ngléis féin."
 
+#: admin/settings.php:822
 msgid ""
 "WordPress swaps emoji for images hosted on WordPress.org in browsers without"
 " an emoji font, which sends the visitor's IP address to WordPress.org before"
@@ -1773,47 +1269,63 @@ msgstr ""
 "WordPress.org sula dtugtar aon toiliú. Cumasaithe de réir réamhshocraithe; "
 "ní dhéantar difear don riarthóir ná don eagarthóir."
 
-msgid "Remember the choice for (days)"
-msgstr "Cuimhnigh ar an rogha ar feadh (laethanta)"
+#: admin/settings.php:826
+msgid "Embed placeholders"
+msgstr "Ionadchoinneálaithe le haghaidh leabuithe"
 
+#: admin/settings.php:830
 msgid ""
-"Accepting and rejecting are both remembered this long; after that the banner"
-" asks again. 1 to 365 days, 365 by default."
+"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
+"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
+"\"allow\" button."
 msgstr ""
-"Cuimhnítear ar ghlacadh agus ar dhiúltú ar feadh an tréimhse seo; ina "
-"dhiaidh sin, fiafróidh an meirge arís. 1 go 365 lá; 365 mar réamhshocrú."
+"Cuir bac ar inneachar leabaithe (YouTube, Vimeo, Google Maps, leabuithe "
+"sóisialta, reCAPTCHA, agus eile) go dtí go dtugtar toiliú, agus taispeáin "
+"áitshealbhóir néata le cnaipe \"ceadaigh\"."
 
+#: admin/settings.php:835
+msgid "Embed consent category"
+msgstr "Catagóir toilithe do leabuithe"
+
+#: admin/settings.php:847
 msgid ""
-"The banner speaks the language of the page. When the page language is not "
-"one of the offered languages, show the banner in the visitor’s browser "
-"language instead."
+"Embeds are unblocked when the visitor grants this category (or clicks "
+"\"allow\" on the placeholder)."
 msgstr ""
-"Labhraíonn an bhratach teanga an leathanaigh. Mura bhfuil teanga an "
-"leathanaigh ar cheann de na teangacha a thairgtear, taispeáin an bhratach i "
-"dteanga an bhrabhsálaí atá ag an gcuairteoir ina háit."
+"Baintear an bac de leabuithe nuair a thugann an cuairteoir toiliú don "
+"chatagóir seo (nó nuair a chliceáiltear \"ceadaigh\" ar an "
+"ionadchoinneálaí)."
 
-msgid "Show more"
-msgstr "Taispeáin níos mó"
+#: admin/settings.php:852
+msgid "You can still block your own scripts manually:"
+msgstr "Is féidir leat do chuid scripteanna féin a bhlocáil de láimh fós:"
 
-msgid "\"Show more\" toggle under the shortened text on phones"
-msgstr "Téamh “Taispeáin níos mó” faoin téacs giorraithe ar fhóin"
+#: admin/settings.php:861
+msgid "Google Consent Mode v2"
+msgstr "Google Consent Mode v2"
 
-msgid "Show less"
-msgstr "Taispeáin níos lú"
+#: admin/settings.php:865
+msgid "Enable Google Consent Mode v2 signals"
+msgstr "Cumasaigh comharthaí Google Consent Mode v2"
 
-msgid "\"Show less\" toggle on phones"
-msgstr "Téamh “Taispeáin níos lú” ar fhóin"
-
+#: admin/settings.php:868
 msgid ""
-"Like the site (theme colours, font and corners; light and dark from the "
-"theme)"
+"Sets all consent signals to \"denied\" by default before consent, then "
+"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
+"ad_user_data, ad_personalization, functionality_storage, "
+"personalization_storage, security_storage)."
 msgstr ""
-"Meaitseáil leis an suíomh (dathanna an téama, cló agus coirnéil; éadrom agus"
-" dorcha ón téama)"
+"Socraíonn sé gach comhartha toilithe go \"denied\" de réir réamhshocraithe "
+"roimh thoiliú, agus ansin nuashonraíonn sé iad bunaithe ar rogha an "
+"chuairteora (ad_storage, analytics_storage, ad_user_data, "
+"ad_personalization, functionality_storage, personalization_storage, "
+"security_storage)."
 
+#: admin/settings.php:873
 msgid "Google tags before consent"
 msgstr "Clibeanna Google roimh thoiliú"
 
+#: admin/settings.php:878
 msgid ""
 "Basic: Google Analytics, Tag Manager and Google Ads wait until the visitor "
 "consents (recommended)"
@@ -1821,6 +1333,7 @@ msgstr ""
 "Bunúsach: fanann Google Analytics, Tag Manager agus Google Ads go dtí go "
 "dtugann an cuairteoir a thoiliú (molta)"
 
+#: admin/settings.php:882
 msgid ""
 "Advanced: Google tags load at once with every signal \"denied\" and send "
 "cookieless pings, which Google uses for conversion modelling"
@@ -1829,6 +1342,7 @@ msgstr ""
 "socraithe mar \"diúltaithe\" agus seolann siad piongaí gan fianáin, a "
 "úsáideann Google chun tiontuithe a shamhaltú"
 
+#: admin/settings.php:885
 msgid ""
 "Advanced mode sets no Google cookies before consent, but the visitor’s "
 "browser does contact Google. Other trackers wait for consent in both modes."
@@ -1837,9 +1351,11 @@ msgstr ""
 "déanann brabhsálaí an chuairteora teagmháil le Google. Fanann rianaithe eile"
 " go dtí go dtugtar toiliú sa dá mhód."
 
+#: admin/settings.php:889
 msgid "Microsoft consent signals"
 msgstr "Comharthaí toilithe Microsoft"
 
+#: admin/settings.php:893
 msgid ""
 "Send the choice to Microsoft Advertising (UET Consent Mode) and Microsoft "
 "Clarity"
@@ -1847,6 +1363,7 @@ msgstr ""
 "Seol an rogha chuig Microsoft Advertising (Mód Toilithe UET) agus Microsoft "
 "Clarity"
 
+#: admin/settings.php:895
 msgid ""
 "Microsoft requires these signals for visitors from the EEA, the UK and "
 "Switzerland. Both start as \"denied\" and follow the Marketing and "
@@ -1855,3 +1372,1496 @@ msgstr ""
 "Éilíonn Microsoft na comharthaí seo do chuairteoirí ón Limistéar Eorpach "
 "Eacnamaíoch, ón Ríocht Aontaithe agus ón Eilvéis. Tosaíonn an dá cheann mar "
 "\"diúltaithe\" agus leanann siad na catagóirí Margaíochta agus Staitisticí."
+
+#: admin/settings.php:899
+msgid "Remember the choice for (days)"
+msgstr "Cuimhnigh ar an rogha ar feadh (laethanta)"
+
+#: admin/settings.php:904
+msgid ""
+"Accepting and rejecting are both remembered this long; after that the banner"
+" asks again. 1 to 365 days, 365 by default."
+msgstr ""
+"Cuimhnítear ar ghlacadh agus ar dhiúltú ar feadh an tréimhse seo; ina "
+"dhiaidh sin, fiafróidh an meirge arís. 1 go 365 lá; 365 mar réamhshocrú."
+
+#: admin/settings.php:908
+msgid "Global Privacy Control (GPC)"
+msgstr "Rialú Príobháideachais Domhanda (GPC)"
+
+#: admin/settings.php:912
+msgid ""
+"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
+"visitors with GPC are automatically opted out and shown a visible "
+"confirmation (required by California from 2026)."
+msgstr ""
+"Tabhair aitheantas do chomhartha an Rialaithe Príobháideachais Dhomhanda "
+"(GPC) sa bhrabhsálaí. Sa mhód diúltaithe (SAM/CCPA), cuirtear rogha "
+"diúltaithe i bhfeidhm go huathoibríoch do chuairteoirí a bhfuil GPC acu agus"
+" taispeántar deimhniú infheicthe dóibh (riachtanach i gCalifornia ó 2026)."
+
+#: admin/settings.php:917
+msgid "CCPA / CPRA opt-out link"
+msgstr "Nasc rogha diúltaithe CCPA / CPRA"
+
+#: admin/settings.php:921
+msgid ""
+"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
+"mode."
+msgstr ""
+"Taispeáin nasc “Ná díol ná roinn mo chuid faisnéise pearsanta” sa mhód rogha"
+" an diúltaithe."
+
+#: admin/settings.php:926
+msgid "WP Consent API"
+msgstr "API Toilithe WP"
+
+#: admin/settings.php:930
+msgid ""
+"Register as the consent provider for the WP Consent API plugin and notify "
+"other plugins of the visitor’s choice (functional, preferences, statistics, "
+"marketing)."
+msgstr ""
+"Cláraigh mar sholáthraí toilithe don bhreiseán WP Consent API agus cuir "
+"breiseáin eile ar an eolas faoi rogha an chuairteora (feidhmiúil, "
+"sainroghanna, staitisticí, margaíocht)."
+
+#: admin/settings.php:947
+msgid "Local consent log"
+msgstr "Loga toilithe áitiúil"
+
+#: admin/settings.php:951
+msgid ""
+"Store a privacy-respecting proof of consent in your own database. No raw IP "
+"address is stored — only a salted, anonymised hash for de-duplication."
+msgstr ""
+"Stóráil cruthúnas ar thoiliú a thugann meas ar phríobháideachas i do "
+"bhunachar sonraí féin. Ní stóráiltear aon seoladh IP amh — ní stóráiltear "
+"ach hais shaillte, anaithnidithe le haghaidh dí-dhúblála."
+
+#: admin/settings.php:956
+msgid "Retention (days)"
+msgstr "Coinneáil (laethanta)"
+
+#: admin/settings.php:961
+msgid ""
+"Records older than this are deleted automatically. Set to 0 to keep records "
+"indefinitely."
+msgstr ""
+"Scriostar taifid níos sine ná seo go huathoibríoch. Socraigh go 0 chun "
+"taifid a choinneáil gan teorainn."
+
+#: admin/settings.php:977
+msgid "Export settings"
+msgstr "Socruithe a easpórtáil"
+
+#: admin/settings.php:978
+msgid "Download all settings as a JSON file to reuse on another site."
+msgstr "Íoslódáil gach socrú mar chomhad JSON le hathúsáid ar shuíomh eile."
+
+#: admin/settings.php:981 includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "Socruithe a easpórtáil (JSON)"
+
+#: admin/settings.php:1005 admin/settings.php:1013
+msgid "Import settings"
+msgstr "Iompórtáil socruithe"
+
+#: admin/settings.php:1012
+msgid "Importing overwrites your current settings."
+msgstr "Déanfaidh iompórtáil do shocruithe reatha a fhorscríobh."
+
+#: admin/settings.php:1043
+msgid "Auto by region"
+msgstr "Uathoibríoch de réir réigiúin"
+
+#: admin/settings.php:1044
+msgid "Opt-in everywhere"
+msgstr "Rogha isteach i ngach áit"
+
+#: admin/settings.php:1045
+msgid "Opt-out everywhere"
+msgstr "Rogha an diúltaithe i ngach áit"
+
+#: admin/settings.php:1058
+msgid "Your consent banner is live"
+msgstr "Tá do mheirge toilithe i bhfeidhm"
+
+#: admin/settings.php:1059
+msgid ""
+"It works out of the box with GDPR-ready defaults — an equal Reject button "
+"and non-essential cookies blocked until consent."
+msgstr ""
+"Oibríonn sé láithreach le réamhshocruithe atá réidh don GDPR — cnaipe "
+"Diúltaigh ar comhchéim agus fianáin neamhriachtanacha blocáilte go dtí go "
+"dtugtar toiliú."
+
+#: admin/settings.php:1063
+msgid "Legal mode"
+msgstr "Mód dlíthiúil"
+
+#: admin/settings.php:1067
+msgid "Consent Mode v2"
+msgstr "Mód toilithe v2"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "On"
+msgstr "Ar siúl"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "Off"
+msgstr "Múchta"
+
+#: admin/settings.php:1071
+msgid "Auto-block trackers"
+msgstr "Cuir bac go huathoibríoch ar lorgairí"
+
+#: admin/settings.php:1075
+msgid "Policy URL"
+msgstr "URL an pholasaí"
+
+#: admin/settings.php:1077
+msgid "Set"
+msgstr "Socraigh"
+
+#: admin/settings.php:1079
+msgid "Add your privacy policy link"
+msgstr "Cuir nasc le do pholasaí príobháideachais leis"
+
+#: admin/settings.php:1099
+msgid "Recent consent records"
+msgstr "Taifid toilithe le déanaí"
+
+#. translators: %d: total number of consent records.
+#: admin/settings.php:1104
+#, php-format
+msgid "Total records: %d (showing the 50 most recent)."
+msgstr "Líon iomlán na dtaifead: %d (na 50 is déanaí á dtaispeáint)."
+
+#: admin/settings.php:1109
+msgid "Export CSV"
+msgstr "CSV a easpórtáil"
+
+#: admin/settings.php:1115
+msgid "Date (UTC)"
+msgstr "Dáta (UTC)"
+
+#: admin/settings.php:1116
+msgid "Method"
+msgstr "Modh"
+
+#: admin/settings.php:1120
+msgid "Region"
+msgstr "Réigiún"
+
+#: admin/settings.php:1125
+msgid "No consent records yet."
+msgstr "Níl aon taifid toilithe ann fós."
+
+#: admin/statistics-tab.php:27 admin/statistics-tab.php:174
+msgid "No data yet."
+msgstr "Níl aon sonraí ann fós."
+
+#: admin/statistics-tab.php:59
+msgid "Today"
+msgstr "Inniu"
+
+#: admin/statistics-tab.php:60
+msgid "Yesterday"
+msgstr "Inné"
+
+#: admin/statistics-tab.php:61
+msgid "Last 7 days"
+msgstr "Na 7 lá seo caite"
+
+#: admin/statistics-tab.php:62
+msgid "Last 30 days"
+msgstr "Na 30 lá seo caite"
+
+#: admin/statistics-tab.php:63
+msgid "Last 365 days"
+msgstr "Na 365 lá seo caite"
+
+#: admin/statistics-tab.php:72
+msgid "Windows"
+msgstr "Windows"
+
+#: admin/statistics-tab.php:73
+msgid "macOS"
+msgstr "macOS"
+
+#: admin/statistics-tab.php:74
+msgid "Linux"
+msgstr "Linux"
+
+#: admin/statistics-tab.php:75
+msgid "Android"
+msgstr "Android"
+
+#: admin/statistics-tab.php:76
+msgid "iOS"
+msgstr "iOS"
+
+#: admin/statistics-tab.php:77 admin/statistics-tab.php:197
+msgid "Other"
+msgstr "Eile"
+
+#: admin/statistics-tab.php:83
+msgid ""
+"Private, cookieless statistics stored only in your own database. They are "
+"fully aggregated — no IP address, no visitor identifier and no personal data"
+" is ever recorded. Because of that, these statistics do not by themselves "
+"require consent."
+msgstr ""
+"Staitisticí príobháideacha gan fianáin, a stóráiltear i do bhunachar sonraí "
+"féin amháin. Déantar iad a chomhiomlánú go hiomlán — ní thaifeadtar seoladh "
+"IP, aitheantóir cuairteora ná aon sonraí pearsanta riamh. Dá bhrí sin, ní "
+"éilíonn na staitisticí seo toiliú astu féin."
+
+#: admin/statistics-tab.php:88
+msgid ""
+"Statistics are currently turned off. Enable “Collect anonymous statistics” "
+"in the General tab to start collecting aggregated numbers."
+msgstr ""
+"Tá staitisticí múchta faoi láthair. Cumasaigh “Bailigh staitisticí "
+"anaithnide” sa chluaisín Ginearálta chun tosú ar uimhreacha comhiomlánaithe "
+"a bhailiú."
+
+#: admin/statistics-tab.php:113
+msgid "Overview"
+msgstr "Forbhreathnú"
+
+#: admin/statistics-tab.php:117
+msgid "Period"
+msgstr "Tréimhse"
+
+#: admin/statistics-tab.php:118
+msgid "Banner shown"
+msgstr "Meirge taispeánta"
+
+#: admin/statistics-tab.php:121
+msgid "Manage opened"
+msgstr "Osclaíodh an painéal bainistithe"
+
+#: admin/statistics-tab.php:122
+msgid "Accept rate"
+msgstr "Ráta glactha"
+
+#: admin/statistics-tab.php:160
+msgid "Engagement (last 30 days)"
+msgstr "Rannpháirtíocht (30 lá anuas)"
+
+#: admin/statistics-tab.php:163
+msgid "Average time to decision"
+msgstr "Meán-am go dtí cinneadh"
+
+#. translators: %s: number of seconds, e.g. 4.2.
+#: admin/statistics-tab.php:169
+#, php-format
+msgid "%s seconds (from banner shown to the visitor’s choice)."
+msgstr ""
+"%s soicind (ón uair a thaispeántar an meirge go dtí rogha an chuairteora)."
+
+#: admin/statistics-tab.php:179
+msgid "Language switches"
+msgstr "Lasca teanga"
+
+#: admin/statistics-tab.php:186
+msgid "Devices"
+msgstr "Gléasanna"
+
+#: admin/statistics-tab.php:190
+msgid "Operating systems"
+msgstr "Córais oibriúcháin"
+
+#: admin/statistics-tab.php:194
+msgid "Browser languages"
+msgstr "Teangacha an bhrabhsálaí"
+
+#: admin/statistics-tab.php:226
+msgid ""
+"Benchmark sharing is on. Your first comparison will appear here after the "
+"weekly report has run."
+msgstr ""
+"Tá comhroinnt tagarmharcála cumasaithe. Beidh do chéad chomparáid le "
+"feiceáil anseo tar éis don tuarascáil sheachtainiúil rith."
+
+#: admin/statistics-tab.php:238
+msgid "How you compare"
+msgstr "Mar a sheasann tú i gcomparáid"
+
+#. translators: 1: this site's accept rate, 2: the average accept rate across
+#. opted-in sites.
+#: admin/statistics-tab.php:244
+#, php-format
+msgid ""
+"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
+" sites is %2$s%%."
+msgstr ""
+"Is é do ráta glactha le 7 lá anuas ná %1$s%%. Is é an meán ar fud na "
+"suíomhanna a roghnaigh páirt a ghlacadh ná %2$s%%."
+
+#. translators: %s: the average accept rate across opted-in sites.
+#: admin/statistics-tab.php:253
+#, php-format
+msgid ""
+"The average accept rate across opted-in sites is %s%%. Yours will show here "
+"once visitors start choosing."
+msgstr ""
+"Is é %s%% an meánráta glactha ar fud na suíomhanna a ghlac páirt. "
+"Taispeánfar do ráta féin anseo nuair a thosóidh cuairteoirí ag roghnú."
+
+#: includes/competitors.php:166
+msgid ""
+"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
+"categories can be brought over. The banner texts here start from Lynbro's "
+"own, translated defaults."
+msgstr ""
+"Coinníonn Cookiebot téacsanna a bhrataí i do chuntas Cookiebot, mar sin ní "
+"féidir ach na catagóirí a aistriú. Tosaíonn na téacsanna brataí anseo ó na "
+"réamhshocruithe aistrithe féin de chuid Lynbro."
+
+#: includes/competitors.php:168
+msgid ""
+"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
+"categories map to Preferences, Statistics and Marketing; set your texts on "
+"the Languages tab."
+msgstr ""
+"Coinníonn Borlabs Cookie a shocruithe ina fhormáid féin, nach léitear. "
+"Freagraíonn a chatagóirí do Roghanna, Staitisticí agus Margaíocht; socraigh "
+"do théacsanna sa chluaisín Teangacha."
+
+#. translators: %s: name of the other consent plugin, e.g. Complianz.
+#: includes/competitors.php:249
+#, php-format
+msgid "%s is active, so Lynbro Cookie Consent stays silent."
+msgstr "Tá %s gníomhach, mar sin fanann Lynbro Cookie Consent ina thost."
+
+#: includes/competitors.php:251
+msgid ""
+"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
+"keeps no consent records while the other plugin is active."
+msgstr ""
+"Ní fheiceann cuairteoirí ach bratach amháin, ní dhá cheann: ní thaispeántar "
+"ár gceann féin, ní bhacann sé aon scripteanna agus ní choinníonn sé taifid "
+"toilithe fad atá an breiseán eile gníomhach."
+
+#: includes/competitors.php:254
+msgid "See what can be brought over"
+msgstr "Féach cad is féidir a aistriú"
+
+#. translators: %s: list of languages.
+#: includes/competitors.php:268
+#, php-format
+msgid "Banner texts in: %s"
+msgstr "Téacsanna brataí in: %s"
+
+#. translators: %s: list of category keys.
+#: includes/competitors.php:272
+#, php-format
+msgid "Categories: %s"
+msgstr "Catagóirí: %s"
+
+#. translators: %s: address of the cookie or privacy policy.
+#: includes/competitors.php:276
+#, php-format
+msgid "Policy link: %s"
+msgstr "Nasc chuig an mbeartas: %s"
+
+#. translators: %s: name of the other consent plugin.
+#: includes/competitors.php:286
+#, php-format
+msgid "Bring over the texts and categories from %s"
+msgstr "Aistrigh na téacsanna agus na catagóirí ó %s"
+
+#: includes/competitors.php:288
+msgid ""
+"Nothing of the other plugin is changed. After bringing them over, check the "
+"result here, then deactivate the other plugin: our banner takes over from "
+"that moment."
+msgstr ""
+"Ní athraítear aon rud sa bhreiseán eile. Tar éis duit iad a aistriú, "
+"seiceáil an toradh anseo, ansin díghníomhachtaigh an breiseán eile: "
+"glacfaidh ár mbratach seilbh air ón bpointe sin."
+
+#: includes/consent-log.php:205
+msgid "Consent logging is disabled."
+msgstr "Tá logáil toilithe díchumasaithe."
+
+#: includes/consent-log.php:209 includes/stats.php:166
+msgid "Invalid security token."
+msgstr "Comhartha slándála neamhbhailí."
+
+#: includes/consent-log.php:212
+msgid "Too many requests."
+msgstr "An iomarca iarratas."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:227
+#, php-format
+msgid "Content from %s is blocked"
+msgstr "Tá bac ar ábhar ó %s"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:229
+#, php-format
+msgid ""
+"To view this content from %s, you need to accept the relevant cookies. The "
+"provider may set cookies and collect personal data."
+msgstr ""
+"Chun an t-ábhar seo ó %s a fheiceáil, ní mór duit glacadh leis na fianáin "
+"ábhartha. Féadfaidh an soláthraí fianáin a shocrú agus sonraí pearsanta a "
+"bhailiú."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:231
+#, php-format
+msgid "Load content from %s"
+msgstr "Luchtaigh ábhar ó %s"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:233
+#, php-format
+msgid "Always allow %s"
+msgstr "Ceadaigh %s i gcónaí"
+
+#: includes/feedback.php:22
+msgid "Feedback on this plugin"
+msgstr "Aiseolas ar an mbreiseán seo"
+
+#: includes/feedback.php:23
+msgid "Idea for a new feature or plugin"
+msgstr "Smaoineamh ar ghné nua nó ar bhreiseán nua"
+
+#: includes/feedback.php:24
+msgid "Report a bug"
+msgstr "Tuairiscigh fabht"
+
+#: includes/feedback.php:124
+msgid "Thank you! Your message was sent."
+msgstr "Go raibh maith agat! Seoladh do theachtaireacht."
+
+#: includes/feedback.php:125
+msgid "Please enter a message before sending."
+msgstr "Cuir teachtaireacht isteach sula seolfaidh tú í, le do thoil."
+
+#: includes/feedback.php:126
+msgid "Sorry, the message could not be sent. Please try again later."
+msgstr ""
+"Ár leithscéal, ní fhéadfaí an teachtaireacht a sheoladh. Déan iarracht eile "
+"níos déanaí."
+
+#: includes/i18n-ondemand.php:370
+msgid "Language downloaded and activated."
+msgstr "Íoslódáladh agus gníomhachtaíodh an teanga."
+
+#: includes/i18n-ondemand.php:371
+msgid ""
+"Preparing your language… This can take about a minute the first time. It "
+"will be added automatically — you can keep working."
+msgstr ""
+"Tá do theanga á hullmhú… Seans go dtógfaidh sé seo thart ar nóiméad an chéad"
+" uair. Cuirfear í leis go huathoibríoch — is féidir leat leanúint ar aghaidh"
+" ag obair."
+
+#: includes/i18n-ondemand.php:372
+msgid ""
+"Sorry, that language could not be fetched right now. Please try again later."
+msgstr ""
+"Ár leithscéal, ní fhéadfaí an teanga sin a fháil faoi láthair. Déan iarracht"
+" eile níos déanaí."
+
+#: includes/i18n-ondemand.php:373
+msgid "Please choose a valid language code."
+msgstr "Roghnaigh cód teanga bailí, le do thoil."
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:417
+#, php-format
+msgid "Language ready and activated: %s"
+msgstr "Tá an teanga réidh agus gníomhachtaithe: %s"
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:429
+#, php-format
+msgid "Could not prepare: %s. Please try again later."
+msgstr "Níorbh fhéidir é a ullmhú: %s. Bain triail eile as níos déanaí."
+
+#: includes/import-export.php:102
+msgid "Settings imported successfully."
+msgstr "Iompórtáladh na socruithe go rathúil."
+
+#: includes/import-export.php:103
+msgid "No file was uploaded."
+msgstr "Níor uaslódáladh aon chomhad."
+
+#: includes/import-export.php:104
+msgid "Please upload a .json settings file."
+msgstr "Uaslódáil comhad socruithe .json, le do thoil."
+
+#: includes/import-export.php:105
+msgid "The file does not contain valid Lynbro Cookie Consent settings."
+msgstr "Níl socruithe bailí Lynbro Cookie Consent sa chomhad seo."
+
+#: includes/languages.php:299
+msgid "Manage-preferences button"
+msgstr "Cnaipe “Bainistigh sainroghanna”"
+
+#: includes/languages.php:302 public/banner.php:699
+msgid "Save preferences"
+msgstr "Sábháil sainroghanna"
+
+#: includes/languages.php:303
+msgid "Save-preferences button"
+msgstr "Cnaipe Sábháil sainroghanna"
+
+#: includes/languages.php:306 public/banner.php:648
+msgid "Read more"
+msgstr "Léigh tuilleadh"
+
+#: includes/languages.php:307
+msgid "\"Read more\" link"
+msgstr "Nasc \"Léigh tuilleadh\""
+
+#: includes/languages.php:310 public/banner.php:645
+msgid "Show more"
+msgstr "Taispeáin níos mó"
+
+#: includes/languages.php:311
+msgid "\"Show more\" toggle under the shortened text on phones"
+msgstr "Téamh “Taispeáin níos mó” faoin téacs giorraithe ar fhóin"
+
+#: includes/languages.php:314
+msgid "Show less"
+msgstr "Taispeáin níos lú"
+
+#: includes/languages.php:315
+msgid "\"Show less\" toggle on phones"
+msgstr "Téamh “Taispeáin níos lú” ar fhóin"
+
+#: includes/languages.php:319
+msgid "\"Always on\" badge on necessary cookies"
+msgstr "Suaitheantas \"I gcónaí ar siúl\" ar fhianáin riachtanacha"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:328
+#, php-format
+msgid "Category “%s” — name"
+msgstr "Catagóir “%s” — ainm"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:333
+#, php-format
+msgid "Category “%s” — description"
+msgstr "Catagóir “%s” — tuairisc"
+
+#: includes/languages.php:585
+msgid "Language settings saved."
+msgstr "Sábháladh socruithe teanga."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "Ár mbreiseáin"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "Optamú Íomhá"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Tiontaigh go WebP agus AVIF, athraigh íomhánna ró-mhóra agus luchtú "
+"leisciúil — go léir ar do fhreastalaí féin."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "Stiúideo AI"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Scríobh agus maisigh poist le AI ar do eochair OpenAI féin — ar chostas, gan"
+" aon chreidmheasanna idir eatarthu."
+
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "Anailísíocht"
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Anailísíocht féin-óstáilte, gan fianáin, le tonnadóirí. Ní fhágann sonraí "
+"cuairteoirí do bhunachar sonraí riamh."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "Clibeanna"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel agus níos mó gan cód — fanann gach "
+"clib le toiliú."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "Foirmeacha"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Foirm le hiontrálacha sábháilte saor in aisce gan teorainn, loighic "
+"choinníollach ar an bhfreastalaí, agus webhooks sínithe."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "Fíoraigh"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Gabh fearainn ríomhphoist mílitrithe agus uimhreacha gutháin míchearta, agus"
+" deimhnigh le cód aon-uaire trí ríomhphost nó SMS."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "Taisce"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Glanadh iontaofa do thaisce nginx FastCGI agus taisce réada Redis, le gach "
+"glanadh fíoraithe i gcoinne na taisce féin."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "Áirithintí"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Áirithintí coinne do ghnólacht amháin ar do fhreastalaí féin: seirbhísí, "
+"foireann, sceidil, meabhrúcháin agus aistriú aon chliceáil ó Amelia."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "Aistrigh"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Rith do shuíomh i roinnt teangacha, le haistriúchán meaisín ar do eochair "
+"OpenAI féin — gan méadracht, gan díol focal."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "Cnaipí Teagmhála"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, teileafón agus comhrá beo in aon chnaipe tapa amháin — "
+"ní lódáiltear scripteanna comhrá go dtí go n-iarrann cuairteoir iad."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "Sciath"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Ceanntásca slándála, HTTPS le HSTS, balla dóiteáin beag i gcoinne ionsaithe "
+"agus na lasca cruaite atá riachtanach do gach suíomh."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "Frith-Spam"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Seiceálacha spam ar do fhreastalaí féin. Gan cuntas, gan síntiús, míníonn "
+"gach bloc cén fáth — agus ní chailltear teachtaireacht ar bith atá "
+"coinnithe."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "Garda Logála Isteach"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"Bog wp-login.php, teorainnigh logálacha isteach teipthe agus cuir dhá-"
+"fhachtóir bunaithe ar aip leis — le trí bhealach isteach ar ais."
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"Meirge GDPR agus ePrivacy le Consent Mode v2, cnaipe Diúltaigh chomh "
+"feiceálach céanna agus 35 teanga."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "Log Gníomhaíochta"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Cé a rinne cad, cathain agus ó cá háit — scríofa ar do fhreastalaí féin, in-"
+"innéanta, in-easpórtáilte, agus scriosta de réir do sceidil."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "Coinneáil Sonraí"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Aimsigh cá bhfuil sonraí pearsanta i do bhunachar sonraí, ansin scrios de "
+"réir sceidil — le rith tirim roimh gach scriosadh."
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Scanáil gach leathanach i gcoinne WCAG 2.2 AA agus ceartaigh cad is féidir a"
+" cheartú go sábháilte. Gan forleagan, gan teorainn leathanach."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "Seiceáil Suímh"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"Seiceáil láithreáin ghréasáin saor in aisce do do chuairteoirí: HTTPS, "
+"ceanntásca, fianáin roimh thoiliú, inrochtaineacht, SPF/DKIM/DMARC — "
+"tuairisc ar an scáileán."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "Sinsearach"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Sinsearach éadrom le scéimre LocalBusiness saor in aisce, léarscáileanna "
+"suímh agus cártaí sóisialta. Ní sheoltar sonraí abhaile."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "Seoltóir SMTP"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"Ríomhphost WordPress trí do fhreastalaí SMTP féin — le log r-phoist, "
+"athsheoladh, nasc cúltaca agus foláirimh teipe."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "Nuachtlitir"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"Nuachtlitreacha féinóstáilte le seoladh slán: taifid toilithe, tástáil tar "
+"éis na heagarthóireachta deireanaí agus ceadú tríd an líon cruinn "
+"faighteoirí a chlóscríobh."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "Fotha Sóisialta"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr ""
+"Fotha Instagram ar do shuíomh gan aon chomhartha Meta stóráilte i WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "Taisce Léirmheasanna"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "Taispeáin do léirmheasanna Google gan eochair API a chur i WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "Naisc"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Aimsigh naisc bhriste agus bainistigh atreoruithe ar do fhreastalaí féin, le"
+" cúis gach cinneadh."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Uathlíonadh Danadresse"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"Uathchomhlánú agus bailíochtú seoltaí Danmhairge do WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable agus EDD."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Cuardach Soge"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Cuardaigh feithiclí Danmhargacha (DMR) agus cuideachtaí (CVR) de réir uimhir"
+" chláraithe, VIN nó CVR."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "Seiceáil CVR"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"Seiceáil B2B Danmhargach do WooCommerce: réamhlíonadh cuideachta CVR, "
+"bailíochtú CVR/EU-VAT (VIES) agus réimse EAN/GLN."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "Loingseoireacht Danmhargach"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Roghnú pointe bailithe saor in aisce do PostNord agus GLS Denmark ag an "
+"tseiceáil amach WooCommerce, móide modhanna loingseoireachta glana."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "Fíordheimhniú API"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"Tóicinn Gréasáin JSON don REST API is féidir leat a chur ar ceal i ndáiríre,"
+" le scóip agus dialann diúltaithe."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "Níl ceadanna leordhóthanacha agat."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Breiseáin Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Breiseáin WordPress flaithiúla, príobháideacht ar dtús — tógtha sa "
+"Danmhairg. Croí-shamhlacha saor in aisce, gan creidiúintí, fanann do shonraí"
+" ar do shuíomh."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Tuilleadh ó Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"An chuid eile den tsraith. Tá marc ar a bhfuil cheana ar an suíomh seo; ní "
+"shuiteáiltear tada gan do chead."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "Gníomhach"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "Suiteáilte"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "Ar WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "Ag teacht go luath"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "Gníomhachtaigh"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "Suiteáil anois"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "Féach ar WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "Tuilleadh eolais"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "Maidir le Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Tógann Lynbro breiseáin WordPress fíor-saor, príobháideacht ar dtús le croí-"
+"shamhlacha flaithiúla — gan creidiúintí, gan ballaí pá ar na bunrudaí, do "
+"shonraí ar do shuíomh féin. Déanta sa Danmhairg."
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "Mol gné nó tuairiscigh fabht"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Osclaíonn aiseolas ár mbóthar poiblí ar plugins.lynbro.dk i gcluaisín nua — "
+"ní sheoltar tada ó do shuíomh."
+
+#. translators: 1: version number, 2: plugin folder name, 3: number of
+#. distinct versions found.
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Comhpháirteanna roinnte Lynbro v%1$s, soláthraithe ag %2$s (is nuaí de %3$d "
+"leagan ar an suíomh seo)."
+
+#. translators: %s: plugin name.
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "An bhfuil %s ag déanamh a chuid oibre?"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Tá sé in úsáid agat le cúpla seachtain anois. Má oibríonn sé duit, "
+"cabhraíonn léirmheas gairid ar WordPress.org le húinéirí eile é a aimsiú — "
+"fiú léirmheasanna macánta, criticiúla."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Tá sé in úsáid agat le cúpla seachtain anois. Má oibríonn sé duit — nó má tá"
+" rud éigin ar iarraidh — inis dúinn ar ár mbóthar poiblí. Sin mar a "
+"roghnaímid cad a thógfaimid ina dhiaidh seo."
+
+#: includes/lynbro-core/lynbro-core.php:1361 includes/onboarding.php:114
+msgid "Write a review"
+msgstr "Scríobh léirmheas"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(osclaíonn i gcluaisín nua)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "Roinn aiseolas"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "B'fhéidir níos déanaí"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "Ná fiafraigh arís"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "Rud éigin nach bhfuil ag obair? Iarr cabhair"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "Tá WooCommerce gníomhach"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "tá breiseán foirme gníomhach"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "tá an suíomh socraithe don Danmhairg"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "tá tuairimí oscailte"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "tá clibeanna rianaithe gníomhach"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "is féidir le cuairteoirí cuntais a chruthú"
+
+#. translators: %l: list of reasons, e.g. "WooCommerce is active and the site
+#. is set up for Denmark".
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "Moladh mar gheall ar %l."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "Moladh don suíomh seo"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "Folaigh moltaí"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Breiseáin eile Lynbro a oireann don méid a úsáideann an suíomh seo. Ní "
+"shuiteáiltear tada mura gcliceálann tú."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "Gach breiseán Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Roghnaithe as an méid atá in úsáid cheana ar an suíomh seo — léite ar an "
+"suíomh seo, ní sheoltar tada áit ar bith eile."
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Easpórtáil socruithe an bhreiseáin seo mar chúltaca JSON, nó athshocraigh "
+"iad go réamhshocruithe. 100% logánta — ní fhágann aon sonraí do shuíomh."
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "Athshocrú gach socrú go réamhshocruithe?"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "Athshocraigh go réamhshocruithe"
+
+#: includes/onboarding.php:30 includes/presets.php:66
+msgid "Settings"
+msgstr "Socruithe"
+
+#: includes/onboarding.php:110
+msgid ""
+"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
+"owners find it. No pressure — only if you have a minute."
+msgstr ""
+"An dtaitníonn Lynbro Cookie Consent leat? Cabhraíonn léirmheas gearr macánta"
+" le húinéirí suíomhanna eile é a aimsiú. Gan aon bhrú — más féidir leat "
+"nóiméad a spáráil."
+
+#: includes/onboarding.php:117
+msgid "No thanks, don’t show this again"
+msgstr "Níl, go raibh maith agat, ná taispeáin é seo arís"
+
+#: includes/options.php:60 includes/presets.php:204
+msgid "Necessary"
+msgstr "Riachtanach"
+
+#: includes/options.php:61
+msgid ""
+"Required for the website to function and cannot be switched off. They are "
+"usually set in response to actions you make, such as setting privacy "
+"preferences or logging in."
+msgstr ""
+"Tá siad riachtanach le go bhfeidhmeoidh an suíomh gréasáin agus ní féidir "
+"iad a mhúchadh. De ghnáth, socraítear iad mar fhreagairt ar ghníomhartha a "
+"dhéanann tú, amhail sainroghanna príobháideachais a shocrú nó logáil "
+"isteach."
+
+#: includes/options.php:66
+msgid "Preferences"
+msgstr "Sainroghanna"
+
+#: includes/options.php:67
+msgid ""
+"Allow the website to remember choices you make (such as language or region) "
+"to provide enhanced, personalized features."
+msgstr ""
+"Lig don suíomh gréasáin cuimhneamh ar na roghanna a dhéanann tú (amhail "
+"teanga nó réigiún) chun gnéithe feabhsaithe pearsantaithe a chur ar fáil."
+
+#: includes/options.php:73
+msgid ""
+"Help us understand how visitors interact with the website by collecting and "
+"reporting information anonymously."
+msgstr ""
+"Cabhraigh linn tuiscint a fháil ar an gcaoi a n-idirghníomhaíonn cuairteoirí"
+" leis an suíomh gréasáin trí fhaisnéis a bhailiú agus a thuairisciú go "
+"hanaithnid."
+
+#: includes/options.php:78 includes/presets.php:212
+msgid "Marketing"
+msgstr "Margaíocht"
+
+#: includes/options.php:79
+msgid ""
+"Used to track visitors across websites to display relevant advertising and "
+"measure campaign effectiveness."
+msgstr ""
+"Úsáidtear é chun cuairteoirí a rianú ar fud suíomhanna gréasáin chun "
+"fógraíocht ábhartha a thaispeáint agus éifeachtacht feachtas a thomhas."
+
+#: includes/options.php:287
+msgid "We value your privacy"
+msgstr "Is mór againn do phríobháideachas"
+
+#: includes/options.php:302
+msgid ""
+"We use cookies to enhance your browsing experience, serve personalized "
+"content and analyze our traffic. You can accept all cookies, reject non-"
+"essential ones, or manage your preferences."
+msgstr ""
+"Úsáidimid fianáin chun d’eispéireas brabhsála a fheabhsú, ábhar "
+"pearsantaithe a chur ar fáil agus ár dtrácht a anailísiú. Is féidir leat "
+"glacadh le gach fianán, na cinn neamhriachtanacha a dhiúltú, nó do "
+"shainroghanna a bhainistiú."
+
+#: includes/options.php:557 includes/presets.php:224 includes/shortcode.php:32
+msgid "Cookie settings"
+msgstr "Socruithe fianán"
+
+#: includes/presets.php:56
+msgid ""
+"We only use cookies that the site needs to work and to remember your choices"
+" (such as language). Our visitor statistics are cookie-free and store "
+"nothing on your device. We do not use cookies for marketing or to follow you"
+" across other sites."
+msgstr ""
+"Ní úsáidimid ach fianáin a theastaíonn ón suíomh chun feidhmiú agus chun do "
+"roghanna a mheabhrú (amhail an teanga). Ní úsáideann ár staitisticí "
+"cuairteoirí fianáin agus ní stórálann siad aon rud ar do ghléas. Ní "
+"úsáidimid fianáin le haghaidh margaíochta ná chun tú a rianú ar shuíomhanna "
+"eile."
+
+#: includes/presets.php:57
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat, the provider sets its own cookies — only if you say yes. Our "
+"statistics are cookie-free."
+msgstr ""
+"Feidhmíonn an suíomh gan fianáin seachas na cinn riachtanacha. Más mian leat"
+" an comhrá a úsáid, socraíonn an soláthraí a fhianáin féin — ach amháin má "
+"thugann tú cead. Ní úsáideann ár staitisticí fianáin."
+
+#: includes/presets.php:58
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to "
+"watch videos and maps, the provider sets its own cookies — only if you say "
+"yes. Our statistics are cookie-free."
+msgstr ""
+"Feidhmíonn an suíomh gan fianáin seachas na cinn riachtanacha. Más mian leat"
+" féachaint ar fhíseáin agus ar léarscáileanna, socraíonn an soláthraí a "
+"fhianáin féin — ach amháin má thugann tú cead. Ní úsáideann ár staitisticí "
+"fianáin."
+
+#: includes/presets.php:59
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat or watch videos and maps, the provider sets its own cookies — only"
+" if you say yes. Our statistics are cookie-free."
+msgstr ""
+"Feidhmíonn an suíomh gan fianáin seachas na cinn riachtanacha. Más mian leat"
+" an comhrá a úsáid nó féachaint ar fhíseáin agus ar léarscáileanna, "
+"socraíonn an soláthraí a fhianáin féin — ach amháin má thugann tú cead. Ní "
+"úsáideann ár staitisticí fianáin."
+
+#: includes/presets.php:62
+msgid "Cookies on this site"
+msgstr "Fianáin ar an suíomh seo"
+
+#: includes/presets.php:64
+msgid "Allow"
+msgstr "Ceadaigh"
+
+#: includes/presets.php:65
+msgid "Decline"
+msgstr "Diúltaigh"
+
+#: includes/presets.php:79 includes/presets.php:210
+msgid "Chat"
+msgstr "Comhrá"
+
+#: includes/presets.php:80
+msgid ""
+"The chat is run by an outside provider. It loads, and sets the provider's "
+"cookies, only when you allow it."
+msgstr ""
+"Tá an comhrá á reáchtáil ag soláthraí seachtrach. Ní lódálfar é ná ní "
+"shocróidh sé fianáin an tsoláthraí go dtí go gceadóidh tú é."
+
+#: includes/presets.php:83 includes/presets.php:211
+msgid "Content from others (video, maps)"
+msgstr "Ábhar ó fhoinsí eile (físeáin, léarscáileanna)"
+
+#: includes/presets.php:84
+msgid ""
+"Videos and maps come from their providers, who set their own cookies. They "
+"load only when you allow them; until then you see a placeholder."
+msgstr ""
+"Tagann físeáin agus léarscáileanna óna soláthraithe, a shocraíonn a "
+"bhfianáin féin. Ní lódálfar iad go dtí go gceadóidh tú iad; go dtí sin, "
+"feicfidh tú ionadchoinneálaí."
+
+#: includes/presets.php:200
+msgid ""
+"This page lists what the site stores on your device and why. Cookies from "
+"outside services are set only after you allow them."
+msgstr ""
+"Liostaítear ar an leathanach seo an méid a stórálann an suíomh ar do ghléas "
+"agus an fáth a stóráiltear é. Ní shocraítear fianáin ó sheirbhísí "
+"seachtracha go dtí go gceadaíonn tú iad."
+
+#: includes/presets.php:205
+msgid "remembers your cookie choice; set only when you make one."
+msgstr ""
+"cuimhníonn sé ar do rogha fianán; ní shocraítear é go dtí go ndéanann tú "
+"rogha."
+
+#: includes/presets.php:206
+msgid "remembers the language you chose; set only when you pick one."
+msgstr ""
+"cuimhníonn sé ar an teanga a roghnaigh tú; ní shocraítear é go dtí go "
+"roghnaíonn tú ceann."
+
+#: includes/presets.php:221
+msgid "only after you allow it."
+msgstr "ach amháin tar éis duit é a cheadú."
+
+#: includes/stats.php:156
+msgid "Statistics are disabled."
+msgstr "Tá staitisticí díchumasaithe."
+
+#: includes/telemetry.php:65
+msgid "Once Weekly"
+msgstr "Uair sa tseachtain"
+
+#: public/banner.php:184
+msgid ""
+"We detected a Global Privacy Control signal and automatically opted you out "
+"of non-essential cookies."
+msgstr ""
+"Bhraith muid comhartha Rialaithe Príobháideachais Dhomhanda agus diúltaíodh "
+"go huathoibríoch d’fhianáin neamhriachtanacha ar do shon."
+
+#: public/banner.php:185 public/banner.php:633
+msgid "Choose language"
+msgstr "Roghnaigh teanga"
+
+#: public/banner.php:659
+msgid "Do Not Sell or Share My Personal Information"
+msgstr "Ná díol ná comhroinn mo chuid faisnéise pearsanta"
+
+msgid "Box only from screen width (px, 0 = always)"
+msgstr "Bosca amháin ó leithead scáileáin (px, 0 = i gcónaí)"
+
+msgid ""
+"On narrower screens the box becomes the bottom bar. For example 980: a box "
+"on desktops, the bar on tablets and phones."
+msgstr ""
+"Ar scáileáin níos cúinge, athraíonn an bosca go barra ag an mbun. Mar "
+"shampla, 980: bosca ar ríomhairí deisce, barra ar tháibléid agus ar fhóin."
+
+msgid "General texts (earlier versions)"
+msgstr "Téacsanna ginearálta (leaganacha níos luaithe)"
+
+msgid "Chat (%s)"
+msgstr "Comhrá (%s)"
+
+msgid "Statistics (%s)"
+msgstr "Staitisticí (%s)"
+
+msgid ""
+"Counts visits and how the site is used. The provider loads, and sets its "
+"cookies, only when you allow it."
+msgstr ""
+"Comhairtear cuairteanna agus déantar taifead ar an gcaoi a n-úsáidtear an "
+"suíomh. Ní lódálann an soláthraí agus ní shocraíonn sé fianáin go dtí go "
+"gceadaíonn tú é."
+
+msgid "Advertising and content from others (%s)"
+msgstr "Fógraíocht agus ábhar ó dhaoine eile (%s)"
+
+msgid ""
+"Advertising services measure and show ads; videos and maps come from their "
+"providers. They load, and set their cookies, only when you allow them."
+msgstr ""
+"Tomhaiseann seirbhísí fógraíochta fógraí agus taispeánann siad iad; is óna "
+"soláthraithe a thagann físeáin agus léarscáileanna. Ní lódálann siad agus ní"
+" shocraíonn siad fianáin go dtí go gceadaíonn tú iad."
+
+msgid "Content from others (video, maps) — %s"
+msgstr "Ábhar ó dhaoine eile (físeáin, léarscáileanna) — %s"
+
+msgid "The site works without cookies beyond the necessary ones."
+msgstr "Oibríonn an suíomh gan fianáin seachas na fianáin riachtanacha."
+
+msgid ""
+"If you want to use the chat or watch videos and maps, the provider sets its "
+"own cookies — only if you say yes."
+msgstr ""
+"Más mian leat an comhrá a úsáid nó féachaint ar fhíseáin agus "
+"léarscáileanna, socróidh an soláthraí a chuid fianán féin — ach amháin má "
+"thoilíonn tú."
+
+msgid ""
+"If you want to use the chat, the provider sets its own cookies — only if you"
+" say yes."
+msgstr ""
+"Más mian leat an comhrá a úsáid, socróidh an soláthraí a chuid fianán féin —"
+" ach amháin má thoilíonn tú."
+
+msgid ""
+"If you want to watch videos and maps, the provider sets its own cookies — "
+"only if you say yes."
+msgstr ""
+"Más mian leat féachaint ar fhíseáin agus léarscáileanna, socróidh an "
+"soláthraí a chuid fianán féin — ach amháin má thoilíonn tú."
+
+msgid "Visitor statistics (%s) set cookies only if you allow them."
+msgstr ""
+"Ní shocraíonn staitisticí cuairteoirí (%s) fianáin go dtí go gceadaíonn tú "
+"iad."
+
+msgid "Advertising services (%s) set cookies only if you allow them."
+msgstr ""
+"Ní shocraíonn seirbhísí fógraíochta (%s) fianáin go dtí go gceadaíonn tú "
+"iad."
+
+msgid "Cookie declaration – %s"
+msgstr "Dearbhú fianán – %s"
+
+msgid ""
+"Which cookies %s uses, why, and how to change your consent. Without your "
+"consent, only necessary cookies are set."
+msgstr ""
+"Na fianáin a úsáideann %s, an chúis a n-úsáidtear iad, agus conas do thoiliú"
+" a athrú. Gan do thoiliú, ní shocraítear ach fianáin riachtanacha."
+
+msgid ""
+"Which cookies %s uses and why: only necessary ones that remember your cookie"
+" choice and language, set when you choose."
+msgstr ""
+"Na fianáin a úsáideann %s agus an chúis a n-úsáidtear iad: fianáin "
+"riachtanacha amháin, a chuimhníonn ar do rogha fianán agus ar do theanga, "
+"agus a shocraítear nuair a dhéanann tú do rogha."
+
+#~ msgid "Additional CSS"
+#~ msgstr "CSS breise"
+
+#~ msgid ""
+#~ "Automatically show the banner in the visitor’s browser language when it is "
+#~ "one of the offered languages."
+#~ msgstr ""
+#~ "Taispeáin an meirge go huathoibríoch i dteanga bhrabhsálaí an chuairteora, "
+#~ "má tá an teanga sin ar fáil."
+
+#~ msgid "Button icon"
+#~ msgstr "Deilbhín an chnaipe"
+
+#~ msgid "Custom CSS"
+#~ msgstr "CSS saincheaptha"
+
+#~ msgid ""
+#~ "Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
+#~ "selectors."
+#~ msgstr ""
+#~ "CSS roghnach a chuirtear le stílbhileog an mheirge. Dírigh ar na roghnóirí "
+#~ ".lynbro-cc."

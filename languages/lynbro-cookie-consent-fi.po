@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Lynbro Cookie Consent 0.4.0\n"
-"Report-Msgid-Bugs-To: https://plugins-wp.lynbro.dk/lynbro-cookie-consent\n"
-"POT-Creation-Date: 2026-06-03T00:00:00+00:00\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lynbro-cookie-consent\n"
+"POT-Creation-Date: 2026-12-01T07:35:39+00:00\n"
 "PO-Revision-Date: 2026-06-03 00:00+0000\n"
 "Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
 "Language-Team: Lynbro <support@lynbro.dk>\n"
@@ -17,523 +17,41 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Domain: lynbro-cookie-consent\n"
 
-#. translators: %s: number of seconds, e.g. 4.2.
-msgid "%s seconds (from banner shown to the visitor’s choice)."
-msgstr "%s sekuntia (bannerin näyttämisestä kävijän valintaan)."
+#. Plugin Name of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro Cookie Consent"
+msgstr "Lynbro Cookie Consent"
 
+#. Plugin URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
+msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
+
+#. Description of the plugin
+#: lynbro-cookie-consent.php
 msgid ""
-"A small icon-only button that lets visitors reopen the cookie settings after"
-" they have made a choice. It is automatically hidden while the banner or "
-"preferences dialog is open."
+"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
+" and Google Consent Mode v2 ready, with no pageview limits."
 msgstr ""
-"Pieni pelkän kuvakkeen sisältävä painike, jolla kävijät voivat avata "
-"evästeasetukset uudelleen tehtyään valinnan. Se piilotetaan automaattisesti,"
-" kun banneri tai asetusten valintaikkuna on auki."
+"Ilmainen, monikielinen ja täysin muokattava evästesuostumusbanneri — "
+"GDPR/ePrivacy- ja Google Consent Mode v2 -yhteensopiva, ei "
+"sivulatausrajoituksia."
 
-msgid "About"
-msgstr "Tietoja"
+#. Author of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro"
+msgstr "Lynbro"
 
+#. Author URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/about-tab.php:28
 msgid "About Lynbro Cookie Consent"
 msgstr "Tietoja Lynbro Cookie Consent -lisäosasta"
 
-msgid "Accept all"
-msgstr "Hyväksy kaikki"
-
-msgid "Accept button"
-msgstr "Hyväksy-painike"
-
-msgid "Accept rate"
-msgstr "Hyväksymisaste"
-
-msgid "Accessible label"
-msgstr "Saavutettavuusselite"
-
-msgid "Add a custom language"
-msgstr "Lisää mukautettu kieli"
-
-msgid ""
-"Add a small language dropdown to the banner so visitors can switch language "
-"manually (their choice is remembered)."
-msgstr ""
-"Lisää banneriin pieni avattava kielivalikko, jotta kävijät voivat vaihtaa "
-"kieltä käsin (heidän valintansa muistetaan)."
-
-msgid "Add your privacy policy link"
-msgstr "Lisää linkki tietosuojaselosteeseesi"
-
-msgid "Additional CSS"
-msgstr "Lisä-CSS"
-
-msgid ""
-"Allow the website to remember choices you make (such as language or region) "
-"to provide enhanced, personalized features."
-msgstr ""
-"Salli verkkosivuston muistaa tekemäsi valinnat (kuten kieli tai alue), jotta"
-" se voi tarjota parannettuja ja yksilöllisiä toimintoja."
-
-msgid "Already downloaded on demand:"
-msgstr "Jo ladattu tarvittaessa:"
-
-msgid "Always allow %s"
-msgstr "Salli aina %s"
-
-msgid "Always on"
-msgstr "Aina käytössä"
-
-msgid "Android"
-msgstr "Android"
-
-msgid "Anonymous statistics"
-msgstr "Anonyymi tilastointi"
-
-msgid "Auto (follow visitor’s system)"
-msgstr "Automaattinen (kävijän järjestelmän mukaan)"
-
-msgid "Auto by region"
-msgstr "Automaattisesti alueen mukaan"
-
-msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
-msgstr ""
-"Automaattisesti alueen mukaan (EU:ssa suostumus, Yhdysvalloissa "
-"kieltäytyminen, muualla valinnan mukaan)"
-
-msgid ""
-"Auto uses the light colors by default and the dark colors when the visitor’s"
-" device prefers a dark color scheme."
-msgstr ""
-"Automaattinen tila käyttää oletuksena vaaleita värejä ja tummia värejä, kun "
-"kävijän laite suosii tummaa värimaailmaa."
-
-msgid "Auto-block trackers"
-msgstr "Estä seurantatyökalut automaattisesti"
-
-msgid "Auto-detect visitor language"
-msgstr "Tunnista kävijän kieli automaattisesti"
-
-msgid "Automatic tracker blocking"
-msgstr "Seurantatyökalujen automaattinen esto"
-
-msgid ""
-"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
-"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
-msgstr ""
-"Estä tunnetut kolmannen osapuolen seurantatyökalut automaattisesti (Google "
-"Analytics, GTM, Meta Pixel, Hotjar, Clarity ja muita), kunnes vastaavaan "
-"kategoriaan on annettu suostumus."
-
-msgid ""
-"Automatically show the banner in the visitor’s browser language when it is "
-"one of the offered languages."
-msgstr ""
-"Näytä banneri automaattisesti kävijän selaimen kielellä, jos se on jokin "
-"tarjolla olevista kielistä."
-
-msgid "Average time to decision"
-msgstr "Keskimääräinen päätösaika"
-
-msgid "Background color"
-msgstr "Taustaväri"
-
-msgid "Banner background"
-msgstr "Bannerin tausta"
-
-msgid "Banner description"
-msgstr "Bannerin kuvaus"
-
-msgid "Banner max width (px)"
-msgstr "Bannerin enimmäisleveys (px)"
-
-msgid "Banner shown"
-msgstr "Banneri näytettiin"
-
-msgid "Banner text on background"
-msgstr "Bannerin teksti taustalla"
-
-msgid "Banner title"
-msgstr "Bannerin otsikko"
-
-msgid ""
-"Base z-index for the banner, overlay, modal and floating button. Increase it"
-" if another element covers the banner; lower it if the banner covers "
-"something it should not."
-msgstr ""
-"Bannerin, peitteen, modaalin ja kelluvan painikkeen z-index-perusarvo. "
-"Suurenna sitä, jos jokin muu elementti peittää bannerin; pienennä sitä, jos "
-"banneri peittää jotain, mitä sen ei pitäisi peittää."
-
-msgid ""
-"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
-"translated default."
-msgstr ""
-"Perus-HTML on sallittu: linkit, lihavointi, kursivointi ja rivinvaihdot. "
-"Jätä tyhjäksi käyttääksesi käännettyä oletustekstiä."
-
-msgid "Benchmark sharing"
-msgstr "Vertailutietojen jakaminen"
-
-msgid ""
-"Benchmark sharing is on. Your first comparison will appear here after the "
-"weekly report has run."
-msgstr ""
-"Vertailutietojen jakaminen on käytössä. Ensimmäinen vertailu näkyy täällä, "
-"kun viikkoraportti on suoritettu."
-
-msgid ""
-"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
-"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
-"\"allow\" button."
-msgstr ""
-"Estä upotettu sisältö (YouTube, Vimeo, Google Maps, sosiaalisen median "
-"upotukset, reCAPTCHA ja muut vastaavat) siihen asti, kunnes suostumus on "
-"annettu, ja näytä siisti paikkamerkki, jossa on \"salli\"-painike."
-
-msgid "Blocking & Embeds"
-msgstr "Estot ja upotukset"
-
-msgid "Bottom bar"
-msgstr "Alapalkki"
-
-msgid "Bottom left"
-msgstr "Alhaalla vasemmalla"
-
-msgid "Bottom right"
-msgstr "Alhaalla oikealla"
-
-msgid "Box corner"
-msgstr "Laatikon kulma"
-
-msgid "Browser languages"
-msgstr "Selaimen kielet"
-
-msgid "Button icon"
-msgstr "Painikkeen kuvake"
-
-msgid "Button text"
-msgstr "Painikkeen teksti"
-
-msgid "Button text on Accept button"
-msgstr "Hyväksy-painikkeen teksti"
-
-msgid "Button text on Reject button"
-msgstr "Hylkää-painikkeen teksti"
-
-msgid "CCPA / CPRA opt-out link"
-msgstr "CCPA/CPRA-kieltäytymislinkki"
-
-msgid "Categories"
-msgstr "Kategoriat"
-
-msgid "Category"
-msgstr "Kategoria"
-
-msgid "Category “%s” — description"
-msgstr "Kategorian ”%s” kuvaus"
-
-msgid "Category “%s” — name"
-msgstr "Kategorian ”%s” nimi"
-
-msgid "Center modal (with overlay)"
-msgstr "Keskitetty modaali-ikkuna (taustan peittotasolla)"
-
-msgid "Choose language"
-msgstr "Valitse kieli"
-
-msgid ""
-"Collect anonymous statistics (how many visitors accept, reject or open "
-"preferences). Fully aggregated and cookieless — no IP address or personal "
-"data is stored. Shown in the Statistics tab."
-msgstr ""
-"Kerää anonyymejä tilastoja (kuinka moni kävijä hyväksyy, hylkää tai avaa "
-"asetukset). Tiedot ovat täysin koostettuja ja evästeettömiä — IP-osoitteita "
-"tai henkilötietoja ei tallenneta. Näytetään Tilastot-välilehdellä."
-
-msgid ""
-"Comma-separated page/post IDs where the banner should not be shown (e.g. "
-"landing pages)."
-msgstr ""
-"Pilkuilla erotetut niiden sivujen tai artikkelien tunnukset, joilla banneria"
-" ei näytetä (esim. laskeutumissivut)."
-
-msgid ""
-"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
-"plugin helps with compliance but does not constitute legal advice."
-msgstr ""
-"Määritä GDPR/ePrivacy- ja Google Consent Mode v2 -evästebanneri. Tämä "
-"lisäosa auttaa vaatimusten noudattamisessa, mutta se ei ole oikeudellista "
-"neuvontaa."
-
-msgid "Consent Log"
-msgstr "Suostumusloki"
-
-msgid "Consent Mode"
-msgstr "Consent Mode"
-
-msgid "Consent Mode v2"
-msgstr "Consent Mode v2"
-
-msgid "Consent logging is disabled."
-msgstr "Suostumusten lokitus on poistettu käytöstä."
-
-msgid "Consent mode"
-msgstr "Suostumustila"
-
-msgid "Content from %s is blocked"
-msgstr "Sisältö lähteestä %s on estetty"
-
-msgid "Cookie Consent"
-msgstr "Evästesuostumus"
-
-msgid "Cookie settings"
-msgstr "Evästeasetukset"
-
-msgid "Corner radius (px)"
-msgstr "Kulman pyöristyssäde (px)"
-
-msgid "Custom CSS"
-msgstr "Mukautettu CSS"
-
-msgid "Dark"
-msgstr "Tumma"
-
-msgid "Dark colors"
-msgstr "Tummat värit"
-
-msgid "Date (UTC)"
-msgstr "Päivämäärä (UTC)"
-
-msgid "Design"
-msgstr "Ulkoasu"
-
-msgid "Desktop"
-msgstr "Tietokone"
-
-msgid "Devices"
-msgstr "Laitteet"
-
-msgid "Do Not Sell or Share My Personal Information"
-msgstr "Älä myy tai jaa henkilötietojani"
-
-msgid "Download all settings as a JSON file to reuse on another site."
-msgstr ""
-"Lataa kaikki asetukset JSON-tiedostona käytettäväksi toisella sivustolla."
-
-msgid "Edge offset (px)"
-msgstr "Etäisyys reunasta (px)"
-
-msgid "Edit texts per language"
-msgstr "Muokkaa tekstejä kielikohtaisesti"
-
-msgid "Embed consent category"
-msgstr "Upotusten suostumuskategoria"
-
-msgid "Embed placeholders"
-msgstr "Upotusten paikkamerkit"
-
-msgid ""
-"Embeds are unblocked when the visitor grants this category (or clicks "
-"\"allow\" on the placeholder)."
-msgstr ""
-"Upotusten esto poistetaan, kun kävijä antaa suostumuksensa tähän kategoriaan"
-" (tai napsauttaa paikkamerkin \"salli\"-painiketta)."
-
-msgid "Enable Google Consent Mode v2 signals"
-msgstr "Ota käyttöön Google Consent Mode v2 -signaalit"
-
-msgid "Enable this category"
-msgstr "Ota tämä kategoria käyttöön"
-
-msgid "Engagement (last 30 days)"
-msgstr "Sitoutuminen (viimeiset 30 päivää)"
-
-msgid ""
-"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
-"owners find it. No pressure — only if you have a minute."
-msgstr ""
-"Pidätkö Lynbro Cookie Consent -lisäosasta? Lyhyt, rehellinen arvostelu "
-"auttaa muita sivuston omistajia löytämään sen. Ei paineita — vain jos "
-"sinulla on minuutti aikaa."
-
-msgid ""
-"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
-"that is not bundled. After saving, fill in its texts below."
-msgstr ""
-"Syötä WordPressin kielialuekoodi (esimerkiksi pt_PT tai ca), jos haluat "
-"tarjota kielen, jota ei toimiteta mukana. Täytä tallentamisen jälkeen sen "
-"tekstit alla."
-
-msgid "Exclude pages/posts"
-msgstr "Sulje pois sivut/artikkelit"
-
-msgid "Export CSV"
-msgstr "Vie CSV"
-
-msgid "Export settings"
-msgstr "Vie asetukset"
-
-msgid "Export settings (JSON)"
-msgstr "Vie asetukset (JSON)"
-
-msgid "Feedback"
-msgstr "Palaute"
-
-msgid "Feedback on this plugin"
-msgstr "Palaute tästä lisäosasta"
-
-msgid "Floating box (corner)"
-msgstr "Kelluva laatikko (kulmassa)"
-
-msgid "Floating settings button"
-msgstr "Kelluva asetuspainike"
-
-msgid "Gap from the screen edges for the floating box layout."
-msgstr "Kelluvan laatikon asettelun etäisyys näytön reunoista."
-
-msgid "General"
-msgstr "Yleiset"
-
-msgid "Get support"
-msgstr "Hanki tukea"
-
-msgid "Global Privacy Control (GPC)"
-msgstr "Global Privacy Control (GPC)"
-
-msgid "Good contrast (%s:1) — meets WCAG AA."
-msgstr "Hyvä kontrasti (%s:1) — täyttää WCAG AA -vaatimukset."
-
-msgid "Google Consent Mode v2"
-msgstr "Google Consent Mode v2"
-
-msgid ""
-"Have an idea, a problem or a request? Send it straight to the developers. "
-"This is entirely optional and only sent when you click Send."
-msgstr ""
-"Onko sinulla idea, ongelma tai pyyntö? Lähetä se suoraan kehittäjille. Tämä "
-"on täysin vapaaehtoista, ja se lähetetään vain, kun napsautat Lähetä-"
-"painiketta."
-
-msgid ""
-"Help us understand how visitors interact with the website by collecting and "
-"reporting information anonymously."
-msgstr ""
-"Auta meitä ymmärtämään, miten kävijät käyttävät verkkosivustoa, keräämällä "
-"ja raportoimalla tietoja nimettömästi."
-
-msgid ""
-"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
-"visitors with GPC are automatically opted out and shown a visible "
-"confirmation (required by California from 2026)."
-msgstr ""
-"Noudata selaimen Global Privacy Control -signaalia. Opt-out-tilassa "
-"(US/CCPA) GPC:tä käyttävät kävijät merkitään automaattisesti "
-"kieltäytyneiksi, ja heille näytetään näkyvä vahvistus (Kalifornian vaatimus "
-"vuodesta 2026 alkaen)."
-
-msgid "Horizontal"
-msgstr "Vaakasuuntainen"
-
-msgid "How you compare"
-msgstr "Vertailu muihin"
-
-msgid "Icon"
-msgstr "Kuvake"
-
-msgid "Icon color"
-msgstr "Kuvakkeen väri"
-
-msgid "Idea for a new feature or plugin"
-msgstr "Idea uudesta ominaisuudesta tai lisäosasta"
-
-msgid "Import settings"
-msgstr "Tuo asetukset"
-
-msgid "Importing overwrites your current settings."
-msgstr "Tuonti korvaa nykyiset asetuksesi."
-
-msgid ""
-"Increase this number whenever your cookie policy changes. Visitors will be "
-"asked to consent again."
-msgstr ""
-"Suurenna tätä lukua aina, kun evästekäytäntösi muuttuu. Vierailijoilta "
-"pyydetään suostumus uudelleen."
-
-msgid "Installed version"
-msgstr "Asennettu versio"
-
-msgid "Invalid security token."
-msgstr "Virheellinen suojaustunnus."
-
-msgid ""
-"It works out of the box with GDPR-ready defaults — an equal Reject button "
-"and non-essential cookies blocked until consent."
-msgstr ""
-"Se toimii heti GDPR-yhteensopivilla oletusasetuksilla — tasavertainen "
-"Hylkää-painike ja muut kuin välttämättömät evästeet estettyinä, kunnes "
-"suostumus annetaan."
-
-msgid "Language"
-msgstr "Kieli"
-
-msgid "Language downloaded and activated."
-msgstr "Kieli ladattiin ja aktivoitiin."
-
-msgid "Language settings saved."
-msgstr "Kieliasetukset tallennettu."
-
-msgid "Language switches"
-msgstr "Kielivalitsimet"
-
-msgid "Languages"
-msgstr "Kielet"
-
-msgid "Last 30 days"
-msgstr "Viimeiset 30 päivää"
-
-msgid "Last 365 days"
-msgstr "Viimeiset 365 päivää"
-
-msgid "Last 7 days"
-msgstr "Viimeiset 7 päivää"
-
-msgid "Leave a review"
-msgstr "Jätä arvostelu"
-
-msgid "Leave empty to use the Accept button color."
-msgstr "Jätä tyhjäksi, jos haluat käyttää Hyväksy-painikkeen väriä."
-
-msgid "Leave empty to use the Button text color."
-msgstr "Jätä tyhjäksi, jos haluat käyttää painikkeen tekstin väriä."
-
-msgid "Leave empty to use the translated default."
-msgstr "Jätä tyhjäksi, jos haluat käyttää käännettyä oletusarvoa."
-
-msgid "Legal mode"
-msgstr "Oikeudellinen tila"
-
-msgid "Light"
-msgstr "Vaalea"
-
-msgid "Light colors"
-msgstr "Vaaleat värit"
-
-msgid "Linux"
-msgstr "Linux"
-
-msgid "Live preview (updates as you change Design and General settings):"
-msgstr ""
-"Reaaliaikainen esikatselu (päivittyy, kun muutat Ulkoasu- ja Yleiset-"
-"asetuksia):"
-
-msgid "Load content from %s"
-msgstr "Lataa sisältö kohteesta %s"
-
-msgid "Local consent log"
-msgstr "Paikallinen suostumusloki"
-
-msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
-msgstr ""
-"Heikko kontrasti (%s:1). Pyri vähintään suhteeseen 4.5:1 WCAG AA "
-"-vaatimusten täyttämiseksi."
-
+#: admin/about-tab.php:30
 msgid ""
 "Lynbro Cookie Consent is a free, privacy-first cookie banner built by "
 "Lynbro. Our goal is a beautiful, genuinely multilingual, GDPR/ePrivacy-ready"
@@ -546,382 +64,105 @@ msgstr ""
 "sivunäyttörajoituksia, olennaisten toimintojen maksumuuria tai seurantaa "
 "sivuston julkisella puolella."
 
-msgid "Manage opened"
-msgstr "Asetusten hallinta avattu"
+#: admin/about-tab.php:35 includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Vieraile Lynbro-sivustolla"
 
-msgid "Manage preferences"
-msgstr "Hallitse asetuksia"
+#: admin/about-tab.php:38
+msgid "Plugin home page"
+msgstr "Lisäosan kotisivu"
 
-msgid "Manage-preferences button"
-msgstr "Hallitse asetuksia -painike"
+#: admin/about-tab.php:41
+msgid "Get support"
+msgstr "Hanki tukea"
 
-msgid "Marketing"
-msgstr "Markkinointi"
+#: admin/about-tab.php:44
+msgid "Leave a review"
+msgstr "Jätä arvostelu"
 
+#: admin/about-tab.php:48
+msgid "Version & updates"
+msgstr "Versio ja päivitykset"
+
+#: admin/about-tab.php:51
+msgid "Installed version"
+msgstr "Asennettu versio"
+
+#: admin/about-tab.php:57
+msgid "Updates"
+msgstr "Päivitykset"
+
+#: admin/about-tab.php:60
 msgid ""
-"Maximum width of the floating box and center modal. Set 0 to use the "
-"default."
+"Updates are delivered automatically through WordPress.org — there is no "
+"custom updater and the free version never phones home."
 msgstr ""
-"Kelluvan laatikon ja keskelle sijoitetun modaali-ikkunan enimmäisleveys. "
-"Aseta arvoksi 0, jos haluat käyttää oletusarvoa."
+"Päivitykset toimitetaan automaattisesti WordPress.orgin kautta — erillistä "
+"päivitysjärjestelmää ei ole, eikä ilmainen versio koskaan ota yhteyttä "
+"kotipalvelimeen."
 
+#: admin/about-tab.php:62
+msgid "View changelog"
+msgstr "Näytä muutosloki"
+
+#: admin/about-tab.php:70
+msgid ""
+"This plugin helps with cookie compliance but does not constitute legal "
+"advice."
+msgstr ""
+"Tämä lisäosa auttaa evästevaatimusten noudattamisessa, mutta se ei ole "
+"oikeudellista neuvontaa."
+
+#: admin/feedback-tab.php:26 admin/feedback-tab.php:74
+msgid "Send feedback"
+msgstr "Lähetä palautetta"
+
+#: admin/feedback-tab.php:28
+msgid ""
+"Have an idea, a problem or a request? Send it straight to the developers. "
+"This is entirely optional and only sent when you click Send."
+msgstr ""
+"Onko sinulla idea, ongelma tai pyyntö? Lähetä se suoraan kehittäjille. Tämä "
+"on täysin vapaaehtoista, ja se lähetetään vain, kun napsautat Lähetä-"
+"painiketta."
+
+#: admin/feedback-tab.php:37
+msgid "Category"
+msgstr "Kategoria"
+
+#: admin/feedback-tab.php:47
 msgid "Message"
 msgstr "Viesti"
 
-msgid "Method"
-msgstr "Menetelmä"
+#: admin/feedback-tab.php:51
+msgid "Tell us what you think, what is missing, or what went wrong…"
+msgstr "Kerro meille, mitä mieltä olet, mitä puuttuu tai mikä meni pieleen…"
 
-msgid "Mobile"
-msgstr "Mobiili"
+#: admin/feedback-tab.php:55
+msgid "Your email (optional)"
+msgstr "Sähköpostiosoitteesi (valinnainen)"
 
-msgid "Necessary"
-msgstr "Välttämättömät"
-
-msgid ""
-"Necessary cookies are always active and cannot be disabled. Choose which "
-"optional categories visitors can control."
-msgstr ""
-"Välttämättömät evästeet ovat aina käytössä, eikä niitä voi poistaa käytöstä."
-" Valitse, mitä valinnaisia luokkia kävijät voivat hallita."
-
-msgid ""
-"Need a language that is not bundled? Request it and we will generate it for "
-"your site. The translation file is stored in your uploads folder (never "
-"overwritten on update) and activated automatically."
-msgstr ""
-"Tarvitsetko kielen, joka ei sisälly pakettiin? Pyydä sitä, niin luomme sen "
-"sivustollesi. Käännöstiedosto tallennetaan uploads-kansioosi (sitä ei "
-"koskaan korvata päivityksen yhteydessä) ja otetaan käyttöön automaattisesti."
-
-msgid "No consent records yet."
-msgstr "Suostumustietueita ei vielä ole."
-
-msgid "No data yet."
-msgstr "Tietoja ei vielä ole."
-
-msgid "No file was uploaded."
-msgstr "Tiedostoa ei ladattu."
-
-msgid "No thanks, don’t show this again"
-msgstr "Ei kiitos, älä näytä tätä enää"
-
-msgid "Notice only"
-msgstr "Vain ilmoitus"
-
-msgid "Off"
-msgstr "Pois"
-
-msgid "Offered languages"
-msgstr "Tarjotut kielet"
-
-msgid "Offset from corner (px)"
-msgstr "Etäisyys kulmasta (px)"
-
-msgid "On"
-msgstr "Käytössä"
-
-msgid "Once Weekly"
-msgstr "Kerran viikossa"
-
+#: admin/feedback-tab.php:59
 msgid "Only if you would like a reply. Leave empty to send anonymously."
 msgstr ""
 "Vain jos haluat vastauksen. Jätä tyhjäksi, jos haluat lähettää nimettömänä."
 
-msgid "Opacity"
-msgstr "Peittävyys"
-
-msgid "Operating systems"
-msgstr "Käyttöjärjestelmät"
-
-msgid "Opt-in everywhere"
-msgstr "Vaadi suostumus kaikkialla"
-
-msgid "Opt-in everywhere (GDPR — safest)"
-msgstr "Vaadi suostumus kaikkialla (GDPR — turvallisin)"
-
-msgid "Opt-out everywhere"
-msgstr "Käytä kieltäytymismallia kaikkialla"
-
-msgid "Opt-out everywhere (CCPA style)"
-msgstr "Käytä kieltäytymismallia kaikkialla (CCPA-tyyli)"
-
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/feedback-tab.php:68
+#, php-format
 msgid ""
-"Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
-"selectors."
+"Your message, the plugin version and your site domain are sent to the Lynbro"
+" portal. See our %s."
 msgstr ""
-"Valinnainen CSS, joka lisätään bannerin tyylitiedostoon. Kohdista .lynbro-cc"
-" -valitsimiin."
+"Viestisi, lisäosan versio ja sivustosi verkkotunnus lähetetään Lynbro-"
+"portaaliin. Katso %s."
 
-msgid "Other"
-msgstr "Muut"
-
-msgid ""
-"Override any banner text for a specific language. Leave a field empty to use"
-" the bundled translation (or the English default). Priority: your override →"
-" bundled translation → default."
-msgstr ""
-"Korvaa bannerin tekstejä tietyllä kielellä. Jätä kenttä tyhjäksi, jos haluat"
-" käyttää mukana toimitettua käännöstä (tai englanninkielistä oletusta). "
-"Etusijajärjestys: oma korvaus → mukana toimitettu käännös → oletus."
-
-msgid "Overview"
-msgstr "Yleiskatsaus"
-
-msgid "Period"
-msgstr "Ajanjakso"
-
-msgid "Please choose a valid language code."
-msgstr "Valitse kelvollinen kielikoodi."
-
-msgid "Please enter a message before sending."
-msgstr "Kirjoita viesti ennen lähettämistä."
-
-msgid "Please upload a .json settings file."
-msgstr "Lataa .json-asetustiedosto palvelimelle."
-
-msgid "Plugin home page"
-msgstr "Lisäosan kotisivu"
-
-msgid "Policy URL"
-msgstr "Käytännön URL-osoite"
-
-msgid "Policy version"
-msgstr "Käytännön versio"
-
-msgid "Position"
-msgstr "Sijainti"
-
-msgid "Preferences"
-msgstr "Asetukset"
-
+#: admin/feedback-tab.php:69 admin/languages-tab.php:224
+#: admin/settings.php:433
 msgid "Privacy Policy & Terms"
 msgstr "Tietosuojaseloste ja käyttöehdot"
 
-msgid "Privacy/Cookie policy URL"
-msgstr "Tietosuoja-/evästekäytännön URL-osoite"
-
-msgid ""
-"Private, cookieless statistics stored only in your own database. They are "
-"fully aggregated — no IP address, no visitor identifier and no personal data"
-" is ever recorded. Because of that, these statistics do not by themselves "
-"require consent."
-msgstr ""
-"Tietosuojaystävälliset, evästeettömät tilastot, jotka tallennetaan vain "
-"omaan tietokantaasi. Ne ovat täysin aggregoituja — IP-osoitetta, "
-"kävijätunnistetta eikä henkilötietoja tallenneta koskaan. Tämän vuoksi nämä "
-"tilastot eivät sellaisenaan edellytä suostumusta."
-
-msgid "Read more"
-msgstr "Lue lisää"
-
-msgid "Recent consent records"
-msgstr "Viimeisimmät suostumusmerkinnät"
-
-msgid ""
-"Records older than this are deleted automatically. Set to 0 to keep records "
-"indefinitely."
-msgstr ""
-"Tätä vanhemmat merkinnät poistetaan automaattisesti. Aseta arvoksi 0, jos "
-"haluat säilyttää merkinnät toistaiseksi."
-
-msgid "Region"
-msgstr "Alue"
-
-msgid ""
-"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
-"the safest opt-in model is used. No external geolocation API is called."
-msgstr ""
-"Alue tunnistetaan CDN-/edge-otsakkeista (esim. Cloudflare). Kun alue ei ole "
-"tiedossa, käytetään turvallisinta ennakkosuostumukseen perustuvaa mallia. "
-"Ulkoista geopaikannusrajapintaa ei kutsuta."
-
-msgid ""
-"Register as the consent provider for the WP Consent API plugin and notify "
-"other plugins of the visitor’s choice (functional, preferences, statistics, "
-"marketing)."
-msgstr ""
-"Rekisteröidy WP Consent API -lisäosan suostumuksen tarjoajaksi ja ilmoita "
-"muille lisäosille kävijän valinnasta (toiminnalliset, mieltymykset, "
-"tilastot, markkinointi)."
-
-msgid "Reject all"
-msgstr "Hylkää kaikki"
-
-msgid "Reject button"
-msgstr "Hylkää-painike"
-
-msgid "Report a bug"
-msgstr "Ilmoita virheestä"
-
-msgid "Request a language"
-msgstr "Pyydä uutta kieltä"
-
-msgid "Request this language"
-msgstr "Pyydä tätä kieltä"
-
-msgid ""
-"Required for the website to function and cannot be switched off. They are "
-"usually set in response to actions you make, such as setting privacy "
-"preferences or logging in."
-msgstr ""
-"Ne ovat välttämättömiä verkkosivuston toiminnan kannalta, eikä niitä voi "
-"kytkeä pois päältä. Ne asetetaan yleensä vastauksena tekemiisi toimiin, "
-"kuten tietosuoja-asetusten määrittämiseen tai kirjautumiseen."
-
-msgid ""
-"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
-"focus. Default is 0.55."
-msgstr ""
-"Lepotilan läpinäkyvyys (0.2–1.0). Painike muuttuu täysin läpinäkymättömäksi,"
-" kun osoitin viedään sen päälle tai se saa kohdistuksen. Oletusarvo on 0.55."
-
-msgid "Retention (days)"
-msgstr "Säilytysaika (päivää)"
-
-msgid "Round"
-msgstr "Pyöreä"
-
-msgid "Rounded"
-msgstr "Pyöristetty"
-
-msgid ""
-"Rounding of the banner, box and modal corners. Set 0 to use the default."
-msgstr ""
-"Bannerin, laatikon ja modaali-ikkunan kulmien pyöristys. Aseta arvoksi 0, "
-"jos haluat käyttää oletusta."
-
-msgid "Save language settings"
-msgstr "Tallenna kieliasetukset"
-
-msgid "Save preferences"
-msgstr "Tallenna asetukset"
-
-msgid "Save-preferences button"
-msgstr "Tallenna asetukset -painike"
-
-msgid "Send feedback"
-msgstr "Lähetä palautetta"
-
-#. translators: %s: link to the portal privacy/terms page.
-msgid ""
-"Sends only the plugin name, version and language code to the Lynbro portal. "
-"See our %s."
-msgstr ""
-"Lähettää Lynbro-portaaliin vain lisäosan nimen, version ja kielikoodin. "
-"Katso %s."
-
-msgid "Set"
-msgstr "Aseta"
-
-msgid ""
-"Sets all consent signals to \"denied\" by default before consent, then "
-"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
-"ad_user_data, ad_personalization, functionality_storage, "
-"personalization_storage, security_storage)."
-msgstr ""
-"Asettaa kaikki suostumussignaalit oletuksena tilaan \"denied\" ennen "
-"suostumuksen antamista ja päivittää ne sitten kävijän valinnan mukaan "
-"(ad_storage, analytics_storage, ad_user_data, ad_personalization, "
-"functionality_storage, personalization_storage, security_storage)."
-
-msgid "Settings"
-msgstr "Asetukset"
-
-msgid "Settings imported successfully."
-msgstr "Asetukset tuotiin onnistuneesti."
-
-msgid "Shape"
-msgstr "Muoto"
-
-msgid ""
-"Share anonymous statistics to help improve the plugin — and see how your "
-"accept rate compares to the average. Off by default. Sends only aggregated "
-"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
-"a week."
-msgstr ""
-"Jaa nimettömiä tilastoja lisäosan parantamiseksi — ja katso, miten "
-"hyväksymisprosenttisi suhteutuu keskiarvoon. Oletuksena pois käytöstä. "
-"Lähettää Lynbro-portaaliin vain koostettuja lukuja sekä sivustosi "
-"verkkotunnuksen (ei koskaan kävijöiden IP-osoitteita) kerran viikossa."
-
-msgid ""
-"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
-"mode."
-msgstr "Näytä \"Älä myy tai jaa henkilötietojani\" -linkki kieltäytymistilassa."
-
-msgid "Show floating settings button on the site"
-msgstr "Näytä sivustolla kelluva asetuspainike"
-
-msgid "Show language switcher"
-msgstr "Näytä kielenvaihtaja"
-
-msgid ""
-"Show the cookie icon (recommended). When off, the accessible label is shown "
-"as a small text button instead."
-msgstr ""
-"Näytä evästekuvake (suositeltu). Kun asetus on pois päältä, saavutettava "
-"selite näytetään sen sijaan pienenä tekstipainikkeena."
-
-msgid "Size (px)"
-msgstr "Koko (px)"
-
-msgid ""
-"Sorry, that language could not be fetched right now. Please try again later."
-msgstr ""
-"Valitettavasti kyseistä kieltä ei voitu hakea juuri nyt. Yritä myöhemmin "
-"uudelleen."
-
-msgid "Sorry, the message could not be sent. Please try again later."
-msgstr "Valitettavasti viestiä ei voitu lähettää. Yritä myöhemmin uudelleen."
-
-msgid "Square"
-msgstr "Neliö"
-
-msgid "Stacking (z-index base)"
-msgstr "Pinoaminen (z-indexin perustaso)"
-
-msgid "Statistics"
-msgstr "Tilastot"
-
-msgid ""
-"Statistics are currently turned off. Enable “Collect anonymous statistics” "
-"in the General tab to start collecting aggregated numbers."
-msgstr ""
-"Tilastot ovat tällä hetkellä pois käytöstä. Ota Yleiset-välilehdellä "
-"käyttöön “Kerää anonyymejä tilastoja”, jotta koottujen lukujen kerääminen "
-"alkaa."
-
-msgid "Statistics are disabled."
-msgstr "Tilastot on poistettu käytöstä."
-
-msgid ""
-"Store a privacy-respecting proof of consent in your own database. No raw IP "
-"address is stored — only a salted, anonymised hash for de-duplication."
-msgstr ""
-"Tallenna tietosuojaa kunnioittava todiste suostumuksesta omaan "
-"tietokantaasi. Varsinaista IP-osoitetta ei tallenneta — vain suolattu, "
-"anonymisoitu tiiviste kaksoiskappaleiden tunnistamista varten."
-
-msgid "Tablet"
-msgstr "Tabletti"
-
-msgid "Tell us what you think, what is missing, or what went wrong…"
-msgstr "Kerro meille, mitä mieltä olet, mitä puuttuu tai mikä meni pieleen…"
-
-msgid "Text color"
-msgstr "Tekstin väri"
-
-msgid "Thank you! Your message was sent."
-msgstr "Kiitos! Viestisi lähetettiin."
-
-#. translators: %s: the average accept rate across opted-in sites.
-msgid ""
-"The average accept rate across opted-in sites is %s%%. Yours will show here "
-"once visitors start choosing."
-msgstr ""
-"Hyväksymisprosentin keskiarvo tilastoihin mukaan liittyneillä sivustoilla on"
-" %s%%. Oma lukemasi näkyy tässä, kun kävijät alkavat tehdä valintoja."
-
+#: admin/languages-tab.php:31
 msgid ""
 "The banner language follows a cache-safe cascade: the current page language "
 "(Polylang/WPML/TranslatePress), then your site language, then English. "
@@ -934,12 +175,40 @@ msgstr ""
 "bannerin sisäinen kielenvalitsin toimivat kokonaan kävijän selaimessa, joten"
 " ne eivät koskaan vaikuta sivun välimuistiin."
 
-msgid "The file does not contain valid Lynbro Cookie Consent settings."
-msgstr "Tiedosto ei sisällä kelvollisia Lynbro Cookie Consent -asetuksia."
+#: admin/languages-tab.php:40
+msgid "Auto-detect visitor language"
+msgstr "Tunnista kävijän kieli automaattisesti"
 
-msgid "Theme"
-msgstr "Teema"
+#: admin/languages-tab.php:44
+msgid ""
+"The banner speaks the language of the page. When the page language is not "
+"one of the offered languages, show the banner in the visitor’s browser "
+"language instead."
+msgstr ""
+"Banneri käyttää sivun kieltä. Kun sivun kieli ei ole mikään tarjotuista "
+"kielistä, näytä banneri sen sijaan kävijän selaimen kielellä."
 
+#: admin/languages-tab.php:49
+msgid "Show language switcher"
+msgstr "Näytä kielenvaihtaja"
+
+#: admin/languages-tab.php:53
+msgid ""
+"Add a small language dropdown to the banner so visitors can switch language "
+"manually (their choice is remembered)."
+msgstr ""
+"Lisää banneriin pieni avattava kielivalikko, jotta kävijät voivat vaihtaa "
+"kieltä käsin (heidän valintansa muistetaan)."
+
+#: admin/languages-tab.php:58 admin/languages-tab.php:61
+msgid "Offered languages"
+msgstr "Tarjotut kielet"
+
+#: admin/languages-tab.php:71
+msgid "site language"
+msgstr "sivuston kieli"
+
+#: admin/languages-tab.php:78
 msgid ""
 "These are the languages prepared for browser auto-detection and the "
 "switcher. Languages with a bundled translation appear here automatically. "
@@ -949,20 +218,34 @@ msgstr ""
 "kielivalitsimessa. Kielet, joille lisäosa sisältää käännöksen, näkyvät tässä"
 " automaattisesti. Sivustosi kieli on aina mukana."
 
-msgid ""
-"This complements manual script marking. All detection is local; no external "
-"request is made."
-msgstr ""
-"Tämä täydentää skriptien manuaalista merkintää. Kaikki tunnistus tehdään "
-"paikallisesti; ulkoisia pyyntöjä ei tehdä."
+#: admin/languages-tab.php:83
+msgid "Add a custom language"
+msgstr "Lisää mukautettu kieli"
 
+#: admin/languages-tab.php:88
 msgid ""
-"This plugin helps with cookie compliance but does not constitute legal "
-"advice."
+"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
+"that is not bundled. After saving, fill in its texts below."
 msgstr ""
-"Tämä lisäosa auttaa evästevaatimusten noudattamisessa, mutta se ei ole "
-"oikeudellista neuvontaa."
+"Syötä WordPressin kielialuekoodi (esimerkiksi pt_PT tai ca), jos haluat "
+"tarjota kielen, jota ei toimiteta mukana. Täytä tallentamisen jälkeen sen "
+"tekstit alla."
 
+#: admin/languages-tab.php:94
+msgid "Edit texts per language"
+msgstr "Muokkaa tekstejä kielikohtaisesti"
+
+#: admin/languages-tab.php:96
+msgid ""
+"Override any banner text for a specific language. Leave a field empty to use"
+" the bundled translation (or the English default). Priority: your override →"
+" bundled translation → default."
+msgstr ""
+"Korvaa bannerin tekstejä tietyllä kielellä. Jätä kenttä tyhjäksi, jos haluat"
+" käyttää mukana toimitettua käännöstä (tai englanninkielistä oletusta). "
+"Etusijajärjestys: oma korvaus → mukana toimitettu käännös → oletus."
+
+#: admin/languages-tab.php:147
 msgid ""
 "Tip: cookie/consent wording can have legal implications. Have the legal "
 "parts of any translation reviewed by a person familiar with your "
@@ -972,36 +255,824 @@ msgstr ""
 "oikeudellisia vaikutuksia. Tarkistuta käännösten oikeudelliset osat "
 "henkilöllä, joka tuntee lainkäyttöalueesi."
 
+#: admin/languages-tab.php:150
+msgid "Save language settings"
+msgstr "Tallenna kieliasetukset"
+
+#: admin/languages-tab.php:189
+msgid "Request a language"
+msgstr "Pyydä uutta kieltä"
+
+#: admin/languages-tab.php:191
 msgid ""
-"To view this content from %s, you need to accept the relevant cookies. The "
-"provider may set cookies and collect personal data."
+"Need a language that is not bundled? Request it and we will generate it for "
+"your site. The translation file is stored in your uploads folder (never "
+"overwritten on update) and activated automatically."
 msgstr ""
-"Jos haluat nähdä tämän sisällön palvelusta %s, sinun on hyväksyttävä "
-"tarvittavat evästeet. Palveluntarjoaja voi asettaa evästeitä ja kerätä "
-"henkilötietoja."
+"Tarvitsetko kielen, joka ei sisälly pakettiin? Pyydä sitä, niin luomme sen "
+"sivustollesi. Käännöstiedosto tallennetaan uploads-kansioosi (sitä ei "
+"koskaan korvata päivityksen yhteydessä) ja otetaan käyttöön automaattisesti."
 
-msgid "Today"
-msgstr "Tänään"
+#: admin/languages-tab.php:196
+msgid "Already downloaded on demand:"
+msgstr "Jo ladattu tarvittaessa:"
 
-msgid "Too many requests."
-msgstr "Liian monta pyyntöä."
+#: admin/languages-tab.php:212 admin/settings.php:1119
+msgid "Language"
+msgstr "Kieli"
 
-msgid "Tools"
-msgstr "Työkalut"
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/languages-tab.php:223
+#, php-format
+msgid ""
+"Sends only the plugin name, version and language code to the Lynbro portal. "
+"See our %s."
+msgstr ""
+"Lähettää Lynbro-portaaliin vain lisäosan nimen, version ja kielikoodin. "
+"Katso %s."
 
+#: admin/languages-tab.php:231
+msgid "Request this language"
+msgstr "Pyydä tätä kieltä"
+
+#: admin/network-page.php:20 admin/network-page.php:282 admin/settings.php:251
+#: admin/settings.php:1118
+msgid "Categories"
+msgstr "Kategoriat"
+
+#: admin/network-page.php:20
+msgid "The ones set on the site"
+msgstr "Sivustolle määritetyt"
+
+#: admin/network-page.php:20 admin/settings.php:757
+msgid "Only what the site really uses (no banner when nothing needs consent)"
+msgstr ""
+"Vain se, mitä sivusto todella käyttää (ei banneria, jos suostumusta ei "
+"tarvita)"
+
+#: admin/network-page.php:21 admin/settings.php:769
+msgid "Texts"
+msgstr "Tekstit"
+
+#: admin/network-page.php:21
+msgid "Plugin default or the site's own"
+msgstr "Lisäosan oletustekstit tai sivuston omat tekstit"
+
+#: admin/network-page.php:21 admin/settings.php:773
+msgid "Short texts that name only what the site uses"
+msgstr "Lyhyet tekstit, joissa mainitaan vain sivuston käyttämät asiat"
+
+#: admin/network-page.php:22 admin/settings.php:344
+msgid "Consent mode"
+msgstr "Suostumustila"
+
+#: admin/network-page.php:23 admin/settings.php:455 admin/settings.php:639
+msgid "Position"
+msgstr "Sijainti"
+
+#: admin/network-page.php:23 admin/settings.php:460
+msgid "Bottom bar"
+msgstr "Alapalkki"
+
+#: admin/network-page.php:23
+msgid "Box in a corner"
+msgstr "Laatikko kulmassa"
+
+#: admin/network-page.php:23
+msgid "Centered dialog"
+msgstr "Keskitetty valintaikkuna"
+
+#: admin/network-page.php:23 admin/settings.php:461
 msgid "Top bar"
 msgstr "Yläpalkki"
 
-msgid "Top left"
-msgstr "Vasen yläkulma"
+#: admin/network-page.php:24
+msgid "Colour scheme"
+msgstr "Värimaailma"
 
+#: admin/network-page.php:24
+msgid "Like the site (theme colours)"
+msgstr "Sivuston mukainen (teeman värit)"
+
+#: admin/network-page.php:24 admin/settings.php:497
+msgid "Light"
+msgstr "Vaalea"
+
+#: admin/network-page.php:24 admin/settings.php:498
+msgid "Dark"
+msgstr "Tumma"
+
+#: admin/network-page.php:24
+msgid "Light or dark, as the visitor's device"
+msgstr "Vaalea tai tumma kävijän laitteen asetuksen mukaan"
+
+#: admin/network-page.php:25 admin/settings.php:538
+msgid "Font"
+msgstr "Fontti"
+
+#: admin/network-page.php:25 admin/settings.php:541
+msgid "As the page"
+msgstr "Sivun mukainen"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme body font"
+msgstr "Teeman leipätekstin fontti"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme heading font"
+msgstr "Teeman otsikkofontti"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "System font"
+msgstr "Järjestelmän fontti"
+
+#: admin/network-page.php:26
+msgid "Title font"
+msgstr "Otsikon fontti"
+
+#: admin/network-page.php:26
+msgid "As the text"
+msgstr "Kuten tekstissä"
+
+#: admin/network-page.php:27
+msgid "Edge"
+msgstr "Reuna"
+
+#: admin/network-page.php:27
+msgid "Shadow"
+msgstr "Varjo"
+
+#: admin/network-page.php:27
+msgid "Line in the button colour"
+msgstr "Painikkeen värinen viiva"
+
+#: admin/network-page.php:27
+msgid "None"
+msgstr "Ei mitään"
+
+#: admin/network-page.php:28
+msgid "Line width (px)"
+msgstr "Viivan leveys (px)"
+
+#: admin/network-page.php:29
+msgid "Background"
+msgstr "Tausta"
+
+#: admin/network-page.php:30
+msgid "Text"
+msgstr "Teksti"
+
+#: admin/network-page.php:31
+msgid "Allow button"
+msgstr "Salli-painike"
+
+#: admin/network-page.php:32
+msgid "Decline button (keep it like Allow)"
+msgstr "Hylkää-painike (pidä se samanlaisena kuin Salli-painike)"
+
+#: admin/network-page.php:33 admin/settings.php:583 admin/settings.php:608
+msgid "Button text"
+msgstr "Painikkeen teksti"
+
+#: admin/network-page.php:34
+msgid "Background (dark)"
+msgstr "Tausta (tumma)"
+
+#: admin/network-page.php:35
+msgid "Text (dark)"
+msgstr "Teksti (tumma)"
+
+#: admin/network-page.php:36
+msgid "Allow button (dark)"
+msgstr "Salli-painike (tumma)"
+
+#: admin/network-page.php:37
+msgid "Decline button (dark)"
+msgstr "Hylkää-painike (tumma)"
+
+#: admin/network-page.php:38
+msgid "Button text (dark)"
+msgstr "Painikkeen teksti (tumma)"
+
+#: admin/network-page.php:39
+msgid "Banner corner radius (px, 0 = default)"
+msgstr "Bannerin kulman pyöristys (px, 0 = oletus)"
+
+#: admin/network-page.php:40
+msgid "Button corner radius (px, -1 = as the banner/theme)"
+msgstr "Painikkeen kulman pyöristys (px, -1 = bannerin/teeman mukainen)"
+
+#: admin/network-page.php:41
+msgid "Box/dialog width (px, 0 = default)"
+msgstr "Laatikon/valintaikkunan leveys (px, 0 = oletus)"
+
+#: admin/network-page.php:42
+msgid "Compact on phones (about a fifth of the screen)"
+msgstr "Kompakti puhelimissa (noin viidesosa näytöstä)"
+
+#: admin/network-page.php:43
+msgid "Floating cookie button"
+msgstr "Kelluva evästepainike"
+
+#: admin/network-page.php:55 admin/network-page.php:56 admin/settings.php:59
+#: admin/settings.php:60 admin/settings.php:263
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Evästesuostumus"
+
+#: admin/network-page.php:93
+msgid "Sorry, you are not allowed to do that."
+msgstr "Pahoittelut, sinulla ei ole oikeutta tehdä tätä."
+
+#: admin/network-page.php:185 admin/network-page.php:282
+msgid "Set for this site"
+msgstr "Määritä tälle sivustolle"
+
+#: admin/network-page.php:222
+msgid "Cookie Consent — network"
+msgstr "Evästeiden suostumus — verkko"
+
+#. translators: %d: number of sites
+#: admin/network-page.php:225
+#, php-format
+msgid "Saved. %d site changed."
+msgid_plural "Saved. %d sites changed."
+msgstr[0] "Tallennettu. %d sivusto muuttui."
+msgstr[1] "Tallennettu. %d sivustoa muuttui."
+
+#: admin/network-page.php:227
+msgid "Every site was checked again."
+msgstr "Kaikki sivustot tarkistettiin uudelleen."
+
+#: admin/network-page.php:230
+msgid "Defaults for every site"
+msgstr "Kaikkien sivustojen oletusarvot"
+
+#: admin/network-page.php:230
+msgid "Sites"
+msgstr "Sivustot"
+
+#: admin/network-page.php:254
+msgid ""
+"Every site uses these values unless it has its own. Saving shows what "
+"changes on each site first."
+msgstr ""
+"Kaikki sivustot käyttävät näitä arvoja, ellei niillä ole omia arvoja. "
+"Tallennettaessa näet ensin, mitä kullakin sivustolla muuttuu."
+
+#: admin/network-page.php:263
+msgid ""
+"Also make every site use these values (drops what sites set for them on "
+"their own screen)"
+msgstr ""
+"Ota nämä arvot käyttöön myös kaikilla sivustoilla (korvaa sivustojen omissa "
+"näkymissä määritetyt arvot)"
+
+#: admin/network-page.php:264 admin/network-page.php:327
+msgid "Show what changes"
+msgstr "Näytä muutokset"
+
+#: admin/network-page.php:279
+msgid "Check every site again (chat, video and maps, tags)"
+msgstr ""
+"Tarkista kaikki sivustot uudelleen (chat, video ja kartat, tunnisteet)"
+
+#: admin/network-page.php:282 admin/network-page.php:347
+msgid "Site"
+msgstr "Sivusto"
+
+#: admin/network-page.php:282
+msgid "Banner"
+msgstr "Banneri"
+
+#: admin/network-page.php:282
+msgid "Found"
+msgstr "Löytyi"
+
+#: admin/network-page.php:297
+msgid "yes"
+msgstr "kyllä"
+
+#: admin/network-page.php:297
+msgid "no"
+msgstr "ei"
+
+#: admin/network-page.php:301
+msgid "Edit"
+msgstr "Muokkaa"
+
+#. translators: %s: site address
+#: admin/network-page.php:317
+#, php-format
+msgid "Set for %s"
+msgstr "Aseta kohteelle %s"
+
+#: admin/network-page.php:318
+msgid "Tick what this site sets itself; the rest follows the network."
+msgstr ""
+"Valitse, mitä tämä sivusto asettaa itse; muut asetukset periytyvät "
+"verkostolta."
+
+#: admin/network-page.php:339
+msgid "Nothing to apply."
+msgstr "Ei mitään sovellettavaa."
+
+#: admin/network-page.php:343
+msgid "No site would change."
+msgstr "Mikään sivusto ei muuttuisi."
+
+#. translators: %d: number of sites
+#: admin/network-page.php:346
+#, php-format
+msgid "%d site changes:"
+msgid_plural "%d sites change:"
+msgstr[0] "%d sivuston asetus muuttuu:"
+msgstr[1] "%d sivuston asetukset muuttuvat:"
+
+#: admin/network-page.php:347
+msgid "Setting"
+msgstr "Asetus"
+
+#: admin/network-page.php:347
+msgid "Before"
+msgstr "Ennen"
+
+#: admin/network-page.php:347
+msgid "After"
+msgstr "Jälkeen"
+
+#: admin/network-page.php:360
+msgid "Apply"
+msgstr "Käytä"
+
+#: admin/network-page.php:361
+msgid "Cancel"
+msgstr "Peruuta"
+
+#: admin/settings.php:104 admin/statistics-tab.php:119
+#: includes/languages.php:290 public/banner.php:702
+msgid "Accept all"
+msgstr "Hyväksy kaikki"
+
+#: admin/settings.php:105 admin/statistics-tab.php:120
+#: includes/languages.php:294 public/banner.php:693
+msgid "Reject all"
+msgstr "Hylkää kaikki"
+
+#: admin/settings.php:106 includes/languages.php:298 public/banner.php:696
+msgid "Manage preferences"
+msgstr "Hallitse asetuksia"
+
+#. translators: %s: WCAG contrast ratio, e.g. 3.1.
+#: admin/settings.php:108
+#, php-format
+msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
+msgstr ""
+"Heikko kontrasti (%s:1). Pyri vähintään suhteeseen 4.5:1 WCAG AA "
+"-vaatimusten täyttämiseksi."
+
+#. translators: %s: WCAG contrast ratio, e.g. 7.4.
+#: admin/settings.php:110
+#, php-format
+msgid "Good contrast (%s:1) — meets WCAG AA."
+msgstr "Hyvä kontrasti (%s:1) — täyttää WCAG AA -vaatimukset."
+
+#: admin/settings.php:111
+msgid "Banner text on background"
+msgstr "Bannerin teksti taustalla"
+
+#: admin/settings.php:112
+msgid "Button text on Accept button"
+msgstr "Hyväksy-painikkeen teksti"
+
+#: admin/settings.php:113
+msgid "Button text on Reject button"
+msgstr "Hylkää-painikkeen teksti"
+
+#: admin/settings.php:114
+msgid "Colours meet WCAG AA accessibility"
+msgstr "Värit täyttävät WCAG AA -saavutettavuuskriteerit"
+
+#. translators: %s: number of colour pairs that fail the contrast check.
+#: admin/settings.php:116
+#, php-format
+msgid "Some colours have low contrast (%s) — see details."
+msgstr "Joidenkin värien kontrasti on heikko (%s) — katso lisätiedot."
+
+#: admin/settings.php:117
+msgid "Details"
+msgstr "Tiedot"
+
+#: admin/settings.php:118
+msgid "Hide details"
+msgstr "Piilota tiedot"
+
+#: admin/settings.php:119
+msgid ""
+"Apply this design preset? It will overwrite your current Design settings "
+"(you can still review before saving)."
+msgstr ""
+"Käytetäänkö tätä ulkoasun esiasetusta? Se korvaa nykyiset ulkoasuasetuksesi "
+"(voit silti tarkistaa ne ennen tallentamista)."
+
+#: admin/settings.php:120
+msgid "Preset applied. Review the preview, then Save Changes to keep it."
+msgstr ""
+"Esiasetus otettu käyttöön. Tarkista esikatselu ja säilytä muutokset "
+"valitsemalla Tallenna muutokset."
+
+#: admin/settings.php:146
+msgid "Full-width bar at the bottom, light and neutral."
+msgstr "Täysleveä palkki alareunassa, vaalea ja neutraali."
+
+#: admin/settings.php:162
+msgid "Soft floating card in the bottom-right corner."
+msgstr "Pehmeälinjainen kelluva kortti oikeassa alakulmassa."
+
+#: admin/settings.php:179
+msgid "Centered dialog with a dimmed overlay, dark theme."
+msgstr "Keskitetty valintaikkuna, himmennetty peittotaso ja tumma teema."
+
+#: admin/settings.php:195
+msgid "Slim, square bar pinned to the top of the page."
+msgstr "Kapea, teräväkulmainen palkki kiinnitettynä sivun yläreunaan."
+
+#: admin/settings.php:211
+msgid "Calm, low-contrast palette in a rounded corner box."
+msgstr ""
+"Rauhallinen, vähäkontrastinen väripaletti laatikossa, jossa on pyöristetyt "
+"kulmat."
+
+#: admin/settings.php:242 includes/competitors.php:203
+#: includes/consent-log.php:406 includes/feedback.php:35
+#: includes/i18n-ondemand.php:90 includes/import-export.php:22
+#: includes/import-export.php:50 includes/languages.php:529
+msgid "You do not have sufficient permissions to access this page."
+msgstr "Sinulla ei ole riittäviä oikeuksia tämän sivun käyttämiseen."
+
+#: admin/settings.php:249
+msgid "General"
+msgstr "Yleiset"
+
+#: admin/settings.php:250
+msgid "Design"
+msgstr "Ulkoasu"
+
+#: admin/settings.php:252
+msgid "Blocking & Embeds"
+msgstr "Estot ja upotukset"
+
+#: admin/settings.php:253
+msgid "Languages"
+msgstr "Kielet"
+
+#: admin/settings.php:254
+msgid "Consent Mode"
+msgstr "Consent Mode"
+
+#: admin/settings.php:255 admin/settings.php:411 includes/options.php:72
+#: includes/presets.php:213
+msgid "Statistics"
+msgstr "Tilastot"
+
+#: admin/settings.php:256
+msgid "Consent Log"
+msgstr "Suostumusloki"
+
+#: admin/settings.php:257
+msgid "Feedback"
+msgstr "Palaute"
+
+#: admin/settings.php:258 includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "Työkalut"
+
+#: admin/settings.php:259
+msgid "About"
+msgstr "Tietoja"
+
+#: admin/settings.php:275
+msgid ""
+"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
+"plugin helps with compliance but does not constitute legal advice."
+msgstr ""
+"Määritä GDPR/ePrivacy- ja Google Consent Mode v2 -evästebanneri. Tämä "
+"lisäosa auttaa vaatimusten noudattamisessa, mutta se ei ole oikeudellista "
+"neuvontaa."
+
+#: admin/settings.php:293
+msgid "Live preview (updates as you change Design and General settings):"
+msgstr ""
+"Reaaliaikainen esikatselu (päivittyy, kun muutat Ulkoasu- ja Yleiset-"
+"asetuksia):"
+
+#: admin/settings.php:295
+msgid "Preview device width"
+msgstr "Esikatselussa käytettävän laitteen leveys"
+
+#: admin/settings.php:296 admin/settings.php:298 admin/statistics-tab.php:67
+msgid "Desktop"
+msgstr "Tietokone"
+
+#: admin/settings.php:300 admin/settings.php:302 admin/statistics-tab.php:68
+msgid "Tablet"
+msgstr "Tabletti"
+
+#: admin/settings.php:304 admin/settings.php:306 admin/statistics-tab.php:69
+msgid "Mobile"
+msgstr "Mobiili"
+
+#: admin/settings.php:330 includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "Saavutettavuus"
+
+#: admin/settings.php:349
+msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
+msgstr ""
+"Automaattisesti alueen mukaan (EU:ssa suostumus, Yhdysvalloissa "
+"kieltäytyminen, muualla valinnan mukaan)"
+
+#: admin/settings.php:350
+msgid "Opt-in everywhere (GDPR — safest)"
+msgstr "Vaadi suostumus kaikkialla (GDPR — turvallisin)"
+
+#: admin/settings.php:351
+msgid "Opt-out everywhere (CCPA style)"
+msgstr "Käytä kieltäytymismallia kaikkialla (CCPA-tyyli)"
+
+#: admin/settings.php:352 admin/settings.php:1046
+msgid "Notice only"
+msgstr "Vain ilmoitus"
+
+#: admin/settings.php:359
+msgid ""
+"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
+"the safest opt-in model is used. No external geolocation API is called."
+msgstr ""
+"Alue tunnistetaan CDN-/edge-otsakkeista (esim. Cloudflare). Kun alue ei ole "
+"tiedossa, käytetään turvallisinta ennakkosuostumukseen perustuvaa mallia. "
+"Ulkoista geopaikannusrajapintaa ei kutsuta."
+
+#: admin/settings.php:363
+msgid "Privacy/Cookie policy URL"
+msgstr "Tietosuoja-/evästekäytännön URL-osoite"
+
+#: admin/settings.php:372 includes/languages.php:283
+msgid "Banner title"
+msgstr "Bannerin otsikko"
+
+#: admin/settings.php:378
+msgid "Leave empty to use the translated default."
+msgstr "Jätä tyhjäksi, jos haluat käyttää käännettyä oletusarvoa."
+
+#: admin/settings.php:382 includes/languages.php:287
+msgid "Banner description"
+msgstr "Bannerin kuvaus"
+
+#: admin/settings.php:387
+msgid ""
+"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
+"translated default."
+msgstr ""
+"Perus-HTML on sallittu: linkit, lihavointi, kursivointi ja rivinvaihdot. "
+"Jätä tyhjäksi käyttääksesi käännettyä oletustekstiä."
+
+#: admin/settings.php:391 admin/settings.php:1117
+msgid "Policy version"
+msgstr "Käytännön versio"
+
+#: admin/settings.php:396
+msgid ""
+"Increase this number whenever your cookie policy changes. Visitors will be "
+"asked to consent again."
+msgstr ""
+"Suurenna tätä lukua aina, kun evästekäytäntösi muuttuu. Vierailijoilta "
+"pyydetään suostumus uudelleen."
+
+#: admin/settings.php:400
+msgid "Exclude pages/posts"
+msgstr "Sulje pois sivut/artikkelit"
+
+#: admin/settings.php:406
+msgid ""
+"Comma-separated page/post IDs where the banner should not be shown (e.g. "
+"landing pages)."
+msgstr ""
+"Pilkuilla erotetut niiden sivujen tai artikkelien tunnukset, joilla banneria"
+" ei näytetä (esim. laskeutumissivut)."
+
+#: admin/settings.php:414
+msgid "Anonymous statistics"
+msgstr "Anonyymi tilastointi"
+
+#: admin/settings.php:420
+msgid ""
+"Collect anonymous statistics (how many visitors accept, reject or open "
+"preferences). Fully aggregated and cookieless — no IP address or personal "
+"data is stored. Shown in the Statistics tab."
+msgstr ""
+"Kerää anonyymejä tilastoja (kuinka moni kävijä hyväksyy, hylkää tai avaa "
+"asetukset). Tiedot ovat täysin koostettuja ja evästeettömiä — IP-osoitteita "
+"tai henkilötietoja ei tallenneta. Näytetään Tilastot-välilehdellä."
+
+#: admin/settings.php:425
+msgid "Benchmark sharing"
+msgstr "Vertailutietojen jakaminen"
+
+#: admin/settings.php:430
+msgid ""
+"Share anonymous statistics to help improve the plugin — and see how your "
+"accept rate compares to the average. Off by default. Sends only aggregated "
+"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
+"a week."
+msgstr ""
+"Jaa nimettömiä tilastoja lisäosan parantamiseksi — ja katso, miten "
+"hyväksymisprosenttisi suhteutuu keskiarvoon. Oletuksena pois käytöstä. "
+"Lähettää Lynbro-portaaliin vain koostettuja lukuja sekä sivustosi "
+"verkkotunnuksen (ei koskaan kävijöiden IP-osoitteita) kerran viikossa."
+
+#: admin/settings.php:442
+msgid "Design presets"
+msgstr "Ulkoasun esiasetukset"
+
+#: admin/settings.php:443
+msgid ""
+"One-click starting points. Applying a preset fills the Design fields below "
+"and updates the live preview — review it, then Save Changes to keep it."
+msgstr ""
+"Yhden napsautuksen lähtökohtia. Esiasetuksen käyttöönotto täyttää alla "
+"olevat Ulkoasu-kentät ja päivittää reaaliaikaisen esikatselun — tarkista se "
+"ja säilytä muutokset valitsemalla Tallenna muutokset."
+
+#: admin/settings.php:462
+msgid "Floating box (corner)"
+msgstr "Kelluva laatikko (kulmassa)"
+
+#: admin/settings.php:463
+msgid "Center modal (with overlay)"
+msgstr "Keskitetty modaali-ikkuna (taustan peittotasolla)"
+
+#: admin/settings.php:473
+msgid "Box corner"
+msgstr "Laatikon kulma"
+
+#: admin/settings.php:478 admin/settings.php:644
+msgid "Bottom right"
+msgstr "Alhaalla oikealla"
+
+#: admin/settings.php:479 admin/settings.php:645
+msgid "Bottom left"
+msgstr "Alhaalla vasemmalla"
+
+#: admin/settings.php:480 admin/settings.php:646
 msgid "Top right"
 msgstr "Yläoikealla"
 
-#. translators: %d: total number of consent records.
-msgid "Total records: %d (showing the 50 most recent)."
-msgstr "Tietueita yhteensä: %d (näytetään 50 uusinta)."
+#: admin/settings.php:481 admin/settings.php:647
+msgid "Top left"
+msgstr "Vasen yläkulma"
 
+#: admin/settings.php:488
+msgid "Used only when Position is \"Floating box\"."
+msgstr "Käytetään vain, kun Sijainti-asetuksena on \"Kelluva laatikko\"."
+
+#: admin/settings.php:492
+msgid "Theme"
+msgstr "Teema"
+
+#: admin/settings.php:499
+msgid "Auto (follow visitor’s system)"
+msgstr "Automaattinen (kävijän järjestelmän mukaan)"
+
+#: admin/settings.php:500
+msgid ""
+"Like the site (theme colours, font and corners; light and dark from the "
+"theme)"
+msgstr ""
+"Sivuston mukainen (teeman värit, fontti ja kulmat; teeman vaalea ja tumma "
+"tila)"
+
+#: admin/settings.php:507
+msgid ""
+"Auto uses the light colors by default and the dark colors when the visitor’s"
+" device prefers a dark color scheme."
+msgstr ""
+"Automaattinen tila käyttää oletuksena vaaleita värejä ja tummia värejä, kun "
+"kävijän laite suosii tummaa värimaailmaa."
+
+#: admin/settings.php:511
+msgid "Banner max width (px)"
+msgstr "Bannerin enimmäisleveys (px)"
+
+#: admin/settings.php:516
+msgid ""
+"Maximum width of the floating box and center modal. Set 0 to use the "
+"default."
+msgstr ""
+"Kelluvan laatikon ja keskelle sijoitetun modaali-ikkunan enimmäisleveys. "
+"Aseta arvoksi 0, jos haluat käyttää oletusarvoa."
+
+#: admin/settings.php:520
+msgid "Corner radius (px)"
+msgstr "Kulman pyöristyssäde (px)"
+
+#: admin/settings.php:525
+msgid ""
+"Rounding of the banner, box and modal corners. Set 0 to use the default."
+msgstr ""
+"Bannerin, laatikon ja modaali-ikkunan kulmien pyöristys. Aseta arvoksi 0, "
+"jos haluat käyttää oletusta."
+
+#: admin/settings.php:529
+msgid "Button corner radius (px)"
+msgstr "Painikkeen kulman pyöristys (px)"
+
+#: admin/settings.php:534
+msgid ""
+"-1 follows the banner (or the theme's buttons with the \"Like the site\" "
+"scheme)."
+msgstr ""
+"-1 seuraa banneria (tai teeman painikkeita, kun käytössä on ”Sivuston "
+"mukainen” -värimaailma)."
+
+#: admin/settings.php:548
+msgid "Phones"
+msgstr "Puhelimet"
+
+#: admin/settings.php:552
+msgid "Compact: about a fifth of the screen, Decline and Allow side by side"
+msgstr ""
+"Kompakti: noin viidesosa näytöstä; Hylkää- ja Salli-painikkeet rinnakkain"
+
+#: admin/settings.php:556
+msgid "Edge offset (px)"
+msgstr "Etäisyys reunasta (px)"
+
+#: admin/settings.php:561
+msgid "Gap from the screen edges for the floating box layout."
+msgstr "Kelluvan laatikon asettelun etäisyys näytön reunoista."
+
+#: admin/settings.php:565
+msgid "Stacking (z-index base)"
+msgstr "Pinoaminen (z-indexin perustaso)"
+
+#: admin/settings.php:570
+msgid ""
+"Base z-index for the banner, overlay, modal and floating button. Increase it"
+" if another element covers the banner; lower it if the banner covers "
+"something it should not."
+msgstr ""
+"Bannerin, peitteen, modaalin ja kelluvan painikkeen z-index-perusarvo. "
+"Suurenna sitä, jos jokin muu elementti peittää bannerin; pienennä sitä, jos "
+"banneri peittää jotain, mitä sen ei pitäisi peittää."
+
+#: admin/settings.php:575
+msgid "Light colors"
+msgstr "Vaaleat värit"
+
+#: admin/settings.php:579 admin/settings.php:604
+msgid "Banner background"
+msgstr "Bannerin tausta"
+
+#: admin/settings.php:580 admin/settings.php:605
+msgid "Text color"
+msgstr "Tekstin väri"
+
+#: admin/settings.php:581 admin/settings.php:606 includes/languages.php:291
+msgid "Accept button"
+msgstr "Hyväksy-painike"
+
+#: admin/settings.php:582 admin/settings.php:607 includes/languages.php:295
+msgid "Reject button"
+msgstr "Hylkää-painike"
+
+#: admin/settings.php:600
+msgid "Dark colors"
+msgstr "Tummat värit"
+
+#: admin/settings.php:625
+msgid "Floating settings button"
+msgstr "Kelluva asetuspainike"
+
+#: admin/settings.php:626
+msgid ""
+"A small icon-only button that lets visitors reopen the cookie settings after"
+" they have made a choice. It is automatically hidden while the banner or "
+"preferences dialog is open."
+msgstr ""
+"Pieni pelkän kuvakkeen sisältävä painike, jolla kävijät voivat avata "
+"evästeasetukset uudelleen tehtyään valinnan. Se piilotetaan automaattisesti,"
+" kun banneri tai asetusten valintaikkuna on auki."
+
+#: admin/settings.php:629
+msgid "Visibility"
+msgstr "Näkyvyys"
+
+#: admin/settings.php:633
+msgid "Show floating settings button on the site"
+msgstr "Näytä sivustolla kelluva asetuspainike"
+
+#: admin/settings.php:635
 msgid ""
 "Unchecking this hides the floating button completely — visitors will not see"
 " a way to reopen their cookie settings (unless you add the "
@@ -1011,17 +1082,75 @@ msgstr ""
 "eivät näe tapaa avata evästeasetuksiaan uudelleen (ellet lisää "
 "[lynbro_cookie_settings]-lyhytkoodia jonnekin)."
 
-msgid "Updates"
-msgstr "Päivitykset"
+#: admin/settings.php:657
+msgid "Shape"
+msgstr "Muoto"
 
+#: admin/settings.php:662
+msgid "Round"
+msgstr "Pyöreä"
+
+#: admin/settings.php:663
+msgid "Rounded"
+msgstr "Pyöristetty"
+
+#: admin/settings.php:664
+msgid "Square"
+msgstr "Neliö"
+
+#: admin/settings.php:674
+msgid "Size (px)"
+msgstr "Koko (px)"
+
+#: admin/settings.php:679
+msgid "Width and height of the button (24–96). Default is 40."
+msgstr "Painikkeen leveys ja korkeus (24–96). Oletusarvo on 40."
+
+#: admin/settings.php:683
+msgid "Offset from corner (px)"
+msgstr "Etäisyys kulmasta (px)"
+
+#: admin/settings.php:685
+msgid "Horizontal"
+msgstr "Vaakasuuntainen"
+
+#: admin/settings.php:689
+msgid "Vertical"
+msgstr "Pystysuora"
+
+#: admin/settings.php:696
+msgid "Background color"
+msgstr "Taustaväri"
+
+#: admin/settings.php:703
+msgid "Leave empty to use the Accept button color."
+msgstr "Jätä tyhjäksi, jos haluat käyttää Hyväksy-painikkeen väriä."
+
+#: admin/settings.php:707
+msgid "Icon color"
+msgstr "Kuvakkeen väri"
+
+#: admin/settings.php:714
+msgid "Leave empty to use the Button text color."
+msgstr "Jätä tyhjäksi, jos haluat käyttää painikkeen tekstin väriä."
+
+#: admin/settings.php:718
+msgid "Opacity"
+msgstr "Peittävyys"
+
+#: admin/settings.php:723
 msgid ""
-"Updates are delivered automatically through WordPress.org — there is no "
-"custom updater and the free version never phones home."
+"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
+"focus. Default is 0.55."
 msgstr ""
-"Päivitykset toimitetaan automaattisesti WordPress.orgin kautta — erillistä "
-"päivitysjärjestelmää ei ole, eikä ilmainen versio koskaan ota yhteyttä "
-"kotipalvelimeen."
+"Lepotilan läpinäkyvyys (0.2–1.0). Painike muuttuu täysin läpinäkymättömäksi,"
+" kun osoitin viedään sen päälle tai se saa kohdistuksen. Oletusarvo on 0.55."
 
+#: admin/settings.php:727
+msgid "Accessible label"
+msgstr "Saavutettavuusselite"
+
+#: admin/settings.php:733
 msgid ""
 "Used as the tooltip and screen-reader label. Leave empty for the translated "
 "default."
@@ -1029,714 +1158,80 @@ msgstr ""
 "Käytetään työkaluvihjeenä ja ruudunlukijan tunnisteena. Jätä tyhjäksi, jos "
 "haluat käyttää käännettyä oletusta."
 
-msgid "Used only when Position is \"Floating box\"."
-msgstr "Käytetään vain, kun Sijainti-asetuksena on \"Kelluva laatikko\"."
+#: admin/settings.php:737
+msgid "Icon"
+msgstr "Kuvake"
 
+#: admin/settings.php:741
 msgid ""
-"Used to track visitors across websites to display relevant advertising and "
-"measure campaign effectiveness."
+"Show the cookie icon (recommended). When off, the accessible label is shown "
+"as a small text button instead."
 msgstr ""
-"Käytetään kävijöiden seuraamiseen eri verkkosivustoilla osuvan mainonnan "
-"näyttämiseksi ja kampanjoiden tehokkuuden mittaamiseksi."
+"Näytä evästekuvake (suositeltu). Kun asetus on pois päältä, saavutettava "
+"selite näytetään sen sijaan pienenä tekstipainikkeena."
 
-msgid "Version & updates"
-msgstr "Versio ja päivitykset"
-
-msgid "Vertical"
-msgstr "Pystysuora"
-
-msgid "View changelog"
-msgstr "Näytä muutosloki"
-
-msgid "Visibility"
-msgstr "Näkyvyys"
-
-msgid "Visit Lynbro"
-msgstr "Vieraile Lynbro-sivustolla"
-
-msgid "WP Consent API"
-msgstr "WP Consent API"
-
+#: admin/settings.php:750
 msgid ""
-"We detected a Global Privacy Control signal and automatically opted you out "
-"of non-essential cookies."
+"Necessary cookies are always active and cannot be disabled. Choose which "
+"optional categories visitors can control."
 msgstr ""
-"Havaitsimme Global Privacy Control -signaalin ja poistimme automaattisesti "
-"käytöstä ei-välttämättömät evästeet."
+"Välttämättömät evästeet ovat aina käytössä, eikä niitä voi poistaa käytöstä."
+" Valitse, mitä valinnaisia luokkia kävijät voivat hallita."
 
+#: admin/settings.php:753
+msgid "Which categories"
+msgstr "Mitkä kategoriat"
+
+#: admin/settings.php:756
+msgid "The ones ticked below"
+msgstr "Alla valitut"
+
+#: admin/settings.php:765
+msgid "Found on this site:"
+msgstr "Tältä sivustolta löytyi:"
+
+#: admin/settings.php:765
+msgid "nothing that needs consent"
+msgstr "ei mitään suostumusta vaativaa"
+
+#: admin/settings.php:772
+msgid "Plugin default or your own"
+msgstr "Lisäosan oletusasetukset tai omat asetuksesi"
+
+#: admin/settings.php:784 includes/languages.php:318 public/banner.php:682
+msgid "Always on"
+msgstr "Aina käytössä"
+
+#: admin/settings.php:792
+msgid "Enable this category"
+msgstr "Ota tämä kategoria käyttöön"
+
+#: admin/settings.php:806
+msgid "Automatic tracker blocking"
+msgstr "Seurantatyökalujen automaattinen esto"
+
+#: admin/settings.php:810
 msgid ""
-"We use cookies to enhance your browsing experience, serve personalized "
-"content and analyze our traffic. You can accept all cookies, reject non-"
-"essential ones, or manage your preferences."
+"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
+"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
 msgstr ""
-"Käytämme evästeitä parantaaksemme selauskokemustasi, tarjotaksemme "
-"personoitua sisältöä ja analysoidaksemme sivustomme liikennettä. Voit "
-"hyväksyä kaikki evästeet, hylätä ei-välttämättömät evästeet tai hallita "
-"asetuksiasi."
+"Estä tunnetut kolmannen osapuolen seurantatyökalut automaattisesti (Google "
+"Analytics, GTM, Meta Pixel, Hotjar, Clarity ja muita), kunnes vastaavaan "
+"kategoriaan on annettu suostumus."
 
-msgid "We value your privacy"
-msgstr "Arvostamme yksityisyyttäsi"
-
-msgid "Width and height of the button (24–96). Default is 40."
-msgstr "Painikkeen leveys ja korkeus (24–96). Oletusarvo on 40."
-
-msgid "Windows"
-msgstr "Windows"
-
-msgid "Write a review"
-msgstr "Kirjoita arvostelu"
-
-msgid "Yesterday"
-msgstr "Eilen"
-
-msgid "You can still block your own scripts manually:"
-msgstr "Voit silti estää omat skriptisi käsin:"
-
-msgid "You do not have sufficient permissions to access this page."
-msgstr "Sinulla ei ole riittäviä oikeuksia tämän sivun käyttämiseen."
-
-#. translators: 1: this site's accept rate, 2: the average accept rate across
-#. opted-in sites.
+#: admin/settings.php:812
 msgid ""
-"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
-" sites is %2$s%%."
+"This complements manual script marking. All detection is local; no external "
+"request is made."
 msgstr ""
-"Hyväksymisprosenttisi viimeisten 7 päivän ajalta on %1$s%%. Mukaan "
-"suostuneiden sivustojen keskiarvo on %2$s%%."
+"Tämä täydentää skriptien manuaalista merkintää. Kaikki tunnistus tehdään "
+"paikallisesti; ulkoisia pyyntöjä ei tehdä."
 
-msgid "Your consent banner is live"
-msgstr "Suostumusbannerisi on käytössä"
-
-msgid "Your email (optional)"
-msgstr "Sähköpostiosoitteesi (valinnainen)"
-
-#. translators: %s: link to the portal privacy/terms page.
-msgid ""
-"Your message, the plugin version and your site domain are sent to the Lynbro"
-" portal. See our %s."
-msgstr ""
-"Viestisi, lisäosan versio ja sivustosi verkkotunnus lähetetään Lynbro-"
-"portaaliin. Katso %s."
-
-msgid "\"Read more\" link"
-msgstr "\"Lue lisää\" -linkki"
-
-msgid "iOS"
-msgstr "iOS"
-
-msgid "macOS"
-msgstr "macOS"
-
-msgid "site language"
-msgstr "sivuston kieli"
-
-msgid ""
-"Preparing your language… This can take about a minute the first time. It "
-"will be added automatically — you can keep working."
-msgstr ""
-"Valmistellaan kieltäsi… Tämä voi kestää ensimmäisellä kerralla noin "
-"minuutin. Se lisätään automaattisesti — voit jatkaa työskentelyä."
-
-#. %s: comma-separated list of language names.
-msgid "Language ready and activated: %s"
-msgstr "Kieli on valmis ja aktivoitu: %s"
-
-#. %s: comma-separated list of language names.
-msgid "Could not prepare: %s. Please try again later."
-msgstr "Valmistelu ei onnistunut: %s. Yritä myöhemmin uudelleen."
-
-msgid "Accessibility"
-msgstr "Saavutettavuus"
-
-msgid ""
-"Apply this design preset? It will overwrite your current Design settings "
-"(you can still review before saving)."
-msgstr ""
-"Käytetäänkö tätä ulkoasun esiasetusta? Se korvaa nykyiset ulkoasuasetuksesi "
-"(voit silti tarkistaa ne ennen tallentamista)."
-
-msgid "Calm, low-contrast palette in a rounded corner box."
-msgstr ""
-"Rauhallinen, vähäkontrastinen väripaletti laatikossa, jossa on pyöristetyt "
-"kulmat."
-
-msgid "Centered dialog with a dimmed overlay, dark theme."
-msgstr "Keskitetty valintaikkuna, himmennetty peittotaso ja tumma teema."
-
-msgid "Colours meet WCAG AA accessibility"
-msgstr "Värit täyttävät WCAG AA -saavutettavuuskriteerit"
-
-msgid "Design presets"
-msgstr "Ulkoasun esiasetukset"
-
-msgid "Details"
-msgstr "Tiedot"
-
-msgid "Full-width bar at the bottom, light and neutral."
-msgstr "Täysleveä palkki alareunassa, vaalea ja neutraali."
-
-msgid "Hide details"
-msgstr "Piilota tiedot"
-
-msgid ""
-"One-click starting points. Applying a preset fills the Design fields below "
-"and updates the live preview — review it, then Save Changes to keep it."
-msgstr ""
-"Yhden napsautuksen lähtökohtia. Esiasetuksen käyttöönotto täyttää alla "
-"olevat Ulkoasu-kentät ja päivittää reaaliaikaisen esikatselun — tarkista se "
-"ja säilytä muutokset valitsemalla Tallenna muutokset."
-
-msgid "Preset applied. Review the preview, then Save Changes to keep it."
-msgstr ""
-"Esiasetus otettu käyttöön. Tarkista esikatselu ja säilytä muutokset "
-"valitsemalla Tallenna muutokset."
-
-msgid "Preview device width"
-msgstr "Esikatselussa käytettävän laitteen leveys"
-
-msgid "Slim, square bar pinned to the top of the page."
-msgstr "Kapea, teräväkulmainen palkki kiinnitettynä sivun yläreunaan."
-
-msgid "Soft floating card in the bottom-right corner."
-msgstr "Pehmeälinjainen kelluva kortti oikeassa alakulmassa."
-
-msgid "Some colours have low contrast (%s) — see details."
-msgstr "Joidenkin värien kontrasti on heikko (%s) — katso lisätiedot."
-
-msgid "\"Always on\" badge on necessary cookies"
-msgstr "\"Aina päällä\" -merkki välttämättömille evästeille"
-
-msgid "Our plugins"
-msgstr "Omat lisäosamme"
-
-msgid "Insufficient permissions."
-msgstr "Riittämättömät oikeudet."
-
-msgid "Lynbro plugins"
-msgstr "Lynbro-lisäosat"
-
-msgid ""
-"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
-" credits, your data stays on your site."
-msgstr ""
-"Anteliaat, tietosuoja edellä rakennetut WordPress-lisäosat — kehitetty "
-"Tanskassa. Ilmaiset ytimet, ei mainintoja, tietosi pysyvät sivustollasi."
-
-msgid "More from Lynbro"
-msgstr "Lisää Lynbrolta"
-
-msgid ""
-"The rest of the suite. What is already on this site is marked; nothing "
-"installs without you asking for it."
-msgstr ""
-"Loput kokonaisuudesta. Sivustolla jo olevat on merkitty; mitään ei asenneta "
-"ilman lupaasi."
-
-msgid "Active"
-msgstr "Aktiivinen"
-
-msgid "Installed"
-msgstr "Asennettu"
-
-msgid "On WordPress.org"
-msgstr "WordPress.orgissa"
-
-msgid "Coming soon"
-msgstr "Tulossa pian"
-
-msgid "Activate"
-msgstr "Ota käyttöön"
-
-msgid "Install now"
-msgstr "Asenna nyt"
-
-msgid "View on WordPress.org"
-msgstr "Näytä WordPress.orgissa"
-
-msgid "Learn more"
-msgstr "Lue lisää"
-
-msgid "About Lynbro"
-msgstr "Tietoa Lynbrosta"
-
-msgid ""
-"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
-"free cores — no credits, no paywalls on the essentials, your data on your "
-"own site. Made in Denmark."
-msgstr ""
-"Lynbro kehittää aidosti ilmaisia, tietosuoja edellä rakennettuja WordPress-"
-"lisäosia, joissa on anteliaat ilmaisytimet — ei mainintoja, ei maksumuureja "
-"olennaisissa, tietosi pysyvät omalla sivustollasi. Valmistettu Tanskassa."
-
-msgid "Suggest a feature or report a bug"
-msgstr "Ehdota ominaisuutta tai ilmoita virheestä"
-
-msgid ""
-"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
-"nothing is sent from your site."
-msgstr ""
-"Palaute avaa julkisen tiekarttamme plugins.lynbro.dk-sivulla uuteen "
-"välilehteen — mitään ei lähetetä sivustoltasi."
-
-msgid ""
-"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
-" this site)."
-msgstr ""
-"Jaetut Lynbro-komponentit v%1$s, toimittanut %2$s (uusin %3$d versiosta "
-"tällä sivustolla)."
-
-msgid "Is %s doing its job?"
-msgstr "Toimiiko %s niin kuin pitää?"
-
-msgid ""
-"You have used it for a couple of weeks now. If it works for you, a short "
-"review on WordPress.org helps other site owners find it — honest ones, "
-"critical ones included."
-msgstr ""
-"Olet käyttänyt sitä nyt muutaman viikon. Jos se toimii sinulla, lyhyt "
-"arvostelu WordPress.orgissa auttaa muita sivuston omistajia löytämään sen — "
-"myös rehelliset ja kriittiset."
-
-msgid ""
-"You have used it for a couple of weeks now. If it works for you — or if "
-"something is missing — tell us on our public roadmap. That is how we decide "
-"what to build next."
-msgstr ""
-"Olet käyttänyt sitä nyt muutaman viikon. Jos se toimii — tai jos jotain "
-"puuttuu — kerro meille julkisella tiekartallamme. Näin päätämme, mitä "
-"rakennamme seuraavaksi."
-
-msgid "(opens in a new tab)"
-msgstr "(avautuu uuteen välilehteen)"
-
-msgid "Share feedback"
-msgstr "Anna palautetta"
-
-msgid "Maybe later"
-msgstr "Ehkä myöhemmin"
-
-msgid "Don't ask again"
-msgstr "Älä kysy uudelleen"
-
-msgid "Something not working? Ask for help"
-msgstr "Jokin ei toimi? Pyydä apua"
-
-msgid "WooCommerce is active"
-msgstr "WooCommerce on aktiivinen"
-
-msgid "a form plugin is active"
-msgstr "lomakelisäosa on aktiivinen"
-
-msgid "the site is set up for Denmark"
-msgstr "sivusto on asetettu Tanskaan"
-
-msgid "comments are open"
-msgstr "kommentit ovat avoinna"
-
-msgid "tracking tags are active"
-msgstr "seurantatunnisteet ovat aktiivisia"
-
-msgid "visitors can create accounts"
-msgstr "vierailijat voivat luoda tilejä"
-
-msgid "Suggested because %l."
-msgstr "Ehdotettu koska %l."
-
-msgid "Suggested for this site"
-msgstr "Ehdotettu tälle sivustolle"
-
-msgid "Hide suggestions"
-msgstr "Piilota ehdotukset"
-
-msgid ""
-"Other Lynbro plugins that fit what this site uses. Nothing is installed "
-"unless you click."
-msgstr ""
-"Muut Lynbro-lisäosat, jotka sopivat tämän sivuston käyttöön. Mitään ei "
-"asenneta ellet klikkaa."
-
-msgid "All Lynbro plugins"
-msgstr "Kaikki Lynbro-lisäosat"
-
-msgid ""
-"Picked from what this site already uses — read on this site, nothing is sent"
-" anywhere."
-msgstr ""
-"Valittu sen perusteella, mitä sivustolla jo käytetään — luetaan tältä "
-"sivustolta, mitään ei lähetetä minnekään."
-
-msgid ""
-"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
-"defaults. 100% local — nothing leaves your site."
-msgstr ""
-"Vie tämän lisäosan asetukset JSON-varmuuskopiona tai palauta "
-"oletusasetukset. 100 % paikallista — mitään ei lähetetä sivustosi "
-"ulkopuolelle."
-
-msgid "Reset all settings to defaults?"
-msgstr "Palautetaanko kaikki asetukset oletuksiin?"
-
-msgid "Reset to defaults"
-msgstr "Palauta oletusasetuksiin"
-
-msgid "Lynbro Cookie Consent"
-msgstr "Lynbro Cookie Consent"
-
-msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
-msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
-
-msgid ""
-"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
-" and Google Consent Mode v2 ready, with no pageview limits."
-msgstr ""
-"Ilmainen, monikielinen ja täysin muokattava evästesuostumusbanneri — "
-"GDPR/ePrivacy- ja Google Consent Mode v2 -yhteensopiva, ei "
-"sivulatausrajoituksia."
-
-msgid "Lynbro"
-msgstr "Lynbro"
-
-msgid "https://lynbro.dk"
-msgstr "https://lynbro.dk"
-
-msgid "Image Optimizer"
-msgstr "Kuvien optimointi"
-
-msgid ""
-"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
-"all on your own server."
-msgstr ""
-"Muunna WebP- ja AVIF-muotoon, pienennä liian suuret kuvat ja käytä laiskaa "
-"latausta — kaikki omalla palvelimellasi."
-
-msgid "AI Studio"
-msgstr "AI Studio"
-
-msgid ""
-"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
-" credits in between."
-msgstr ""
-"Kirjoita ja kuvittele julkaisuja tekoälyllä omalla OpenAI-avaimellasi — "
-"ilman välikäsiä tai krediittejä."
-
-msgid "Analytics"
-msgstr "Analytiikka"
-
-msgid ""
-"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
-"your database."
-msgstr ""
-"Oma, evästeetön analytiikka suppiloilla. Vierailijatiedot pysyvät "
-"tietokannassasi."
-
-msgid "Tags"
-msgstr "Tunnisteet"
-
-msgid ""
-"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
-"waits for consent."
-msgstr ""
-"GA4, Tag Manager, Google Ads, Meta Pixel ja muut ilman koodausta — jokainen "
-"tunniste odottaa suostumusta."
-
-msgid "Forms"
-msgstr "Lomakkeet"
-
-msgid ""
-"Forms with entries saved for free and no cap, conditional logic checked "
-"server-side, and signed webhooks."
-msgstr ""
-"Lomakkeet, joiden vastaukset tallennetaan ilmaiseksi ilman rajoituksia, "
-"ehdollinen logiikka tarkistetaan palvelimella ja webhookit allekirjoitetaan."
-
-msgid "Verify"
-msgstr "Vahvista"
-
-msgid ""
-"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
-" one-time code by e-mail or SMS."
-msgstr ""
-"Tunnista väärin kirjoitetut sähköpostiosoitteet ja virheelliset "
-"puhelinnumerot sekä vahvista ne kertakoodilla sähköpostitse tai "
-"tekstiviestillä."
-
-msgid "Cache"
-msgstr "Välimuisti"
-
-msgid ""
-"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
-"every purge verified against the cache itself."
-msgstr ""
-"Luotettava tyhjennys nginx FastCGI- ja Redis-välimuisteille, jokainen "
-"tyhjennys varmennetaan välimuistista."
-
-msgid "Translate"
-msgstr "Käännä"
-
-msgid ""
-"Run your site in several languages, with machine translation on your own "
-"OpenAI key — nothing metered, nothing sold by the word."
-msgstr ""
-"Pyöritä sivustoasi useilla kielillä, konekäännös omalla OpenAI-avaimellasi —"
-" ei mittarointia, ei sanakohtaisia maksuja."
-
-msgid "Shield"
-msgstr "Suojaus"
-
-msgid ""
-"Security headers, HTTPS with HSTS, a small firewall against injection probes"
-" and the hardening switches every site needs."
-msgstr ""
-"Tietoturvaotsikot, HTTPS HSTS:llä, pieni palomuuri injektiotestejä vastaan "
-"ja vahvistusasetukset, joita jokainen sivusto tarvitsee."
-
-msgid "Anti-Spam"
-msgstr "Roskapostin esto"
-
-msgid ""
-"Spam checks that run on your own server. No account, no subscription, every "
-"block says why — and a held message is never lost."
-msgstr ""
-"Roskapostitarkistukset omalla palvelimellasi. Ei tiliä, ei tilausta, "
-"jokainen esto perustellaan — ja mikään viesti ei katoa."
-
-msgid "Login Guard"
-msgstr "Kirjautumissuoja"
-
-msgid ""
-"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
-" three ways back in."
-msgstr ""
-"Siirrä wp-login.php, rajoita epäonnistuneita kirjautumisia ja lisää "
-"sovelluspohjainen kaksivaiheinen tunnistus — kolme tapaa päästä takaisin."
-
-msgid ""
-"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
-" button and 35 languages."
-msgstr ""
-"GDPR- ja ePrivacy-banneri Consent Mode v2:lla, yhtä näkyvä Hylkää-painike ja"
-" 35 kieltä."
-
-msgid "Activity Log"
-msgstr "Tapahtumaloki"
-
-msgid ""
-"Who did what, when and from where — written down on your own server, "
-"searchable, exportable, and deleted on your schedule."
-msgstr ""
-"Kuka teki mitä, milloin ja mistä — kirjataan omalle palvelimellesi, "
-"haettavissa, vietävissä ja poistetaan aikataulusi mukaan."
-
-msgid "Data Retention"
-msgstr "Tietojen säilytys"
-
-msgid ""
-"Find where personal data actually sits in your database, then delete it on a"
-" schedule — with a dry run before every deletion."
-msgstr ""
-"Etsi, missä henkilötiedot oikeasti sijaitsevat tietokannassasi, ja poista ne"
-" aikataulun mukaan — koeajo ennen jokaista poistoa."
-
-msgid ""
-"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
-"overlay, no page limit."
-msgstr ""
-"Tarkista jokainen sivu WCAG 2.2 AA -vaatimuksia vastaan ja korjaa "
-"turvallisesti korjattavat. Ei peittokuvaa, ei sivurajoitusta."
-
-msgid "SEO"
-msgstr "SEO"
-
-msgid ""
-"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
-"phones home."
-msgstr ""
-"Kevyt SEO ilmaisella LocalBusiness-skeemalla, sivukartoilla ja "
-"somekorteilla. Ei tietojen lähettämistä ulos."
-
-msgid "SMTP Mailer"
-msgstr "SMTP-lähetys"
-
-msgid ""
-"WordPress email through your own SMTP server — with an email log, resend, a "
-"backup connection and failure alerts."
-msgstr ""
-"WordPress-sähköposti oman SMTP-palvelimen kautta — sähköpostiloki, "
-"uudelleenlähetys, varayhteys ja virheilmoitukset."
-
-msgid "Social Feed"
-msgstr "Sosiaalinen syöte"
-
-msgid ""
-"An Instagram feed on your site without a Meta token stored in WordPress."
-msgstr ""
-"Instagram-syöte sivustollasi ilman Meta-tunnusta tallennettuna WordPressiin."
-
-msgid "Reviews Cache"
-msgstr "Arvostelujen välimuisti"
-
-msgid "Show your Google reviews without putting an API key in WordPress."
-msgstr "Näytä Google-arvostelusi ilman API-avainta WordPressissä."
-
-msgid "Links"
-msgstr "Linkit"
-
-msgid ""
-"Find broken links and manage redirects on your own server, with the reason "
-"for every verdict."
-msgstr ""
-"Etsi rikkinäiset linkit ja hallitse uudelleenohjauksia omalla "
-"palvelimellasi, jokaisen päätöksen perustelu mukana."
-
-msgid "Danadresse Autofill"
-msgstr "Danadresse-automaattitäyttö"
-
-msgid ""
-"Danish address autocomplete and validation for WooCommerce, WPForms, "
-"Gravity, Fluent, Formidable and EDD."
-msgstr ""
-"Tanskalainen osoitteiden automaattitäyttö ja tarkistus WooCommerceen, "
-"WPFormsiin, Gravityyn, Fluentiin, Formidableen ja EDD:hen."
-
-msgid "Soge Lookup"
-msgstr "Soge-haku"
-
-msgid ""
-"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
-"number."
-msgstr ""
-"Hae tanskalaisia ajoneuvoja (DMR) ja yrityksiä (CVR) rekisterinumerolla, "
-"VIN-tunnuksella tai CVR-numerolla."
-
-msgid "CVR Checkout"
-msgstr "CVR-kassa"
-
-msgid ""
-"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
-" validation and an EAN/GLN field."
-msgstr ""
-"Tanskalainen B2B-kassa WooCommercelle: CVR-yritystietojen automaattinen "
-"täyttö, CVR/EU-ALV (VIES) -tarkistus ja EAN/GLN-kenttä."
-
-msgid "Danish Shipping"
-msgstr "Tanskalainen toimitus"
-
-msgid ""
-"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
-"checkout, plus clean shipping methods."
-msgstr ""
-"Ilmainen noutopisteen valinta PostNordille ja GLS Denmarkille WooCommerce-"
-"kassalla sekä selkeät toimitustavat."
-
-msgid "API Auth"
-msgstr "API-todennus"
-
-msgid ""
-"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
-"and a journal of refusals."
-msgstr ""
-"JSON Web Tokenit REST API:lle, jotka voi todella peruuttaa, "
-"käyttöoikeuksilla ja kieltäytymisten lokilla."
-
-msgid ""
-"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
-"categories can be brought over. The banner texts here start from Lynbro's "
-"own, translated defaults."
-msgstr ""
-"Cookiebot tallentaa banneritekstinsä Cookiebot-tilillesi, joten vain sen "
-"kategoriat voidaan tuoda. Tämän bannerin tekstit perustuvat Lynbron omiin "
-"käännettyihin oletusteksteihin."
-
-msgid ""
-"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
-"categories map to Preferences, Statistics and Marketing; set your texts on "
-"the Languages tab."
-msgstr ""
-"Borlabs Cookie tallentaa asetuksensa omassa muodossaan, jota ei lueta. Sen "
-"kategoriat vastaavat kategorioita Asetukset, Tilastointi ja Markkinointi. "
-"Määritä tekstit Kielet-välilehdellä."
-
-msgid "%s is active, so Lynbro Cookie Consent stays silent."
-msgstr "%s on käytössä, joten Lynbro Cookie Consent ei näy."
-
-msgid ""
-"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
-"keeps no consent records while the other plugin is active."
-msgstr ""
-"Vierailijat näkevät yhden bannerin, eivät kahta: omaa banneriamme ei "
-"näytetä, se ei estä skriptejä eikä tallenna suostumuksia, kun toinen lisäosa"
-" on käytössä."
-
-msgid "See what can be brought over"
-msgstr "Katso, mitä voidaan tuoda"
-
-msgid "Banner texts in: %s"
-msgstr "Banneritekstit: %s"
-
-msgid "Categories: %s"
-msgstr "Kategoriat: %s"
-
-msgid "Policy link: %s"
-msgstr "Tietosuojakäytännön linkki: %s"
-
-msgid "Bring over the texts and categories from %s"
-msgstr "Tuo tekstit ja kategoriat lisäosasta %s"
-
-msgid ""
-"Nothing of the other plugin is changed. After bringing them over, check the "
-"result here, then deactivate the other plugin: our banner takes over from "
-"that moment."
-msgstr ""
-"Muun lisäosan asetuksiin ei tehdä muutoksia. Kun olet tuonut tiedot, "
-"tarkista tulos täällä ja poista sitten toinen lisäosa käytöstä: bannerimme "
-"ottaa sen paikan siitä hetkestä alkaen."
-
-msgid "Booking"
-msgstr "Ajanvaraus"
-
-msgid ""
-"Appointment booking for one business on your own server: services, staff, "
-"schedules, reminders and a one-click move from Amelia."
-msgstr ""
-"Ajanvaraus yhden yrityksen tarpeisiin omalla palvelimellasi: palvelut, "
-"henkilöstö, aikataulut, muistutukset ja mahdollisuus siirtyä Ameliasta "
-"yhdellä napsautuksella."
-
-msgid "Contact Buttons"
-msgstr "Yhteydenottopainikkeet"
-
-msgid ""
-"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
-"load only when a visitor asks."
-msgstr ""
-"WhatsApp, Messenger, puhelin ja livechat yhdessä nopeassa painikkeessa — "
-"chat-skriptit latautuvat vasta, kun vierailija pyytää niitä."
-
-msgid "Site Check"
-msgstr "Sivuston tarkistus"
-
-msgid ""
-"A free website check for your visitors: HTTPS, headers, cookies before "
-"consent, accessibility, SPF/DKIM/DMARC — report on screen."
-msgstr ""
-"Maksuton sivuston tarkistus vierailijoillesi: HTTPS, otsakkeet, evästeet "
-"ennen suostumusta, saavutettavuus, SPF/DKIM/DMARC — raportti näytetään "
-"ruudulla."
-
-msgid "Newsletter"
-msgstr "Uutiskirje"
-
-msgid ""
-"Self-hosted newsletters with safe sending: consent records, a test after the"
-" last edit and approval by typing the exact recipient count."
-msgstr ""
-"Omalla palvelimella ylläpidettävät uutiskirjeet turvalliseen lähettämiseen: "
-"suostumustiedot, testi viimeisen muokkauksen jälkeen ja hyväksyntä "
-"kirjoittamalla vastaanottajien tarkka määrä."
-
+#: admin/settings.php:816
 msgid "Emoji images from WordPress.org"
 msgstr "Emojikuvat WordPress.orgista"
 
+#: admin/settings.php:820
 msgid ""
 "Do not load emoji images from WordPress.org; visitors see emoji in their own"
 " device font."
@@ -1744,6 +1239,7 @@ msgstr ""
 "Älä lataa emojikuvia WordPress.orgista; kävijät näkevät emojit laitteensa "
 "omalla fontilla."
 
+#: admin/settings.php:822
 msgid ""
 "WordPress swaps emoji for images hosted on WordPress.org in browsers without"
 " an emoji font, which sends the visitor's IP address to WordPress.org before"
@@ -1754,46 +1250,61 @@ msgstr ""
 "WordPress.orgille ennen suostumuksen antamista. Käytössä oletusarvoisesti; "
 "ei vaikuta ylläpitäjään eikä editoriin."
 
-msgid "Remember the choice for (days)"
-msgstr "Muista valinta (päivää)"
+#: admin/settings.php:826
+msgid "Embed placeholders"
+msgstr "Upotusten paikkamerkit"
 
+#: admin/settings.php:830
 msgid ""
-"Accepting and rejecting are both remembered this long; after that the banner"
-" asks again. 1 to 365 days, 365 by default."
+"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
+"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
+"\"allow\" button."
 msgstr ""
-"Hyväksyminen ja hylkääminen muistetaan tämän ajan; sen jälkeen banneri kysyy"
-" uudelleen. 1–365 päivää, oletusarvo 365."
+"Estä upotettu sisältö (YouTube, Vimeo, Google Maps, sosiaalisen median "
+"upotukset, reCAPTCHA ja muut vastaavat) siihen asti, kunnes suostumus on "
+"annettu, ja näytä siisti paikkamerkki, jossa on \"salli\"-painike."
 
+#: admin/settings.php:835
+msgid "Embed consent category"
+msgstr "Upotusten suostumuskategoria"
+
+#: admin/settings.php:847
 msgid ""
-"The banner speaks the language of the page. When the page language is not "
-"one of the offered languages, show the banner in the visitor’s browser "
-"language instead."
+"Embeds are unblocked when the visitor grants this category (or clicks "
+"\"allow\" on the placeholder)."
 msgstr ""
-"Banneri käyttää sivun kieltä. Kun sivun kieli ei ole mikään tarjotuista "
-"kielistä, näytä banneri sen sijaan kävijän selaimen kielellä."
+"Upotusten esto poistetaan, kun kävijä antaa suostumuksensa tähän kategoriaan"
+" (tai napsauttaa paikkamerkin \"salli\"-painiketta)."
 
-msgid "Show more"
-msgstr "Näytä lisää"
+#: admin/settings.php:852
+msgid "You can still block your own scripts manually:"
+msgstr "Voit silti estää omat skriptisi käsin:"
 
-msgid "\"Show more\" toggle under the shortened text on phones"
-msgstr "\"Näytä lisää\" -kytkin lyhennetyn tekstin alla puhelimissa"
+#: admin/settings.php:861
+msgid "Google Consent Mode v2"
+msgstr "Google Consent Mode v2"
 
-msgid "Show less"
-msgstr "Näytä vähemmän"
+#: admin/settings.php:865
+msgid "Enable Google Consent Mode v2 signals"
+msgstr "Ota käyttöön Google Consent Mode v2 -signaalit"
 
-msgid "\"Show less\" toggle on phones"
-msgstr "\"Näytä vähemmän\" -kytkin puhelimissa"
-
+#: admin/settings.php:868
 msgid ""
-"Like the site (theme colours, font and corners; light and dark from the "
-"theme)"
+"Sets all consent signals to \"denied\" by default before consent, then "
+"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
+"ad_user_data, ad_personalization, functionality_storage, "
+"personalization_storage, security_storage)."
 msgstr ""
-"Sivuston mukainen (teeman värit, fontti ja kulmat; teeman vaalea ja tumma "
-"tila)"
+"Asettaa kaikki suostumussignaalit oletuksena tilaan \"denied\" ennen "
+"suostumuksen antamista ja päivittää ne sitten kävijän valinnan mukaan "
+"(ad_storage, analytics_storage, ad_user_data, ad_personalization, "
+"functionality_storage, personalization_storage, security_storage)."
 
+#: admin/settings.php:873
 msgid "Google tags before consent"
 msgstr "Google-tagit ennen suostumusta"
 
+#: admin/settings.php:878
 msgid ""
 "Basic: Google Analytics, Tag Manager and Google Ads wait until the visitor "
 "consents (recommended)"
@@ -1801,6 +1312,7 @@ msgstr ""
 "Perustila: Google Analytics, Tag Manager ja Google Ads odottavat, kunnes "
 "kävijä antaa suostumuksensa (suositeltu)"
 
+#: admin/settings.php:882
 msgid ""
 "Advanced: Google tags load at once with every signal \"denied\" and send "
 "cookieless pings, which Google uses for conversion modelling"
@@ -1809,6 +1321,7 @@ msgstr ""
 " lähettävät evästeettömiä pingejä, joita Google käyttää konversioiden "
 "mallintamiseen"
 
+#: admin/settings.php:885
 msgid ""
 "Advanced mode sets no Google cookies before consent, but the visitor’s "
 "browser does contact Google. Other trackers wait for consent in both modes."
@@ -1817,9 +1330,11 @@ msgstr ""
 "selain ottaa yhteyden Googleen. Muut seurantatyökalut odottavat suostumusta "
 "molemmissa tiloissa."
 
+#: admin/settings.php:889
 msgid "Microsoft consent signals"
 msgstr "Microsoftin suostumussignaalit"
 
+#: admin/settings.php:893
 msgid ""
 "Send the choice to Microsoft Advertising (UET Consent Mode) and Microsoft "
 "Clarity"
@@ -1827,6 +1342,7 @@ msgstr ""
 "Lähetä valinta Microsoft Advertisingiin (UET Consent Mode) ja Microsoft "
 "Clarityyn"
 
+#: admin/settings.php:895
 msgid ""
 "Microsoft requires these signals for visitors from the EEA, the UK and "
 "Switzerland. Both start as \"denied\" and follow the Marketing and "
@@ -1836,3 +1352,1479 @@ msgstr ""
 "kuningaskunnasta ja Sveitsistä tulevilta kävijöiltä. Molemmat ovat aluksi "
 "”evätty”-tilassa, ja niiden tila määräytyy Markkinointi- ja Tilastointi-"
 "luokkien mukaan."
+
+#: admin/settings.php:899
+msgid "Remember the choice for (days)"
+msgstr "Muista valinta (päivää)"
+
+#: admin/settings.php:904
+msgid ""
+"Accepting and rejecting are both remembered this long; after that the banner"
+" asks again. 1 to 365 days, 365 by default."
+msgstr ""
+"Hyväksyminen ja hylkääminen muistetaan tämän ajan; sen jälkeen banneri kysyy"
+" uudelleen. 1–365 päivää, oletusarvo 365."
+
+#: admin/settings.php:908
+msgid "Global Privacy Control (GPC)"
+msgstr "Global Privacy Control (GPC)"
+
+#: admin/settings.php:912
+msgid ""
+"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
+"visitors with GPC are automatically opted out and shown a visible "
+"confirmation (required by California from 2026)."
+msgstr ""
+"Noudata selaimen Global Privacy Control -signaalia. Opt-out-tilassa "
+"(US/CCPA) GPC:tä käyttävät kävijät merkitään automaattisesti "
+"kieltäytyneiksi, ja heille näytetään näkyvä vahvistus (Kalifornian vaatimus "
+"vuodesta 2026 alkaen)."
+
+#: admin/settings.php:917
+msgid "CCPA / CPRA opt-out link"
+msgstr "CCPA/CPRA-kieltäytymislinkki"
+
+#: admin/settings.php:921
+msgid ""
+"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
+"mode."
+msgstr "Näytä \"Älä myy tai jaa henkilötietojani\" -linkki kieltäytymistilassa."
+
+#: admin/settings.php:926
+msgid "WP Consent API"
+msgstr "WP Consent API"
+
+#: admin/settings.php:930
+msgid ""
+"Register as the consent provider for the WP Consent API plugin and notify "
+"other plugins of the visitor’s choice (functional, preferences, statistics, "
+"marketing)."
+msgstr ""
+"Rekisteröidy WP Consent API -lisäosan suostumuksen tarjoajaksi ja ilmoita "
+"muille lisäosille kävijän valinnasta (toiminnalliset, mieltymykset, "
+"tilastot, markkinointi)."
+
+#: admin/settings.php:947
+msgid "Local consent log"
+msgstr "Paikallinen suostumusloki"
+
+#: admin/settings.php:951
+msgid ""
+"Store a privacy-respecting proof of consent in your own database. No raw IP "
+"address is stored — only a salted, anonymised hash for de-duplication."
+msgstr ""
+"Tallenna tietosuojaa kunnioittava todiste suostumuksesta omaan "
+"tietokantaasi. Varsinaista IP-osoitetta ei tallenneta — vain suolattu, "
+"anonymisoitu tiiviste kaksoiskappaleiden tunnistamista varten."
+
+#: admin/settings.php:956
+msgid "Retention (days)"
+msgstr "Säilytysaika (päivää)"
+
+#: admin/settings.php:961
+msgid ""
+"Records older than this are deleted automatically. Set to 0 to keep records "
+"indefinitely."
+msgstr ""
+"Tätä vanhemmat merkinnät poistetaan automaattisesti. Aseta arvoksi 0, jos "
+"haluat säilyttää merkinnät toistaiseksi."
+
+#: admin/settings.php:977
+msgid "Export settings"
+msgstr "Vie asetukset"
+
+#: admin/settings.php:978
+msgid "Download all settings as a JSON file to reuse on another site."
+msgstr ""
+"Lataa kaikki asetukset JSON-tiedostona käytettäväksi toisella sivustolla."
+
+#: admin/settings.php:981 includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "Vie asetukset (JSON)"
+
+#: admin/settings.php:1005 admin/settings.php:1013
+msgid "Import settings"
+msgstr "Tuo asetukset"
+
+#: admin/settings.php:1012
+msgid "Importing overwrites your current settings."
+msgstr "Tuonti korvaa nykyiset asetuksesi."
+
+#: admin/settings.php:1043
+msgid "Auto by region"
+msgstr "Automaattisesti alueen mukaan"
+
+#: admin/settings.php:1044
+msgid "Opt-in everywhere"
+msgstr "Vaadi suostumus kaikkialla"
+
+#: admin/settings.php:1045
+msgid "Opt-out everywhere"
+msgstr "Käytä kieltäytymismallia kaikkialla"
+
+#: admin/settings.php:1058
+msgid "Your consent banner is live"
+msgstr "Suostumusbannerisi on käytössä"
+
+#: admin/settings.php:1059
+msgid ""
+"It works out of the box with GDPR-ready defaults — an equal Reject button "
+"and non-essential cookies blocked until consent."
+msgstr ""
+"Se toimii heti GDPR-yhteensopivilla oletusasetuksilla — tasavertainen "
+"Hylkää-painike ja muut kuin välttämättömät evästeet estettyinä, kunnes "
+"suostumus annetaan."
+
+#: admin/settings.php:1063
+msgid "Legal mode"
+msgstr "Oikeudellinen tila"
+
+#: admin/settings.php:1067
+msgid "Consent Mode v2"
+msgstr "Consent Mode v2"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "On"
+msgstr "Käytössä"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "Off"
+msgstr "Pois"
+
+#: admin/settings.php:1071
+msgid "Auto-block trackers"
+msgstr "Estä seurantatyökalut automaattisesti"
+
+#: admin/settings.php:1075
+msgid "Policy URL"
+msgstr "Käytännön URL-osoite"
+
+#: admin/settings.php:1077
+msgid "Set"
+msgstr "Aseta"
+
+#: admin/settings.php:1079
+msgid "Add your privacy policy link"
+msgstr "Lisää linkki tietosuojaselosteeseesi"
+
+#: admin/settings.php:1099
+msgid "Recent consent records"
+msgstr "Viimeisimmät suostumusmerkinnät"
+
+#. translators: %d: total number of consent records.
+#: admin/settings.php:1104
+#, php-format
+msgid "Total records: %d (showing the 50 most recent)."
+msgstr "Tietueita yhteensä: %d (näytetään 50 uusinta)."
+
+#: admin/settings.php:1109
+msgid "Export CSV"
+msgstr "Vie CSV"
+
+#: admin/settings.php:1115
+msgid "Date (UTC)"
+msgstr "Päivämäärä (UTC)"
+
+#: admin/settings.php:1116
+msgid "Method"
+msgstr "Menetelmä"
+
+#: admin/settings.php:1120
+msgid "Region"
+msgstr "Alue"
+
+#: admin/settings.php:1125
+msgid "No consent records yet."
+msgstr "Suostumustietueita ei vielä ole."
+
+#: admin/statistics-tab.php:27 admin/statistics-tab.php:174
+msgid "No data yet."
+msgstr "Tietoja ei vielä ole."
+
+#: admin/statistics-tab.php:59
+msgid "Today"
+msgstr "Tänään"
+
+#: admin/statistics-tab.php:60
+msgid "Yesterday"
+msgstr "Eilen"
+
+#: admin/statistics-tab.php:61
+msgid "Last 7 days"
+msgstr "Viimeiset 7 päivää"
+
+#: admin/statistics-tab.php:62
+msgid "Last 30 days"
+msgstr "Viimeiset 30 päivää"
+
+#: admin/statistics-tab.php:63
+msgid "Last 365 days"
+msgstr "Viimeiset 365 päivää"
+
+#: admin/statistics-tab.php:72
+msgid "Windows"
+msgstr "Windows"
+
+#: admin/statistics-tab.php:73
+msgid "macOS"
+msgstr "macOS"
+
+#: admin/statistics-tab.php:74
+msgid "Linux"
+msgstr "Linux"
+
+#: admin/statistics-tab.php:75
+msgid "Android"
+msgstr "Android"
+
+#: admin/statistics-tab.php:76
+msgid "iOS"
+msgstr "iOS"
+
+#: admin/statistics-tab.php:77 admin/statistics-tab.php:197
+msgid "Other"
+msgstr "Muut"
+
+#: admin/statistics-tab.php:83
+msgid ""
+"Private, cookieless statistics stored only in your own database. They are "
+"fully aggregated — no IP address, no visitor identifier and no personal data"
+" is ever recorded. Because of that, these statistics do not by themselves "
+"require consent."
+msgstr ""
+"Tietosuojaystävälliset, evästeettömät tilastot, jotka tallennetaan vain "
+"omaan tietokantaasi. Ne ovat täysin aggregoituja — IP-osoitetta, "
+"kävijätunnistetta eikä henkilötietoja tallenneta koskaan. Tämän vuoksi nämä "
+"tilastot eivät sellaisenaan edellytä suostumusta."
+
+#: admin/statistics-tab.php:88
+msgid ""
+"Statistics are currently turned off. Enable “Collect anonymous statistics” "
+"in the General tab to start collecting aggregated numbers."
+msgstr ""
+"Tilastot ovat tällä hetkellä pois käytöstä. Ota Yleiset-välilehdellä "
+"käyttöön “Kerää anonyymejä tilastoja”, jotta koottujen lukujen kerääminen "
+"alkaa."
+
+#: admin/statistics-tab.php:113
+msgid "Overview"
+msgstr "Yleiskatsaus"
+
+#: admin/statistics-tab.php:117
+msgid "Period"
+msgstr "Ajanjakso"
+
+#: admin/statistics-tab.php:118
+msgid "Banner shown"
+msgstr "Banneri näytettiin"
+
+#: admin/statistics-tab.php:121
+msgid "Manage opened"
+msgstr "Asetusten hallinta avattu"
+
+#: admin/statistics-tab.php:122
+msgid "Accept rate"
+msgstr "Hyväksymisaste"
+
+#: admin/statistics-tab.php:160
+msgid "Engagement (last 30 days)"
+msgstr "Sitoutuminen (viimeiset 30 päivää)"
+
+#: admin/statistics-tab.php:163
+msgid "Average time to decision"
+msgstr "Keskimääräinen päätösaika"
+
+#. translators: %s: number of seconds, e.g. 4.2.
+#: admin/statistics-tab.php:169
+#, php-format
+msgid "%s seconds (from banner shown to the visitor’s choice)."
+msgstr "%s sekuntia (bannerin näyttämisestä kävijän valintaan)."
+
+#: admin/statistics-tab.php:179
+msgid "Language switches"
+msgstr "Kielivalitsimet"
+
+#: admin/statistics-tab.php:186
+msgid "Devices"
+msgstr "Laitteet"
+
+#: admin/statistics-tab.php:190
+msgid "Operating systems"
+msgstr "Käyttöjärjestelmät"
+
+#: admin/statistics-tab.php:194
+msgid "Browser languages"
+msgstr "Selaimen kielet"
+
+#: admin/statistics-tab.php:226
+msgid ""
+"Benchmark sharing is on. Your first comparison will appear here after the "
+"weekly report has run."
+msgstr ""
+"Vertailutietojen jakaminen on käytössä. Ensimmäinen vertailu näkyy täällä, "
+"kun viikkoraportti on suoritettu."
+
+#: admin/statistics-tab.php:238
+msgid "How you compare"
+msgstr "Vertailu muihin"
+
+#. translators: 1: this site's accept rate, 2: the average accept rate across
+#. opted-in sites.
+#: admin/statistics-tab.php:244
+#, php-format
+msgid ""
+"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
+" sites is %2$s%%."
+msgstr ""
+"Hyväksymisprosenttisi viimeisten 7 päivän ajalta on %1$s%%. Mukaan "
+"suostuneiden sivustojen keskiarvo on %2$s%%."
+
+#. translators: %s: the average accept rate across opted-in sites.
+#: admin/statistics-tab.php:253
+#, php-format
+msgid ""
+"The average accept rate across opted-in sites is %s%%. Yours will show here "
+"once visitors start choosing."
+msgstr ""
+"Hyväksymisprosentin keskiarvo tilastoihin mukaan liittyneillä sivustoilla on"
+" %s%%. Oma lukemasi näkyy tässä, kun kävijät alkavat tehdä valintoja."
+
+#: includes/competitors.php:166
+msgid ""
+"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
+"categories can be brought over. The banner texts here start from Lynbro's "
+"own, translated defaults."
+msgstr ""
+"Cookiebot tallentaa banneritekstinsä Cookiebot-tilillesi, joten vain sen "
+"kategoriat voidaan tuoda. Tämän bannerin tekstit perustuvat Lynbron omiin "
+"käännettyihin oletusteksteihin."
+
+#: includes/competitors.php:168
+msgid ""
+"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
+"categories map to Preferences, Statistics and Marketing; set your texts on "
+"the Languages tab."
+msgstr ""
+"Borlabs Cookie tallentaa asetuksensa omassa muodossaan, jota ei lueta. Sen "
+"kategoriat vastaavat kategorioita Asetukset, Tilastointi ja Markkinointi. "
+"Määritä tekstit Kielet-välilehdellä."
+
+#. translators: %s: name of the other consent plugin, e.g. Complianz.
+#: includes/competitors.php:249
+#, php-format
+msgid "%s is active, so Lynbro Cookie Consent stays silent."
+msgstr "%s on käytössä, joten Lynbro Cookie Consent ei näy."
+
+#: includes/competitors.php:251
+msgid ""
+"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
+"keeps no consent records while the other plugin is active."
+msgstr ""
+"Vierailijat näkevät yhden bannerin, eivät kahta: omaa banneriamme ei "
+"näytetä, se ei estä skriptejä eikä tallenna suostumuksia, kun toinen lisäosa"
+" on käytössä."
+
+#: includes/competitors.php:254
+msgid "See what can be brought over"
+msgstr "Katso, mitä voidaan tuoda"
+
+#. translators: %s: list of languages.
+#: includes/competitors.php:268
+#, php-format
+msgid "Banner texts in: %s"
+msgstr "Banneritekstit: %s"
+
+#. translators: %s: list of category keys.
+#: includes/competitors.php:272
+#, php-format
+msgid "Categories: %s"
+msgstr "Kategoriat: %s"
+
+#. translators: %s: address of the cookie or privacy policy.
+#: includes/competitors.php:276
+#, php-format
+msgid "Policy link: %s"
+msgstr "Tietosuojakäytännön linkki: %s"
+
+#. translators: %s: name of the other consent plugin.
+#: includes/competitors.php:286
+#, php-format
+msgid "Bring over the texts and categories from %s"
+msgstr "Tuo tekstit ja kategoriat lisäosasta %s"
+
+#: includes/competitors.php:288
+msgid ""
+"Nothing of the other plugin is changed. After bringing them over, check the "
+"result here, then deactivate the other plugin: our banner takes over from "
+"that moment."
+msgstr ""
+"Muun lisäosan asetuksiin ei tehdä muutoksia. Kun olet tuonut tiedot, "
+"tarkista tulos täällä ja poista sitten toinen lisäosa käytöstä: bannerimme "
+"ottaa sen paikan siitä hetkestä alkaen."
+
+#: includes/consent-log.php:205
+msgid "Consent logging is disabled."
+msgstr "Suostumusten lokitus on poistettu käytöstä."
+
+#: includes/consent-log.php:209 includes/stats.php:166
+msgid "Invalid security token."
+msgstr "Virheellinen suojaustunnus."
+
+#: includes/consent-log.php:212
+msgid "Too many requests."
+msgstr "Liian monta pyyntöä."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:227
+#, php-format
+msgid "Content from %s is blocked"
+msgstr "Sisältö lähteestä %s on estetty"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:229
+#, php-format
+msgid ""
+"To view this content from %s, you need to accept the relevant cookies. The "
+"provider may set cookies and collect personal data."
+msgstr ""
+"Jos haluat nähdä tämän sisällön palvelusta %s, sinun on hyväksyttävä "
+"tarvittavat evästeet. Palveluntarjoaja voi asettaa evästeitä ja kerätä "
+"henkilötietoja."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:231
+#, php-format
+msgid "Load content from %s"
+msgstr "Lataa sisältö kohteesta %s"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:233
+#, php-format
+msgid "Always allow %s"
+msgstr "Salli aina %s"
+
+#: includes/feedback.php:22
+msgid "Feedback on this plugin"
+msgstr "Palaute tästä lisäosasta"
+
+#: includes/feedback.php:23
+msgid "Idea for a new feature or plugin"
+msgstr "Idea uudesta ominaisuudesta tai lisäosasta"
+
+#: includes/feedback.php:24
+msgid "Report a bug"
+msgstr "Ilmoita virheestä"
+
+#: includes/feedback.php:124
+msgid "Thank you! Your message was sent."
+msgstr "Kiitos! Viestisi lähetettiin."
+
+#: includes/feedback.php:125
+msgid "Please enter a message before sending."
+msgstr "Kirjoita viesti ennen lähettämistä."
+
+#: includes/feedback.php:126
+msgid "Sorry, the message could not be sent. Please try again later."
+msgstr "Valitettavasti viestiä ei voitu lähettää. Yritä myöhemmin uudelleen."
+
+#: includes/i18n-ondemand.php:370
+msgid "Language downloaded and activated."
+msgstr "Kieli ladattiin ja aktivoitiin."
+
+#: includes/i18n-ondemand.php:371
+msgid ""
+"Preparing your language… This can take about a minute the first time. It "
+"will be added automatically — you can keep working."
+msgstr ""
+"Valmistellaan kieltäsi… Tämä voi kestää ensimmäisellä kerralla noin "
+"minuutin. Se lisätään automaattisesti — voit jatkaa työskentelyä."
+
+#: includes/i18n-ondemand.php:372
+msgid ""
+"Sorry, that language could not be fetched right now. Please try again later."
+msgstr ""
+"Valitettavasti kyseistä kieltä ei voitu hakea juuri nyt. Yritä myöhemmin "
+"uudelleen."
+
+#: includes/i18n-ondemand.php:373
+msgid "Please choose a valid language code."
+msgstr "Valitse kelvollinen kielikoodi."
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:417
+#, php-format
+msgid "Language ready and activated: %s"
+msgstr "Kieli on valmis ja aktivoitu: %s"
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:429
+#, php-format
+msgid "Could not prepare: %s. Please try again later."
+msgstr "Valmistelu ei onnistunut: %s. Yritä myöhemmin uudelleen."
+
+#: includes/import-export.php:102
+msgid "Settings imported successfully."
+msgstr "Asetukset tuotiin onnistuneesti."
+
+#: includes/import-export.php:103
+msgid "No file was uploaded."
+msgstr "Tiedostoa ei ladattu."
+
+#: includes/import-export.php:104
+msgid "Please upload a .json settings file."
+msgstr "Lataa .json-asetustiedosto palvelimelle."
+
+#: includes/import-export.php:105
+msgid "The file does not contain valid Lynbro Cookie Consent settings."
+msgstr "Tiedosto ei sisällä kelvollisia Lynbro Cookie Consent -asetuksia."
+
+#: includes/languages.php:299
+msgid "Manage-preferences button"
+msgstr "Hallitse asetuksia -painike"
+
+#: includes/languages.php:302 public/banner.php:699
+msgid "Save preferences"
+msgstr "Tallenna asetukset"
+
+#: includes/languages.php:303
+msgid "Save-preferences button"
+msgstr "Tallenna asetukset -painike"
+
+#: includes/languages.php:306 public/banner.php:648
+msgid "Read more"
+msgstr "Lue lisää"
+
+#: includes/languages.php:307
+msgid "\"Read more\" link"
+msgstr "\"Lue lisää\" -linkki"
+
+#: includes/languages.php:310 public/banner.php:645
+msgid "Show more"
+msgstr "Näytä lisää"
+
+#: includes/languages.php:311
+msgid "\"Show more\" toggle under the shortened text on phones"
+msgstr "\"Näytä lisää\" -kytkin lyhennetyn tekstin alla puhelimissa"
+
+#: includes/languages.php:314
+msgid "Show less"
+msgstr "Näytä vähemmän"
+
+#: includes/languages.php:315
+msgid "\"Show less\" toggle on phones"
+msgstr "\"Näytä vähemmän\" -kytkin puhelimissa"
+
+#: includes/languages.php:319
+msgid "\"Always on\" badge on necessary cookies"
+msgstr "\"Aina päällä\" -merkki välttämättömille evästeille"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:328
+#, php-format
+msgid "Category “%s” — name"
+msgstr "Kategorian ”%s” nimi"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:333
+#, php-format
+msgid "Category “%s” — description"
+msgstr "Kategorian ”%s” kuvaus"
+
+#: includes/languages.php:585
+msgid "Language settings saved."
+msgstr "Kieliasetukset tallennettu."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "Omat lisäosamme"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "Kuvien optimointi"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Muunna WebP- ja AVIF-muotoon, pienennä liian suuret kuvat ja käytä laiskaa "
+"latausta — kaikki omalla palvelimellasi."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "AI Studio"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Kirjoita ja kuvittele julkaisuja tekoälyllä omalla OpenAI-avaimellasi — "
+"ilman välikäsiä tai krediittejä."
+
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "Analytiikka"
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Oma, evästeetön analytiikka suppiloilla. Vierailijatiedot pysyvät "
+"tietokannassasi."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "Tunnisteet"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel ja muut ilman koodausta — jokainen "
+"tunniste odottaa suostumusta."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "Lomakkeet"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Lomakkeet, joiden vastaukset tallennetaan ilmaiseksi ilman rajoituksia, "
+"ehdollinen logiikka tarkistetaan palvelimella ja webhookit allekirjoitetaan."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "Vahvista"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Tunnista väärin kirjoitetut sähköpostiosoitteet ja virheelliset "
+"puhelinnumerot sekä vahvista ne kertakoodilla sähköpostitse tai "
+"tekstiviestillä."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "Välimuisti"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Luotettava tyhjennys nginx FastCGI- ja Redis-välimuisteille, jokainen "
+"tyhjennys varmennetaan välimuistista."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "Ajanvaraus"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Ajanvaraus yhden yrityksen tarpeisiin omalla palvelimellasi: palvelut, "
+"henkilöstö, aikataulut, muistutukset ja mahdollisuus siirtyä Ameliasta "
+"yhdellä napsautuksella."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "Käännä"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Pyöritä sivustoasi useilla kielillä, konekäännös omalla OpenAI-avaimellasi —"
+" ei mittarointia, ei sanakohtaisia maksuja."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "Yhteydenottopainikkeet"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, puhelin ja livechat yhdessä nopeassa painikkeessa — "
+"chat-skriptit latautuvat vasta, kun vierailija pyytää niitä."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "Suojaus"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Tietoturvaotsikot, HTTPS HSTS:llä, pieni palomuuri injektiotestejä vastaan "
+"ja vahvistusasetukset, joita jokainen sivusto tarvitsee."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "Roskapostin esto"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Roskapostitarkistukset omalla palvelimellasi. Ei tiliä, ei tilausta, "
+"jokainen esto perustellaan — ja mikään viesti ei katoa."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "Kirjautumissuoja"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"Siirrä wp-login.php, rajoita epäonnistuneita kirjautumisia ja lisää "
+"sovelluspohjainen kaksivaiheinen tunnistus — kolme tapaa päästä takaisin."
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"GDPR- ja ePrivacy-banneri Consent Mode v2:lla, yhtä näkyvä Hylkää-painike ja"
+" 35 kieltä."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "Tapahtumaloki"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Kuka teki mitä, milloin ja mistä — kirjataan omalle palvelimellesi, "
+"haettavissa, vietävissä ja poistetaan aikataulusi mukaan."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "Tietojen säilytys"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Etsi, missä henkilötiedot oikeasti sijaitsevat tietokannassasi, ja poista ne"
+" aikataulun mukaan — koeajo ennen jokaista poistoa."
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Tarkista jokainen sivu WCAG 2.2 AA -vaatimuksia vastaan ja korjaa "
+"turvallisesti korjattavat. Ei peittokuvaa, ei sivurajoitusta."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "Sivuston tarkistus"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"Maksuton sivuston tarkistus vierailijoillesi: HTTPS, otsakkeet, evästeet "
+"ennen suostumusta, saavutettavuus, SPF/DKIM/DMARC — raportti näytetään "
+"ruudulla."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Kevyt SEO ilmaisella LocalBusiness-skeemalla, sivukartoilla ja "
+"somekorteilla. Ei tietojen lähettämistä ulos."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP-lähetys"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"WordPress-sähköposti oman SMTP-palvelimen kautta — sähköpostiloki, "
+"uudelleenlähetys, varayhteys ja virheilmoitukset."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "Uutiskirje"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"Omalla palvelimella ylläpidettävät uutiskirjeet turvalliseen lähettämiseen: "
+"suostumustiedot, testi viimeisen muokkauksen jälkeen ja hyväksyntä "
+"kirjoittamalla vastaanottajien tarkka määrä."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "Sosiaalinen syöte"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr ""
+"Instagram-syöte sivustollasi ilman Meta-tunnusta tallennettuna WordPressiin."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "Arvostelujen välimuisti"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "Näytä Google-arvostelusi ilman API-avainta WordPressissä."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "Linkit"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Etsi rikkinäiset linkit ja hallitse uudelleenohjauksia omalla "
+"palvelimellasi, jokaisen päätöksen perustelu mukana."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Danadresse-automaattitäyttö"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"Tanskalainen osoitteiden automaattitäyttö ja tarkistus WooCommerceen, "
+"WPFormsiin, Gravityyn, Fluentiin, Formidableen ja EDD:hen."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Soge-haku"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Hae tanskalaisia ajoneuvoja (DMR) ja yrityksiä (CVR) rekisterinumerolla, "
+"VIN-tunnuksella tai CVR-numerolla."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR-kassa"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"Tanskalainen B2B-kassa WooCommercelle: CVR-yritystietojen automaattinen "
+"täyttö, CVR/EU-ALV (VIES) -tarkistus ja EAN/GLN-kenttä."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "Tanskalainen toimitus"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Ilmainen noutopisteen valinta PostNordille ja GLS Denmarkille WooCommerce-"
+"kassalla sekä selkeät toimitustavat."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "API-todennus"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON Web Tokenit REST API:lle, jotka voi todella peruuttaa, "
+"käyttöoikeuksilla ja kieltäytymisten lokilla."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "Riittämättömät oikeudet."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Lynbro-lisäosat"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Anteliaat, tietosuoja edellä rakennetut WordPress-lisäosat — kehitetty "
+"Tanskassa. Ilmaiset ytimet, ei mainintoja, tietosi pysyvät sivustollasi."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Lisää Lynbrolta"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Loput kokonaisuudesta. Sivustolla jo olevat on merkitty; mitään ei asenneta "
+"ilman lupaasi."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "Aktiivinen"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "Asennettu"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "WordPress.orgissa"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "Tulossa pian"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "Ota käyttöön"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "Asenna nyt"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "Näytä WordPress.orgissa"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "Lue lisää"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "Tietoa Lynbrosta"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro kehittää aidosti ilmaisia, tietosuoja edellä rakennettuja WordPress-"
+"lisäosia, joissa on anteliaat ilmaisytimet — ei mainintoja, ei maksumuureja "
+"olennaisissa, tietosi pysyvät omalla sivustollasi. Valmistettu Tanskassa."
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "Ehdota ominaisuutta tai ilmoita virheestä"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Palaute avaa julkisen tiekarttamme plugins.lynbro.dk-sivulla uuteen "
+"välilehteen — mitään ei lähetetä sivustoltasi."
+
+#. translators: 1: version number, 2: plugin folder name, 3: number of
+#. distinct versions found.
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Jaetut Lynbro-komponentit v%1$s, toimittanut %2$s (uusin %3$d versiosta "
+"tällä sivustolla)."
+
+#. translators: %s: plugin name.
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "Toimiiko %s niin kuin pitää?"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Olet käyttänyt sitä nyt muutaman viikon. Jos se toimii sinulla, lyhyt "
+"arvostelu WordPress.orgissa auttaa muita sivuston omistajia löytämään sen — "
+"myös rehelliset ja kriittiset."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Olet käyttänyt sitä nyt muutaman viikon. Jos se toimii — tai jos jotain "
+"puuttuu — kerro meille julkisella tiekartallamme. Näin päätämme, mitä "
+"rakennamme seuraavaksi."
+
+#: includes/lynbro-core/lynbro-core.php:1361 includes/onboarding.php:114
+msgid "Write a review"
+msgstr "Kirjoita arvostelu"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(avautuu uuteen välilehteen)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "Anna palautetta"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "Ehkä myöhemmin"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "Älä kysy uudelleen"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "Jokin ei toimi? Pyydä apua"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce on aktiivinen"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "lomakelisäosa on aktiivinen"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "sivusto on asetettu Tanskaan"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "kommentit ovat avoinna"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "seurantatunnisteet ovat aktiivisia"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "vierailijat voivat luoda tilejä"
+
+#. translators: %l: list of reasons, e.g. "WooCommerce is active and the site
+#. is set up for Denmark".
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "Ehdotettu koska %l."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "Ehdotettu tälle sivustolle"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "Piilota ehdotukset"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Muut Lynbro-lisäosat, jotka sopivat tämän sivuston käyttöön. Mitään ei "
+"asenneta ellet klikkaa."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "Kaikki Lynbro-lisäosat"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Valittu sen perusteella, mitä sivustolla jo käytetään — luetaan tältä "
+"sivustolta, mitään ei lähetetä minnekään."
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Vie tämän lisäosan asetukset JSON-varmuuskopiona tai palauta "
+"oletusasetukset. 100 % paikallista — mitään ei lähetetä sivustosi "
+"ulkopuolelle."
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "Palautetaanko kaikki asetukset oletuksiin?"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "Palauta oletusasetuksiin"
+
+#: includes/onboarding.php:30 includes/presets.php:66
+msgid "Settings"
+msgstr "Asetukset"
+
+#: includes/onboarding.php:110
+msgid ""
+"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
+"owners find it. No pressure — only if you have a minute."
+msgstr ""
+"Pidätkö Lynbro Cookie Consent -lisäosasta? Lyhyt, rehellinen arvostelu "
+"auttaa muita sivuston omistajia löytämään sen. Ei paineita — vain jos "
+"sinulla on minuutti aikaa."
+
+#: includes/onboarding.php:117
+msgid "No thanks, don’t show this again"
+msgstr "Ei kiitos, älä näytä tätä enää"
+
+#: includes/options.php:60 includes/presets.php:204
+msgid "Necessary"
+msgstr "Välttämättömät"
+
+#: includes/options.php:61
+msgid ""
+"Required for the website to function and cannot be switched off. They are "
+"usually set in response to actions you make, such as setting privacy "
+"preferences or logging in."
+msgstr ""
+"Ne ovat välttämättömiä verkkosivuston toiminnan kannalta, eikä niitä voi "
+"kytkeä pois päältä. Ne asetetaan yleensä vastauksena tekemiisi toimiin, "
+"kuten tietosuoja-asetusten määrittämiseen tai kirjautumiseen."
+
+#: includes/options.php:66
+msgid "Preferences"
+msgstr "Asetukset"
+
+#: includes/options.php:67
+msgid ""
+"Allow the website to remember choices you make (such as language or region) "
+"to provide enhanced, personalized features."
+msgstr ""
+"Salli verkkosivuston muistaa tekemäsi valinnat (kuten kieli tai alue), jotta"
+" se voi tarjota parannettuja ja yksilöllisiä toimintoja."
+
+#: includes/options.php:73
+msgid ""
+"Help us understand how visitors interact with the website by collecting and "
+"reporting information anonymously."
+msgstr ""
+"Auta meitä ymmärtämään, miten kävijät käyttävät verkkosivustoa, keräämällä "
+"ja raportoimalla tietoja nimettömästi."
+
+#: includes/options.php:78 includes/presets.php:212
+msgid "Marketing"
+msgstr "Markkinointi"
+
+#: includes/options.php:79
+msgid ""
+"Used to track visitors across websites to display relevant advertising and "
+"measure campaign effectiveness."
+msgstr ""
+"Käytetään kävijöiden seuraamiseen eri verkkosivustoilla osuvan mainonnan "
+"näyttämiseksi ja kampanjoiden tehokkuuden mittaamiseksi."
+
+#: includes/options.php:287
+msgid "We value your privacy"
+msgstr "Arvostamme yksityisyyttäsi"
+
+#: includes/options.php:302
+msgid ""
+"We use cookies to enhance your browsing experience, serve personalized "
+"content and analyze our traffic. You can accept all cookies, reject non-"
+"essential ones, or manage your preferences."
+msgstr ""
+"Käytämme evästeitä parantaaksemme selauskokemustasi, tarjotaksemme "
+"personoitua sisältöä ja analysoidaksemme sivustomme liikennettä. Voit "
+"hyväksyä kaikki evästeet, hylätä ei-välttämättömät evästeet tai hallita "
+"asetuksiasi."
+
+#: includes/options.php:557 includes/presets.php:224 includes/shortcode.php:32
+msgid "Cookie settings"
+msgstr "Evästeasetukset"
+
+#: includes/presets.php:56
+msgid ""
+"We only use cookies that the site needs to work and to remember your choices"
+" (such as language). Our visitor statistics are cookie-free and store "
+"nothing on your device. We do not use cookies for marketing or to follow you"
+" across other sites."
+msgstr ""
+"Käytämme vain sivuston toiminnan ja valintojesi (kuten kielen) muistamisen "
+"edellyttämiä evästeitä. Kävijätilastomme eivät käytä evästeitä eivätkä "
+"tallenna mitään laitteellesi. Emme käytä evästeitä markkinointiin tai "
+"seurataksemme sinua muilla sivustoilla."
+
+#: includes/presets.php:57
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat, the provider sets its own cookies — only if you say yes. Our "
+"statistics are cookie-free."
+msgstr ""
+"Sivusto toimii ilman muita kuin välttämättömiä evästeitä. Jos haluat käyttää"
+" chatia, palveluntarjoaja asettaa omat evästeensä — vain, jos annat siihen "
+"suostumuksesi. Tilastointimme ei käytä evästeitä."
+
+#: includes/presets.php:58
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to "
+"watch videos and maps, the provider sets its own cookies — only if you say "
+"yes. Our statistics are cookie-free."
+msgstr ""
+"Sivusto toimii ilman muita kuin välttämättömiä evästeitä. Jos haluat katsoa "
+"videoita ja karttoja, palveluntarjoaja asettaa omat evästeensä — vain, jos "
+"annat siihen suostumuksesi. Tilastointimme ei käytä evästeitä."
+
+#: includes/presets.php:59
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat or watch videos and maps, the provider sets its own cookies — only"
+" if you say yes. Our statistics are cookie-free."
+msgstr ""
+"Sivusto toimii ilman muita kuin välttämättömiä evästeitä. Jos haluat käyttää"
+" chatia tai katsoa videoita ja karttoja, palveluntarjoaja asettaa omat "
+"evästeensä — vain, jos annat siihen suostumuksesi. Tilastointimme ei käytä "
+"evästeitä."
+
+#: includes/presets.php:62
+msgid "Cookies on this site"
+msgstr "Tämän sivuston evästeet"
+
+#: includes/presets.php:64
+msgid "Allow"
+msgstr "Salli"
+
+#: includes/presets.php:65
+msgid "Decline"
+msgstr "Hylkää"
+
+#: includes/presets.php:79 includes/presets.php:210
+msgid "Chat"
+msgstr "Chat"
+
+#: includes/presets.php:80
+msgid ""
+"The chat is run by an outside provider. It loads, and sets the provider's "
+"cookies, only when you allow it."
+msgstr ""
+"Chatia ylläpitää ulkopuolinen palveluntarjoaja. Se latautuu ja asettaa "
+"palveluntarjoajan evästeet vain, jos sallit sen."
+
+#: includes/presets.php:83 includes/presets.php:211
+msgid "Content from others (video, maps)"
+msgstr "Muiden tarjoama sisältö (videot, kartat)"
+
+#: includes/presets.php:84
+msgid ""
+"Videos and maps come from their providers, who set their own cookies. They "
+"load only when you allow them; until then you see a placeholder."
+msgstr ""
+"Videot ja kartat tarjoaa niiden palveluntarjoaja, joka asettaa omat "
+"evästeensä. Ne latautuvat vain, jos sallit ne; siihen asti näet "
+"paikkamerkin."
+
+#: includes/presets.php:200
+msgid ""
+"This page lists what the site stores on your device and why. Cookies from "
+"outside services are set only after you allow them."
+msgstr ""
+"Tällä sivulla kerrotaan, mitä sivusto tallentaa laitteellesi ja miksi. "
+"Ulkopuolisten palvelujen evästeet asetetaan vasta, kun annat niihin "
+"suostumuksesi."
+
+#: includes/presets.php:205
+msgid "remembers your cookie choice; set only when you make one."
+msgstr "muistaa evästevalintasi; asetetaan vain, kun teet valinnan."
+
+#: includes/presets.php:206
+msgid "remembers the language you chose; set only when you pick one."
+msgstr "muistaa valitsemasi kielen; asetetaan vain, kun valitset kielen."
+
+#: includes/presets.php:221
+msgid "only after you allow it."
+msgstr "vasta, kun annat siihen suostumuksesi."
+
+#: includes/stats.php:156
+msgid "Statistics are disabled."
+msgstr "Tilastot on poistettu käytöstä."
+
+#: includes/telemetry.php:65
+msgid "Once Weekly"
+msgstr "Kerran viikossa"
+
+#: public/banner.php:184
+msgid ""
+"We detected a Global Privacy Control signal and automatically opted you out "
+"of non-essential cookies."
+msgstr ""
+"Havaitsimme Global Privacy Control -signaalin ja poistimme automaattisesti "
+"käytöstä ei-välttämättömät evästeet."
+
+#: public/banner.php:185 public/banner.php:633
+msgid "Choose language"
+msgstr "Valitse kieli"
+
+#: public/banner.php:659
+msgid "Do Not Sell or Share My Personal Information"
+msgstr "Älä myy tai jaa henkilötietojani"
+
+msgid "Box only from screen width (px, 0 = always)"
+msgstr "Näytä laatikko vain tästä näytön leveydestä alkaen (px, 0 = aina)"
+
+msgid ""
+"On narrower screens the box becomes the bottom bar. For example 980: a box "
+"on desktops, the bar on tablets and phones."
+msgstr ""
+"Kapeammilla näytöillä laatikko muuttuu alareunan palkiksi. Esimerkiksi 980: "
+"laatikko tietokoneilla, palkki tableteilla ja puhelimilla."
+
+msgid "General texts (earlier versions)"
+msgstr "Yleiset tekstit (aiemmat versiot)"
+
+msgid "Chat (%s)"
+msgstr "Chat (%s)"
+
+msgid "Statistics (%s)"
+msgstr "Tilastointi (%s)"
+
+msgid ""
+"Counts visits and how the site is used. The provider loads, and sets its "
+"cookies, only when you allow it."
+msgstr ""
+"Laskee käynnit ja seuraa sivuston käyttöä. Palveluntarjoaja lataa sisältönsä"
+" ja asettaa evästeensä vain, jos annat siihen luvan."
+
+msgid "Advertising and content from others (%s)"
+msgstr "Mainonta ja muiden tarjoama sisältö (%s)"
+
+msgid ""
+"Advertising services measure and show ads; videos and maps come from their "
+"providers. They load, and set their cookies, only when you allow them."
+msgstr ""
+"Mainospalvelut mittaavat ja näyttävät mainoksia; videot ja kartat tulevat "
+"niiden palveluntarjoajilta. Ne ladataan ja niiden evästeet asetetaan vain, "
+"jos annat siihen luvan."
+
+msgid "Content from others (video, maps) — %s"
+msgstr "Muiden tarjoama sisältö (videot, kartat) — %s"
+
+msgid "The site works without cookies beyond the necessary ones."
+msgstr "Sivusto toimii ilman muita kuin välttämättömiä evästeitä."
+
+msgid ""
+"If you want to use the chat or watch videos and maps, the provider sets its "
+"own cookies — only if you say yes."
+msgstr ""
+"Jos haluat käyttää chattia tai katsoa videoita ja karttoja, palveluntarjoaja"
+" asettaa omat evästeensä — vain, jos annat siihen luvan."
+
+msgid ""
+"If you want to use the chat, the provider sets its own cookies — only if you"
+" say yes."
+msgstr ""
+"Jos haluat käyttää chattia, palveluntarjoaja asettaa omat evästeensä — vain,"
+" jos annat siihen luvan."
+
+msgid ""
+"If you want to watch videos and maps, the provider sets its own cookies — "
+"only if you say yes."
+msgstr ""
+"Jos haluat katsoa videoita ja karttoja, palveluntarjoaja asettaa omat "
+"evästeensä — vain, jos annat siihen luvan."
+
+msgid "Visitor statistics (%s) set cookies only if you allow them."
+msgstr ""
+"Kävijätilastointi (%s) asettaa evästeitä vain, jos annat siihen luvan."
+
+msgid "Advertising services (%s) set cookies only if you allow them."
+msgstr "Mainospalvelut (%s) asettavat evästeitä vain, jos annat siihen luvan."
+
+msgid "Cookie declaration – %s"
+msgstr "Evästeseloste – %s"
+
+msgid ""
+"Which cookies %s uses, why, and how to change your consent. Without your "
+"consent, only necessary cookies are set."
+msgstr ""
+"Mitä evästeitä %s käyttää, miksi niitä käytetään ja miten voit muuttaa "
+"suostumustasi. Ilman suostumustasi asetetaan vain välttämättömiä evästeitä."
+
+msgid ""
+"Which cookies %s uses and why: only necessary ones that remember your cookie"
+" choice and language, set when you choose."
+msgstr ""
+"Mitä evästeitä %s käyttää ja miksi: vain välttämättömiä evästeitä, jotka "
+"muistavat evästevalintasi ja kielesi ja jotka asetetaan valintasi "
+"yhteydessä."
+
+#~ msgid "Additional CSS"
+#~ msgstr "Ylimääräinen CSS"
+
+#~ msgid ""
+#~ "Automatically show the banner in the visitor’s browser language when it is "
+#~ "one of the offered languages."
+#~ msgstr ""
+#~ "Näytä banneri automaattisesti kävijän selaimen kielellä, jos se on "
+#~ "valittavissa olevien kielten joukossa."
+
+#~ msgid "Button icon"
+#~ msgstr "Painikkeen kuvake"
+
+#~ msgid "Custom CSS"
+#~ msgstr "Mukautettu CSS"
+
+#~ msgid ""
+#~ "Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
+#~ "selectors."
+#~ msgstr ""
+#~ "Valinnaista CSS:ää, joka lisätään bannerin tyylitiedostoon. Kohdista tyylit "
+#~ ".lynbro-cc-valitsimiin."

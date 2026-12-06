@@ -4,7 +4,7 @@ Tags: cookie consent, cookie banner, cookie notice, gdpr, consent mode
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.5.0
+Stable tag: 0.7.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -334,6 +334,66 @@ screen makes.
 
 == Changelog ==
 
+= 0.7.1 =
+* The cookie declaration link (banner "Read more", footer link, the page's SEO) points only at a published page. An attachment or a revision also reports the status "publish" (it inherits its parent's), so a declaration setting that held one sent visitors to an image page or quietly fell back to the policy address. Such a setting, a draft page or a deleted page now counts as unset: the site's published page with the declaration (the one at /cookies/ first) is used, and the policy address only when there is none. Saving the settings keeps only a page, and no longer clears the declaration page when the form does not carry it.
+
+= 0.7.0 =
+* Search title and meta description for the cookie declaration page, in the page's language. Before, every language copy was titled "Cookies", so they shared one title in search results, and none had a description. Now: "Cookie declaration – Site" in English ("Cookies – Site" in Danish, "Файли cookie – Site" in Ukrainian), and a description of what the page lists: only necessary cookies, or necessary cookies without consent and the rest only after it. Said through Lynbro SEO Schema (one title and one description tag); printed by the plugin itself only on a site with no SEO plugin; a title or description typed on the page in Lynbro SEO Schema wins. The page stays indexable and in the sitemap.
+
+= 0.6.9 =
+* While the banner waits for the visitor's answer, the page's html element carries the class `lynbro-cc-open`. Floating chat and contact buttons (Lynbro Contact Buttons & Chat 0.1.2) step aside until the answer is given instead of covering the banner and the page above it on a phone.
+
+= 0.6.8 =
+* When the banner takes its look from the page, the font choices "theme body font" and "theme heading font" mean the fonts the page really shows; the theme's font presets are only the fallback. A folio site's dark pages get their own display font in the banner title, with no per-site setting.
+
+= 0.6.7 =
+* "Site" look on a folio site of the Lynbro Direction theme (a person's own site whose pages each carry their own look, such as dark app pages next to light text pages): the banner takes its colours, fonts and button from each page, as on a theme without colour presets, instead of one set of theme presets for every page.
+
+= 0.6.6 =
+* One cookie page per site. When the site has a cookie declaration page, the banner's "Read more" opens it, in the visitor's language, the same page as the footer link. The "Policy address" setting is now the fallback for sites without one.
+* `wp lynbro-cookie declaration-page --replaces=<page-id> [--dry-run]` retires an older cookie page. The page goes to draft and its address (e.g. /cookie-policy/) forwards with a 301 to the declaration. The forwarded addresses are kept in the site setting `declaration_aliases`.
+* Network previews: `network unset` only removes a network override. Use `network reset` to make a site follow the network. Both now warn when a site's own value would win.
+
+= 0.6.5 =
+* Networks: `wp lynbro-cookie network status` has a new column "own". It lists the keys where a site's own saved value wins over the network default. This is usually a full settings array saved before the network had defaults.
+* Every `network set|unset|reset` preview warns about those sites and gives the `network reset <key> --site=<ids>` command that makes them follow the network. Before, removing an override could silently bring back an old per-site value. Nothing changes in how settings combine.
+
+= 0.6.4 =
+* Automatic categories now also find tags that other plugins print: Site Kit by Google (Analytics, Tag Manager, AdSense, Ads, only when the module places its snippet), MonsterInsights, ExactMetrics, GA Google Analytics, GTM4WP, PixelYourSite, and tracker code pasted into WPCode / Insert Headers and Footers. The banner names them from the first page view.
+* A tracker that the blocker meets for the first time while a page is built now updates the banner text on that same page. Before, the first visitor read "our statistics are cookie-free" while the statistics tag was waiting for consent.
+* Service names without the catalog's bracketed detail: "Visitor statistics (Google Analytics)" instead of "(Google Analytics (GA4 / Universal))", and one name when two sources find the same service.
+* No dns-prefetch or preconnect hint to the host of a tracker that waits for consent (Site Kit adds one for www.googletagmanager.com).
+
+= 0.6.3 =
+* Short texts that name only what the site uses are now the default. Sites that never chose a text set get them too; the general texts of earlier versions are still there as "General texts (earlier versions)".
+* With statistics or ad tags on the site the banner no longer falls back to the general text (which talked about personalised content). It says which services set cookies after a yes, for example "Visitor statistics (Google Analytics) set cookies only if you allow them."
+* Category names with service names, such as "Chat (Chatwoot)" or "Statistics (Google Analytics)", are translated, and the statistics category says what it does.
+* The preview shows the same texts a real site would.
+* New strings translated into all bundled languages.
+
+= 0.6.2 =
+* Shape from the theme: CSS custom properties for the dialog shadow, frame, edge line style and colour, title case, tracking and size, label font and case, text size and measure, button border and fill, and the gap to the screen edge. Each falls back to the current look, so nothing changes until a theme sets them. The list is in the plugin's developer notes.
+* Box only on wide screens: setting "Box only from screen width". Narrower screens get the bottom bar.
+* The banner no longer shows a focus ring on Decline when it opens: the dialog itself takes focus, and the rings appear when the visitor uses the keyboard.
+* Larger type on wide screens: text 0.95rem with line height 1.5, title 1.2rem, category descriptions 0.85rem.
+* With the choices open the buttons are Decline, Save and Allow; the Settings button steps aside.
+* Wide bars keep the text at a readable width with a clear gap before the buttons. In the box, Decline and Allow share one row.
+* Preview for test sites and administrators: add `?lynbro_cc_preview=chat` (or `statistics`, `media`, `ads`, comma-separated) to a page to see the banner even where none is needed. Nothing is saved, logged or counted.
+* The stored plugin version follows updates.
+
+= 0.6.1 =
+* Look "As the site" now works with any theme. Themes with surface, contrast and accent colour presets (Lynbro themes) are read as before. On other themes (classic themes, Twenty Twenty-Five, most block themes) the banner takes the page's own background, text colour, fonts and primary button, again when the colour scheme changes, and keeps every pair at WCAG AA contrast.
+* Cookie declaration: `wp lynbro-cookie declaration-page` publishes a page that was kept as a draft (and its language copies) instead of leaving it unpublished.
+* The Lynbro Direction theme's footer cookie link goes to the site's own declaration once it is published (filter `lynbro_cookie_consent_theme_footer_link`).
+
+= 0.6.0 =
+* Multisite: network settings under Network Admin → Settings → Cookie Consent. Defaults for every site, values set for one site, and every change shown first as "before → after" per site, then applied. A site's own screen now stores only what differs from the network, so later network changes still reach it. The same from WP-CLI: `wp lynbro-cookie network status|get|set|unset|reset` with `--site` and `--dry-run`.
+* Categories "Only what the site really uses": the banner offers only what the site loads — a chat in Lynbro Floating Buttons, embedded video and maps, tags in Lynbro Tags, and trackers the automatic blocker meets on a page. With nothing that needs consent there is no banner at all; trackers stay blocked, and the cookie link on the page leads to the cookie declaration. `wp lynbro-cookie detect`.
+* Honest category names when the purpose is known: "Chat (Chatwoot)", "Content from others (video, maps)".
+* Ready-made short texts (setting "Texts"): they name only what the site uses, in every bundled language. Your own title and description still win.
+* Look: font (as the page, theme body or heading font, system), button corner radius, and a compact phone layout (on by default): about a fifth of the screen, Decline and Allow side by side and the same size. On wider screens Decline and Allow get the same width too.
+* Cookie declaration: shortcode `[lynbro_cookie_declaration]` (what is stored and why, in the page language, with a settings button when there is something to choose) and `wp lynbro-cookie declaration-page` to create the page, one per language with Lynbro Translate.
+
 = 0.5.0 =
 * Important — geo mode behind a page cache: the consent model is chosen from the visitor's country, and a cached page made for a visitor from the US (opt-out: trackers run until they object) could be served to visitors in Europe. Such pages are now marked as not cacheable for WP Rocket, LiteSpeed, W3TC, WP Super Cache, nginx fastcgi_cache, Cloudflare and Lynbro Cache, and the banner always uses opt-in for a visitor whose time zone is in Europe. Opt-in pages stay cacheable.
 * New: Microsoft consent signals — UET Consent Mode (ad_storage, default denied) and Microsoft Clarity consentv2, following the Marketing and Statistics categories. Microsoft requires them for the EEA, the UK and Switzerland. Setting on the Consent Mode tab, on by default.
@@ -404,7 +464,7 @@ screen makes.
 
 = 0.4.13 =
 * Shared Lynbro admin 1.1.0: after two weeks of use and a first success (for example settings saved), this plugin's own screen asks once, politely and without stars, whether it is doing its job. Answers are per user: "Maybe later" or "Don't ask again", and only one Lynbro plugin asks in any 30 days.
-* A small "Suggested for this site" block under the plugin's main screen lists Lynbro plugins that fit what the site already uses (WooCommerce, forms, a Danish setup …), with the reason. It can be hidden; nothing installs on its own and nothing is sent anywhere.
+* A small "Suggested for this site" block under the plugin's main screen lists Lynbro plugins that fit what the site already uses (WooCommerce, forms, a Danish setup …), with the reason. It can be hidden; nothing installs on its own, and the block makes no request of its own.
 * Tab labels on Lynbro screens meet WCAG AA contrast.
 * Lynbro admin screens now read the plugin's bundled translations (languages/) when WordPress has no language pack for it, so a Danish admin sees Danish instead of English.
 
@@ -529,6 +589,18 @@ screen makes.
   Mode v2, geo-aware consent modes, shortcode, accessibility, English + Danish.
 
 == Upgrade Notice ==
+
+= 0.6.3 =
+Short texts that name only what the site uses become the default and also cover sites with statistics or ad tags.
+
+= 0.6.2 =
+Shape properties for themes, a box on wide screens only, no focus ring at load, larger type and a banner preview for test sites.
+
+= 0.6.1 =
+The "As the site" look follows any theme, and the declaration command publishes a draft declaration.
+
+= 0.6.0 =
+Network settings for multisite, a banner only where something needs consent, short texts, and a compact phone layout.
 
 = 0.4.28 =
 Fixes an unstyled banner on sites that merge CSS files (Autoptimize, WP Rocket, LiteSpeed Cache).

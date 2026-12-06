@@ -489,6 +489,13 @@ function lynbro_cookie_consent_render_settings_page() {
 						</td>
 					</tr>
 					<tr>
+						<th scope="row"><label for="lynbro-cc-box-from"><?php echo esc_html__( 'Box only from screen width (px, 0 = always)', 'lynbro-cookie-consent' ); ?></label></th>
+						<td>
+							<input type="number" id="lynbro-cc-box-from" name="<?php echo esc_attr( $opt ); ?>[box_from]" value="<?php echo esc_attr( (string) (int) ( $options['box_from'] ?? 0 ) ); ?>" min="0" max="2000" step="1" class="small-text" />
+							<p class="description"><?php echo esc_html__( 'On narrower screens the box becomes the bottom bar. For example 980: a box on desktops, the bar on tablets and phones.', 'lynbro-cookie-consent' ); ?></p>
+						</td>
+					</tr>
+					<tr>
 						<th scope="row"><label for="lynbro-cc-theme"><?php echo esc_html__( 'Theme', 'lynbro-cookie-consent' ); ?></label></th>
 						<td>
 							<select id="lynbro-cc-theme" name="<?php echo esc_attr( $opt ); ?>[theme]">
@@ -523,6 +530,33 @@ function lynbro_cookie_consent_render_settings_page() {
 								name="<?php echo esc_attr( $opt ); ?>[banner_radius]"
 								value="<?php echo esc_attr( (int) $options['banner_radius'] ); ?>" />
 							<p class="description"><?php echo esc_html__( 'Rounding of the banner, box and modal corners. Set 0 to use the default.', 'lynbro-cookie-consent' ); ?></p>
+						</td>
+					</tr>
+					<tr>
+						<th scope="row"><label for="lynbro-cc-button-radius"><?php echo esc_html__( 'Button corner radius (px)', 'lynbro-cookie-consent' ); ?></label></th>
+						<td>
+							<input type="number" min="-1" max="40" step="1" class="small-text" id="lynbro-cc-button-radius"
+								name="<?php echo esc_attr( $opt ); ?>[button_radius]"
+								value="<?php echo esc_attr( (int) $options['button_radius'] ); ?>" />
+							<p class="description"><?php echo esc_html__( '-1 follows the banner (or the theme\'s buttons with the "Like the site" scheme).', 'lynbro-cookie-consent' ); ?></p>
+						</td>
+					</tr>
+					<tr>
+						<th scope="row"><label for="lynbro-cc-font"><?php echo esc_html__( 'Font', 'lynbro-cookie-consent' ); ?></label></th>
+						<td>
+							<select id="lynbro-cc-font" name="<?php echo esc_attr( $opt ); ?>[font]">
+								<?php foreach ( array( 'inherit' => __( 'As the page', 'lynbro-cookie-consent' ), 'theme-body' => __( 'Theme body font', 'lynbro-cookie-consent' ), 'theme-heading' => __( 'Theme heading font', 'lynbro-cookie-consent' ), 'system' => __( 'System font', 'lynbro-cookie-consent' ) ) as $font_key => $font_label ) : ?>
+									<option value="<?php echo esc_attr( $font_key ); ?>" <?php selected( $options['font'], $font_key ); ?>><?php echo esc_html( $font_label ); ?></option>
+								<?php endforeach; ?>
+							</select>
+						</td>
+					</tr>
+					<tr>
+						<th scope="row"><?php echo esc_html__( 'Phones', 'lynbro-cookie-consent' ); ?></th>
+						<td>
+							<input type="hidden" name="<?php echo esc_attr( $opt ); ?>[mobile_compact]" value="0" />
+							<label><input type="checkbox" name="<?php echo esc_attr( $opt ); ?>[mobile_compact]" value="1" <?php checked( ! empty( $options['mobile_compact'] ) ); ?> />
+							<?php echo esc_html__( 'Compact: about a fifth of the screen, Decline and Allow side by side', 'lynbro-cookie-consent' ); ?></label>
 						</td>
 					</tr>
 					<tr>
@@ -722,6 +756,31 @@ function lynbro_cookie_consent_render_settings_page() {
 			<div class="lynbro-cc-tab-panel" id="lynbro-cc-tab-categories" hidden>
 				<p class="description"><?php echo esc_html__( 'Necessary cookies are always active and cannot be disabled. Choose which optional categories visitors can control.', 'lynbro-cookie-consent' ); ?></p>
 				<table class="form-table" role="presentation">
+					<tr>
+						<th scope="row"><label for="lynbro-cc-categories-mode"><?php echo esc_html__( 'Which categories', 'lynbro-cookie-consent' ); ?></label></th>
+						<td>
+							<select id="lynbro-cc-categories-mode" name="<?php echo esc_attr( $opt ); ?>[categories_mode]">
+								<option value="manual" <?php selected( $options['categories_mode'], 'manual' ); ?>><?php echo esc_html__( 'The ones ticked below', 'lynbro-cookie-consent' ); ?></option>
+								<option value="auto" <?php selected( $options['categories_mode'], 'auto' ); ?>><?php echo esc_html__( 'Only what the site really uses (no banner when nothing needs consent)', 'lynbro-cookie-consent' ); ?></option>
+							</select>
+							<?php
+							$lcc_found = array();
+							foreach ( lynbro_cookie_consent_current_purposes() as $lcc_purpose => $lcc_services ) {
+								$lcc_found[] = $lcc_purpose . ': ' . implode( ', ', $lcc_services );
+							}
+							?>
+							<p class="description"><?php echo esc_html( __( 'Found on this site:', 'lynbro-cookie-consent' ) . ' ' . ( $lcc_found ? implode( '; ', $lcc_found ) : __( 'nothing that needs consent', 'lynbro-cookie-consent' ) ) ); ?></p>
+						</td>
+					</tr>
+					<tr>
+						<th scope="row"><label for="lynbro-cc-text-preset"><?php echo esc_html__( 'Texts', 'lynbro-cookie-consent' ); ?></label></th>
+						<td>
+							<select id="lynbro-cc-text-preset" name="<?php echo esc_attr( $opt ); ?>[text_preset]">
+								<option value="lean" <?php selected( 'classic' !== $options['text_preset'] ); ?>><?php echo esc_html__( 'Short texts that name only what the site uses', 'lynbro-cookie-consent' ); ?></option>
+								<option value="classic" <?php selected( $options['text_preset'], 'classic' ); ?>><?php echo esc_html__( 'General texts (earlier versions)', 'lynbro-cookie-consent' ); ?></option>
+							</select>
+						</td>
+					</tr>
 					<?php foreach ( lynbro_cookie_consent_get_categories() as $cat_key => $cat ) : ?>
 						<tr>
 							<th scope="row"><?php echo esc_html( $cat['label'] ); ?></th>

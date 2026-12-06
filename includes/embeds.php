@@ -152,7 +152,10 @@ function lynbro_cookie_consent_maybe_wrap_iframe( $iframe, $catalog ) {
 	}
 
 	$service_name = isset( $catalog[ $slug ]['name'] ) ? $catalog[ $slug ]['name'] : ucfirst( $slug );
-	$category     = lynbro_cookie_consent_embed_category();
+	if ( function_exists( 'lynbro_cookie_consent_detect_seen_media' ) ) {
+		lynbro_cookie_consent_detect_seen_media( (string) $service_name );
+	}
+	$category = lynbro_cookie_consent_embed_category();
 
 	$box_style = lynbro_cookie_consent_embed_box_style( $iframe );
 

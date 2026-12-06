@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Lynbro Cookie Consent 0.4.0\n"
-"Report-Msgid-Bugs-To: https://plugins-wp.lynbro.dk/lynbro-cookie-consent\n"
-"POT-Creation-Date: 2026-06-03T00:00:00+00:00\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lynbro-cookie-consent\n"
+"POT-Creation-Date: 2026-12-01T07:35:39+00:00\n"
 "PO-Revision-Date: 2026-06-03 00:00+0000\n"
 "Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
 "Language-Team: Lynbro <support@lynbro.dk>\n"
@@ -17,519 +17,41 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Domain: lynbro-cookie-consent\n"
 
-#. translators: %s: number of seconds, e.g. 4.2.
-msgid "%s seconds (from banner shown to the visitor’s choice)."
-msgstr "%s sek. (nuo juostos parodymo iki lankytojo pasirinkimo)."
+#. Plugin Name of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro Cookie Consent"
+msgstr "Lynbro slapukų sutikimas"
 
+#. Plugin URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
+msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
+
+#. Description of the plugin
+#: lynbro-cookie-consent.php
 msgid ""
-"A small icon-only button that lets visitors reopen the cookie settings after"
-" they have made a choice. It is automatically hidden while the banner or "
-"preferences dialog is open."
+"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
+" and Google Consent Mode v2 ready, with no pageview limits."
 msgstr ""
-"Nedidelis tik su piktograma rodomas mygtukas, leidžiantis lankytojams vėl "
-"atidaryti slapukų nustatymus po to, kai jie pasirinko. Jis automatiškai "
-"paslepiamas, kol atidaryta juosta arba nuostatų dialogo langas."
+"Nemokamas, daugiakalbis, visiškai pritaikomas slapukų sutikimo pranešimas — "
+"paruoštas GDPR/ePrivacy ir Google Consent Mode v2, be puslapių peržiūrų "
+"apribojimų."
 
-msgid "About"
-msgstr "Apie"
+#. Author of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro"
+msgstr "Lynbro"
 
+#. Author URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/about-tab.php:28
 msgid "About Lynbro Cookie Consent"
 msgstr "Apie Lynbro Cookie Consent"
 
-msgid "Accept all"
-msgstr "Sutikti su visais"
-
-msgid "Accept button"
-msgstr "Mygtukas „Sutikti“"
-
-msgid "Accept rate"
-msgstr "Sutikimo rodiklis"
-
-msgid "Accessible label"
-msgstr "Prieinamumo etiketė"
-
-msgid "Add a custom language"
-msgstr "Pridėti pasirinktinę kalbą"
-
-msgid ""
-"Add a small language dropdown to the banner so visitors can switch language "
-"manually (their choice is remembered)."
-msgstr ""
-"Pridėti nedidelį kalbos išskleidžiamąjį meniu prie juostos, kad lankytojai "
-"galėtų rankiniu būdu perjungti kalbą (jų pasirinkimas įsimenamas)."
-
-msgid "Add your privacy policy link"
-msgstr "Pridėti privatumo politikos nuorodą"
-
-msgid "Additional CSS"
-msgstr "Papildomas CSS"
-
-msgid ""
-"Allow the website to remember choices you make (such as language or region) "
-"to provide enhanced, personalized features."
-msgstr ""
-"Leisti svetainei įsiminti jūsų pasirinkimus (pvz., kalbą ar regioną), kad "
-"būtų galima teikti patobulintas, suasmenintas funkcijas."
-
-msgid "Already downloaded on demand:"
-msgstr "Jau atsisiųsta pagal poreikį:"
-
-msgid "Always allow %s"
-msgstr "Visada leisti %s"
-
-msgid "Always on"
-msgstr "Visada įjungta"
-
-msgid "Android"
-msgstr "Android"
-
-msgid "Anonymous statistics"
-msgstr "Anoniminė statistika"
-
-msgid "Auto (follow visitor’s system)"
-msgstr "Automatiškai (pagal lankytojo sistemos nustatymus)"
-
-msgid "Auto by region"
-msgstr "Automatiškai pagal regioną"
-
-msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
-msgstr ""
-"Automatiškai pagal regioną (ES – sutikimas, JAV – atsisakymas, kitur – pagal"
-" pasirinkimą)"
-
-msgid ""
-"Auto uses the light colors by default and the dark colors when the visitor’s"
-" device prefers a dark color scheme."
-msgstr ""
-"Automatinis režimas pagal numatytuosius nustatymus naudoja šviesias spalvas,"
-" o tamsias – kai lankytojo įrenginyje pageidaujama tamsios spalvų schemos."
-
-msgid "Auto-block trackers"
-msgstr "Automatiškai blokuoti sekimo priemones"
-
-msgid "Auto-detect visitor language"
-msgstr "Automatiškai aptikti lankytojo kalbą"
-
-msgid "Automatic tracker blocking"
-msgstr "Automatinis sekimo priemonių blokavimas"
-
-msgid ""
-"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
-"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
-msgstr ""
-"Automatiškai blokuoti žinomas trečiųjų šalių sekimo priemones („Google "
-"Analytics“, GTM, „Meta Pixel“, „Hotjar“, „Clarity“ ir kt.), kol suteikiamas "
-"sutikimas atitinkamai kategorijai."
-
-msgid ""
-"Automatically show the banner in the visitor’s browser language when it is "
-"one of the offered languages."
-msgstr ""
-"Automatiškai rodyti juostą lankytojo naršyklės kalba, kai ji yra viena iš "
-"siūlomų kalbų."
-
-msgid "Average time to decision"
-msgstr "Vidutinis laikas iki sprendimo"
-
-msgid "Background color"
-msgstr "Fono spalva"
-
-msgid "Banner background"
-msgstr "Juostos fonas"
-
-msgid "Banner description"
-msgstr "Juostos aprašymas"
-
-msgid "Banner max width (px)"
-msgstr "Maksimalus juostos plotis (px)"
-
-msgid "Banner shown"
-msgstr "Juosta parodyta"
-
-msgid "Banner text on background"
-msgstr "Juostos tekstas ant fono"
-
-msgid "Banner title"
-msgstr "Juostos pavadinimas"
-
-msgid ""
-"Base z-index for the banner, overlay, modal and floating button. Increase it"
-" if another element covers the banner; lower it if the banner covers "
-"something it should not."
-msgstr ""
-"Bazinis z-index juostai, perdangai, modaliniam langui ir plaukiojančiam "
-"mygtukui. Padidinkite, jei kitas elementas uždengia juostą; sumažinkite, jei"
-" juosta uždengia tai, ko neturėtų."
-
-msgid ""
-"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
-"translated default."
-msgstr ""
-"Leidžiamas pagrindinis HTML: nuorodos, paryškinimas, kursyvas, eilučių "
-"lūžiai. Palikite tuščią, kad būtų naudojamas išverstas numatytasis tekstas."
-
-msgid "Benchmark sharing"
-msgstr "Lyginamųjų duomenų bendrinimas"
-
-msgid ""
-"Benchmark sharing is on. Your first comparison will appear here after the "
-"weekly report has run."
-msgstr ""
-"Lyginamųjų duomenų bendrinimas įjungtas. Jūsų pirmasis palyginimas čia "
-"pasirodys po savaitinės ataskaitos vykdymo."
-
-msgid ""
-"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
-"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
-"\"allow\" button."
-msgstr ""
-"Blokuoti įterptąjį turinį („YouTube“, „Vimeo“, „Google Maps“, socialinių "
-"tinklų įterpinius, reCAPTCHA ir kt.) iki sutikimo gavimo, rodant tvarkingą "
-"vietos rezervavimo bloką su mygtuku „Leisti“."
-
-msgid "Blocking & Embeds"
-msgstr "Blokavimas ir įterpiniai"
-
-msgid "Bottom bar"
-msgstr "Apatinė juosta"
-
-msgid "Bottom left"
-msgstr "Apačioje kairėje"
-
-msgid "Bottom right"
-msgstr "Apačioje dešinėje"
-
-msgid "Box corner"
-msgstr "Kampinis langelis"
-
-msgid "Browser languages"
-msgstr "Naršyklės kalbos"
-
-msgid "Button icon"
-msgstr "Mygtuko piktograma"
-
-msgid "Button text"
-msgstr "Mygtuko tekstas"
-
-msgid "Button text on Accept button"
-msgstr "Mygtuko „Sutinku“ tekstas"
-
-msgid "Button text on Reject button"
-msgstr "Mygtuko „Atmetu“ tekstas"
-
-msgid "CCPA / CPRA opt-out link"
-msgstr "CCPA / CPRA atsisakymo nuoroda"
-
-msgid "Categories"
-msgstr "Kategorijos"
-
-msgid "Category"
-msgstr "Kategorija"
-
-msgid "Category “%s” — description"
-msgstr "Kategorijos „%s“ aprašymas"
-
-msgid "Category “%s” — name"
-msgstr "Kategorijos „%s“ pavadinimas"
-
-msgid "Center modal (with overlay)"
-msgstr "Centre rodomas modalinis langas (su perdanga)"
-
-msgid "Choose language"
-msgstr "Pasirinkite kalbą"
-
-msgid ""
-"Collect anonymous statistics (how many visitors accept, reject or open "
-"preferences). Fully aggregated and cookieless — no IP address or personal "
-"data is stored. Shown in the Statistics tab."
-msgstr ""
-"Rinkti anoniminę statistiką (kiek lankytojų sutinka, atmeta arba atveria "
-"nuostatas). Visiškai apibendrinta ir be slapukų — nesaugomas nei IP adresas,"
-" nei asmens duomenys. Rodoma skirtuke „Statistika“."
-
-msgid ""
-"Comma-separated page/post IDs where the banner should not be shown (e.g. "
-"landing pages)."
-msgstr ""
-"Kableliais atskirti puslapių / įrašų ID, kuriuose juosta neturėtų būti "
-"rodoma (pvz., nukreipiamuosiuose puslapiuose)."
-
-msgid ""
-"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
-"plugin helps with compliance but does not constitute legal advice."
-msgstr ""
-"Konfigūruokite GDPR/ePrivacy ir Google Consent Mode v2 slapukų juostą. Šis "
-"įskiepis padeda laikytis reikalavimų, tačiau tai nėra teisinė konsultacija."
-
-msgid "Consent Log"
-msgstr "Sutikimų žurnalas"
-
-msgid "Consent Mode"
-msgstr "Sutikimo režimas"
-
-msgid "Consent Mode v2"
-msgstr "Sutikimo režimas v2"
-
-msgid "Consent logging is disabled."
-msgstr "Sutikimų registravimas išjungtas."
-
-msgid "Consent mode"
-msgstr "Sutikimo režimas"
-
-msgid "Content from %s is blocked"
-msgstr "Turinys iš %s užblokuotas"
-
-msgid "Cookie Consent"
-msgstr "Slapukų sutikimas"
-
-msgid "Cookie settings"
-msgstr "Slapukų nustatymai"
-
-msgid "Corner radius (px)"
-msgstr "Kampų suapvalinimas (px)"
-
-msgid "Custom CSS"
-msgstr "Pasirinktinis CSS"
-
-msgid "Dark"
-msgstr "Tamsi"
-
-msgid "Dark colors"
-msgstr "Tamsios spalvos"
-
-msgid "Date (UTC)"
-msgstr "Data (UTC)"
-
-msgid "Design"
-msgstr "Dizainas"
-
-msgid "Desktop"
-msgstr "Stalinis kompiuteris"
-
-msgid "Devices"
-msgstr "Įrenginiai"
-
-msgid "Do Not Sell or Share My Personal Information"
-msgstr "Neparduoti mano asmeninės informacijos ir ja nesidalyti"
-
-msgid "Download all settings as a JSON file to reuse on another site."
-msgstr ""
-"Atsisiųskite visus nustatymus kaip JSON failą, kad galėtumėte juos naudoti "
-"kitoje svetainėje."
-
-msgid "Edge offset (px)"
-msgstr "Atstumas nuo krašto (px)"
-
-msgid "Edit texts per language"
-msgstr "Redaguoti tekstus pagal kalbą"
-
-msgid "Embed consent category"
-msgstr "Įterpinių sutikimo kategorija"
-
-msgid "Embed placeholders"
-msgstr "Įterpinių vietos rezervavimo ženklai"
-
-msgid ""
-"Embeds are unblocked when the visitor grants this category (or clicks "
-"\"allow\" on the placeholder)."
-msgstr ""
-"Įterpiniai atblokuojami, kai lankytojas suteikia sutikimą šiai kategorijai "
-"(arba vietos rezervavimo ženkle spusteli „leisti“)."
-
-msgid "Enable Google Consent Mode v2 signals"
-msgstr "Įjungti Google Consent Mode v2 signalus"
-
-msgid "Enable this category"
-msgstr "Įjungti šią kategoriją"
-
-msgid "Engagement (last 30 days)"
-msgstr "Įsitraukimas (per paskutines 30 dienų)"
-
-msgid ""
-"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
-"owners find it. No pressure — only if you have a minute."
-msgstr ""
-"Patinka Lynbro Cookie Consent? Trumpas, nuoširdus atsiliepimas padėtų "
-"kitiems svetainių savininkams jį rasti. Jokio spaudimo — tik jei turite "
-"minutę."
-
-msgid ""
-"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
-"that is not bundled. After saving, fill in its texts below."
-msgstr ""
-"Įveskite WordPress lokalės kodą (pvz., pt_PT arba ca), kad pasiūlytumėte "
-"kalbą, kuri nėra pateikiama kartu. Išsaugoję žemiau užpildykite jos tekstus."
-
-msgid "Exclude pages/posts"
-msgstr "Išskirti puslapius/įrašus"
-
-msgid "Export CSV"
-msgstr "Eksportuoti CSV"
-
-msgid "Export settings"
-msgstr "Eksportuoti nustatymus"
-
-msgid "Export settings (JSON)"
-msgstr "Eksportuoti nustatymus (JSON)"
-
-msgid "Feedback"
-msgstr "Atsiliepimai"
-
-msgid "Feedback on this plugin"
-msgstr "Atsiliepimai apie šį įskiepį"
-
-msgid "Floating box (corner)"
-msgstr "Slankusis langelis (kampe)"
-
-msgid "Floating settings button"
-msgstr "Slankusis nustatymų mygtukas"
-
-msgid "Gap from the screen edges for the floating box layout."
-msgstr "Atstumas nuo ekrano kraštų naudojant slankiojo langelio išdėstymą."
-
-msgid "General"
-msgstr "Bendrieji"
-
-msgid "Get support"
-msgstr "Gauti pagalbą"
-
-msgid "Global Privacy Control (GPC)"
-msgstr "Global Privacy Control (GPC)"
-
-msgid "Good contrast (%s:1) — meets WCAG AA."
-msgstr "Geras kontrastas (%s:1) — atitinka WCAG AA."
-
-msgid "Google Consent Mode v2"
-msgstr "Google Consent Mode v2"
-
-msgid ""
-"Have an idea, a problem or a request? Send it straight to the developers. "
-"This is entirely optional and only sent when you click Send."
-msgstr ""
-"Turite idėją, problemą ar prašymą? Atsiųskite tai tiesiai kūrėjams. Tai "
-"visiškai neprivaloma ir bus išsiųsta tik paspaudus „Siųsti“."
-
-msgid ""
-"Help us understand how visitors interact with the website by collecting and "
-"reporting information anonymously."
-msgstr ""
-"Padėkite mums suprasti, kaip lankytojai sąveikauja su svetaine, anonimiškai "
-"renkant ir pateikiant informaciją."
-
-msgid ""
-"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
-"visitors with GPC are automatically opted out and shown a visible "
-"confirmation (required by California from 2026)."
-msgstr ""
-"Atsižvelkite į naršyklės Global Privacy Control signalą. Atsisakymo "
-"(US/CCPA) režimu lankytojams, kurių naršyklėje įjungtas GPC, automatiškai "
-"pritaikomas atsisakymas ir parodomas matomas patvirtinimas (Kalifornijoje to"
-" reikalaujama nuo 2026 m.)."
-
-msgid "Horizontal"
-msgstr "Horizontalus"
-
-msgid "How you compare"
-msgstr "Kaip atrodote palyginti su kitais"
-
-msgid "Icon"
-msgstr "Piktograma"
-
-msgid "Icon color"
-msgstr "Piktogramos spalva"
-
-msgid "Idea for a new feature or plugin"
-msgstr "Idėja naujai funkcijai ar įskiepiui"
-
-msgid "Import settings"
-msgstr "Importuoti nustatymus"
-
-msgid "Importing overwrites your current settings."
-msgstr "Importuojant bus perrašyti dabartiniai nustatymai."
-
-msgid ""
-"Increase this number whenever your cookie policy changes. Visitors will be "
-"asked to consent again."
-msgstr ""
-"Padidinkite šį skaičių kaskart, kai pasikeičia jūsų slapukų politika. "
-"Lankytojai bus paprašyti sutikti iš naujo."
-
-msgid "Installed version"
-msgstr "Įdiegta versija"
-
-msgid "Invalid security token."
-msgstr "Netinkamas saugos raktas."
-
-msgid ""
-"It works out of the box with GDPR-ready defaults — an equal Reject button "
-"and non-essential cookies blocked until consent."
-msgstr ""
-"Veikia iš karto su GDPR pritaikytais numatytaisiais nustatymais — "
-"lygiaverčiu mygtuku „Atmesti“ ir nebūtinųjų slapukų blokavimu iki sutikimo."
-
-msgid "Language"
-msgstr "Kalba"
-
-msgid "Language downloaded and activated."
-msgstr "Kalba atsisiųsta ir aktyvuota."
-
-msgid "Language settings saved."
-msgstr "Kalbos nustatymai išsaugoti."
-
-msgid "Language switches"
-msgstr "Kalbų perjungikliai"
-
-msgid "Languages"
-msgstr "Kalbos"
-
-msgid "Last 30 days"
-msgstr "Per pastarąsias 30 dienų"
-
-msgid "Last 365 days"
-msgstr "Per pastarąsias 365 dienas"
-
-msgid "Last 7 days"
-msgstr "Per pastarąsias 7 dienas"
-
-msgid "Leave a review"
-msgstr "Palikti atsiliepimą"
-
-msgid "Leave empty to use the Accept button color."
-msgstr "Palikite tuščią, kad būtų naudojama mygtuko „Sutikti“ spalva."
-
-msgid "Leave empty to use the Button text color."
-msgstr "Palikite tuščią, kad būtų naudojama mygtuko teksto spalva."
-
-msgid "Leave empty to use the translated default."
-msgstr "Palikite tuščią, kad būtų naudojamas numatytasis vertimas."
-
-msgid "Legal mode"
-msgstr "Teisinis režimas"
-
-msgid "Light"
-msgstr "Šviesi"
-
-msgid "Light colors"
-msgstr "Šviesios spalvos"
-
-msgid "Linux"
-msgstr "Linux"
-
-msgid "Live preview (updates as you change Design and General settings):"
-msgstr ""
-"Tiesioginė peržiūra (atnaujinama keičiant dizaino ir bendruosius "
-"nustatymus):"
-
-msgid "Load content from %s"
-msgstr "Įkelti turinį iš %s"
-
-msgid "Local consent log"
-msgstr "Vietinis sutikimų žurnalas"
-
-msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
-msgstr ""
-"Per mažas kontrastas (%s:1). Siekite bent 4,5:1, kad atitiktumėte WCAG AA."
-
+#: admin/about-tab.php:30
 msgid ""
 "Lynbro Cookie Consent is a free, privacy-first cookie banner built by "
 "Lynbro. Our goal is a beautiful, genuinely multilingual, GDPR/ePrivacy-ready"
@@ -542,388 +64,105 @@ msgstr ""
 "be puslapių peržiūrų apribojimų, be mokamos prieigos prie pagrindinių "
 "funkcijų ir be stebėjimo lankytojams matomoje sąsajoje."
 
-msgid "Manage opened"
-msgstr "Atidarytas valdymo langas"
+#: admin/about-tab.php:35 includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Apsilankyti Lynbro"
 
-msgid "Manage preferences"
-msgstr "Tvarkyti nuostatas"
+#: admin/about-tab.php:38
+msgid "Plugin home page"
+msgstr "Įskiepio pagrindinis puslapis"
 
-msgid "Manage-preferences button"
-msgstr "Mygtukas „Tvarkyti nuostatas“"
+#: admin/about-tab.php:41
+msgid "Get support"
+msgstr "Gauti pagalbą"
 
-msgid "Marketing"
-msgstr "Rinkodara"
+#: admin/about-tab.php:44
+msgid "Leave a review"
+msgstr "Palikti atsiliepimą"
 
+#: admin/about-tab.php:48
+msgid "Version & updates"
+msgstr "Versija ir atnaujinimai"
+
+#: admin/about-tab.php:51
+msgid "Installed version"
+msgstr "Įdiegta versija"
+
+#: admin/about-tab.php:57
+msgid "Updates"
+msgstr "Atnaujinimai"
+
+#: admin/about-tab.php:60
 msgid ""
-"Maximum width of the floating box and center modal. Set 0 to use the "
-"default."
+"Updates are delivered automatically through WordPress.org — there is no "
+"custom updater and the free version never phones home."
 msgstr ""
-"Maksimalus slankiojo langelio ir centrinio modalinio lango plotis. "
-"Nustatykite 0, kad būtų naudojama numatytoji reikšmė."
+"Atnaujinimai automatiškai teikiami per WordPress.org — nėra jokio atskiro "
+"atnaujinimų mechanizmo, o nemokama versija niekada nesusisiekia su kūrėjo "
+"serveriu."
 
+#: admin/about-tab.php:62
+msgid "View changelog"
+msgstr "Peržiūrėti pakeitimų žurnalą"
+
+#: admin/about-tab.php:70
+msgid ""
+"This plugin helps with cookie compliance but does not constitute legal "
+"advice."
+msgstr ""
+"Šis įskiepis padeda laikytis slapukų naudojimo reikalavimų, tačiau "
+"nelaikytinas teisine konsultacija."
+
+#: admin/feedback-tab.php:26 admin/feedback-tab.php:74
+msgid "Send feedback"
+msgstr "Siųsti atsiliepimą"
+
+#: admin/feedback-tab.php:28
+msgid ""
+"Have an idea, a problem or a request? Send it straight to the developers. "
+"This is entirely optional and only sent when you click Send."
+msgstr ""
+"Turite idėją, problemą ar prašymą? Atsiųskite tai tiesiai kūrėjams. Tai "
+"visiškai neprivaloma ir bus išsiųsta tik paspaudus „Siųsti“."
+
+#: admin/feedback-tab.php:37
+msgid "Category"
+msgstr "Kategorija"
+
+#: admin/feedback-tab.php:47
 msgid "Message"
 msgstr "Pranešimas"
 
-msgid "Method"
-msgstr "Metodas"
+#: admin/feedback-tab.php:51
+msgid "Tell us what you think, what is missing, or what went wrong…"
+msgstr "Parašykite, ką manote, ko trūksta arba kas nutiko ne taip…"
 
-msgid "Mobile"
-msgstr "Mobilusis"
+#: admin/feedback-tab.php:55
+msgid "Your email (optional)"
+msgstr "Jūsų el. pašto adresas (nebūtina)"
 
-msgid "Necessary"
-msgstr "Būtini"
-
-msgid ""
-"Necessary cookies are always active and cannot be disabled. Choose which "
-"optional categories visitors can control."
-msgstr ""
-"Būtini slapukai visada aktyvūs ir jų negalima išjungti. Pasirinkite, kurias "
-"pasirenkamąsias kategorijas lankytojai gali valdyti."
-
-msgid ""
-"Need a language that is not bundled? Request it and we will generate it for "
-"your site. The translation file is stored in your uploads folder (never "
-"overwritten on update) and activated automatically."
-msgstr ""
-"Reikia kalbos, kuri nėra įtraukta į paketą? Pateikite užklausą, ir mes ją "
-"sugeneruosime jūsų svetainei. Vertimo failas saugomas jūsų įkėlimų aplanke "
-"(atnaujinant niekada neperrašomas) ir automatiškai aktyvuojamas."
-
-msgid "No consent records yet."
-msgstr "Sutikimų įrašų dar nėra."
-
-msgid "No data yet."
-msgstr "Duomenų dar nėra."
-
-msgid "No file was uploaded."
-msgstr "Nebuvo įkeltas joks failas."
-
-msgid "No thanks, don’t show this again"
-msgstr "Ne, ačiū, daugiau nerodyti"
-
-msgid "Notice only"
-msgstr "Tik pranešimas"
-
-msgid "Off"
-msgstr "Išjungta"
-
-msgid "Offered languages"
-msgstr "Siūlomos kalbos"
-
-msgid "Offset from corner (px)"
-msgstr "Atstumas nuo kampo (px)"
-
-msgid "On"
-msgstr "Įjungta"
-
-msgid "Once Weekly"
-msgstr "Kartą per savaitę"
-
+#: admin/feedback-tab.php:59
 msgid "Only if you would like a reply. Leave empty to send anonymously."
 msgstr ""
 "Tik jei norite gauti atsakymą. Palikite tuščią, jei norite siųsti "
 "anonimiškai."
 
-msgid "Opacity"
-msgstr "Nepermatomumas"
-
-msgid "Operating systems"
-msgstr "Operacinės sistemos"
-
-msgid "Opt-in everywhere"
-msgstr "Sutikimo režimas visur"
-
-msgid "Opt-in everywhere (GDPR — safest)"
-msgstr "Sutikimo režimas visur (BDAR — saugiausia)"
-
-msgid "Opt-out everywhere"
-msgstr "Atsisakymo režimas visur"
-
-msgid "Opt-out everywhere (CCPA style)"
-msgstr "Atsisakymo režimas visur (CCPA stiliumi)"
-
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/feedback-tab.php:68
+#, php-format
 msgid ""
-"Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
-"selectors."
+"Your message, the plugin version and your site domain are sent to the Lynbro"
+" portal. See our %s."
 msgstr ""
-"Papildomas CSS, pridedamas prie juostos stilių lapo. Taikykite .lynbro-cc "
-"selektorius."
+"Jūsų pranešimas, įskiepio versija ir jūsų svetainės domenas siunčiami į "
+"Lynbro portalą. Žr. mūsų %s."
 
-msgid "Other"
-msgstr "Kita"
-
-msgid ""
-"Override any banner text for a specific language. Leave a field empty to use"
-" the bundled translation (or the English default). Priority: your override →"
-" bundled translation → default."
-msgstr ""
-"Pakeiskite bet kurį juostos tekstą konkrečiai kalbai. Palikite lauką tuščią,"
-" kad būtų naudojamas su įskiepiu pateikiamas vertimas (arba numatytasis "
-"tekstas anglų kalba). Prioritetas: jūsų pakeitimas → su įskiepiu pateikiamas"
-" vertimas → numatytasis."
-
-msgid "Overview"
-msgstr "Apžvalga"
-
-msgid "Period"
-msgstr "Laikotarpis"
-
-msgid "Please choose a valid language code."
-msgstr "Pasirinkite galiojantį kalbos kodą."
-
-msgid "Please enter a message before sending."
-msgstr "Prieš siųsdami įveskite pranešimą."
-
-msgid "Please upload a .json settings file."
-msgstr "Įkelkite .json nustatymų failą."
-
-msgid "Plugin home page"
-msgstr "Įskiepio pagrindinis puslapis"
-
-msgid "Policy URL"
-msgstr "Politikos URL"
-
-msgid "Policy version"
-msgstr "Politikos versija"
-
-msgid "Position"
-msgstr "Padėtis"
-
-msgid "Preferences"
-msgstr "Parinktys"
-
+#: admin/feedback-tab.php:69 admin/languages-tab.php:224
+#: admin/settings.php:433
 msgid "Privacy Policy & Terms"
 msgstr "Privatumo politika ir sąlygos"
 
-msgid "Privacy/Cookie policy URL"
-msgstr "Privatumo / slapukų politikos URL"
-
-msgid ""
-"Private, cookieless statistics stored only in your own database. They are "
-"fully aggregated — no IP address, no visitor identifier and no personal data"
-" is ever recorded. Because of that, these statistics do not by themselves "
-"require consent."
-msgstr ""
-"Privati statistika be slapukų, saugoma tik jūsų pačių duomenų bazėje. Ji yra"
-" visiškai apibendrinta — niekada neįrašomas nei IP adresas, nei lankytojo "
-"identifikatorius, nei asmens duomenys. Todėl vien šiai statistikai sutikimo "
-"nereikia."
-
-msgid "Read more"
-msgstr "Skaityti daugiau"
-
-msgid "Recent consent records"
-msgstr "Naujausi sutikimo įrašai"
-
-msgid ""
-"Records older than this are deleted automatically. Set to 0 to keep records "
-"indefinitely."
-msgstr ""
-"Senesni nei nurodyta įrašai automatiškai ištrinami. Nustatykite 0, jei "
-"norite įrašus saugoti neribotą laiką."
-
-msgid "Region"
-msgstr "Regionas"
-
-msgid ""
-"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
-"the safest opt-in model is used. No external geolocation API is called."
-msgstr ""
-"Regionas nustatomas pagal CDN / krašto serverių antraštes (pvz., "
-"Cloudflare). Kai jo nustatyti nepavyksta, naudojamas saugiausias išankstinio"
-" sutikimo modelis. Išorinė geolokacijos API nenaudojama."
-
-msgid ""
-"Register as the consent provider for the WP Consent API plugin and notify "
-"other plugins of the visitor’s choice (functional, preferences, statistics, "
-"marketing)."
-msgstr ""
-"Registruoti kaip WP Consent API įskiepio sutikimo teikėją ir pranešti "
-"kitiems įskiepiams apie lankytojo pasirinkimą (funkciniai, nuostatos, "
-"statistika, rinkodara)."
-
-msgid "Reject all"
-msgstr "Atmesti viską"
-
-msgid "Reject button"
-msgstr "Mygtukas „Atmesti“"
-
-msgid "Report a bug"
-msgstr "Pranešti apie klaidą"
-
-msgid "Request a language"
-msgstr "Pateikti kalbos užklausą"
-
-msgid "Request this language"
-msgstr "Pateikti šios kalbos užklausą"
-
-msgid ""
-"Required for the website to function and cannot be switched off. They are "
-"usually set in response to actions you make, such as setting privacy "
-"preferences or logging in."
-msgstr ""
-"Būtini svetainės veikimui ir negali būti išjungiami. Paprastai jie nustatomi"
-" reaguojant į jūsų atliekamus veiksmus, pavyzdžiui, nustatant privatumo "
-"nuostatas arba prisijungiant."
-
-msgid ""
-"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
-"focus. Default is 0.55."
-msgstr ""
-"Neaktyvios būsenos skaidrumas (0.2–1.0). Užvedus pelę arba sufokusavus, "
-"mygtukas tampa visiškai nepermatomas. Numatytoji reikšmė – 0.55."
-
-msgid "Retention (days)"
-msgstr "Saugojimo laikotarpis (dienomis)"
-
-msgid "Round"
-msgstr "Apvalus"
-
-msgid "Rounded"
-msgstr "Suapvalintas"
-
-msgid ""
-"Rounding of the banner, box and modal corners. Set 0 to use the default."
-msgstr ""
-"Juostos, langelio ir modalinio lango kampų suapvalinimas. Nustatykite 0, kad"
-" būtų naudojama numatytoji reikšmė."
-
-msgid "Save language settings"
-msgstr "Išsaugoti kalbos nustatymus"
-
-msgid "Save preferences"
-msgstr "Išsaugoti nuostatas"
-
-msgid "Save-preferences button"
-msgstr "Mygtukas „Išsaugoti nuostatas“"
-
-msgid "Send feedback"
-msgstr "Siųsti atsiliepimą"
-
-#. translators: %s: link to the portal privacy/terms page.
-msgid ""
-"Sends only the plugin name, version and language code to the Lynbro portal. "
-"See our %s."
-msgstr ""
-"Į Lynbro portalą siunčia tik įskiepio pavadinimą, versiją ir kalbos kodą. "
-"Žr. mūsų %s."
-
-msgid "Set"
-msgstr "Nustatyti"
-
-msgid ""
-"Sets all consent signals to \"denied\" by default before consent, then "
-"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
-"ad_user_data, ad_personalization, functionality_storage, "
-"personalization_storage, security_storage)."
-msgstr ""
-"Pagal numatytuosius nustatymus prieš gaunant sutikimą visiems sutikimo "
-"signalams priskiriama reikšmė „atmesta“, tada jie atnaujinami pagal "
-"lankytojo pasirinkimą (ad_storage, analytics_storage, ad_user_data, "
-"ad_personalization, functionality_storage, personalization_storage, "
-"security_storage)."
-
-msgid "Settings"
-msgstr "Nustatymai"
-
-msgid "Settings imported successfully."
-msgstr "Nustatymai sėkmingai importuoti."
-
-msgid "Shape"
-msgstr "Forma"
-
-msgid ""
-"Share anonymous statistics to help improve the plugin — and see how your "
-"accept rate compares to the average. Off by default. Sends only aggregated "
-"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
-"a week."
-msgstr ""
-"Dalykitės anonimine statistika, kad padėtumėte tobulinti įskiepį, ir "
-"matykite, kaip jūsų sutikimų rodiklis atrodo palyginti su vidurkiu. Pagal "
-"numatytuosius nustatymus išjungta. Kartą per savaitę į Lynbro portalą "
-"siunčiami tik apibendrinti skaičiai ir jūsų svetainės domenas (niekada – "
-"lankytojų IP adresai)."
-
-msgid ""
-"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
-"mode."
-msgstr ""
-"Rodyti nuorodą „Neparduokite ir nesidalykite mano asmenine informacija“ "
-"atsisakymo režimu."
-
-msgid "Show floating settings button on the site"
-msgstr "Rodyti slankųjį nustatymų mygtuką svetainėje"
-
-msgid "Show language switcher"
-msgstr "Rodyti kalbų perjungiklį"
-
-msgid ""
-"Show the cookie icon (recommended). When off, the accessible label is shown "
-"as a small text button instead."
-msgstr ""
-"Rodyti slapukų piktogramą (rekomenduojama). Išjungus, vietoje jos kaip mažas"
-" tekstinis mygtukas rodoma prieinamumo etiketė."
-
-msgid "Size (px)"
-msgstr "Dydis (px)"
-
-msgid ""
-"Sorry, that language could not be fetched right now. Please try again later."
-msgstr ""
-"Atsiprašome, šios kalbos šiuo metu nepavyko gauti. Bandykite dar kartą "
-"vėliau."
-
-msgid "Sorry, the message could not be sent. Please try again later."
-msgstr "Atsiprašome, pranešimo nepavyko išsiųsti. Bandykite dar kartą vėliau."
-
-msgid "Square"
-msgstr "Kvadratas"
-
-msgid "Stacking (z-index base)"
-msgstr "Sluoksniavimas (z-index bazė)"
-
-msgid "Statistics"
-msgstr "Statistika"
-
-msgid ""
-"Statistics are currently turned off. Enable “Collect anonymous statistics” "
-"in the General tab to start collecting aggregated numbers."
-msgstr ""
-"Statistika šiuo metu išjungta. Norėdami pradėti rinkti apibendrintus "
-"skaičius, skirtuke „Bendrieji“ įjunkite parinktį „Rinkti anoniminę "
-"statistiką“."
-
-msgid "Statistics are disabled."
-msgstr "Statistika išjungta."
-
-msgid ""
-"Store a privacy-respecting proof of consent in your own database. No raw IP "
-"address is stored — only a salted, anonymised hash for de-duplication."
-msgstr ""
-"Saugokite privatumą gerbiantį sutikimo įrodymą savo duomenų bazėje. "
-"Neapdorotas IP adresas nesaugomas — tik su druska anonimizuota maišos "
-"reikšmė, skirta dublikatams atpažinti."
-
-msgid "Tablet"
-msgstr "Planšetė"
-
-msgid "Tell us what you think, what is missing, or what went wrong…"
-msgstr "Parašykite, ką manote, ko trūksta arba kas nutiko ne taip…"
-
-msgid "Text color"
-msgstr "Teksto spalva"
-
-msgid "Thank you! Your message was sent."
-msgstr "Ačiū! Jūsų pranešimas buvo išsiųstas."
-
-#. translators: %s: the average accept rate across opted-in sites.
-msgid ""
-"The average accept rate across opted-in sites is %s%%. Yours will show here "
-"once visitors start choosing."
-msgstr ""
-"Vidutinis sutikimų rodiklis svetainėse, kurios pasirinko dalyvauti, yra "
-"%s%%. Jūsų rodiklis čia bus rodomas, kai lankytojai pradės rinktis."
-
+#: admin/languages-tab.php:31
 msgid ""
 "The banner language follows a cache-safe cascade: the current page language "
 "(Polylang/WPML/TranslatePress), then your site language, then English. "
@@ -936,12 +175,40 @@ msgstr ""
 "perjungiklis skydelyje veikia tik lankytojo naršyklėje, todėl jūsų puslapio "
 "talpyklai niekada nedaromas poveikis."
 
-msgid "The file does not contain valid Lynbro Cookie Consent settings."
-msgstr "Faile nėra tinkamų Lynbro Cookie Consent nustatymų."
+#: admin/languages-tab.php:40
+msgid "Auto-detect visitor language"
+msgstr "Automatiškai aptikti lankytojo kalbą"
 
-msgid "Theme"
-msgstr "Tema"
+#: admin/languages-tab.php:44
+msgid ""
+"The banner speaks the language of the page. When the page language is not "
+"one of the offered languages, show the banner in the visitor’s browser "
+"language instead."
+msgstr ""
+"Baneris rodomas ta pačia kalba kaip puslapis. Kai puslapio kalba nėra viena "
+"iš siūlomų kalbų, vietoje to rodant banerį pagal lankytojo naršyklės kalbą."
 
+#: admin/languages-tab.php:49
+msgid "Show language switcher"
+msgstr "Rodyti kalbų perjungiklį"
+
+#: admin/languages-tab.php:53
+msgid ""
+"Add a small language dropdown to the banner so visitors can switch language "
+"manually (their choice is remembered)."
+msgstr ""
+"Pridėti nedidelį kalbos išskleidžiamąjį meniu prie juostos, kad lankytojai "
+"galėtų rankiniu būdu perjungti kalbą (jų pasirinkimas įsimenamas)."
+
+#: admin/languages-tab.php:58 admin/languages-tab.php:61
+msgid "Offered languages"
+msgstr "Siūlomos kalbos"
+
+#: admin/languages-tab.php:71
+msgid "site language"
+msgstr "svetainės kalba"
+
+#: admin/languages-tab.php:78
 msgid ""
 "These are the languages prepared for browser auto-detection and the "
 "switcher. Languages with a bundled translation appear here automatically. "
@@ -951,20 +218,34 @@ msgstr ""
 "perjungikliui. Kalbos, kurių vertimai įtraukti į paketą, čia rodomos "
 "automatiškai. Jūsų svetainės kalba visada įtraukiama."
 
-msgid ""
-"This complements manual script marking. All detection is local; no external "
-"request is made."
-msgstr ""
-"Tai papildo rankinį scenarijų žymėjimą. Aptikimas vykdomas vietoje; išorinės"
-" užklausos nesiunčiamos."
+#: admin/languages-tab.php:83
+msgid "Add a custom language"
+msgstr "Pridėti pasirinktinę kalbą"
 
+#: admin/languages-tab.php:88
 msgid ""
-"This plugin helps with cookie compliance but does not constitute legal "
-"advice."
+"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
+"that is not bundled. After saving, fill in its texts below."
 msgstr ""
-"Šis įskiepis padeda laikytis slapukų naudojimo reikalavimų, tačiau "
-"nelaikytinas teisine konsultacija."
+"Įveskite WordPress lokalės kodą (pvz., pt_PT arba ca), kad pasiūlytumėte "
+"kalbą, kuri nėra pateikiama kartu. Išsaugoję žemiau užpildykite jos tekstus."
 
+#: admin/languages-tab.php:94
+msgid "Edit texts per language"
+msgstr "Redaguoti tekstus pagal kalbą"
+
+#: admin/languages-tab.php:96
+msgid ""
+"Override any banner text for a specific language. Leave a field empty to use"
+" the bundled translation (or the English default). Priority: your override →"
+" bundled translation → default."
+msgstr ""
+"Pakeiskite bet kurį juostos tekstą konkrečiai kalbai. Palikite lauką tuščią,"
+" kad būtų naudojamas su įskiepiu pateikiamas vertimas (arba numatytasis "
+"tekstas anglų kalba). Prioritetas: jūsų pakeitimas → su įskiepiu pateikiamas"
+" vertimas → numatytasis."
+
+#: admin/languages-tab.php:147
 msgid ""
 "Tip: cookie/consent wording can have legal implications. Have the legal "
 "parts of any translation reviewed by a person familiar with your "
@@ -974,180 +255,420 @@ msgstr ""
 "Pasirūpinkite, kad bet kokio vertimo teisinius aspektus peržiūrėtų jūsų "
 "jurisdikciją išmanantis asmuo."
 
+#: admin/languages-tab.php:150
+msgid "Save language settings"
+msgstr "Išsaugoti kalbos nustatymus"
+
+#: admin/languages-tab.php:189
+msgid "Request a language"
+msgstr "Pateikti kalbos užklausą"
+
+#: admin/languages-tab.php:191
 msgid ""
-"To view this content from %s, you need to accept the relevant cookies. The "
-"provider may set cookies and collect personal data."
+"Need a language that is not bundled? Request it and we will generate it for "
+"your site. The translation file is stored in your uploads folder (never "
+"overwritten on update) and activated automatically."
 msgstr ""
-"Norėdami peržiūrėti šį turinį iš %s, turite sutikti su atitinkamais "
-"slapukais. Teikėjas gali nustatyti slapukus ir rinkti asmens duomenis."
+"Reikia kalbos, kuri nėra įtraukta į paketą? Pateikite užklausą, ir mes ją "
+"sugeneruosime jūsų svetainei. Vertimo failas saugomas jūsų įkėlimų aplanke "
+"(atnaujinant niekada neperrašomas) ir automatiškai aktyvuojamas."
 
-msgid "Today"
-msgstr "Šiandien"
+#: admin/languages-tab.php:196
+msgid "Already downloaded on demand:"
+msgstr "Jau atsisiųsta pagal poreikį:"
 
-msgid "Too many requests."
-msgstr "Per daug užklausų."
+#: admin/languages-tab.php:212 admin/settings.php:1119
+msgid "Language"
+msgstr "Kalba"
 
-msgid "Tools"
-msgstr "Įrankiai"
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/languages-tab.php:223
+#, php-format
+msgid ""
+"Sends only the plugin name, version and language code to the Lynbro portal. "
+"See our %s."
+msgstr ""
+"Į Lynbro portalą siunčia tik įskiepio pavadinimą, versiją ir kalbos kodą. "
+"Žr. mūsų %s."
 
+#: admin/languages-tab.php:231
+msgid "Request this language"
+msgstr "Pateikti šios kalbos užklausą"
+
+#: admin/network-page.php:20 admin/network-page.php:282 admin/settings.php:251
+#: admin/settings.php:1118
+msgid "Categories"
+msgstr "Kategorijos"
+
+#: admin/network-page.php:20
+msgid "The ones set on the site"
+msgstr "Nustatyti svetainėje"
+
+#: admin/network-page.php:20 admin/settings.php:757
+msgid "Only what the site really uses (no banner when nothing needs consent)"
+msgstr ""
+"Tik tai, ką svetainė iš tikrųjų naudoja (jei sutikimo nereikia, juosta "
+"nerodoma)"
+
+#: admin/network-page.php:21 admin/settings.php:769
+msgid "Texts"
+msgstr "Tekstai"
+
+#: admin/network-page.php:21
+msgid "Plugin default or the site's own"
+msgstr "Numatytieji įskiepio tekstai arba svetainės tekstai"
+
+#: admin/network-page.php:21 admin/settings.php:773
+msgid "Short texts that name only what the site uses"
+msgstr "Trumpi tekstai, įvardijantys tik tai, ką naudoja svetainė"
+
+#: admin/network-page.php:22 admin/settings.php:344
+msgid "Consent mode"
+msgstr "Sutikimo režimas"
+
+#: admin/network-page.php:23 admin/settings.php:455 admin/settings.php:639
+msgid "Position"
+msgstr "Padėtis"
+
+#: admin/network-page.php:23 admin/settings.php:460
+msgid "Bottom bar"
+msgstr "Apatinė juosta"
+
+#: admin/network-page.php:23
+msgid "Box in a corner"
+msgstr "Dėžutė kampe"
+
+#: admin/network-page.php:23
+msgid "Centered dialog"
+msgstr "Centre rodomas dialogo langas"
+
+#: admin/network-page.php:23 admin/settings.php:461
 msgid "Top bar"
 msgstr "Viršutinė juosta"
 
-msgid "Top left"
-msgstr "Viršuje kairėje"
+#: admin/network-page.php:24
+msgid "Colour scheme"
+msgstr "Spalvų schema"
 
-msgid "Top right"
-msgstr "Viršuje dešinėje"
+#: admin/network-page.php:24
+msgid "Like the site (theme colours)"
+msgstr "Kaip svetainėje (temos spalvos)"
 
-#. translators: %d: total number of consent records.
-msgid "Total records: %d (showing the 50 most recent)."
-msgstr "Įrašų iš viso: %d (rodoma 50 naujausių)."
+#: admin/network-page.php:24 admin/settings.php:497
+msgid "Light"
+msgstr "Šviesi"
 
+#: admin/network-page.php:24 admin/settings.php:498
+msgid "Dark"
+msgstr "Tamsi"
+
+#: admin/network-page.php:24
+msgid "Light or dark, as the visitor's device"
+msgstr "Šviesi arba tamsi – kaip lankytojo įrenginyje"
+
+#: admin/network-page.php:25 admin/settings.php:538
+msgid "Font"
+msgstr "Šriftas"
+
+#: admin/network-page.php:25 admin/settings.php:541
+msgid "As the page"
+msgstr "Kaip puslapyje"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme body font"
+msgstr "Temos pagrindinis šriftas"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme heading font"
+msgstr "Temos antraščių šriftas"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "System font"
+msgstr "Sistemos šriftas"
+
+#: admin/network-page.php:26
+msgid "Title font"
+msgstr "Pavadinimo šriftas"
+
+#: admin/network-page.php:26
+msgid "As the text"
+msgstr "Kaip tekstas"
+
+#: admin/network-page.php:27
+msgid "Edge"
+msgstr "Kraštas"
+
+#: admin/network-page.php:27
+msgid "Shadow"
+msgstr "Šešėlis"
+
+#: admin/network-page.php:27
+msgid "Line in the button colour"
+msgstr "Mygtuko spalvos linija"
+
+#: admin/network-page.php:27
+msgid "None"
+msgstr "Nėra"
+
+#: admin/network-page.php:28
+msgid "Line width (px)"
+msgstr "Linijos plotis (px)"
+
+#: admin/network-page.php:29
+msgid "Background"
+msgstr "Fonas"
+
+#: admin/network-page.php:30
+msgid "Text"
+msgstr "Tekstas"
+
+#: admin/network-page.php:31
+msgid "Allow button"
+msgstr "Leidimo mygtukas"
+
+#: admin/network-page.php:32
+msgid "Decline button (keep it like Allow)"
+msgstr "Atsisakymo mygtukas (kaip leidimo mygtukas)"
+
+#: admin/network-page.php:33 admin/settings.php:583 admin/settings.php:608
+msgid "Button text"
+msgstr "Mygtuko tekstas"
+
+#: admin/network-page.php:34
+msgid "Background (dark)"
+msgstr "Tamsus fonas"
+
+#: admin/network-page.php:35
+msgid "Text (dark)"
+msgstr "Tamsus tekstas"
+
+#: admin/network-page.php:36
+msgid "Allow button (dark)"
+msgstr "Tamsus leidimo mygtukas"
+
+#: admin/network-page.php:37
+msgid "Decline button (dark)"
+msgstr "Tamsus atsisakymo mygtukas"
+
+#: admin/network-page.php:38
+msgid "Button text (dark)"
+msgstr "Tamsaus mygtuko tekstas"
+
+#: admin/network-page.php:39
+msgid "Banner corner radius (px, 0 = default)"
+msgstr "Juostos kampų spindulys (px, 0 = numatytasis)"
+
+#: admin/network-page.php:40
+msgid "Button corner radius (px, -1 = as the banner/theme)"
+msgstr "Mygtuko kampų spindulys (px, -1 = kaip juostos / temos)"
+
+#: admin/network-page.php:41
+msgid "Box/dialog width (px, 0 = default)"
+msgstr "Dėžutės / dialogo lango plotis (px, 0 = numatytasis)"
+
+#: admin/network-page.php:42
+msgid "Compact on phones (about a fifth of the screen)"
+msgstr "Telefonuose kompaktiškas (maždaug penktadalis ekrano)"
+
+#: admin/network-page.php:43
+msgid "Floating cookie button"
+msgstr "Plaukiojantis slapukų mygtukas"
+
+#: admin/network-page.php:55 admin/network-page.php:56 admin/settings.php:59
+#: admin/settings.php:60 admin/settings.php:263
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Slapukų sutikimas"
+
+#: admin/network-page.php:93
+msgid "Sorry, you are not allowed to do that."
+msgstr "Atsiprašome, neturite teisės to atlikti."
+
+#: admin/network-page.php:185 admin/network-page.php:282
+msgid "Set for this site"
+msgstr "Nustatyti šiai svetainei"
+
+#: admin/network-page.php:222
+msgid "Cookie Consent — network"
+msgstr "Slapukų sutikimas — tinklas"
+
+#. translators: %d: number of sites
+#: admin/network-page.php:225
+#, php-format
+msgid "Saved. %d site changed."
+msgid_plural "Saved. %d sites changed."
+msgstr[0] "Išsaugota. Pakeista %d svetainė."
+msgstr[1] "Išsaugota. Pakeistos %d svetainės."
+msgstr[2] "Išsaugota. Pakeistos %d svetainės."
+
+#: admin/network-page.php:227
+msgid "Every site was checked again."
+msgstr "Visos svetainės patikrintos iš naujo."
+
+#: admin/network-page.php:230
+msgid "Defaults for every site"
+msgstr "Numatytosios nuostatos visoms svetainėms"
+
+#: admin/network-page.php:230
+msgid "Sites"
+msgstr "Svetainės"
+
+#: admin/network-page.php:254
 msgid ""
-"Unchecking this hides the floating button completely — visitors will not see"
-" a way to reopen their cookie settings (unless you add the "
-"[lynbro_cookie_settings] shortcode somewhere)."
+"Every site uses these values unless it has its own. Saving shows what "
+"changes on each site first."
 msgstr ""
-"Panaikinus šį žymėjimą, slankusis mygtukas bus visiškai paslėptas — "
-"lankytojai neturės galimybės iš naujo atverti slapukų nustatymų (nebent kur "
-"nors pridėsite [lynbro_cookie_settings] trumpąjį kodą)."
+"Visos svetainės naudoja šias reikšmes, nebent turi savas. Prieš išsaugant "
+"pirmiausia parodoma, kas pasikeis kiekvienoje svetainėje."
 
-msgid "Updates"
-msgstr "Atnaujinimai"
-
+#: admin/network-page.php:263
 msgid ""
-"Updates are delivered automatically through WordPress.org — there is no "
-"custom updater and the free version never phones home."
+"Also make every site use these values (drops what sites set for them on "
+"their own screen)"
 msgstr ""
-"Atnaujinimai automatiškai teikiami per WordPress.org — nėra jokio atskiro "
-"atnaujinimų mechanizmo, o nemokama versija niekada nesusisiekia su kūrėjo "
-"serveriu."
+"Taip pat pritaikyti šias reikšmes visoms svetainėms (pakeičiamos reikšmės, "
+"kurias svetainės nustatė savo nustatymų puslapyje)"
 
-msgid ""
-"Used as the tooltip and screen-reader label. Leave empty for the translated "
-"default."
+#: admin/network-page.php:264 admin/network-page.php:327
+msgid "Show what changes"
+msgstr "Rodyti, kas pasikeis"
+
+#: admin/network-page.php:279
+msgid "Check every site again (chat, video and maps, tags)"
 msgstr ""
-"Naudojama kaip paaiškinimas ir ekrano skaitytuvo etiketė. Palikite tuščią, "
-"kad būtų naudojamas išverstas numatytasis tekstas."
+"Dar kartą patikrinti visas svetaines (pokalbių langus, vaizdo įrašus ir "
+"žemėlapius, žymas)"
 
-msgid "Used only when Position is \"Floating box\"."
-msgstr "Naudojama tik tada, kai nustatyta padėtis „Slankusis langelis“."
+#: admin/network-page.php:282 admin/network-page.php:347
+msgid "Site"
+msgstr "Svetainė"
 
-msgid ""
-"Used to track visitors across websites to display relevant advertising and "
-"measure campaign effectiveness."
+#: admin/network-page.php:282
+msgid "Banner"
+msgstr "Juosta"
+
+#: admin/network-page.php:282
+msgid "Found"
+msgstr "Rasta"
+
+#: admin/network-page.php:297
+msgid "yes"
+msgstr "taip"
+
+#: admin/network-page.php:297
+msgid "no"
+msgstr "ne"
+
+#: admin/network-page.php:301
+msgid "Edit"
+msgstr "Redaguoti"
+
+#. translators: %s: site address
+#: admin/network-page.php:317
+#, php-format
+msgid "Set for %s"
+msgstr "Nustatyti %s"
+
+#: admin/network-page.php:318
+msgid "Tick what this site sets itself; the rest follows the network."
 msgstr ""
-"Naudojama lankytojams sekti įvairiose svetainėse, kad būtų rodomi aktualūs "
-"skelbimai ir matuojamas kampanijų veiksmingumas."
+"Pažymėkite, ką ši svetainė nustato pati; visa kita paveldima iš tinklo."
 
-msgid "Version & updates"
-msgstr "Versija ir atnaujinimai"
+#: admin/network-page.php:339
+msgid "Nothing to apply."
+msgstr "Nėra ką pritaikyti."
 
-msgid "Vertical"
-msgstr "Vertikali"
+#: admin/network-page.php:343
+msgid "No site would change."
+msgstr "Nė vienoje svetainėje pakeitimų nebus."
 
-msgid "View changelog"
-msgstr "Peržiūrėti pakeitimų žurnalą"
+#. translators: %d: number of sites
+#: admin/network-page.php:346
+#, php-format
+msgid "%d site changes:"
+msgid_plural "%d sites change:"
+msgstr[0] "Keičiama %d svetainė:"
+msgstr[1] "Keičiamos %d svetainės:"
+msgstr[2] "Keičiamos %d svetainės:"
 
-msgid "Visibility"
-msgstr "Matomumas"
+#: admin/network-page.php:347
+msgid "Setting"
+msgstr "Nustatymas"
 
-msgid "Visit Lynbro"
-msgstr "Apsilankyti Lynbro"
+#: admin/network-page.php:347
+msgid "Before"
+msgstr "Prieš"
 
-msgid "WP Consent API"
-msgstr "WP Consent API"
+#: admin/network-page.php:347
+msgid "After"
+msgstr "Po"
 
-msgid ""
-"We detected a Global Privacy Control signal and automatically opted you out "
-"of non-essential cookies."
+#: admin/network-page.php:360
+msgid "Apply"
+msgstr "Taikyti"
+
+#: admin/network-page.php:361
+msgid "Cancel"
+msgstr "Atšaukti"
+
+#: admin/settings.php:104 admin/statistics-tab.php:119
+#: includes/languages.php:290 public/banner.php:702
+msgid "Accept all"
+msgstr "Sutikti su visais"
+
+#: admin/settings.php:105 admin/statistics-tab.php:120
+#: includes/languages.php:294 public/banner.php:693
+msgid "Reject all"
+msgstr "Atmesti viską"
+
+#: admin/settings.php:106 includes/languages.php:298 public/banner.php:696
+msgid "Manage preferences"
+msgstr "Tvarkyti nuostatas"
+
+#. translators: %s: WCAG contrast ratio, e.g. 3.1.
+#: admin/settings.php:108
+#, php-format
+msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
 msgstr ""
-"Aptikome Global Privacy Control signalą ir automatiškai išjungėme "
-"nebūtinuosius slapukus."
+"Per mažas kontrastas (%s:1). Siekite bent 4,5:1, kad atitiktumėte WCAG AA."
 
-msgid ""
-"We use cookies to enhance your browsing experience, serve personalized "
-"content and analyze our traffic. You can accept all cookies, reject non-"
-"essential ones, or manage your preferences."
-msgstr ""
-"Naudojame slapukus, kad pagerintume jūsų naršymo patirtį, pateiktume "
-"suasmenintą turinį ir analizuotume savo srautą. Galite priimti visus "
-"slapukus, atmesti nebūtinuosius arba tvarkyti savo nuostatas."
+#. translators: %s: WCAG contrast ratio, e.g. 7.4.
+#: admin/settings.php:110
+#, php-format
+msgid "Good contrast (%s:1) — meets WCAG AA."
+msgstr "Geras kontrastas (%s:1) — atitinka WCAG AA."
 
-msgid "We value your privacy"
-msgstr "Mums svarbus jūsų privatumas"
+#: admin/settings.php:111
+msgid "Banner text on background"
+msgstr "Juostos tekstas ant fono"
 
-msgid "Width and height of the button (24–96). Default is 40."
-msgstr "Mygtuko plotis ir aukštis (24–96). Numatytoji reikšmė yra 40."
+#: admin/settings.php:112
+msgid "Button text on Accept button"
+msgstr "Mygtuko „Sutinku“ tekstas"
 
-msgid "Windows"
-msgstr "Windows"
+#: admin/settings.php:113
+msgid "Button text on Reject button"
+msgstr "Mygtuko „Atmetu“ tekstas"
 
-msgid "Write a review"
-msgstr "Parašyti atsiliepimą"
+#: admin/settings.php:114
+msgid "Colours meet WCAG AA accessibility"
+msgstr "Spalvos atitinka WCAG AA prieinamumo reikalavimus"
 
-msgid "Yesterday"
-msgstr "Vakar"
+#. translators: %s: number of colour pairs that fail the contrast check.
+#: admin/settings.php:116
+#, php-format
+msgid "Some colours have low contrast (%s) — see details."
+msgstr "Kai kurių spalvų kontrastas mažas (%s) — žr. išsamią informaciją."
 
-msgid "You can still block your own scripts manually:"
-msgstr "Savo skriptus vis tiek galite blokuoti rankiniu būdu:"
+#: admin/settings.php:117
+msgid "Details"
+msgstr "Išsami informacija"
 
-msgid "You do not have sufficient permissions to access this page."
-msgstr "Neturite pakankamų teisių šiam puslapiui pasiekti."
+#: admin/settings.php:118
+msgid "Hide details"
+msgstr "Slėpti išsamią informaciją"
 
-#. translators: 1: this site's accept rate, 2: the average accept rate across
-#. opted-in sites.
-msgid ""
-"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
-" sites is %2$s%%."
-msgstr ""
-"Jūsų sutikimo rodiklis per pastarąsias 7 dienas yra %1$s%%. Svetainių, "
-"pasirinkusių dalyvauti, vidurkis yra %2$s%%."
-
-msgid "Your consent banner is live"
-msgstr "Jūsų sutikimo juosta veikia"
-
-msgid "Your email (optional)"
-msgstr "Jūsų el. pašto adresas (nebūtina)"
-
-#. translators: %s: link to the portal privacy/terms page.
-msgid ""
-"Your message, the plugin version and your site domain are sent to the Lynbro"
-" portal. See our %s."
-msgstr ""
-"Jūsų pranešimas, įskiepio versija ir jūsų svetainės domenas siunčiami į "
-"Lynbro portalą. Žr. mūsų %s."
-
-msgid "\"Read more\" link"
-msgstr "Nuoroda „Skaityti daugiau“"
-
-msgid "iOS"
-msgstr "iOS"
-
-msgid "macOS"
-msgstr "macOS"
-
-msgid "site language"
-msgstr "svetainės kalba"
-
-msgid ""
-"Preparing your language… This can take about a minute the first time. It "
-"will be added automatically — you can keep working."
-msgstr ""
-"Ruošiama jūsų kalba… Pirmą kartą tai gali užtrukti apie minutę. Ji bus "
-"pridėta automatiškai — galite tęsti darbą."
-
-#. %s: comma-separated list of language names.
-msgid "Language ready and activated: %s"
-msgstr "Kalba paruošta ir įjungta: %s"
-
-#. %s: comma-separated list of language names.
-msgid "Could not prepare: %s. Please try again later."
-msgstr "Nepavyko paruošti: %s. Bandykite dar kartą vėliau."
-
-msgid "Accessibility"
-msgstr "Prieinamumas"
-
+#: admin/settings.php:119
 msgid ""
 "Apply this design preset? It will overwrite your current Design settings "
 "(you can still review before saving)."
@@ -1155,27 +676,225 @@ msgstr ""
 "Taikyti šią dizaino išankstinę parinktį? Tai perrašys dabartinius jūsų "
 "dizaino nustatymus (prieš išsaugodami dar galėsite peržiūrėti)."
 
-msgid "Calm, low-contrast palette in a rounded corner box."
-msgstr "Rami, mažo kontrasto paletė bloke su užapvalintais kampais."
+#: admin/settings.php:120
+msgid "Preset applied. Review the preview, then Save Changes to keep it."
+msgstr ""
+"Išankstinė parinktis pritaikyta. Patikrinkite peržiūrą, tada spustelėkite "
+"„Išsaugoti pakeitimus“, kad pakeitimai būtų išsaugoti."
 
-msgid "Centered dialog with a dimmed overlay, dark theme."
-msgstr "Centruotas dialogo langas su pritemdyta perdanga, tamsi tema."
-
-msgid "Colours meet WCAG AA accessibility"
-msgstr "Spalvos atitinka WCAG AA prieinamumo reikalavimus"
-
-msgid "Design presets"
-msgstr "Dizaino išankstinės parinktys"
-
-msgid "Details"
-msgstr "Išsami informacija"
-
+#: admin/settings.php:146
 msgid "Full-width bar at the bottom, light and neutral."
 msgstr "Viso pločio juosta apačioje, šviesi ir neutrali."
 
-msgid "Hide details"
-msgstr "Slėpti išsamią informaciją"
+#: admin/settings.php:162
+msgid "Soft floating card in the bottom-right corner."
+msgstr "Švelni slankioji kortelė apatiniame dešiniajame kampe."
 
+#: admin/settings.php:179
+msgid "Centered dialog with a dimmed overlay, dark theme."
+msgstr "Centruotas dialogo langas su pritemdyta perdanga, tamsi tema."
+
+#: admin/settings.php:195
+msgid "Slim, square bar pinned to the top of the page."
+msgstr "Plona juosta su stačiais kampais, prisegta puslapio viršuje."
+
+#: admin/settings.php:211
+msgid "Calm, low-contrast palette in a rounded corner box."
+msgstr "Rami, mažo kontrasto paletė bloke su užapvalintais kampais."
+
+#: admin/settings.php:242 includes/competitors.php:203
+#: includes/consent-log.php:406 includes/feedback.php:35
+#: includes/i18n-ondemand.php:90 includes/import-export.php:22
+#: includes/import-export.php:50 includes/languages.php:529
+msgid "You do not have sufficient permissions to access this page."
+msgstr "Neturite pakankamų teisių šiam puslapiui pasiekti."
+
+#: admin/settings.php:249
+msgid "General"
+msgstr "Bendrieji"
+
+#: admin/settings.php:250
+msgid "Design"
+msgstr "Dizainas"
+
+#: admin/settings.php:252
+msgid "Blocking & Embeds"
+msgstr "Blokavimas ir įterpiniai"
+
+#: admin/settings.php:253
+msgid "Languages"
+msgstr "Kalbos"
+
+#: admin/settings.php:254
+msgid "Consent Mode"
+msgstr "Sutikimo režimas"
+
+#: admin/settings.php:255 admin/settings.php:411 includes/options.php:72
+#: includes/presets.php:213
+msgid "Statistics"
+msgstr "Statistika"
+
+#: admin/settings.php:256
+msgid "Consent Log"
+msgstr "Sutikimų žurnalas"
+
+#: admin/settings.php:257
+msgid "Feedback"
+msgstr "Atsiliepimai"
+
+#: admin/settings.php:258 includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "Įrankiai"
+
+#: admin/settings.php:259
+msgid "About"
+msgstr "Apie"
+
+#: admin/settings.php:275
+msgid ""
+"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
+"plugin helps with compliance but does not constitute legal advice."
+msgstr ""
+"Konfigūruokite GDPR/ePrivacy ir Google Consent Mode v2 slapukų juostą. Šis "
+"įskiepis padeda laikytis reikalavimų, tačiau tai nėra teisinė konsultacija."
+
+#: admin/settings.php:293
+msgid "Live preview (updates as you change Design and General settings):"
+msgstr ""
+"Tiesioginė peržiūra (atnaujinama keičiant dizaino ir bendruosius "
+"nustatymus):"
+
+#: admin/settings.php:295
+msgid "Preview device width"
+msgstr "Peržiūros įrenginio plotis"
+
+#: admin/settings.php:296 admin/settings.php:298 admin/statistics-tab.php:67
+msgid "Desktop"
+msgstr "Stalinis kompiuteris"
+
+#: admin/settings.php:300 admin/settings.php:302 admin/statistics-tab.php:68
+msgid "Tablet"
+msgstr "Planšetė"
+
+#: admin/settings.php:304 admin/settings.php:306 admin/statistics-tab.php:69
+msgid "Mobile"
+msgstr "Mobilusis"
+
+#: admin/settings.php:330 includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "Prieinamumas"
+
+#: admin/settings.php:349
+msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
+msgstr ""
+"Automatiškai pagal regioną (ES – sutikimas, JAV – atsisakymas, kitur – pagal"
+" pasirinkimą)"
+
+#: admin/settings.php:350
+msgid "Opt-in everywhere (GDPR — safest)"
+msgstr "Sutikimo režimas visur (BDAR — saugiausia)"
+
+#: admin/settings.php:351
+msgid "Opt-out everywhere (CCPA style)"
+msgstr "Atsisakymo režimas visur (CCPA stiliumi)"
+
+#: admin/settings.php:352 admin/settings.php:1046
+msgid "Notice only"
+msgstr "Tik pranešimas"
+
+#: admin/settings.php:359
+msgid ""
+"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
+"the safest opt-in model is used. No external geolocation API is called."
+msgstr ""
+"Regionas nustatomas pagal CDN / krašto serverių antraštes (pvz., "
+"Cloudflare). Kai jo nustatyti nepavyksta, naudojamas saugiausias išankstinio"
+" sutikimo modelis. Išorinė geolokacijos API nenaudojama."
+
+#: admin/settings.php:363
+msgid "Privacy/Cookie policy URL"
+msgstr "Privatumo / slapukų politikos URL"
+
+#: admin/settings.php:372 includes/languages.php:283
+msgid "Banner title"
+msgstr "Juostos pavadinimas"
+
+#: admin/settings.php:378
+msgid "Leave empty to use the translated default."
+msgstr "Palikite tuščią, kad būtų naudojamas numatytasis vertimas."
+
+#: admin/settings.php:382 includes/languages.php:287
+msgid "Banner description"
+msgstr "Juostos aprašymas"
+
+#: admin/settings.php:387
+msgid ""
+"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
+"translated default."
+msgstr ""
+"Leidžiamas pagrindinis HTML: nuorodos, paryškinimas, kursyvas, eilučių "
+"lūžiai. Palikite tuščią, kad būtų naudojamas išverstas numatytasis tekstas."
+
+#: admin/settings.php:391 admin/settings.php:1117
+msgid "Policy version"
+msgstr "Politikos versija"
+
+#: admin/settings.php:396
+msgid ""
+"Increase this number whenever your cookie policy changes. Visitors will be "
+"asked to consent again."
+msgstr ""
+"Padidinkite šį skaičių kaskart, kai pasikeičia jūsų slapukų politika. "
+"Lankytojai bus paprašyti sutikti iš naujo."
+
+#: admin/settings.php:400
+msgid "Exclude pages/posts"
+msgstr "Išskirti puslapius/įrašus"
+
+#: admin/settings.php:406
+msgid ""
+"Comma-separated page/post IDs where the banner should not be shown (e.g. "
+"landing pages)."
+msgstr ""
+"Kableliais atskirti puslapių / įrašų ID, kuriuose juosta neturėtų būti "
+"rodoma (pvz., nukreipiamuosiuose puslapiuose)."
+
+#: admin/settings.php:414
+msgid "Anonymous statistics"
+msgstr "Anoniminė statistika"
+
+#: admin/settings.php:420
+msgid ""
+"Collect anonymous statistics (how many visitors accept, reject or open "
+"preferences). Fully aggregated and cookieless — no IP address or personal "
+"data is stored. Shown in the Statistics tab."
+msgstr ""
+"Rinkti anoniminę statistiką (kiek lankytojų sutinka, atmeta arba atveria "
+"nuostatas). Visiškai apibendrinta ir be slapukų — nesaugomas nei IP adresas,"
+" nei asmens duomenys. Rodoma skirtuke „Statistika“."
+
+#: admin/settings.php:425
+msgid "Benchmark sharing"
+msgstr "Lyginamųjų duomenų bendrinimas"
+
+#: admin/settings.php:430
+msgid ""
+"Share anonymous statistics to help improve the plugin — and see how your "
+"accept rate compares to the average. Off by default. Sends only aggregated "
+"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
+"a week."
+msgstr ""
+"Dalykitės anonimine statistika, kad padėtumėte tobulinti įskiepį, ir "
+"matykite, kaip jūsų sutikimų rodiklis atrodo palyginti su vidurkiu. Pagal "
+"numatytuosius nustatymus išjungta. Kartą per savaitę į Lynbro portalą "
+"siunčiami tik apibendrinti skaičiai ir jūsų svetainės domenas (niekada – "
+"lankytojų IP adresai)."
+
+#: admin/settings.php:442
+msgid "Design presets"
+msgstr "Dizaino išankstinės parinktys"
+
+#: admin/settings.php:443
 msgid ""
 "One-click starting points. Applying a preset fills the Design fields below "
 "and updates the live preview — review it, then Save Changes to keep it."
@@ -1185,556 +904,335 @@ msgstr ""
 " peržiūrėkite ją, tada spustelėkite „Išsaugoti pakeitimus“, kad pakeitimai "
 "būtų išsaugoti."
 
-msgid "Preset applied. Review the preview, then Save Changes to keep it."
-msgstr ""
-"Išankstinė parinktis pritaikyta. Patikrinkite peržiūrą, tada spustelėkite "
-"„Išsaugoti pakeitimus“, kad pakeitimai būtų išsaugoti."
+#: admin/settings.php:462
+msgid "Floating box (corner)"
+msgstr "Slankusis langelis (kampe)"
 
-msgid "Preview device width"
-msgstr "Peržiūros įrenginio plotis"
+#: admin/settings.php:463
+msgid "Center modal (with overlay)"
+msgstr "Centre rodomas modalinis langas (su perdanga)"
 
-msgid "Slim, square bar pinned to the top of the page."
-msgstr "Plona juosta su stačiais kampais, prisegta puslapio viršuje."
+#: admin/settings.php:473
+msgid "Box corner"
+msgstr "Kampinis langelis"
 
-msgid "Soft floating card in the bottom-right corner."
-msgstr "Švelni slankioji kortelė apatiniame dešiniajame kampe."
+#: admin/settings.php:478 admin/settings.php:644
+msgid "Bottom right"
+msgstr "Apačioje dešinėje"
 
-msgid "Some colours have low contrast (%s) — see details."
-msgstr "Kai kurių spalvų kontrastas mažas (%s) — žr. išsamią informaciją."
+#: admin/settings.php:479 admin/settings.php:645
+msgid "Bottom left"
+msgstr "Apačioje kairėje"
 
-msgid "\"Always on\" badge on necessary cookies"
-msgstr "\"Visada įjungta\" žyma prie būtinų slapukų"
+#: admin/settings.php:480 admin/settings.php:646
+msgid "Top right"
+msgstr "Viršuje dešinėje"
 
-msgid "Our plugins"
-msgstr "Mūsų įskiepiai"
+#: admin/settings.php:481 admin/settings.php:647
+msgid "Top left"
+msgstr "Viršuje kairėje"
 
-msgid "Insufficient permissions."
-msgstr "Nepakanka teisių."
+#: admin/settings.php:488
+msgid "Used only when Position is \"Floating box\"."
+msgstr "Naudojama tik tada, kai nustatyta padėtis „Slankusis langelis“."
 
-msgid "Lynbro plugins"
-msgstr "Lynbro įskiepiai"
+#: admin/settings.php:492
+msgid "Theme"
+msgstr "Tema"
 
+#: admin/settings.php:499
+msgid "Auto (follow visitor’s system)"
+msgstr "Automatiškai (pagal lankytojo sistemos nustatymus)"
+
+#: admin/settings.php:500
 msgid ""
-"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
-" credits, your data stays on your site."
+"Like the site (theme colours, font and corners; light and dark from the "
+"theme)"
 msgstr ""
-"Dosnūs, privatumo principus atitinkantys WordPress įskiepiai — sukurta "
-"Danijoje. Nemokama pagrindinė dalis, be kreditų, jūsų duomenys lieka jūsų "
-"svetainėje."
+"Kaip svetainėje (temos spalvos, šriftas ir kampai; pagal temą – šviesusis ir"
+" tamsusis režimai)"
 
-msgid "More from Lynbro"
-msgstr "Daugiau iš Lynbro"
-
+#: admin/settings.php:507
 msgid ""
-"The rest of the suite. What is already on this site is marked; nothing "
-"installs without you asking for it."
+"Auto uses the light colors by default and the dark colors when the visitor’s"
+" device prefers a dark color scheme."
 msgstr ""
-"Visa likusi rinkinys. Kas jau yra šioje svetainėje, pažymėta; niekas "
-"neįdiegiama be jūsų sutikimo."
+"Automatinis režimas pagal numatytuosius nustatymus naudoja šviesias spalvas,"
+" o tamsias – kai lankytojo įrenginyje pageidaujama tamsios spalvų schemos."
 
-msgid "Active"
-msgstr "Aktyvus"
+#: admin/settings.php:511
+msgid "Banner max width (px)"
+msgstr "Maksimalus juostos plotis (px)"
 
-msgid "Installed"
-msgstr "Įdiegtas"
-
-msgid "On WordPress.org"
-msgstr "WordPress.org svetainėje"
-
-msgid "Coming soon"
-msgstr "Netrukus"
-
-msgid "Activate"
-msgstr "Aktyvuoti"
-
-msgid "Install now"
-msgstr "Įdiegti dabar"
-
-msgid "View on WordPress.org"
-msgstr "Peržiūrėti WordPress.org"
-
-msgid "Learn more"
-msgstr "Sužinoti daugiau"
-
-msgid "About Lynbro"
-msgstr "Apie Lynbro"
-
+#: admin/settings.php:516
 msgid ""
-"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
-"free cores — no credits, no paywalls on the essentials, your data on your "
-"own site. Made in Denmark."
+"Maximum width of the floating box and center modal. Set 0 to use the "
+"default."
 msgstr ""
-"Lynbro kuria tikrai nemokamus, privatumo principus atitinkančius WordPress "
-"įskiepius su dosnia nemokama pagrindine dalimi — be kreditų, be mokamų "
-"pagrindinių funkcijų, jūsų duomenys lieka jūsų svetainėje. Sukurta Danijoje."
+"Maksimalus slankiojo langelio ir centrinio modalinio lango plotis. "
+"Nustatykite 0, kad būtų naudojama numatytoji reikšmė."
 
-msgid "Suggest a feature or report a bug"
-msgstr "Pasiūlykite funkciją arba praneškite apie klaidą"
+#: admin/settings.php:520
+msgid "Corner radius (px)"
+msgstr "Kampų suapvalinimas (px)"
 
+#: admin/settings.php:525
 msgid ""
-"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
-"nothing is sent from your site."
+"Rounding of the banner, box and modal corners. Set 0 to use the default."
 msgstr ""
-"Atsiliepimų forma atidarys viešą veiksmų planą plugins.lynbro.dk naujame "
-"lange — niekas iš jūsų svetainės nebus siunčiama."
+"Juostos, langelio ir modalinio lango kampų suapvalinimas. Nustatykite 0, kad"
+" būtų naudojama numatytoji reikšmė."
 
+#: admin/settings.php:529
+msgid "Button corner radius (px)"
+msgstr "Mygtuko kampų spindulys (px)"
+
+#: admin/settings.php:534
 msgid ""
-"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
-" this site)."
+"-1 follows the banner (or the theme's buttons with the \"Like the site\" "
+"scheme)."
 msgstr ""
-"Bendri Lynbro komponentai v%1$s, pateikė %2$s (naujausia iš %3$d versijų "
-"šioje svetainėje)."
+"-1 – naudojamas juostos kampų spindulys (arba temos mygtukų, jei pasirinkta "
+"schema „Kaip svetainėje“)."
 
-msgid "Is %s doing its job?"
-msgstr "Ar %s atlieka savo darbą?"
+#: admin/settings.php:548
+msgid "Phones"
+msgstr "Telefonai"
 
-msgid ""
-"You have used it for a couple of weeks now. If it works for you, a short "
-"review on WordPress.org helps other site owners find it — honest ones, "
-"critical ones included."
+#: admin/settings.php:552
+msgid "Compact: about a fifth of the screen, Decline and Allow side by side"
 msgstr ""
-"Jau naudojate jį kelias savaites. Jei viskas veikia, trumpa apžvalga "
-"WordPress.org padės kitiems svetainių savininkams jį rasti — tinka ir "
-"kritiški atsiliepimai."
+"Kompaktiškas: maždaug penktadalis ekrano, mygtukai „Atmesti“ ir „Leisti“ "
+"greta"
 
+#: admin/settings.php:556
+msgid "Edge offset (px)"
+msgstr "Atstumas nuo krašto (px)"
+
+#: admin/settings.php:561
+msgid "Gap from the screen edges for the floating box layout."
+msgstr "Atstumas nuo ekrano kraštų naudojant slankiojo langelio išdėstymą."
+
+#: admin/settings.php:565
+msgid "Stacking (z-index base)"
+msgstr "Sluoksniavimas (z-index bazė)"
+
+#: admin/settings.php:570
 msgid ""
-"You have used it for a couple of weeks now. If it works for you — or if "
-"something is missing — tell us on our public roadmap. That is how we decide "
-"what to build next."
+"Base z-index for the banner, overlay, modal and floating button. Increase it"
+" if another element covers the banner; lower it if the banner covers "
+"something it should not."
 msgstr ""
-"Jau naudojate jį kelias savaites. Jei viskas veikia — arba kažko trūksta — "
-"parašykite mums viešame veiksmų plane. Taip nusprendžiame, ką kurti toliau."
+"Bazinis z-index juostai, perdangai, modaliniam langui ir plaukiojančiam "
+"mygtukui. Padidinkite, jei kitas elementas uždengia juostą; sumažinkite, jei"
+" juosta uždengia tai, ko neturėtų."
 
-msgid "(opens in a new tab)"
-msgstr "(atidaro naujame lange)"
+#: admin/settings.php:575
+msgid "Light colors"
+msgstr "Šviesios spalvos"
 
-msgid "Share feedback"
-msgstr "Siųsti atsiliepimą"
+#: admin/settings.php:579 admin/settings.php:604
+msgid "Banner background"
+msgstr "Juostos fonas"
 
-msgid "Maybe later"
-msgstr "Gal vėliau"
+#: admin/settings.php:580 admin/settings.php:605
+msgid "Text color"
+msgstr "Teksto spalva"
 
-msgid "Don't ask again"
-msgstr "Daugiau neklausti"
+#: admin/settings.php:581 admin/settings.php:606 includes/languages.php:291
+msgid "Accept button"
+msgstr "Mygtukas „Sutikti“"
 
-msgid "Something not working? Ask for help"
-msgstr "Kažkas neveikia? Paprašykite pagalbos"
+#: admin/settings.php:582 admin/settings.php:607 includes/languages.php:295
+msgid "Reject button"
+msgstr "Mygtukas „Atmesti“"
 
-msgid "WooCommerce is active"
-msgstr "WooCommerce aktyvus"
+#: admin/settings.php:600
+msgid "Dark colors"
+msgstr "Tamsios spalvos"
 
-msgid "a form plugin is active"
-msgstr "aktyvus formų įskiepis"
+#: admin/settings.php:625
+msgid "Floating settings button"
+msgstr "Slankusis nustatymų mygtukas"
 
-msgid "the site is set up for Denmark"
-msgstr "svetainė nustatyta Danijai"
-
-msgid "comments are open"
-msgstr "komentarai atidaryti"
-
-msgid "tracking tags are active"
-msgstr "aktyvūs stebėjimo žymos"
-
-msgid "visitors can create accounts"
-msgstr "lankytojai gali susikurti paskyras"
-
-msgid "Suggested because %l."
-msgstr "Pasiūlyta, nes %l."
-
-msgid "Suggested for this site"
-msgstr "Pasiūlyta šiai svetainei"
-
-msgid "Hide suggestions"
-msgstr "Slėpti pasiūlymus"
-
+#: admin/settings.php:626
 msgid ""
-"Other Lynbro plugins that fit what this site uses. Nothing is installed "
-"unless you click."
+"A small icon-only button that lets visitors reopen the cookie settings after"
+" they have made a choice. It is automatically hidden while the banner or "
+"preferences dialog is open."
 msgstr ""
-"Kiti Lynbro įskiepiai, tinkantys šios svetainės naudojimui. Nieko "
-"neįdiegiama be jūsų veiksmo."
+"Nedidelis tik su piktograma rodomas mygtukas, leidžiantis lankytojams vėl "
+"atidaryti slapukų nustatymus po to, kai jie pasirinko. Jis automatiškai "
+"paslepiamas, kol atidaryta juosta arba nuostatų dialogo langas."
 
-msgid "All Lynbro plugins"
-msgstr "Visi Lynbro įskiepiai"
+#: admin/settings.php:629
+msgid "Visibility"
+msgstr "Matomumas"
 
+#: admin/settings.php:633
+msgid "Show floating settings button on the site"
+msgstr "Rodyti slankųjį nustatymų mygtuką svetainėje"
+
+#: admin/settings.php:635
 msgid ""
-"Picked from what this site already uses — read on this site, nothing is sent"
-" anywhere."
+"Unchecking this hides the floating button completely — visitors will not see"
+" a way to reopen their cookie settings (unless you add the "
+"[lynbro_cookie_settings] shortcode somewhere)."
 msgstr ""
-"Parinkta pagal tai, ką ši svetainė jau naudoja — skaitoma tik šioje "
-"svetainėje, niekas niekur nesiunčiama."
+"Panaikinus šį žymėjimą, slankusis mygtukas bus visiškai paslėptas — "
+"lankytojai neturės galimybės iš naujo atverti slapukų nustatymų (nebent kur "
+"nors pridėsite [lynbro_cookie_settings] trumpąjį kodą)."
 
+#: admin/settings.php:657
+msgid "Shape"
+msgstr "Forma"
+
+#: admin/settings.php:662
+msgid "Round"
+msgstr "Apvalus"
+
+#: admin/settings.php:663
+msgid "Rounded"
+msgstr "Suapvalintas"
+
+#: admin/settings.php:664
+msgid "Square"
+msgstr "Kvadratas"
+
+#: admin/settings.php:674
+msgid "Size (px)"
+msgstr "Dydis (px)"
+
+#: admin/settings.php:679
+msgid "Width and height of the button (24–96). Default is 40."
+msgstr "Mygtuko plotis ir aukštis (24–96). Numatytoji reikšmė yra 40."
+
+#: admin/settings.php:683
+msgid "Offset from corner (px)"
+msgstr "Atstumas nuo kampo (px)"
+
+#: admin/settings.php:685
+msgid "Horizontal"
+msgstr "Horizontalus"
+
+#: admin/settings.php:689
+msgid "Vertical"
+msgstr "Vertikali"
+
+#: admin/settings.php:696
+msgid "Background color"
+msgstr "Fono spalva"
+
+#: admin/settings.php:703
+msgid "Leave empty to use the Accept button color."
+msgstr "Palikite tuščią, kad būtų naudojama mygtuko „Sutikti“ spalva."
+
+#: admin/settings.php:707
+msgid "Icon color"
+msgstr "Piktogramos spalva"
+
+#: admin/settings.php:714
+msgid "Leave empty to use the Button text color."
+msgstr "Palikite tuščią, kad būtų naudojama mygtuko teksto spalva."
+
+#: admin/settings.php:718
+msgid "Opacity"
+msgstr "Nepermatomumas"
+
+#: admin/settings.php:723
 msgid ""
-"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
-"defaults. 100% local — nothing leaves your site."
+"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
+"focus. Default is 0.55."
 msgstr ""
-"Eksportuokite šio įskiepio nustatymus kaip JSON atsarginę kopiją arba "
-"atstatykite juos į numatytuosius. 100% vietinis — niekas neiškeliauja iš "
-"jūsų svetainės."
+"Neaktyvios būsenos skaidrumas (0.2–1.0). Užvedus pelę arba sufokusavus, "
+"mygtukas tampa visiškai nepermatomas. Numatytoji reikšmė – 0.55."
 
-msgid "Reset all settings to defaults?"
-msgstr "Atstatyti visus nustatymus į numatytuosius?"
+#: admin/settings.php:727
+msgid "Accessible label"
+msgstr "Prieinamumo etiketė"
 
-msgid "Reset to defaults"
-msgstr "Atstatyti į numatytuosius"
-
-msgid "Lynbro Cookie Consent"
-msgstr "Lynbro slapukų sutikimas"
-
-msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
-msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
-
+#: admin/settings.php:733
 msgid ""
-"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
-" and Google Consent Mode v2 ready, with no pageview limits."
+"Used as the tooltip and screen-reader label. Leave empty for the translated "
+"default."
 msgstr ""
-"Nemokamas, daugiakalbis, visiškai pritaikomas slapukų sutikimo pranešimas — "
-"paruoštas GDPR/ePrivacy ir Google Consent Mode v2, be puslapių peržiūrų "
-"apribojimų."
+"Naudojama kaip paaiškinimas ir ekrano skaitytuvo etiketė. Palikite tuščią, "
+"kad būtų naudojamas išverstas numatytasis tekstas."
 
-msgid "Lynbro"
-msgstr "Lynbro"
+#: admin/settings.php:737
+msgid "Icon"
+msgstr "Piktograma"
 
-msgid "https://lynbro.dk"
-msgstr "https://lynbro.dk"
-
-msgid "Image Optimizer"
-msgstr "Vaizdų optimizavimas"
-
+#: admin/settings.php:741
 msgid ""
-"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
-"all on your own server."
+"Show the cookie icon (recommended). When off, the accessible label is shown "
+"as a small text button instead."
 msgstr ""
-"Konvertuokite į WebP ir AVIF, sumažinkite per didelius vaizdus ir įjunkite "
-"tingųjį įkėlimą – visa tai jūsų serveryje."
+"Rodyti slapukų piktogramą (rekomenduojama). Išjungus, vietoje jos kaip mažas"
+" tekstinis mygtukas rodoma prieinamumo etiketė."
 
-msgid "AI Studio"
-msgstr "AI studija"
-
+#: admin/settings.php:750
 msgid ""
-"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
-" credits in between."
+"Necessary cookies are always active and cannot be disabled. Choose which "
+"optional categories visitors can control."
 msgstr ""
-"Rašykite ir iliustruokite įrašus su AI naudodami savo OpenAI raktą – be "
-"tarpininkų, be papildomų mokesčių."
+"Būtini slapukai visada aktyvūs ir jų negalima išjungti. Pasirinkite, kurias "
+"pasirenkamąsias kategorijas lankytojai gali valdyti."
 
-msgid "Analytics"
-msgstr "Analitika"
+#: admin/settings.php:753
+msgid "Which categories"
+msgstr "Kurios kategorijos"
 
+#: admin/settings.php:756
+msgid "The ones ticked below"
+msgstr "Pažymėtos toliau"
+
+#: admin/settings.php:765
+msgid "Found on this site:"
+msgstr "Rasta šioje svetainėje:"
+
+#: admin/settings.php:765
+msgid "nothing that needs consent"
+msgstr "nieko, kam reikėtų sutikimo"
+
+#: admin/settings.php:772
+msgid "Plugin default or your own"
+msgstr "Numatytasis įskiepio nustatymas arba jūsų pasirinktas"
+
+#: admin/settings.php:784 includes/languages.php:318 public/banner.php:682
+msgid "Always on"
+msgstr "Visada įjungta"
+
+#: admin/settings.php:792
+msgid "Enable this category"
+msgstr "Įjungti šią kategoriją"
+
+#: admin/settings.php:806
+msgid "Automatic tracker blocking"
+msgstr "Automatinis sekimo priemonių blokavimas"
+
+#: admin/settings.php:810
 msgid ""
-"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
-"your database."
+"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
+"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
 msgstr ""
-"Savitarnos, be slapukų analitika su piltuvėliais. Lankytojų duomenys niekada"
-" neišeina iš jūsų duomenų bazės."
+"Automatiškai blokuoti žinomas trečiųjų šalių sekimo priemones („Google "
+"Analytics“, GTM, „Meta Pixel“, „Hotjar“, „Clarity“ ir kt.), kol suteikiamas "
+"sutikimas atitinkamai kategorijai."
 
-msgid "Tags"
-msgstr "Žymos"
-
+#: admin/settings.php:812
 msgid ""
-"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
-"waits for consent."
+"This complements manual script marking. All detection is local; no external "
+"request is made."
 msgstr ""
-"GA4, Tag Manager, Google Ads, Meta Pixel ir daugiau be kodo – kiekviena žyma"
-" laukia sutikimo."
+"Tai papildo rankinį scenarijų žymėjimą. Aptikimas vykdomas vietoje; išorinės"
+" užklausos nesiunčiamos."
 
-msgid "Forms"
-msgstr "Formos"
-
-msgid ""
-"Forms with entries saved for free and no cap, conditional logic checked "
-"server-side, and signed webhooks."
-msgstr ""
-"Formos su įrašų saugojimu nemokamai ir be apribojimų, sąlyginė logika "
-"tikrinama serveryje, pasirašyti webhook'ai."
-
-msgid "Verify"
-msgstr "Patvirtinti"
-
-msgid ""
-"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
-" one-time code by e-mail or SMS."
-msgstr ""
-"Sugaukite neteisingus el. pašto domenus ir blogus telefono numerius, "
-"patvirtinkite juos vienkartiniu kodu el. paštu arba SMS."
-
-msgid "Cache"
-msgstr "Podėlis"
-
-msgid ""
-"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
-"every purge verified against the cache itself."
-msgstr ""
-"Patikimas nginx FastCGI ir Redis objektų podėlio valymas, kiekvieną kartą "
-"patikrinant prieš patį podėlį."
-
-msgid "Translate"
-msgstr "Vertimas"
-
-msgid ""
-"Run your site in several languages, with machine translation on your own "
-"OpenAI key — nothing metered, nothing sold by the word."
-msgstr ""
-"Valdykite svetainę keliomis kalbomis, su mašininiu vertimu per savo OpenAI "
-"raktą – be apribojimų, be žodžių mokesčių."
-
-msgid "Shield"
-msgstr "Apsauga"
-
-msgid ""
-"Security headers, HTTPS with HSTS, a small firewall against injection probes"
-" and the hardening switches every site needs."
-msgstr ""
-"Saugumo antraštės, HTTPS su HSTS, nedidelis ugniasienės sluoksnis nuo atakų "
-"ir būtini saugumo nustatymai kiekvienai svetainei."
-
-msgid "Anti-Spam"
-msgstr "Apsauga nuo šlamšto"
-
-msgid ""
-"Spam checks that run on your own server. No account, no subscription, every "
-"block says why — and a held message is never lost."
-msgstr ""
-"Šlamšto tikrinimas jūsų serveryje. Nereikia paskyros ar prenumeratos, "
-"kiekvienas blokavimas paaiškinamas – ir nei vienas sulaikytas pranešimas "
-"neprarandamas."
-
-msgid "Login Guard"
-msgstr "Prisijungimo apsauga"
-
-msgid ""
-"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
-" three ways back in."
-msgstr ""
-"Perkelkite wp-login.php, ribokite nesėkmingus prisijungimus ir pridėkite "
-"dviejų veiksnių autentifikavimą – su trimis būdais grįžti."
-
-msgid ""
-"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
-" button and 35 languages."
-msgstr ""
-"GDPR ir ePrivacy juosta su Consent Mode v2, vienodai matomu Atmesti mygtuku "
-"ir 35 kalbomis."
-
-msgid "Activity Log"
-msgstr "Veiklos žurnalas"
-
-msgid ""
-"Who did what, when and from where — written down on your own server, "
-"searchable, exportable, and deleted on your schedule."
-msgstr ""
-"Kas, ką, kada ir iš kur – užfiksuota jūsų serveryje, galima ieškoti, "
-"eksportuoti ir ištrinti pagal jūsų nustatytą laiką."
-
-msgid "Data Retention"
-msgstr "Duomenų saugojimas"
-
-msgid ""
-"Find where personal data actually sits in your database, then delete it on a"
-" schedule — with a dry run before every deletion."
-msgstr ""
-"Raskite, kur asmens duomenys saugomi jūsų duomenų bazėje, tada ištrinkite "
-"juos pagal tvarkaraštį – prieš kiekvieną ištrynimą atliekama bandomoji "
-"peržiūra."
-
-msgid ""
-"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
-"overlay, no page limit."
-msgstr ""
-"Patikrinkite kiekvieną puslapį pagal WCAG 2.2 AA ir saugiai pataisykite, ką "
-"galima. Be perdangų, be puslapių limito."
-
-msgid "SEO"
-msgstr "SEO"
-
-msgid ""
-"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
-"phones home."
-msgstr ""
-"Lengvas SEO su nemokama LocalBusiness schema, svetainės žemėlapiais ir "
-"socialiniais kortelėmis. Nieko nesiunčiama į išorę."
-
-msgid "SMTP Mailer"
-msgstr "SMTP siuntėjas"
-
-msgid ""
-"WordPress email through your own SMTP server — with an email log, resend, a "
-"backup connection and failure alerts."
-msgstr ""
-"WordPress el. paštas per jūsų SMTP serverį – su el. pašto žurnalu, "
-"persiuntimu, atsarginiu ryšiu ir klaidų pranešimais."
-
-msgid "Social Feed"
-msgstr "Socialinis srautas"
-
-msgid ""
-"An Instagram feed on your site without a Meta token stored in WordPress."
-msgstr "Instagram srautas jūsų svetainėje be Meta žetono saugojimo WordPress."
-
-msgid "Reviews Cache"
-msgstr "Atsiliepimų podėlis"
-
-msgid "Show your Google reviews without putting an API key in WordPress."
-msgstr "Rodykite savo Google atsiliepimus be API rakto WordPress sistemoje."
-
-msgid "Links"
-msgstr "Nuorodos"
-
-msgid ""
-"Find broken links and manage redirects on your own server, with the reason "
-"for every verdict."
-msgstr ""
-"Raskite neveikiančias nuorodas ir valdykite peradresavimus savo serveryje, "
-"su paaiškinimu dėl kiekvieno sprendimo."
-
-msgid "Danadresse Autofill"
-msgstr "Danadresse automatinis užpildymas"
-
-msgid ""
-"Danish address autocomplete and validation for WooCommerce, WPForms, "
-"Gravity, Fluent, Formidable and EDD."
-msgstr ""
-"Danijos adresų automatinis užpildymas ir tikrinimas WooCommerce, WPForms, "
-"Gravity, Fluent, Formidable ir EDD."
-
-msgid "Soge Lookup"
-msgstr "Soge paieška"
-
-msgid ""
-"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
-"number."
-msgstr ""
-"Ieškokite Danijos transporto priemonių (DMR) ir įmonių (CVR) pagal numerį, "
-"VIN arba CVR numerį."
-
-msgid "CVR Checkout"
-msgstr "CVR atsiskaitymas"
-
-msgid ""
-"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
-" validation and an EAN/GLN field."
-msgstr ""
-"Danijos B2B atsiskaitymas WooCommerce: automatinis CVR įmonės užpildymas, "
-"CVR/EU-PVM (VIES) tikrinimas ir EAN/GLN laukas."
-
-msgid "Danish Shipping"
-msgstr "Danijos pristatymas"
-
-msgid ""
-"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
-"checkout, plus clean shipping methods."
-msgstr ""
-"Nemokamas atsiėmimo punktų pasirinkimas PostNord ir GLS Denmark WooCommerce "
-"atsiskaityme, taip pat aiškūs pristatymo būdai."
-
-msgid "API Auth"
-msgstr "API autentifikacija"
-
-msgid ""
-"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
-"and a journal of refusals."
-msgstr ""
-"JSON žiniatinklio raktai REST API, kuriuos galite atšaukti, su sritimis ir "
-"atsisakymų žurnalu."
-
-msgid ""
-"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
-"categories can be brought over. The banner texts here start from Lynbro's "
-"own, translated defaults."
-msgstr ""
-"Cookiebot saugo reklamjuostės tekstus jūsų Cookiebot paskyroje, todėl galima"
-" perkelti tik kategorijas. Čia naudojami Lynbro numatytieji tekstai, "
-"išversti į jūsų kalbą."
-
-msgid ""
-"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
-"categories map to Preferences, Statistics and Marketing; set your texts on "
-"the Languages tab."
-msgstr ""
-"Borlabs Cookie saugo nustatymus savo formatu, kurio sistema nenuskaito. Jo "
-"kategorijos atitinka „Nuostatos“, „Statistika“ ir „Rinkodara“; tekstus "
-"nustatykite skirtuke „Kalbos“."
-
-msgid "%s is active, so Lynbro Cookie Consent stays silent."
-msgstr "Aktyvus „%s“, todėl „Lynbro Cookie Consent“ nerodomas."
-
-msgid ""
-"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
-"keeps no consent records while the other plugin is active."
-msgstr ""
-"Lankytojai mato vieną reklamjuostę, o ne dvi: kol aktyvus kitas įskiepis, "
-"mūsų reklamjuostė nerodoma, scenarijai neblokuojami ir sutikimai "
-"nefiksuojami."
-
-msgid "See what can be brought over"
-msgstr "Sužinokite, ką galima perkelti"
-
-msgid "Banner texts in: %s"
-msgstr "Reklamjuostės tekstai: %s"
-
-msgid "Categories: %s"
-msgstr "Kategorijos: %s"
-
-msgid "Policy link: %s"
-msgstr "Privatumo politikos nuoroda: %s"
-
-msgid "Bring over the texts and categories from %s"
-msgstr "Perkelti tekstus ir kategorijas iš %s"
-
-msgid ""
-"Nothing of the other plugin is changed. After bringing them over, check the "
-"result here, then deactivate the other plugin: our banner takes over from "
-"that moment."
-msgstr ""
-"Kito įskiepio nustatymai nekeičiami. Perkėlę patikrinkite rezultatą čia, "
-"tada išjunkite kitą įskiepį: nuo tada bus rodoma mūsų reklamjuostė."
-
-msgid "Booking"
-msgstr "Registracija"
-
-msgid ""
-"Appointment booking for one business on your own server: services, staff, "
-"schedules, reminders and a one-click move from Amelia."
-msgstr ""
-"Susitikimų registravimo sistema vienai įmonei jūsų serveryje: paslaugos, "
-"darbuotojai, tvarkaraščiai, priminimai ir perkėlimas iš „Amelia“ vienu "
-"spustelėjimu."
-
-msgid "Contact Buttons"
-msgstr "Kontaktų mygtukai"
-
-msgid ""
-"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
-"load only when a visitor asks."
-msgstr ""
-"„WhatsApp“, „Messenger“, telefonas ir tiesioginis pokalbis viename greitai "
-"veikiančiame mygtuke — pokalbių scenarijai įkeliami tik lankytojui "
-"paprašius."
-
-msgid "Site Check"
-msgstr "Svetainės patikra"
-
-msgid ""
-"A free website check for your visitors: HTTPS, headers, cookies before "
-"consent, accessibility, SPF/DKIM/DMARC — report on screen."
-msgstr ""
-"Nemokama svetainės patikra jūsų lankytojams: HTTPS, antraštės, slapukai iki "
-"sutikimo, prieinamumas, SPF/DKIM/DMARC — ataskaita rodoma ekrane."
-
-msgid "Newsletter"
-msgstr "Naujienlaiškis"
-
-msgid ""
-"Self-hosted newsletters with safe sending: consent records, a test after the"
-" last edit and approval by typing the exact recipient count."
-msgstr ""
-"Savarankiškai talpinami naujienlaiškiai su saugiu siuntimu: sutikimų įrašai,"
-" patikra po paskutinio pakeitimo ir patvirtinimas įvedant tikslų gavėjų "
-"skaičių."
-
+#: admin/settings.php:816
 msgid "Emoji images from WordPress.org"
 msgstr "Jaustukų paveikslėliai iš WordPress.org"
 
+#: admin/settings.php:820
 msgid ""
 "Do not load emoji images from WordPress.org; visitors see emoji in their own"
 " device font."
@@ -1742,6 +1240,7 @@ msgstr ""
 "Nekrauti jaustukų paveikslėlių iš WordPress.org; lankytojai matys jaustukus "
 "savo įrenginio šriftu."
 
+#: admin/settings.php:822
 msgid ""
 "WordPress swaps emoji for images hosted on WordPress.org in browsers without"
 " an emoji font, which sends the visitor's IP address to WordPress.org before"
@@ -1752,46 +1251,62 @@ msgstr ""
 "WordPress.org dar negavus jokio sutikimo. Įjungta pagal numatytuosius "
 "nustatymus; administratoriui ir redaktoriui ši nuostata netaikoma."
 
-msgid "Remember the choice for (days)"
-msgstr "Įsiminti pasirinkimą (dienoms)"
+#: admin/settings.php:826
+msgid "Embed placeholders"
+msgstr "Įterpinių vietos rezervavimo ženklai"
 
+#: admin/settings.php:830
 msgid ""
-"Accepting and rejecting are both remembered this long; after that the banner"
-" asks again. 1 to 365 days, 365 by default."
+"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
+"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
+"\"allow\" button."
 msgstr ""
-"Tiek laiko įsimenamas ir sutikimas, ir atsisakymas; jam pasibaigus, sutikimo"
-" juosta paklaus dar kartą. Nuo 1 iki 365 dienų, numatytoji reikšmė – 365."
+"Blokuoti įterptąjį turinį („YouTube“, „Vimeo“, „Google Maps“, socialinių "
+"tinklų įterpinius, reCAPTCHA ir kt.) iki sutikimo gavimo, rodant tvarkingą "
+"vietos rezervavimo bloką su mygtuku „Leisti“."
 
+#: admin/settings.php:835
+msgid "Embed consent category"
+msgstr "Įterpinių sutikimo kategorija"
+
+#: admin/settings.php:847
 msgid ""
-"The banner speaks the language of the page. When the page language is not "
-"one of the offered languages, show the banner in the visitor’s browser "
-"language instead."
+"Embeds are unblocked when the visitor grants this category (or clicks "
+"\"allow\" on the placeholder)."
 msgstr ""
-"Baneris rodomas ta pačia kalba kaip puslapis. Kai puslapio kalba nėra viena "
-"iš siūlomų kalbų, vietoje to rodant banerį pagal lankytojo naršyklės kalbą."
+"Įterpiniai atblokuojami, kai lankytojas suteikia sutikimą šiai kategorijai "
+"(arba vietos rezervavimo ženkle spusteli „leisti“)."
 
-msgid "Show more"
-msgstr "Rodyti daugiau"
+#: admin/settings.php:852
+msgid "You can still block your own scripts manually:"
+msgstr "Savo skriptus vis tiek galite blokuoti rankiniu būdu:"
 
-msgid "\"Show more\" toggle under the shortened text on phones"
-msgstr "„Rodyti daugiau“ jungiklis po sutrumpintu tekstu telefonuose"
+#: admin/settings.php:861
+msgid "Google Consent Mode v2"
+msgstr "Google Consent Mode v2"
 
-msgid "Show less"
-msgstr "Rodyti mažiau"
+#: admin/settings.php:865
+msgid "Enable Google Consent Mode v2 signals"
+msgstr "Įjungti Google Consent Mode v2 signalus"
 
-msgid "\"Show less\" toggle on phones"
-msgstr "„Rodyti mažiau“ jungiklis telefonuose"
-
+#: admin/settings.php:868
 msgid ""
-"Like the site (theme colours, font and corners; light and dark from the "
-"theme)"
+"Sets all consent signals to \"denied\" by default before consent, then "
+"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
+"ad_user_data, ad_personalization, functionality_storage, "
+"personalization_storage, security_storage)."
 msgstr ""
-"Kaip svetainėje (temos spalvos, šriftas ir kampai; pagal temą – šviesusis ir"
-" tamsusis režimai)"
+"Pagal numatytuosius nustatymus prieš gaunant sutikimą visiems sutikimo "
+"signalams priskiriama reikšmė „atmesta“, tada jie atnaujinami pagal "
+"lankytojo pasirinkimą (ad_storage, analytics_storage, ad_user_data, "
+"ad_personalization, functionality_storage, personalization_storage, "
+"security_storage)."
 
+#: admin/settings.php:873
 msgid "Google tags before consent"
 msgstr "„Google“ žymos prieš sutikimą"
 
+#: admin/settings.php:878
 msgid ""
 "Basic: Google Analytics, Tag Manager and Google Ads wait until the visitor "
 "consents (recommended)"
@@ -1799,6 +1314,7 @@ msgstr ""
 "Pagrindinis: „Google Analytics“, „Tag Manager“ ir „Google Ads“ laukia, kol "
 "lankytojas duos sutikimą (rekomenduojama)"
 
+#: admin/settings.php:882
 msgid ""
 "Advanced: Google tags load at once with every signal \"denied\" and send "
 "cookieless pings, which Google uses for conversion modelling"
@@ -1807,6 +1323,7 @@ msgstr ""
 "„denied“ ir siunčiami slapukų nenaudojantys signalai, kuriuos „Google“ "
 "naudoja konversijoms modeliuoti"
 
+#: admin/settings.php:885
 msgid ""
 "Advanced mode sets no Google cookies before consent, but the visitor’s "
 "browser does contact Google. Other trackers wait for consent in both modes."
@@ -1815,9 +1332,11 @@ msgstr ""
 "tačiau lankytojo naršyklė susisiekia su „Google“. Abiem režimais kiti "
 "stebėjimo įrankiai laukia sutikimo."
 
+#: admin/settings.php:889
 msgid "Microsoft consent signals"
 msgstr "„Microsoft“ sutikimo signalai"
 
+#: admin/settings.php:893
 msgid ""
 "Send the choice to Microsoft Advertising (UET Consent Mode) and Microsoft "
 "Clarity"
@@ -1825,6 +1344,7 @@ msgstr ""
 "Siųsti pasirinkimą į „Microsoft Advertising“ („UET Consent Mode“) ir "
 "„Microsoft Clarity“"
 
+#: admin/settings.php:895
 msgid ""
 "Microsoft requires these signals for visitors from the EEA, the UK and "
 "Switzerland. Both start as \"denied\" and follow the Marketing and "
@@ -1833,3 +1353,1475 @@ msgstr ""
 "„Microsoft“ reikalauja šių signalų iš lankytojų iš EEE, JK ir Šveicarijos. "
 "Abiejų pradinė reikšmė yra „denied“, o jų būsena priklauso nuo rinkodaros ir"
 " statistikos kategorijų."
+
+#: admin/settings.php:899
+msgid "Remember the choice for (days)"
+msgstr "Įsiminti pasirinkimą (dienoms)"
+
+#: admin/settings.php:904
+msgid ""
+"Accepting and rejecting are both remembered this long; after that the banner"
+" asks again. 1 to 365 days, 365 by default."
+msgstr ""
+"Tiek laiko įsimenamas ir sutikimas, ir atsisakymas; jam pasibaigus, sutikimo"
+" juosta paklaus dar kartą. Nuo 1 iki 365 dienų, numatytoji reikšmė – 365."
+
+#: admin/settings.php:908
+msgid "Global Privacy Control (GPC)"
+msgstr "Global Privacy Control (GPC)"
+
+#: admin/settings.php:912
+msgid ""
+"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
+"visitors with GPC are automatically opted out and shown a visible "
+"confirmation (required by California from 2026)."
+msgstr ""
+"Atsižvelkite į naršyklės Global Privacy Control signalą. Atsisakymo "
+"(US/CCPA) režimu lankytojams, kurių naršyklėje įjungtas GPC, automatiškai "
+"pritaikomas atsisakymas ir parodomas matomas patvirtinimas (Kalifornijoje to"
+" reikalaujama nuo 2026 m.)."
+
+#: admin/settings.php:917
+msgid "CCPA / CPRA opt-out link"
+msgstr "CCPA / CPRA atsisakymo nuoroda"
+
+#: admin/settings.php:921
+msgid ""
+"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
+"mode."
+msgstr ""
+"Rodyti nuorodą „Neparduokite ir nesidalykite mano asmenine informacija“ "
+"atsisakymo režimu."
+
+#: admin/settings.php:926
+msgid "WP Consent API"
+msgstr "WP Consent API"
+
+#: admin/settings.php:930
+msgid ""
+"Register as the consent provider for the WP Consent API plugin and notify "
+"other plugins of the visitor’s choice (functional, preferences, statistics, "
+"marketing)."
+msgstr ""
+"Registruoti kaip WP Consent API įskiepio sutikimo teikėją ir pranešti "
+"kitiems įskiepiams apie lankytojo pasirinkimą (funkciniai, nuostatos, "
+"statistika, rinkodara)."
+
+#: admin/settings.php:947
+msgid "Local consent log"
+msgstr "Vietinis sutikimų žurnalas"
+
+#: admin/settings.php:951
+msgid ""
+"Store a privacy-respecting proof of consent in your own database. No raw IP "
+"address is stored — only a salted, anonymised hash for de-duplication."
+msgstr ""
+"Saugokite privatumą gerbiantį sutikimo įrodymą savo duomenų bazėje. "
+"Neapdorotas IP adresas nesaugomas — tik su druska anonimizuota maišos "
+"reikšmė, skirta dublikatams atpažinti."
+
+#: admin/settings.php:956
+msgid "Retention (days)"
+msgstr "Saugojimo laikotarpis (dienomis)"
+
+#: admin/settings.php:961
+msgid ""
+"Records older than this are deleted automatically. Set to 0 to keep records "
+"indefinitely."
+msgstr ""
+"Senesni nei nurodyta įrašai automatiškai ištrinami. Nustatykite 0, jei "
+"norite įrašus saugoti neribotą laiką."
+
+#: admin/settings.php:977
+msgid "Export settings"
+msgstr "Eksportuoti nustatymus"
+
+#: admin/settings.php:978
+msgid "Download all settings as a JSON file to reuse on another site."
+msgstr ""
+"Atsisiųskite visus nustatymus kaip JSON failą, kad galėtumėte juos naudoti "
+"kitoje svetainėje."
+
+#: admin/settings.php:981 includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "Eksportuoti nustatymus (JSON)"
+
+#: admin/settings.php:1005 admin/settings.php:1013
+msgid "Import settings"
+msgstr "Importuoti nustatymus"
+
+#: admin/settings.php:1012
+msgid "Importing overwrites your current settings."
+msgstr "Importuojant bus perrašyti dabartiniai nustatymai."
+
+#: admin/settings.php:1043
+msgid "Auto by region"
+msgstr "Automatiškai pagal regioną"
+
+#: admin/settings.php:1044
+msgid "Opt-in everywhere"
+msgstr "Sutikimo režimas visur"
+
+#: admin/settings.php:1045
+msgid "Opt-out everywhere"
+msgstr "Atsisakymo režimas visur"
+
+#: admin/settings.php:1058
+msgid "Your consent banner is live"
+msgstr "Jūsų sutikimo juosta veikia"
+
+#: admin/settings.php:1059
+msgid ""
+"It works out of the box with GDPR-ready defaults — an equal Reject button "
+"and non-essential cookies blocked until consent."
+msgstr ""
+"Veikia iš karto su GDPR pritaikytais numatytaisiais nustatymais — "
+"lygiaverčiu mygtuku „Atmesti“ ir nebūtinųjų slapukų blokavimu iki sutikimo."
+
+#: admin/settings.php:1063
+msgid "Legal mode"
+msgstr "Teisinis režimas"
+
+#: admin/settings.php:1067
+msgid "Consent Mode v2"
+msgstr "Sutikimo režimas v2"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "On"
+msgstr "Įjungta"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "Off"
+msgstr "Išjungta"
+
+#: admin/settings.php:1071
+msgid "Auto-block trackers"
+msgstr "Automatiškai blokuoti sekimo priemones"
+
+#: admin/settings.php:1075
+msgid "Policy URL"
+msgstr "Politikos URL"
+
+#: admin/settings.php:1077
+msgid "Set"
+msgstr "Nustatyti"
+
+#: admin/settings.php:1079
+msgid "Add your privacy policy link"
+msgstr "Pridėti privatumo politikos nuorodą"
+
+#: admin/settings.php:1099
+msgid "Recent consent records"
+msgstr "Naujausi sutikimo įrašai"
+
+#. translators: %d: total number of consent records.
+#: admin/settings.php:1104
+#, php-format
+msgid "Total records: %d (showing the 50 most recent)."
+msgstr "Įrašų iš viso: %d (rodoma 50 naujausių)."
+
+#: admin/settings.php:1109
+msgid "Export CSV"
+msgstr "Eksportuoti CSV"
+
+#: admin/settings.php:1115
+msgid "Date (UTC)"
+msgstr "Data (UTC)"
+
+#: admin/settings.php:1116
+msgid "Method"
+msgstr "Metodas"
+
+#: admin/settings.php:1120
+msgid "Region"
+msgstr "Regionas"
+
+#: admin/settings.php:1125
+msgid "No consent records yet."
+msgstr "Sutikimų įrašų dar nėra."
+
+#: admin/statistics-tab.php:27 admin/statistics-tab.php:174
+msgid "No data yet."
+msgstr "Duomenų dar nėra."
+
+#: admin/statistics-tab.php:59
+msgid "Today"
+msgstr "Šiandien"
+
+#: admin/statistics-tab.php:60
+msgid "Yesterday"
+msgstr "Vakar"
+
+#: admin/statistics-tab.php:61
+msgid "Last 7 days"
+msgstr "Per pastarąsias 7 dienas"
+
+#: admin/statistics-tab.php:62
+msgid "Last 30 days"
+msgstr "Per pastarąsias 30 dienų"
+
+#: admin/statistics-tab.php:63
+msgid "Last 365 days"
+msgstr "Per pastarąsias 365 dienas"
+
+#: admin/statistics-tab.php:72
+msgid "Windows"
+msgstr "Windows"
+
+#: admin/statistics-tab.php:73
+msgid "macOS"
+msgstr "macOS"
+
+#: admin/statistics-tab.php:74
+msgid "Linux"
+msgstr "Linux"
+
+#: admin/statistics-tab.php:75
+msgid "Android"
+msgstr "Android"
+
+#: admin/statistics-tab.php:76
+msgid "iOS"
+msgstr "iOS"
+
+#: admin/statistics-tab.php:77 admin/statistics-tab.php:197
+msgid "Other"
+msgstr "Kita"
+
+#: admin/statistics-tab.php:83
+msgid ""
+"Private, cookieless statistics stored only in your own database. They are "
+"fully aggregated — no IP address, no visitor identifier and no personal data"
+" is ever recorded. Because of that, these statistics do not by themselves "
+"require consent."
+msgstr ""
+"Privati statistika be slapukų, saugoma tik jūsų pačių duomenų bazėje. Ji yra"
+" visiškai apibendrinta — niekada neįrašomas nei IP adresas, nei lankytojo "
+"identifikatorius, nei asmens duomenys. Todėl vien šiai statistikai sutikimo "
+"nereikia."
+
+#: admin/statistics-tab.php:88
+msgid ""
+"Statistics are currently turned off. Enable “Collect anonymous statistics” "
+"in the General tab to start collecting aggregated numbers."
+msgstr ""
+"Statistika šiuo metu išjungta. Norėdami pradėti rinkti apibendrintus "
+"skaičius, skirtuke „Bendrieji“ įjunkite parinktį „Rinkti anoniminę "
+"statistiką“."
+
+#: admin/statistics-tab.php:113
+msgid "Overview"
+msgstr "Apžvalga"
+
+#: admin/statistics-tab.php:117
+msgid "Period"
+msgstr "Laikotarpis"
+
+#: admin/statistics-tab.php:118
+msgid "Banner shown"
+msgstr "Juosta parodyta"
+
+#: admin/statistics-tab.php:121
+msgid "Manage opened"
+msgstr "Atidarytas valdymo langas"
+
+#: admin/statistics-tab.php:122
+msgid "Accept rate"
+msgstr "Sutikimo rodiklis"
+
+#: admin/statistics-tab.php:160
+msgid "Engagement (last 30 days)"
+msgstr "Įsitraukimas (per paskutines 30 dienų)"
+
+#: admin/statistics-tab.php:163
+msgid "Average time to decision"
+msgstr "Vidutinis laikas iki sprendimo"
+
+#. translators: %s: number of seconds, e.g. 4.2.
+#: admin/statistics-tab.php:169
+#, php-format
+msgid "%s seconds (from banner shown to the visitor’s choice)."
+msgstr "%s sek. (nuo juostos parodymo iki lankytojo pasirinkimo)."
+
+#: admin/statistics-tab.php:179
+msgid "Language switches"
+msgstr "Kalbų perjungikliai"
+
+#: admin/statistics-tab.php:186
+msgid "Devices"
+msgstr "Įrenginiai"
+
+#: admin/statistics-tab.php:190
+msgid "Operating systems"
+msgstr "Operacinės sistemos"
+
+#: admin/statistics-tab.php:194
+msgid "Browser languages"
+msgstr "Naršyklės kalbos"
+
+#: admin/statistics-tab.php:226
+msgid ""
+"Benchmark sharing is on. Your first comparison will appear here after the "
+"weekly report has run."
+msgstr ""
+"Lyginamųjų duomenų bendrinimas įjungtas. Jūsų pirmasis palyginimas čia "
+"pasirodys po savaitinės ataskaitos vykdymo."
+
+#: admin/statistics-tab.php:238
+msgid "How you compare"
+msgstr "Kaip atrodote palyginti su kitais"
+
+#. translators: 1: this site's accept rate, 2: the average accept rate across
+#. opted-in sites.
+#: admin/statistics-tab.php:244
+#, php-format
+msgid ""
+"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
+" sites is %2$s%%."
+msgstr ""
+"Jūsų sutikimo rodiklis per pastarąsias 7 dienas yra %1$s%%. Svetainių, "
+"pasirinkusių dalyvauti, vidurkis yra %2$s%%."
+
+#. translators: %s: the average accept rate across opted-in sites.
+#: admin/statistics-tab.php:253
+#, php-format
+msgid ""
+"The average accept rate across opted-in sites is %s%%. Yours will show here "
+"once visitors start choosing."
+msgstr ""
+"Vidutinis sutikimų rodiklis svetainėse, kurios pasirinko dalyvauti, yra "
+"%s%%. Jūsų rodiklis čia bus rodomas, kai lankytojai pradės rinktis."
+
+#: includes/competitors.php:166
+msgid ""
+"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
+"categories can be brought over. The banner texts here start from Lynbro's "
+"own, translated defaults."
+msgstr ""
+"Cookiebot saugo reklamjuostės tekstus jūsų Cookiebot paskyroje, todėl galima"
+" perkelti tik kategorijas. Čia naudojami Lynbro numatytieji tekstai, "
+"išversti į jūsų kalbą."
+
+#: includes/competitors.php:168
+msgid ""
+"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
+"categories map to Preferences, Statistics and Marketing; set your texts on "
+"the Languages tab."
+msgstr ""
+"Borlabs Cookie saugo nustatymus savo formatu, kurio sistema nenuskaito. Jo "
+"kategorijos atitinka „Nuostatos“, „Statistika“ ir „Rinkodara“; tekstus "
+"nustatykite skirtuke „Kalbos“."
+
+#. translators: %s: name of the other consent plugin, e.g. Complianz.
+#: includes/competitors.php:249
+#, php-format
+msgid "%s is active, so Lynbro Cookie Consent stays silent."
+msgstr "Aktyvus „%s“, todėl „Lynbro Cookie Consent“ nerodomas."
+
+#: includes/competitors.php:251
+msgid ""
+"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
+"keeps no consent records while the other plugin is active."
+msgstr ""
+"Lankytojai mato vieną reklamjuostę, o ne dvi: kol aktyvus kitas įskiepis, "
+"mūsų reklamjuostė nerodoma, scenarijai neblokuojami ir sutikimai "
+"nefiksuojami."
+
+#: includes/competitors.php:254
+msgid "See what can be brought over"
+msgstr "Sužinokite, ką galima perkelti"
+
+#. translators: %s: list of languages.
+#: includes/competitors.php:268
+#, php-format
+msgid "Banner texts in: %s"
+msgstr "Reklamjuostės tekstai: %s"
+
+#. translators: %s: list of category keys.
+#: includes/competitors.php:272
+#, php-format
+msgid "Categories: %s"
+msgstr "Kategorijos: %s"
+
+#. translators: %s: address of the cookie or privacy policy.
+#: includes/competitors.php:276
+#, php-format
+msgid "Policy link: %s"
+msgstr "Privatumo politikos nuoroda: %s"
+
+#. translators: %s: name of the other consent plugin.
+#: includes/competitors.php:286
+#, php-format
+msgid "Bring over the texts and categories from %s"
+msgstr "Perkelti tekstus ir kategorijas iš %s"
+
+#: includes/competitors.php:288
+msgid ""
+"Nothing of the other plugin is changed. After bringing them over, check the "
+"result here, then deactivate the other plugin: our banner takes over from "
+"that moment."
+msgstr ""
+"Kito įskiepio nustatymai nekeičiami. Perkėlę patikrinkite rezultatą čia, "
+"tada išjunkite kitą įskiepį: nuo tada bus rodoma mūsų reklamjuostė."
+
+#: includes/consent-log.php:205
+msgid "Consent logging is disabled."
+msgstr "Sutikimų registravimas išjungtas."
+
+#: includes/consent-log.php:209 includes/stats.php:166
+msgid "Invalid security token."
+msgstr "Netinkamas saugos raktas."
+
+#: includes/consent-log.php:212
+msgid "Too many requests."
+msgstr "Per daug užklausų."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:227
+#, php-format
+msgid "Content from %s is blocked"
+msgstr "Turinys iš %s užblokuotas"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:229
+#, php-format
+msgid ""
+"To view this content from %s, you need to accept the relevant cookies. The "
+"provider may set cookies and collect personal data."
+msgstr ""
+"Norėdami peržiūrėti šį turinį iš %s, turite sutikti su atitinkamais "
+"slapukais. Teikėjas gali nustatyti slapukus ir rinkti asmens duomenis."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:231
+#, php-format
+msgid "Load content from %s"
+msgstr "Įkelti turinį iš %s"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:233
+#, php-format
+msgid "Always allow %s"
+msgstr "Visada leisti %s"
+
+#: includes/feedback.php:22
+msgid "Feedback on this plugin"
+msgstr "Atsiliepimai apie šį įskiepį"
+
+#: includes/feedback.php:23
+msgid "Idea for a new feature or plugin"
+msgstr "Idėja naujai funkcijai ar įskiepiui"
+
+#: includes/feedback.php:24
+msgid "Report a bug"
+msgstr "Pranešti apie klaidą"
+
+#: includes/feedback.php:124
+msgid "Thank you! Your message was sent."
+msgstr "Ačiū! Jūsų pranešimas buvo išsiųstas."
+
+#: includes/feedback.php:125
+msgid "Please enter a message before sending."
+msgstr "Prieš siųsdami įveskite pranešimą."
+
+#: includes/feedback.php:126
+msgid "Sorry, the message could not be sent. Please try again later."
+msgstr "Atsiprašome, pranešimo nepavyko išsiųsti. Bandykite dar kartą vėliau."
+
+#: includes/i18n-ondemand.php:370
+msgid "Language downloaded and activated."
+msgstr "Kalba atsisiųsta ir aktyvuota."
+
+#: includes/i18n-ondemand.php:371
+msgid ""
+"Preparing your language… This can take about a minute the first time. It "
+"will be added automatically — you can keep working."
+msgstr ""
+"Ruošiama jūsų kalba… Pirmą kartą tai gali užtrukti apie minutę. Ji bus "
+"pridėta automatiškai — galite tęsti darbą."
+
+#: includes/i18n-ondemand.php:372
+msgid ""
+"Sorry, that language could not be fetched right now. Please try again later."
+msgstr ""
+"Atsiprašome, šios kalbos šiuo metu nepavyko gauti. Bandykite dar kartą "
+"vėliau."
+
+#: includes/i18n-ondemand.php:373
+msgid "Please choose a valid language code."
+msgstr "Pasirinkite galiojantį kalbos kodą."
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:417
+#, php-format
+msgid "Language ready and activated: %s"
+msgstr "Kalba paruošta ir įjungta: %s"
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:429
+#, php-format
+msgid "Could not prepare: %s. Please try again later."
+msgstr "Nepavyko paruošti: %s. Bandykite dar kartą vėliau."
+
+#: includes/import-export.php:102
+msgid "Settings imported successfully."
+msgstr "Nustatymai sėkmingai importuoti."
+
+#: includes/import-export.php:103
+msgid "No file was uploaded."
+msgstr "Nebuvo įkeltas joks failas."
+
+#: includes/import-export.php:104
+msgid "Please upload a .json settings file."
+msgstr "Įkelkite .json nustatymų failą."
+
+#: includes/import-export.php:105
+msgid "The file does not contain valid Lynbro Cookie Consent settings."
+msgstr "Faile nėra tinkamų Lynbro Cookie Consent nustatymų."
+
+#: includes/languages.php:299
+msgid "Manage-preferences button"
+msgstr "Mygtukas „Tvarkyti nuostatas“"
+
+#: includes/languages.php:302 public/banner.php:699
+msgid "Save preferences"
+msgstr "Išsaugoti nuostatas"
+
+#: includes/languages.php:303
+msgid "Save-preferences button"
+msgstr "Mygtukas „Išsaugoti nuostatas“"
+
+#: includes/languages.php:306 public/banner.php:648
+msgid "Read more"
+msgstr "Skaityti daugiau"
+
+#: includes/languages.php:307
+msgid "\"Read more\" link"
+msgstr "Nuoroda „Skaityti daugiau“"
+
+#: includes/languages.php:310 public/banner.php:645
+msgid "Show more"
+msgstr "Rodyti daugiau"
+
+#: includes/languages.php:311
+msgid "\"Show more\" toggle under the shortened text on phones"
+msgstr "„Rodyti daugiau“ jungiklis po sutrumpintu tekstu telefonuose"
+
+#: includes/languages.php:314
+msgid "Show less"
+msgstr "Rodyti mažiau"
+
+#: includes/languages.php:315
+msgid "\"Show less\" toggle on phones"
+msgstr "„Rodyti mažiau“ jungiklis telefonuose"
+
+#: includes/languages.php:319
+msgid "\"Always on\" badge on necessary cookies"
+msgstr "\"Visada įjungta\" žyma prie būtinų slapukų"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:328
+#, php-format
+msgid "Category “%s” — name"
+msgstr "Kategorijos „%s“ pavadinimas"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:333
+#, php-format
+msgid "Category “%s” — description"
+msgstr "Kategorijos „%s“ aprašymas"
+
+#: includes/languages.php:585
+msgid "Language settings saved."
+msgstr "Kalbos nustatymai išsaugoti."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "Mūsų įskiepiai"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "Vaizdų optimizavimas"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Konvertuokite į WebP ir AVIF, sumažinkite per didelius vaizdus ir įjunkite "
+"tingųjį įkėlimą – visa tai jūsų serveryje."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "AI studija"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Rašykite ir iliustruokite įrašus su AI naudodami savo OpenAI raktą – be "
+"tarpininkų, be papildomų mokesčių."
+
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "Analitika"
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Savitarnos, be slapukų analitika su piltuvėliais. Lankytojų duomenys niekada"
+" neišeina iš jūsų duomenų bazės."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "Žymos"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel ir daugiau be kodo – kiekviena žyma"
+" laukia sutikimo."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "Formos"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Formos su įrašų saugojimu nemokamai ir be apribojimų, sąlyginė logika "
+"tikrinama serveryje, pasirašyti webhook'ai."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "Patvirtinti"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Sugaukite neteisingus el. pašto domenus ir blogus telefono numerius, "
+"patvirtinkite juos vienkartiniu kodu el. paštu arba SMS."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "Podėlis"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Patikimas nginx FastCGI ir Redis objektų podėlio valymas, kiekvieną kartą "
+"patikrinant prieš patį podėlį."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "Registracija"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Susitikimų registravimo sistema vienai įmonei jūsų serveryje: paslaugos, "
+"darbuotojai, tvarkaraščiai, priminimai ir perkėlimas iš „Amelia“ vienu "
+"spustelėjimu."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "Vertimas"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Valdykite svetainę keliomis kalbomis, su mašininiu vertimu per savo OpenAI "
+"raktą – be apribojimų, be žodžių mokesčių."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "Kontaktų mygtukai"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"„WhatsApp“, „Messenger“, telefonas ir tiesioginis pokalbis viename greitai "
+"veikiančiame mygtuke — pokalbių scenarijai įkeliami tik lankytojui "
+"paprašius."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "Apsauga"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Saugumo antraštės, HTTPS su HSTS, nedidelis ugniasienės sluoksnis nuo atakų "
+"ir būtini saugumo nustatymai kiekvienai svetainei."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "Apsauga nuo šlamšto"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Šlamšto tikrinimas jūsų serveryje. Nereikia paskyros ar prenumeratos, "
+"kiekvienas blokavimas paaiškinamas – ir nei vienas sulaikytas pranešimas "
+"neprarandamas."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "Prisijungimo apsauga"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"Perkelkite wp-login.php, ribokite nesėkmingus prisijungimus ir pridėkite "
+"dviejų veiksnių autentifikavimą – su trimis būdais grįžti."
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"GDPR ir ePrivacy juosta su Consent Mode v2, vienodai matomu Atmesti mygtuku "
+"ir 35 kalbomis."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "Veiklos žurnalas"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Kas, ką, kada ir iš kur – užfiksuota jūsų serveryje, galima ieškoti, "
+"eksportuoti ir ištrinti pagal jūsų nustatytą laiką."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "Duomenų saugojimas"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Raskite, kur asmens duomenys saugomi jūsų duomenų bazėje, tada ištrinkite "
+"juos pagal tvarkaraštį – prieš kiekvieną ištrynimą atliekama bandomoji "
+"peržiūra."
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Patikrinkite kiekvieną puslapį pagal WCAG 2.2 AA ir saugiai pataisykite, ką "
+"galima. Be perdangų, be puslapių limito."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "Svetainės patikra"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"Nemokama svetainės patikra jūsų lankytojams: HTTPS, antraštės, slapukai iki "
+"sutikimo, prieinamumas, SPF/DKIM/DMARC — ataskaita rodoma ekrane."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Lengvas SEO su nemokama LocalBusiness schema, svetainės žemėlapiais ir "
+"socialiniais kortelėmis. Nieko nesiunčiama į išorę."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP siuntėjas"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"WordPress el. paštas per jūsų SMTP serverį – su el. pašto žurnalu, "
+"persiuntimu, atsarginiu ryšiu ir klaidų pranešimais."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "Naujienlaiškis"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"Savarankiškai talpinami naujienlaiškiai su saugiu siuntimu: sutikimų įrašai,"
+" patikra po paskutinio pakeitimo ir patvirtinimas įvedant tikslų gavėjų "
+"skaičių."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "Socialinis srautas"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr "Instagram srautas jūsų svetainėje be Meta žetono saugojimo WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "Atsiliepimų podėlis"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "Rodykite savo Google atsiliepimus be API rakto WordPress sistemoje."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "Nuorodos"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Raskite neveikiančias nuorodas ir valdykite peradresavimus savo serveryje, "
+"su paaiškinimu dėl kiekvieno sprendimo."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Danadresse automatinis užpildymas"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"Danijos adresų automatinis užpildymas ir tikrinimas WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable ir EDD."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Soge paieška"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Ieškokite Danijos transporto priemonių (DMR) ir įmonių (CVR) pagal numerį, "
+"VIN arba CVR numerį."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR atsiskaitymas"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"Danijos B2B atsiskaitymas WooCommerce: automatinis CVR įmonės užpildymas, "
+"CVR/EU-PVM (VIES) tikrinimas ir EAN/GLN laukas."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "Danijos pristatymas"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Nemokamas atsiėmimo punktų pasirinkimas PostNord ir GLS Denmark WooCommerce "
+"atsiskaityme, taip pat aiškūs pristatymo būdai."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "API autentifikacija"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON žiniatinklio raktai REST API, kuriuos galite atšaukti, su sritimis ir "
+"atsisakymų žurnalu."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "Nepakanka teisių."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Lynbro įskiepiai"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Dosnūs, privatumo principus atitinkantys WordPress įskiepiai — sukurta "
+"Danijoje. Nemokama pagrindinė dalis, be kreditų, jūsų duomenys lieka jūsų "
+"svetainėje."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Daugiau iš Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Visa likusi rinkinys. Kas jau yra šioje svetainėje, pažymėta; niekas "
+"neįdiegiama be jūsų sutikimo."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "Aktyvus"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "Įdiegtas"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "WordPress.org svetainėje"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "Netrukus"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "Aktyvuoti"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "Įdiegti dabar"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "Peržiūrėti WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "Sužinoti daugiau"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "Apie Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro kuria tikrai nemokamus, privatumo principus atitinkančius WordPress "
+"įskiepius su dosnia nemokama pagrindine dalimi — be kreditų, be mokamų "
+"pagrindinių funkcijų, jūsų duomenys lieka jūsų svetainėje. Sukurta Danijoje."
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "Pasiūlykite funkciją arba praneškite apie klaidą"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Atsiliepimų forma atidarys viešą veiksmų planą plugins.lynbro.dk naujame "
+"lange — niekas iš jūsų svetainės nebus siunčiama."
+
+#. translators: 1: version number, 2: plugin folder name, 3: number of
+#. distinct versions found.
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Bendri Lynbro komponentai v%1$s, pateikė %2$s (naujausia iš %3$d versijų "
+"šioje svetainėje)."
+
+#. translators: %s: plugin name.
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "Ar %s atlieka savo darbą?"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Jau naudojate jį kelias savaites. Jei viskas veikia, trumpa apžvalga "
+"WordPress.org padės kitiems svetainių savininkams jį rasti — tinka ir "
+"kritiški atsiliepimai."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Jau naudojate jį kelias savaites. Jei viskas veikia — arba kažko trūksta — "
+"parašykite mums viešame veiksmų plane. Taip nusprendžiame, ką kurti toliau."
+
+#: includes/lynbro-core/lynbro-core.php:1361 includes/onboarding.php:114
+msgid "Write a review"
+msgstr "Parašyti atsiliepimą"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(atidaro naujame lange)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "Siųsti atsiliepimą"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "Gal vėliau"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "Daugiau neklausti"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "Kažkas neveikia? Paprašykite pagalbos"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce aktyvus"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "aktyvus formų įskiepis"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "svetainė nustatyta Danijai"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "komentarai atidaryti"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "aktyvūs stebėjimo žymos"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "lankytojai gali susikurti paskyras"
+
+#. translators: %l: list of reasons, e.g. "WooCommerce is active and the site
+#. is set up for Denmark".
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "Pasiūlyta, nes %l."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "Pasiūlyta šiai svetainei"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "Slėpti pasiūlymus"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Kiti Lynbro įskiepiai, tinkantys šios svetainės naudojimui. Nieko "
+"neįdiegiama be jūsų veiksmo."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "Visi Lynbro įskiepiai"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Parinkta pagal tai, ką ši svetainė jau naudoja — skaitoma tik šioje "
+"svetainėje, niekas niekur nesiunčiama."
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Eksportuokite šio įskiepio nustatymus kaip JSON atsarginę kopiją arba "
+"atstatykite juos į numatytuosius. 100% vietinis — niekas neiškeliauja iš "
+"jūsų svetainės."
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "Atstatyti visus nustatymus į numatytuosius?"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "Atstatyti į numatytuosius"
+
+#: includes/onboarding.php:30 includes/presets.php:66
+msgid "Settings"
+msgstr "Nustatymai"
+
+#: includes/onboarding.php:110
+msgid ""
+"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
+"owners find it. No pressure — only if you have a minute."
+msgstr ""
+"Patinka Lynbro Cookie Consent? Trumpas, nuoširdus atsiliepimas padėtų "
+"kitiems svetainių savininkams jį rasti. Jokio spaudimo — tik jei turite "
+"minutę."
+
+#: includes/onboarding.php:117
+msgid "No thanks, don’t show this again"
+msgstr "Ne, ačiū, daugiau nerodyti"
+
+#: includes/options.php:60 includes/presets.php:204
+msgid "Necessary"
+msgstr "Būtini"
+
+#: includes/options.php:61
+msgid ""
+"Required for the website to function and cannot be switched off. They are "
+"usually set in response to actions you make, such as setting privacy "
+"preferences or logging in."
+msgstr ""
+"Būtini svetainės veikimui ir negali būti išjungiami. Paprastai jie nustatomi"
+" reaguojant į jūsų atliekamus veiksmus, pavyzdžiui, nustatant privatumo "
+"nuostatas arba prisijungiant."
+
+#: includes/options.php:66
+msgid "Preferences"
+msgstr "Parinktys"
+
+#: includes/options.php:67
+msgid ""
+"Allow the website to remember choices you make (such as language or region) "
+"to provide enhanced, personalized features."
+msgstr ""
+"Leisti svetainei įsiminti jūsų pasirinkimus (pvz., kalbą ar regioną), kad "
+"būtų galima teikti patobulintas, suasmenintas funkcijas."
+
+#: includes/options.php:73
+msgid ""
+"Help us understand how visitors interact with the website by collecting and "
+"reporting information anonymously."
+msgstr ""
+"Padėkite mums suprasti, kaip lankytojai sąveikauja su svetaine, anonimiškai "
+"renkant ir pateikiant informaciją."
+
+#: includes/options.php:78 includes/presets.php:212
+msgid "Marketing"
+msgstr "Rinkodara"
+
+#: includes/options.php:79
+msgid ""
+"Used to track visitors across websites to display relevant advertising and "
+"measure campaign effectiveness."
+msgstr ""
+"Naudojama lankytojams sekti įvairiose svetainėse, kad būtų rodomi aktualūs "
+"skelbimai ir matuojamas kampanijų veiksmingumas."
+
+#: includes/options.php:287
+msgid "We value your privacy"
+msgstr "Mums svarbus jūsų privatumas"
+
+#: includes/options.php:302
+msgid ""
+"We use cookies to enhance your browsing experience, serve personalized "
+"content and analyze our traffic. You can accept all cookies, reject non-"
+"essential ones, or manage your preferences."
+msgstr ""
+"Naudojame slapukus, kad pagerintume jūsų naršymo patirtį, pateiktume "
+"suasmenintą turinį ir analizuotume savo srautą. Galite priimti visus "
+"slapukus, atmesti nebūtinuosius arba tvarkyti savo nuostatas."
+
+#: includes/options.php:557 includes/presets.php:224 includes/shortcode.php:32
+msgid "Cookie settings"
+msgstr "Slapukų nustatymai"
+
+#: includes/presets.php:56
+msgid ""
+"We only use cookies that the site needs to work and to remember your choices"
+" (such as language). Our visitor statistics are cookie-free and store "
+"nothing on your device. We do not use cookies for marketing or to follow you"
+" across other sites."
+msgstr ""
+"Naudojame tik svetainės veikimui ir jūsų pasirinkimams (pavyzdžiui, kalbai) "
+"įsiminti reikalingus slapukus. Lankytojų statistikai naudojami slapukai "
+"nenaudojami ir jokia informacija jūsų įrenginyje nesaugoma. Slapukų "
+"nenaudojame rinkodarai ar jūsų veiklai kitose svetainėse sekti."
+
+#: includes/presets.php:57
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat, the provider sets its own cookies — only if you say yes. Our "
+"statistics are cookie-free."
+msgstr ""
+"Svetainė veikia ir be kitų slapukų, išskyrus būtinus. Jei norėsite naudotis "
+"pokalbių funkcija, paslaugos teikėjas įrašys savo slapukus – tik jums "
+"sutikus. Statistikai naudojami slapukai nenaudojami."
+
+#: includes/presets.php:58
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to "
+"watch videos and maps, the provider sets its own cookies — only if you say "
+"yes. Our statistics are cookie-free."
+msgstr ""
+"Svetainė veikia ir be kitų slapukų, išskyrus būtinus. Jei norėsite žiūrėti "
+"vaizdo įrašus ar žemėlapius, paslaugos teikėjas įrašys savo slapukus – tik "
+"jums sutikus. Statistikai naudojami slapukai nenaudojami."
+
+#: includes/presets.php:59
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat or watch videos and maps, the provider sets its own cookies — only"
+" if you say yes. Our statistics are cookie-free."
+msgstr ""
+"Svetainė veikia ir be kitų slapukų, išskyrus būtinus. Jei norėsite naudotis "
+"pokalbių funkcija ar žiūrėti vaizdo įrašus ir žemėlapius, paslaugos teikėjas"
+" įrašys savo slapukus – tik jums sutikus. Statistikai naudojami slapukai "
+"nenaudojami."
+
+#: includes/presets.php:62
+msgid "Cookies on this site"
+msgstr "Slapukai šioje svetainėje"
+
+#: includes/presets.php:64
+msgid "Allow"
+msgstr "Leisti"
+
+#: includes/presets.php:65
+msgid "Decline"
+msgstr "Atmesti"
+
+#: includes/presets.php:79 includes/presets.php:210
+msgid "Chat"
+msgstr "Pokalbiai"
+
+#: includes/presets.php:80
+msgid ""
+"The chat is run by an outside provider. It loads, and sets the provider's "
+"cookies, only when you allow it."
+msgstr ""
+"Pokalbių funkciją teikia išorinis paslaugos teikėjas. Ji įkeliama ir teikėjo"
+" slapukai įrašomi tik jums leidus."
+
+#: includes/presets.php:83 includes/presets.php:211
+msgid "Content from others (video, maps)"
+msgstr "Trečiųjų šalių turinys (vaizdo įrašai, žemėlapiai)"
+
+#: includes/presets.php:84
+msgid ""
+"Videos and maps come from their providers, who set their own cookies. They "
+"load only when you allow them; until then you see a placeholder."
+msgstr ""
+"Vaizdo įrašus ir žemėlapius pateikia jų paslaugų teikėjai, kurie įrašo savo "
+"slapukus. Jie įkeliami tik jums leidus; iki tol rodomas pakaitinis vaizdas."
+
+#: includes/presets.php:200
+msgid ""
+"This page lists what the site stores on your device and why. Cookies from "
+"outside services are set only after you allow them."
+msgstr ""
+"Šiame puslapyje pateikiama, kokie duomenys saugomi jūsų įrenginyje ir kodėl."
+" Išorinių paslaugų slapukai įrašomi tik jums leidus."
+
+#: includes/presets.php:205
+msgid "remembers your cookie choice; set only when you make one."
+msgstr "įsimena jūsų pasirinkimą dėl slapukų; įrašomas tik jums pasirinkus."
+
+#: includes/presets.php:206
+msgid "remembers the language you chose; set only when you pick one."
+msgstr "įsimena jūsų pasirinktą kalbą; įrašomas tik jums ją pasirinkus."
+
+#: includes/presets.php:221
+msgid "only after you allow it."
+msgstr "tik jums leidus."
+
+#: includes/stats.php:156
+msgid "Statistics are disabled."
+msgstr "Statistika išjungta."
+
+#: includes/telemetry.php:65
+msgid "Once Weekly"
+msgstr "Kartą per savaitę"
+
+#: public/banner.php:184
+msgid ""
+"We detected a Global Privacy Control signal and automatically opted you out "
+"of non-essential cookies."
+msgstr ""
+"Aptikome Global Privacy Control signalą ir automatiškai išjungėme "
+"nebūtinuosius slapukus."
+
+#: public/banner.php:185 public/banner.php:633
+msgid "Choose language"
+msgstr "Pasirinkite kalbą"
+
+#: public/banner.php:659
+msgid "Do Not Sell or Share My Personal Information"
+msgstr "Neparduoti mano asmeninės informacijos ir ja nesidalyti"
+
+msgid "Box only from screen width (px, 0 = always)"
+msgstr "Rodyti langą tik nuo šio ekrano pločio (px, 0 = visada)"
+
+msgid ""
+"On narrower screens the box becomes the bottom bar. For example 980: a box "
+"on desktops, the bar on tablets and phones."
+msgstr ""
+"Siauresniuose ekranuose langas tampa apatine juosta. Pavyzdžiui, 980: "
+"staliniuose kompiuteriuose rodomas langas, planšetiniuose kompiuteriuose ir "
+"telefonuose – juosta."
+
+msgid "General texts (earlier versions)"
+msgstr "Bendrieji tekstai (ankstesnėms versijoms)"
+
+msgid "Chat (%s)"
+msgstr "Pokalbiai (%s)"
+
+msgid "Statistics (%s)"
+msgstr "Statistika (%s)"
+
+msgid ""
+"Counts visits and how the site is used. The provider loads, and sets its "
+"cookies, only when you allow it."
+msgstr ""
+"Skaičiuoja apsilankymus ir stebi, kaip naudojama svetainė. Paslauga įkeliama"
+" ir nustato slapukus tik jums leidus."
+
+msgid "Advertising and content from others (%s)"
+msgstr "Reklama ir trečiųjų šalių turinys (%s)"
+
+msgid ""
+"Advertising services measure and show ads; videos and maps come from their "
+"providers. They load, and set their cookies, only when you allow them."
+msgstr ""
+"Reklamos paslaugos vertina ir rodo reklamas, o vaizdo įrašus ir žemėlapius "
+"teikia jų paslaugų teikėjai. Jie įkeliami ir nustato slapukus tik jums "
+"leidus."
+
+msgid "Content from others (video, maps) — %s"
+msgstr "Trečiųjų šalių turinys (vaizdo įrašai, žemėlapiai) — %s"
+
+msgid "The site works without cookies beyond the necessary ones."
+msgstr "Svetainė veikia ir be kitų slapukų, išskyrus būtinus."
+
+msgid ""
+"If you want to use the chat or watch videos and maps, the provider sets its "
+"own cookies — only if you say yes."
+msgstr ""
+"Jei norite naudotis pokalbiais arba žiūrėti vaizdo įrašus ir žemėlapius, "
+"paslaugų teikėjas nustatys savo slapukus — tik jums sutikus."
+
+msgid ""
+"If you want to use the chat, the provider sets its own cookies — only if you"
+" say yes."
+msgstr ""
+"Jei norite naudotis pokalbiais, paslaugų teikėjas nustatys savo slapukus — "
+"tik jums sutikus."
+
+msgid ""
+"If you want to watch videos and maps, the provider sets its own cookies — "
+"only if you say yes."
+msgstr ""
+"Jei norite žiūrėti vaizdo įrašus ir žemėlapius, paslaugų teikėjas nustatys "
+"savo slapukus — tik jums sutikus."
+
+msgid "Visitor statistics (%s) set cookies only if you allow them."
+msgstr "Lankytojų statistikos slapukai (%s) nustatomi tik jums leidus."
+
+msgid "Advertising services (%s) set cookies only if you allow them."
+msgstr "Reklamos paslaugų slapukai (%s) nustatomi tik jums leidus."
+
+msgid "Cookie declaration – %s"
+msgstr "Slapukų deklaracija – %s"
+
+msgid ""
+"Which cookies %s uses, why, and how to change your consent. Without your "
+"consent, only necessary cookies are set."
+msgstr ""
+"Kokius slapukus naudoja %s, kodėl ir kaip pakeisti savo sutikimą. Be jūsų "
+"sutikimo nustatomi tik būtinieji slapukai."
+
+msgid ""
+"Which cookies %s uses and why: only necessary ones that remember your cookie"
+" choice and language, set when you choose."
+msgstr ""
+"Kokius slapukus naudoja %s ir kodėl: tik būtinuosius, kurie įsimena jūsų "
+"slapukų pasirinkimą ir kalbą; jie nustatomi jums pasirinkus."
+
+#~ msgid "Additional CSS"
+#~ msgstr "Papildomas CSS"
+
+#~ msgid ""
+#~ "Automatically show the banner in the visitor’s browser language when it is "
+#~ "one of the offered languages."
+#~ msgstr ""
+#~ "Automatiškai rodyti reklamjuostę lankytojo naršyklės kalba, jei ji yra viena"
+#~ " iš siūlomų kalbų."
+
+#~ msgid "Button icon"
+#~ msgstr "Mygtuko piktograma"
+
+#~ msgid "Custom CSS"
+#~ msgstr "Tinkintas CSS"
+
+#~ msgid ""
+#~ "Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
+#~ "selectors."
+#~ msgstr ""
+#~ "Pasirinktinis CSS, pridedamas prie reklamjuostės stilių lentelės. Naudokite "
+#~ ".lynbro-cc selektorius."

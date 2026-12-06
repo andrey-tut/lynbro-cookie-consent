@@ -53,6 +53,12 @@ function lynbro_cookie_consent_auto_block_tag( $tag, $handle, $src ) {
 
 	$category = isset( $catalog[ $match ]['category'] ) ? sanitize_key( $catalog[ $match ]['category'] ) : 'marketing';
 
+	// Auto mode: a tracker the site really loads makes its category part of the
+	// banner from now on (and so it is blocked on this very request too).
+	if ( function_exists( 'lynbro_cookie_consent_detect_observe' ) && 'auto' === lynbro_cookie_consent_get_option( 'categories_mode', 'manual' ) ) {
+		lynbro_cookie_consent_detect_observe( $category, (string) ( $catalog[ $match ]['name'] ?? $match ) );
+	}
+
 	// Only gate categories the visitor actually controls.
 	if ( ! lynbro_cookie_consent_category_is_active( $category ) ) {
 		return $tag;
@@ -81,15 +87,63 @@ function lynbro_cookie_consent_auto_block_tag( $tag, $handle, $src ) {
 add_filter( 'script_loader_tag', 'lynbro_cookie_consent_auto_block_tag', 20, 3 );
 
 /**
+ * Drop dns-prefetch / preconnect hints to the hosts of trackers that wait for
+ * consent (Site Kit adds one for www.googletagmanager.com): a preconnect opens a
+ * connection to the provider before the visitor has chosen anything.
+ *
+ * @param array  $urls          Hint URLs (strings or arrays with href).
+ * @param string $relation_type dns-prefetch, preconnect, prefetch, prerender.
+ * @return array
+ */
+function lynbro_cookie_consent_auto_block_hints( $urls, $relation_type ) {
+	if ( ! in_array( $relation_type, array( 'dns-prefetch', 'preconnect' ), true ) || ! lynbro_cookie_consent_auto_block_active() ) {
+		return $urls;
+	}
+	$hosts = array();
+	foreach ( lynbro_cookie_consent_gatekeeper_patterns() as $patterns ) {
+		foreach ( $patterns as $pattern ) {
+			$host = strtolower( (string) strtok( (string) $pattern, '/' ) );
+			if ( false !== strpos( $host, '.' ) ) {
+				$hosts[] = $host;
+			}
+		}
+	}
+	if ( ! $hosts ) {
+		return $urls;
+	}
+	return array_values(
+		array_filter(
+			(array) $urls,
+			static function ( $url ) use ( $hosts ) {
+				$href = strtolower( (string) ( is_array( $url ) ? ( $url['href'] ?? '' ) : $url ) );
+				// WordPress lists the hosts of enqueued scripts bare ("www.googletagmanager.com").
+				$href = 0 === strpos( $href, '//' ) ? 'https:' . $href : ( false === strpos( $href, '://' ) ? 'https://' . $href : $href );
+				$host = (string) wp_parse_url( $href, PHP_URL_HOST );
+				foreach ( $hosts as $blocked ) {
+					if ( '' !== $host && ( $host === $blocked || substr( $host, -strlen( '.' . $blocked ) ) === '.' . $blocked ) ) {
+						return false;
+					}
+				}
+				return true;
+			}
+		)
+	);
+}
+add_filter( 'wp_resource_hints', 'lynbro_cookie_consent_auto_block_hints', 20, 2 );
+
+/**
  * Tracker patterns per consent category, for the categories the visitor controls.
  *
  * @return array<string,array<int,string>>
  */
 function lynbro_cookie_consent_gatekeeper_patterns() {
 	$out = array();
+	// Auto mode: every catalog tracker stays blocked, whether or not the banner
+	// offers its category yet (a snippet added later must not slip through).
+	$auto = 'auto' === lynbro_cookie_consent_get_option( 'categories_mode', 'manual' );
 	foreach ( lynbro_cookie_consent_blocking_catalog() as $entry ) {
 		$category = isset( $entry['category'] ) ? sanitize_key( $entry['category'] ) : 'marketing';
-		if ( 'necessary' === $category || ! lynbro_cookie_consent_category_is_active( $category ) ) {
+		if ( 'necessary' === $category || ( ! $auto && ! lynbro_cookie_consent_category_is_active( $category ) ) ) {
 			continue;
 		}
 		foreach ( isset( $entry['patterns'] ) ? (array) $entry['patterns'] : array() as $pattern ) {

@@ -34,6 +34,17 @@
 	--lynbro-cc-float-opacity: 0.55;
 	--lynbro-cc-float-bg: var(--lynbro-cc-accept);
 	--lynbro-cc-float-icon: var(--lynbro-cc-btn-text);
+
+	/* Public shape properties (0.6.2). Not set here on purpose: a theme sets them
+	   on body or any ancestor of the banner, and each var() below falls back to
+	   the plugin's own look. Documented in PLUGIN.md:
+	   --lynbro-cc-shadow, --lynbro-cc-border-width, --lynbro-cc-border,
+	   --lynbro-cc-edge-style, --lynbro-cc-edge-color, --lynbro-cc-font-label,
+	   --lynbro-cc-label-transform, --lynbro-cc-label-tracking,
+	   --lynbro-cc-label-variant, --lynbro-cc-title-transform,
+	   --lynbro-cc-title-tracking, --lynbro-cc-title-size, --lynbro-cc-font-size,
+	   --lynbro-cc-measure, --lynbro-cc-btn-border-width,
+	   --lynbro-cc-btn-bg, --lynbro-cc-btn-fg, --lynbro-cc-inset. */
 }
 
 .lynbro-cc[hidden] {
@@ -48,7 +59,8 @@
 	box-sizing: border-box;
 	color: var(--lynbro-cc-text);
 	font-family: var(--lynbro-cc-font, inherit);
-	font-size: 15px;
+	/* 0.95rem, but never below 15px on themes that shrink the root size. */
+	font-size: var(--lynbro-cc-font-size, clamp(15px, 0.95rem, 18px));
 	line-height: 1.5;
 }
 
@@ -60,7 +72,9 @@
 
 /* Position variants. */
 .lynbro-cc--bottom-bar {
-	bottom: 0;
+	bottom: var(--lynbro-cc-inset, 0);
+	left: var(--lynbro-cc-inset, 0);
+	right: var(--lynbro-cc-inset, 0);
 }
 
 .lynbro-cc--top {
@@ -68,38 +82,39 @@
 }
 
 .lynbro-cc--box {
-	bottom: var(--lynbro-cc-offset);
+	--lynbro-cc-box-gap: var(--lynbro-cc-inset, var(--lynbro-cc-offset));
+	bottom: var(--lynbro-cc-box-gap);
 	left: auto;
-	right: var(--lynbro-cc-offset);
+	right: var(--lynbro-cc-box-gap);
 	max-width: var(--lynbro-cc-max-width);
 }
 
 /* Box corners. */
 .lynbro-cc--box.lynbro-cc--corner-bottom-right {
-	bottom: var(--lynbro-cc-offset);
+	bottom: var(--lynbro-cc-box-gap);
 	top: auto;
-	right: var(--lynbro-cc-offset);
+	right: var(--lynbro-cc-box-gap);
 	left: auto;
 }
 
 .lynbro-cc--box.lynbro-cc--corner-bottom-left {
-	bottom: var(--lynbro-cc-offset);
+	bottom: var(--lynbro-cc-box-gap);
 	top: auto;
-	left: var(--lynbro-cc-offset);
+	left: var(--lynbro-cc-box-gap);
 	right: auto;
 }
 
 .lynbro-cc--box.lynbro-cc--corner-top-right {
-	top: var(--lynbro-cc-offset);
+	top: var(--lynbro-cc-box-gap);
 	bottom: auto;
-	right: var(--lynbro-cc-offset);
+	right: var(--lynbro-cc-box-gap);
 	left: auto;
 }
 
 .lynbro-cc--box.lynbro-cc--corner-top-left {
-	top: var(--lynbro-cc-offset);
+	top: var(--lynbro-cc-box-gap);
 	bottom: auto;
-	left: var(--lynbro-cc-offset);
+	left: var(--lynbro-cc-box-gap);
 	right: auto;
 }
 
@@ -123,7 +138,7 @@
 	max-width: var(--lynbro-cc-modal-width, 560px);
 	width: 100%;
 	border-radius: var(--lynbro-cc-radius, 14px);
-	box-shadow: 0 10px 40px rgba( 0, 0, 0, 0.35 );
+	box-shadow: var(--lynbro-cc-shadow, 0 10px 40px rgba( 0, 0, 0, 0.35 ));
 }
 
 /* Prevent background scroll while the modal is open. */
@@ -133,8 +148,12 @@ body.lynbro-cc-modal-open {
 
 .lynbro-cc__dialog {
 	background: var(--lynbro-cc-bg);
-	border-top: 1px solid var(--lynbro-cc-border, transparent);
-	box-shadow: 0 -2px 16px rgba( 0, 0, 0, 0.18 );
+	/* Frame: top only by default (transparent unless --lynbro-cc-border is set);
+	   a theme may set e.g. "1px" for a full frame or "1px 0" for top and bottom. */
+	border-style: solid;
+	border-color: var(--lynbro-cc-border, transparent);
+	border-width: var(--lynbro-cc-border-width, 1px 0 0);
+	box-shadow: var(--lynbro-cc-shadow, 0 -2px 16px rgba( 0, 0, 0, 0.18 ));
 	padding: 18px 20px;
 	display: flex;
 	flex-wrap: wrap;
@@ -150,7 +169,7 @@ body.lynbro-cc-modal-open {
 	flex-direction: column;
 	align-items: stretch;
 	border-radius: var(--lynbro-cc-radius, 12px);
-	box-shadow: 0 4px 24px rgba( 0, 0, 0, 0.22 );
+	box-shadow: var(--lynbro-cc-shadow, 0 4px 24px rgba( 0, 0, 0, 0.22 ));
 }
 
 /* The box is always a column: the body's 380px flex basis (meant for the bar's
@@ -160,7 +179,28 @@ body.lynbro-cc-modal-open {
 }
 
 .lynbro-cc--top .lynbro-cc__dialog {
-	box-shadow: 0 2px 16px rgba( 0, 0, 0, 0.18 );
+	box-shadow: var(--lynbro-cc-shadow, 0 2px 16px rgba( 0, 0, 0, 0.18 ));
+}
+
+/* The dialog takes focus when it opens (screen readers announce it) without
+   showing a ring: a ring on first paint read as a pre-selected button. Tab
+   moves on to the buttons, which keep their :focus-visible rings. */
+.lynbro-cc__dialog:focus {
+	outline: none;
+}
+
+/* Wide bars: the text keeps a readable measure and the buttons get their own
+   column instead of running into the text. */
+@media ( min-width: 601px ) {
+	.lynbro-cc--bottom-bar .lynbro-cc__dialog,
+	.lynbro-cc--top .lynbro-cc__dialog {
+		column-gap: 2rem;
+	}
+
+	.lynbro-cc--bottom-bar .lynbro-cc__body,
+	.lynbro-cc--top .lynbro-cc__body {
+		max-width: var(--lynbro-cc-measure, 62ch);
+	}
 }
 
 .lynbro-cc__body {
@@ -171,8 +211,10 @@ body.lynbro-cc-modal-open {
 .lynbro-cc__title {
 	margin: 0 0 6px;
 	font-family: var(--lynbro-cc-font-display, inherit);
-	font-size: 18px;
+	font-size: var(--lynbro-cc-title-size, clamp(18px, 1.2rem, 24px));
 	line-height: 1.3;
+	text-transform: var(--lynbro-cc-title-transform, none);
+	letter-spacing: var(--lynbro-cc-title-tracking, normal);
 	color: var(--lynbro-cc-text);
 }
 
@@ -183,7 +225,7 @@ body.lynbro-cc-modal-open {
 
 .lynbro-cc__desc a,
 .lynbro-cc__policy {
-	color: var(--lynbro-cc-accept);
+	color: var(--lynbro-cc-link, var(--lynbro-cc-accept));
 	text-decoration: underline;
 }
 
@@ -198,6 +240,14 @@ body.lynbro-cc-modal-open {
 
 .lynbro-cc__lang[hidden] {
 	display: none;
+}
+
+.lynbro-cc__lang-label,
+.lynbro-cc__category-name {
+	font-family: var(--lynbro-cc-font-label, inherit);
+	text-transform: var(--lynbro-cc-label-transform, none);
+	letter-spacing: var(--lynbro-cc-label-tracking, normal);
+	font-variant-caps: var(--lynbro-cc-label-variant, normal);
 }
 
 .lynbro-cc__lang-label {
@@ -255,10 +305,12 @@ body.lynbro-cc-modal-open {
 }
 
 .lynbro-cc__badge {
+	font-family: var(--lynbro-cc-font-label, inherit);
 	font-size: 11px;
 	font-weight: 600;
-	text-transform: uppercase;
-	letter-spacing: 0.03em;
+	text-transform: var(--lynbro-cc-label-transform, uppercase);
+	letter-spacing: var(--lynbro-cc-label-tracking, 0.03em);
+	font-variant-caps: var(--lynbro-cc-label-variant, normal);
 	background: rgba( 0, 0, 0, 0.08 );
 	padding: 2px 8px;
 	border-radius: 999px;
@@ -266,7 +318,7 @@ body.lynbro-cc-modal-open {
 
 .lynbro-cc__category-desc {
 	margin: 4px 0 0 26px;
-	font-size: 13px;
+	font-size: clamp(13.5px, 0.85rem, 16px);
 	opacity: 0.85;
 }
 
@@ -286,10 +338,32 @@ body.lynbro-cc-modal-open {
 	width: 100%;
 }
 
+/* Box: Decline and Allow side by side on one row, the same size (rejection
+   equality); Settings / Save take the row below. */
+.lynbro-cc--box .lynbro-cc__btn--reject,
+.lynbro-cc--box .lynbro-cc__btn--accept {
+	flex: 1 1 0;
+	min-width: 0;
+}
+
+.lynbro-cc--box .lynbro-cc__btn--reject {
+	order: 1;
+}
+
+.lynbro-cc--box .lynbro-cc__btn--accept {
+	order: 2;
+}
+
+.lynbro-cc--box .lynbro-cc__btn--save,
+.lynbro-cc--box .lynbro-cc__btn--prefs {
+	order: 3;
+	flex: 1 1 100%;
+}
+
 .lynbro-cc__btn {
 	font: inherit;
 	font-weight: 600;
-	border: 2px solid transparent;
+	border: var(--lynbro-cc-btn-border-width, 2px) solid transparent;
 	border-radius: var(--lynbro-cc-btn-radius, 8px);
 	padding: 10px 18px;
 	cursor: pointer;
@@ -298,21 +372,21 @@ body.lynbro-cc-modal-open {
 }
 
 .lynbro-cc__btn--accept {
-	background: var(--lynbro-cc-accept);
-	color: var(--lynbro-cc-btn-text);
+	background: var(--lynbro-cc-btn-bg, var(--lynbro-cc-accept));
+	color: var(--lynbro-cc-btn-fg, var(--lynbro-cc-btn-text));
 	border-color: var(--lynbro-cc-accept);
 }
 
 /* Reject: same size, solid, high contrast — not a faded "ghost" link. */
 .lynbro-cc__btn--reject {
-	background: var(--lynbro-cc-reject);
-	color: var(--lynbro-cc-btn-text);
+	background: var(--lynbro-cc-btn-bg, var(--lynbro-cc-reject));
+	color: var(--lynbro-cc-btn-fg, var(--lynbro-cc-btn-text));
 	border-color: var(--lynbro-cc-reject);
 }
 
 .lynbro-cc__btn--save {
-	background: var(--lynbro-cc-accept);
-	color: var(--lynbro-cc-btn-text);
+	background: var(--lynbro-cc-btn-bg, var(--lynbro-cc-accept));
+	color: var(--lynbro-cc-btn-fg, var(--lynbro-cc-btn-text));
 	border-color: var(--lynbro-cc-accept);
 }
 
@@ -535,6 +609,92 @@ body.lynbro-cc-modal-open {
 	}
 }
 
+/* Edge (setting "edge"): a line in the accent colour instead of the shadow, or
+   neither. The line sits on the side that faces the page. */
+.lynbro-cc--edge-line .lynbro-cc__dialog,
+.lynbro-cc--edge-none .lynbro-cc__dialog {
+	box-shadow: var(--lynbro-cc-shadow, none);
+}
+
+.lynbro-cc--edge-line .lynbro-cc__dialog {
+	border-top: var(--lynbro-cc-edge-width, 2px) var(--lynbro-cc-edge-style, solid) var(--lynbro-cc-edge-color, var(--lynbro-cc-accept));
+}
+
+.lynbro-cc--edge-line.lynbro-cc--top .lynbro-cc__dialog {
+	border-top-width: 0;
+	border-bottom: var(--lynbro-cc-edge-width, 2px) var(--lynbro-cc-edge-style, solid) var(--lynbro-cc-edge-color, var(--lynbro-cc-accept));
+}
+
+.lynbro-cc--edge-line.lynbro-cc--box .lynbro-cc__dialog,
+.lynbro-cc--edge-line.lynbro-cc--center-modal .lynbro-cc__dialog {
+	border: var(--lynbro-cc-edge-width, 2px) var(--lynbro-cc-edge-style, solid) var(--lynbro-cc-edge-color, var(--lynbro-cc-accept));
+}
+
+/* Decline and Allow look the same, width included (rejection equality): short
+   labels such as "Afvis" and "Tillad" would otherwise differ by their text. */
+.lynbro-cc__btn--reject,
+.lynbro-cc__btn--accept {
+	min-width: 8rem;
+}
+
+/* Compact phone layout (setting "mobile_compact", on by default since 0.6.0):
+   about a fifth of a 375x812 screen. The title stays for screen readers (the
+   dialog is labelled by it) but takes no row; two lines of text with "Show more";
+   Decline | Allow side by side, the same size and style; Settings as a quiet
+   text button below. */
+@media ( max-width: 480px ) {
+	.lynbro-cc--compact .lynbro-cc__dialog {
+		gap: 6px;
+		padding: 10px 12px;
+	}
+
+	.lynbro-cc--compact .lynbro-cc__title {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		min-height: 0;
+		padding: 0;
+		margin: -1px;
+		overflow: hidden;
+		clip: rect( 0, 0, 0, 0 );
+		white-space: nowrap;
+		border: 0;
+	}
+
+	.lynbro-cc--compact .lynbro-cc__lang:not( [hidden] ) ~ .lynbro-cc__desc {
+		padding-right: 116px;
+	}
+
+	.lynbro-cc--compact .lynbro-cc__desc {
+		font-size: 13px;
+		line-height: 1.35;
+	}
+
+	.lynbro-cc--compact .lynbro-cc__more,
+	.lynbro-cc--compact .lynbro-cc__policy {
+		margin-top: 0;
+		font-size: 12.5px;
+		line-height: 24px;
+		min-height: 24px;
+	}
+
+	.lynbro-cc--compact .lynbro-cc__actions {
+		gap: 6px;
+	}
+
+	.lynbro-cc--compact .lynbro-cc__btn--reject,
+	.lynbro-cc--compact .lynbro-cc__btn--accept {
+		min-height: 40px;
+		padding: 8px;
+	}
+
+	.lynbro-cc--compact .lynbro-cc__btn--prefs {
+		min-height: 24px;
+		padding: 0 8px;
+		font-size: 13px;
+	}
+}
+
 /* RTL. */
 .lynbro-cc--rtl {
 	direction: rtl;
@@ -554,7 +714,7 @@ body.lynbro-cc-modal-open {
 	border: none;
 	padding: 0;
 	font: inherit;
-	color: var( --lynbro-cc-accept );
+	color: var( --lynbro-cc-link, var( --lynbro-cc-accept ) );
 	text-decoration: underline;
 	cursor: pointer;
 }

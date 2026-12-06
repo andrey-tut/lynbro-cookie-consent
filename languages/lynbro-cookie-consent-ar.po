@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Lynbro Cookie Consent 0.4.0\n"
-"Report-Msgid-Bugs-To: https://plugins-wp.lynbro.dk/lynbro-cookie-consent\n"
-"POT-Creation-Date: 2026-06-03T00:00:00+00:00\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lynbro-cookie-consent\n"
+"POT-Creation-Date: 2026-12-01T07:35:39+00:00\n"
 "PO-Revision-Date: 2026-06-03 00:00+0000\n"
 "Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
 "Language-Team: Lynbro <support@lynbro.dk>\n"
@@ -17,514 +17,41 @@ msgstr ""
 "Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
 "X-Domain: lynbro-cookie-consent\n"
 
-#. translators: %s: number of seconds, e.g. 4.2.
-msgid "%s seconds (from banner shown to the visitor’s choice)."
-msgstr "%s ثانية (من ظهور الشريط إلى اختيار الزائر)."
+#. Plugin Name of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro Cookie Consent"
+msgstr "موافقة ملفات تعريف الارتباط Lynbro"
 
+#. Plugin URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
+msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
+
+#. Description of the plugin
+#: lynbro-cookie-consent.php
 msgid ""
-"A small icon-only button that lets visitors reopen the cookie settings after"
-" they have made a choice. It is automatically hidden while the banner or "
-"preferences dialog is open."
+"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
+" and Google Consent Mode v2 ready, with no pageview limits."
 msgstr ""
-"زر صغير بأيقونة فقط يتيح للزوار إعادة فتح إعدادات ملفات تعريف الارتباط بعد "
-"أن يحدّدوا اختيارهم. يُخفى تلقائيًا أثناء فتح الشريط أو مربع حوار التفضيلات."
+"لافتة موافقة ملفات تعريف الارتباط مجانية ومتعددة اللغات وقابلة للتخصيص "
+"بالكامل — متوافقة مع GDPR/ePrivacy ووضع موافقة Google v2، بدون حدود لعدد "
+"المشاهدات."
 
-msgid "About"
-msgstr "نبذة"
+#. Author of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro"
+msgstr "Lynbro"
 
+#. Author URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/about-tab.php:28
 msgid "About Lynbro Cookie Consent"
 msgstr "نبذة عن Lynbro Cookie Consent"
 
-msgid "Accept all"
-msgstr "قبول الكل"
-
-msgid "Accept button"
-msgstr "زر القبول"
-
-msgid "Accept rate"
-msgstr "معدل القبول"
-
-msgid "Accessible label"
-msgstr "تسمية إمكانية الوصول"
-
-msgid "Add a custom language"
-msgstr "إضافة لغة مخصصة"
-
-msgid ""
-"Add a small language dropdown to the banner so visitors can switch language "
-"manually (their choice is remembered)."
-msgstr ""
-"أضِف قائمة منسدلة صغيرة للغات إلى الشريط حتى يتمكن الزوار من تبديل اللغة "
-"يدويًا (وسيُحفظ اختيارهم)."
-
-msgid "Add your privacy policy link"
-msgstr "أضِف رابط سياسة الخصوصية الخاصة بك"
-
-msgid "Additional CSS"
-msgstr "CSS إضافي"
-
-msgid ""
-"Allow the website to remember choices you make (such as language or region) "
-"to provide enhanced, personalized features."
-msgstr ""
-"السماح للموقع بتذكر الخيارات التي تختارها (مثل اللغة أو المنطقة) لتوفير "
-"ميزات محسّنة ومخصصة."
-
-msgid "Already downloaded on demand:"
-msgstr "تم تنزيله بالفعل عند الطلب:"
-
-msgid "Always allow %s"
-msgstr "السماح دائمًا بـ %s"
-
-msgid "Always on"
-msgstr "مفعّل دائمًا"
-
-msgid "Android"
-msgstr "أندرويد"
-
-msgid "Anonymous statistics"
-msgstr "إحصاءات مجهولة الهوية"
-
-msgid "Auto (follow visitor’s system)"
-msgstr "تلقائي (يتبع نظام الزائر)"
-
-msgid "Auto by region"
-msgstr "تلقائي حسب المنطقة"
-
-msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
-msgstr ""
-"تلقائي حسب المنطقة (موافقة مسبقة في الاتحاد الأوروبي، وخيار الانسحاب في "
-"الولايات المتحدة، والباقي حسب الاختيار)"
-
-msgid ""
-"Auto uses the light colors by default and the dark colors when the visitor’s"
-" device prefers a dark color scheme."
-msgstr ""
-"يستخدم الوضع التلقائي الألوان الفاتحة افتراضيًا والألوان الداكنة عندما يفضّل"
-" جهاز الزائر نسق ألوان داكنًا."
-
-msgid "Auto-block trackers"
-msgstr "حظر أدوات التتبع تلقائيًا"
-
-msgid "Auto-detect visitor language"
-msgstr "اكتشاف لغة الزائر تلقائيًا"
-
-msgid "Automatic tracker blocking"
-msgstr "حظر أدوات التتبع تلقائيًا"
-
-msgid ""
-"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
-"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
-msgstr ""
-"حظر أدوات التتبع المعروفة التابعة لجهات خارجية تلقائيًا (Google Analytics "
-"وGTM وMeta Pixel وHotjar وClarity والمزيد) إلى أن تُمنح الموافقة للفئة "
-"المطابقة."
-
-msgid ""
-"Automatically show the banner in the visitor’s browser language when it is "
-"one of the offered languages."
-msgstr ""
-"إظهار الشريط تلقائيًا بلغة متصفح الزائر عندما تكون تلك اللغة من بين اللغات "
-"المتاحة."
-
-msgid "Average time to decision"
-msgstr "متوسط الوقت حتى اتخاذ القرار"
-
-msgid "Background color"
-msgstr "لون الخلفية"
-
-msgid "Banner background"
-msgstr "خلفية الشريط"
-
-msgid "Banner description"
-msgstr "وصف الشريط"
-
-msgid "Banner max width (px)"
-msgstr "الحد الأقصى لعرض الشريط (بكسل)"
-
-msgid "Banner shown"
-msgstr "تم عرض الشريط"
-
-msgid "Banner text on background"
-msgstr "نص الشريط فوق الخلفية"
-
-msgid "Banner title"
-msgstr "عنوان الشريط"
-
-msgid ""
-"Base z-index for the banner, overlay, modal and floating button. Increase it"
-" if another element covers the banner; lower it if the banner covers "
-"something it should not."
-msgstr ""
-"قيمة z-index الأساسية للشريط، والتراكب، والنافذة المنبثقة، والزر العائم. "
-"زدها إذا كان عنصر آخر يغطي الشريط؛ وخفّضها إذا كان الشريط يغطي شيئًا لا "
-"ينبغي أن يغطيه."
-
-msgid ""
-"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
-"translated default."
-msgstr ""
-"يُسمح باستخدام HTML الأساسي: الروابط، والنص العريض، والمائل، وفواصل الأسطر. "
-"اتركه فارغًا لاستخدام الترجمة الافتراضية."
-
-msgid "Benchmark sharing"
-msgstr "مشاركة المقارنة المعيارية"
-
-msgid ""
-"Benchmark sharing is on. Your first comparison will appear here after the "
-"weekly report has run."
-msgstr ""
-"مشاركة المقارنة المعيارية مفعّلة. ستظهر أول مقارنة لك هنا بعد تشغيل التقرير "
-"الأسبوعي."
-
-msgid ""
-"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
-"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
-"\"allow\" button."
-msgstr ""
-"حظر المحتوى المضمّن (YouTube وVimeo وGoogle Maps والتضمينات الاجتماعية "
-"وreCAPTCHA والمزيد) حتى الحصول على الموافقة، مع عرض عنصر نائب منسّق يتضمن زر"
-" \"السماح\"."
-
-msgid "Blocking & Embeds"
-msgstr "الحظر والتضمينات"
-
-msgid "Bottom bar"
-msgstr "الشريط السفلي"
-
-msgid "Bottom left"
-msgstr "أسفل اليسار"
-
-msgid "Bottom right"
-msgstr "أسفل اليمين"
-
-msgid "Box corner"
-msgstr "زاوية الصندوق"
-
-msgid "Browser languages"
-msgstr "لغات المتصفح"
-
-msgid "Button icon"
-msgstr "أيقونة الزر"
-
-msgid "Button text"
-msgstr "نص الزر"
-
-msgid "Button text on Accept button"
-msgstr "نص زر القبول"
-
-msgid "Button text on Reject button"
-msgstr "نص زر الرفض"
-
-msgid "CCPA / CPRA opt-out link"
-msgstr "رابط الانسحاب وفق CCPA / CPRA"
-
-msgid "Categories"
-msgstr "الفئات"
-
-msgid "Category"
-msgstr "الفئة"
-
-msgid "Category “%s” — description"
-msgstr "الفئة “%s” — الوصف"
-
-msgid "Category “%s” — name"
-msgstr "الفئة “%s” — الاسم"
-
-msgid "Center modal (with overlay)"
-msgstr "نافذة منبثقة وسطية (مع طبقة تعتيم)"
-
-msgid "Choose language"
-msgstr "اختر اللغة"
-
-msgid ""
-"Collect anonymous statistics (how many visitors accept, reject or open "
-"preferences). Fully aggregated and cookieless — no IP address or personal "
-"data is stored. Shown in the Statistics tab."
-msgstr ""
-"جمع إحصاءات مجهولة المصدر (عدد الزوار الذين يوافقون أو يرفضون أو يفتحون "
-"التفضيلات). بيانات مجمعة بالكامل وبدون ملفات تعريف ارتباط — لا يتم تخزين "
-"عنوان IP أو أي بيانات شخصية. تُعرض في علامة التبويب الإحصاءات."
-
-msgid ""
-"Comma-separated page/post IDs where the banner should not be shown (e.g. "
-"landing pages)."
-msgstr ""
-"معرّفات الصفحات/المقالات التي لا ينبغي عرض الشريط فيها، مفصولة بفواصل (مثل "
-"صفحات الهبوط)."
-
-msgid ""
-"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
-"plugin helps with compliance but does not constitute legal advice."
-msgstr ""
-"قم بإعداد شريط موافقة ملفات تعريف الارتباط الخاص بـ GDPR/ePrivacy وGoogle "
-"Consent Mode v2. تساعد هذه الإضافة في الامتثال، لكنها لا تُعدّ مشورة "
-"قانونية."
-
-msgid "Consent Log"
-msgstr "سجل الموافقات"
-
-msgid "Consent Mode"
-msgstr "وضع الموافقة"
-
-msgid "Consent Mode v2"
-msgstr "وضع الموافقة v2"
-
-msgid "Consent logging is disabled."
-msgstr "تسجيل الموافقات معطّل."
-
-msgid "Consent mode"
-msgstr "وضع الموافقة"
-
-msgid "Content from %s is blocked"
-msgstr "تم حظر المحتوى من %s"
-
-msgid "Cookie Consent"
-msgstr "الموافقة على ملفات تعريف الارتباط"
-
-msgid "Cookie settings"
-msgstr "إعدادات ملفات تعريف الارتباط"
-
-msgid "Corner radius (px)"
-msgstr "نصف قطر الزاوية (بكسل)"
-
-msgid "Custom CSS"
-msgstr "CSS مخصص"
-
-msgid "Dark"
-msgstr "داكن"
-
-msgid "Dark colors"
-msgstr "ألوان داكنة"
-
-msgid "Date (UTC)"
-msgstr "التاريخ (UTC)"
-
-msgid "Design"
-msgstr "التصميم"
-
-msgid "Desktop"
-msgstr "سطح المكتب"
-
-msgid "Devices"
-msgstr "الأجهزة"
-
-msgid "Do Not Sell or Share My Personal Information"
-msgstr "لا تبيعوا معلوماتي الشخصية أو تشاركوها"
-
-msgid "Download all settings as a JSON file to reuse on another site."
-msgstr "نزّل جميع الإعدادات كملف JSON لإعادة استخدامها على موقع آخر."
-
-msgid "Edge offset (px)"
-msgstr "إزاحة الحافة (بكسل)"
-
-msgid "Edit texts per language"
-msgstr "تحرير النصوص حسب اللغة"
-
-msgid "Embed consent category"
-msgstr "فئة الموافقة للتضمينات"
-
-msgid "Embed placeholders"
-msgstr "العناصر النائبة للتضمينات"
-
-msgid ""
-"Embeds are unblocked when the visitor grants this category (or clicks "
-"\"allow\" on the placeholder)."
-msgstr ""
-"يُلغى حظر التضمينات عندما يوافق الزائر على هذه الفئة (أو ينقر على \"السماح\""
-" في العنصر النائب)."
-
-msgid "Enable Google Consent Mode v2 signals"
-msgstr "تفعيل إشارات Google Consent Mode v2"
-
-msgid "Enable this category"
-msgstr "فعّل هذه الفئة"
-
-msgid "Engagement (last 30 days)"
-msgstr "التفاعل (آخر 30 يومًا)"
-
-msgid ""
-"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
-"owners find it. No pressure — only if you have a minute."
-msgstr ""
-"هل يعجبك Lynbro Cookie Consent؟ تساعد مراجعة قصيرة وصادقة مالكي المواقع "
-"الآخرين على العثور عليه. بلا ضغط — فقط إذا كان لديك دقيقة."
-
-msgid ""
-"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
-"that is not bundled. After saving, fill in its texts below."
-msgstr ""
-"أدخل رمز اللغة في WordPress (على سبيل المثال pt_PT أو ca) لإتاحة لغة غير "
-"مضمّنة. بعد الحفظ، أضف نصوصها أدناه."
-
-msgid "Exclude pages/posts"
-msgstr "استبعاد الصفحات/المقالات"
-
-msgid "Export CSV"
-msgstr "تصدير CSV"
-
-msgid "Export settings"
-msgstr "تصدير الإعدادات"
-
-msgid "Export settings (JSON)"
-msgstr "تصدير الإعدادات (JSON)"
-
-msgid "Feedback"
-msgstr "ملاحظات"
-
-msgid "Feedback on this plugin"
-msgstr "ملاحظات حول هذه الإضافة"
-
-msgid "Floating box (corner)"
-msgstr "مربع عائم (في الزاوية)"
-
-msgid "Floating settings button"
-msgstr "زر الإعدادات العائم"
-
-msgid "Gap from the screen edges for the floating box layout."
-msgstr "الهامش عن حواف الشاشة في تخطيط الصندوق العائم."
-
-msgid "General"
-msgstr "عام"
-
-msgid "Get support"
-msgstr "الحصول على الدعم"
-
-msgid "Global Privacy Control (GPC)"
-msgstr "التحكم العالمي في الخصوصية (GPC)"
-
-msgid "Good contrast (%s:1) — meets WCAG AA."
-msgstr "تباين جيد (%s:1) — يفي بمعيار WCAG AA."
-
-msgid "Google Consent Mode v2"
-msgstr "وضع موافقة Google v2"
-
-msgid ""
-"Have an idea, a problem or a request? Send it straight to the developers. "
-"This is entirely optional and only sent when you click Send."
-msgstr ""
-"هل لديك فكرة أو مشكلة أو طلب؟ أرسله مباشرةً إلى المطوّرين. هذا اختياري "
-"تمامًا ولا يُرسَل إلا عند النقر على إرسال."
-
-msgid ""
-"Help us understand how visitors interact with the website by collecting and "
-"reporting information anonymously."
-msgstr ""
-"ساعدنا على فهم كيفية تفاعل الزوار مع الموقع من خلال جمع معلومات وإعداد "
-"تقارير عنها دون الكشف عن الهوية."
-
-msgid ""
-"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
-"visitors with GPC are automatically opted out and shown a visible "
-"confirmation (required by California from 2026)."
-msgstr ""
-"احترم إشارة التحكم العالمي في الخصوصية (GPC) في المتصفح. في وضع إلغاء "
-"الاشتراك (US/CCPA)، يتم إلغاء اشتراك الزوار الذين فعّلوا GPC تلقائيًا وتظهر "
-"لهم رسالة تأكيد مرئية (مطلوبة في كاليفورنيا اعتبارًا من 2026)."
-
-msgid "Horizontal"
-msgstr "أفقي"
-
-msgid "How you compare"
-msgstr "كيف تُقارَن"
-
-msgid "Icon"
-msgstr "أيقونة"
-
-msgid "Icon color"
-msgstr "لون الأيقونة"
-
-msgid "Idea for a new feature or plugin"
-msgstr "فكرة لميزة جديدة أو إضافة"
-
-msgid "Import settings"
-msgstr "استيراد الإعدادات"
-
-msgid "Importing overwrites your current settings."
-msgstr "سيؤدي الاستيراد إلى استبدال إعداداتك الحالية."
-
-msgid ""
-"Increase this number whenever your cookie policy changes. Visitors will be "
-"asked to consent again."
-msgstr ""
-"زد هذا الرقم كلما تغيرت سياسة ملفات تعريف الارتباط لديك. سيُطلب من الزوار "
-"الموافقة مرة أخرى."
-
-msgid "Installed version"
-msgstr "الإصدار المثبت"
-
-msgid "Invalid security token."
-msgstr "رمز أمان غير صالح."
-
-msgid ""
-"It works out of the box with GDPR-ready defaults — an equal Reject button "
-"and non-essential cookies blocked until consent."
-msgstr ""
-"يعمل مباشرةً بإعدادات افتراضية جاهزة للامتثال لـ GDPR — مع زر «رفض» مساوٍ، "
-"وحظر ملفات تعريف الارتباط غير الضرورية حتى الحصول على الموافقة."
-
-msgid "Language"
-msgstr "اللغة"
-
-msgid "Language downloaded and activated."
-msgstr "تم تنزيل اللغة وتفعيلها."
-
-msgid "Language settings saved."
-msgstr "تم حفظ إعدادات اللغة."
-
-msgid "Language switches"
-msgstr "مبدّلات اللغة"
-
-msgid "Languages"
-msgstr "اللغات"
-
-msgid "Last 30 days"
-msgstr "آخر 30 يومًا"
-
-msgid "Last 365 days"
-msgstr "آخر 365 يومًا"
-
-msgid "Last 7 days"
-msgstr "آخر 7 أيام"
-
-msgid "Leave a review"
-msgstr "اترك تقييمًا"
-
-msgid "Leave empty to use the Accept button color."
-msgstr "اتركه فارغًا لاستخدام لون زر القبول."
-
-msgid "Leave empty to use the Button text color."
-msgstr "اتركه فارغًا لاستخدام لون نص الزر."
-
-msgid "Leave empty to use the translated default."
-msgstr "اتركه فارغًا لاستخدام القيمة الافتراضية المترجمة."
-
-msgid "Legal mode"
-msgstr "الوضع القانوني"
-
-msgid "Light"
-msgstr "فاتح"
-
-msgid "Light colors"
-msgstr "ألوان فاتحة"
-
-msgid "Linux"
-msgstr "لينكس"
-
-msgid "Live preview (updates as you change Design and General settings):"
-msgstr ""
-"معاينة مباشرة (تُحدَّث أثناء تغيير إعدادات التصميم والإعدادات العامة):"
-
-msgid "Load content from %s"
-msgstr "تحميل المحتوى من %s"
-
-msgid "Local consent log"
-msgstr "سجل الموافقات المحلي"
-
-msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
-msgstr ""
-"تباين منخفض (%s:1). احرص على نسبة لا تقل عن 4.5:1 للوفاء بمعيار WCAG AA."
-
+#: admin/about-tab.php:30
 msgid ""
 "Lynbro Cookie Consent is a free, privacy-first cookie banner built by "
 "Lynbro. Our goal is a beautiful, genuinely multilingual, GDPR/ePrivacy-ready"
@@ -537,372 +64,102 @@ msgstr ""
 "مشاهدات الصفحات، ومن دون جدار دفع على الأساسيات، ومن دون تتبّع في الواجهة "
 "الأمامية."
 
-msgid "Manage opened"
-msgstr "فُتحت إدارة التفضيلات"
+#: admin/about-tab.php:35 includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "زُر Lynbro"
 
-msgid "Manage preferences"
-msgstr "إدارة التفضيلات"
+#: admin/about-tab.php:38
+msgid "Plugin home page"
+msgstr "الصفحة الرئيسية للإضافة"
 
-msgid "Manage-preferences button"
-msgstr "زر «إدارة التفضيلات»"
+#: admin/about-tab.php:41
+msgid "Get support"
+msgstr "الحصول على الدعم"
 
-msgid "Marketing"
-msgstr "التسويق"
+#: admin/about-tab.php:44
+msgid "Leave a review"
+msgstr "اترك تقييمًا"
 
+#: admin/about-tab.php:48
+msgid "Version & updates"
+msgstr "الإصدار والتحديثات"
+
+#: admin/about-tab.php:51
+msgid "Installed version"
+msgstr "الإصدار المثبت"
+
+#: admin/about-tab.php:57
+msgid "Updates"
+msgstr "التحديثات"
+
+#: admin/about-tab.php:60
 msgid ""
-"Maximum width of the floating box and center modal. Set 0 to use the "
-"default."
+"Updates are delivered automatically through WordPress.org — there is no "
+"custom updater and the free version never phones home."
 msgstr ""
-"الحد الأقصى لعرض المربع العائم والنافذة المنبثقة الوسطية. اضبطه على 0 "
-"لاستخدام القيمة الافتراضية."
+"تُوفَّر التحديثات تلقائيًا عبر WordPress.org — لا يوجد مُحدِّث مخصّص، "
+"والإصدار المجاني لا يتصل أبدًا بخادم خارجي."
 
+#: admin/about-tab.php:62
+msgid "View changelog"
+msgstr "عرض سجل التغييرات"
+
+#: admin/about-tab.php:70
+msgid ""
+"This plugin helps with cookie compliance but does not constitute legal "
+"advice."
+msgstr ""
+"تساعد هذه الإضافة في الامتثال لملفات تعريف الارتباط، لكنها لا تُعدّ استشارة "
+"قانونية."
+
+#: admin/feedback-tab.php:26 admin/feedback-tab.php:74
+msgid "Send feedback"
+msgstr "إرسال الملاحظات"
+
+#: admin/feedback-tab.php:28
+msgid ""
+"Have an idea, a problem or a request? Send it straight to the developers. "
+"This is entirely optional and only sent when you click Send."
+msgstr ""
+"هل لديك فكرة أو مشكلة أو طلب؟ أرسله مباشرةً إلى المطوّرين. هذا اختياري "
+"تمامًا ولا يُرسَل إلا عند النقر على إرسال."
+
+#: admin/feedback-tab.php:37
+msgid "Category"
+msgstr "الفئة"
+
+#: admin/feedback-tab.php:47
 msgid "Message"
 msgstr "الرسالة"
 
-msgid "Method"
-msgstr "الطريقة"
+#: admin/feedback-tab.php:51
+msgid "Tell us what you think, what is missing, or what went wrong…"
+msgstr "أخبرنا برأيك، أو بما ينقص، أو بما حدث من خطأ…"
 
-msgid "Mobile"
-msgstr "الجوال"
+#: admin/feedback-tab.php:55
+msgid "Your email (optional)"
+msgstr "بريدك الإلكتروني (اختياري)"
 
-msgid "Necessary"
-msgstr "الضرورية"
-
-msgid ""
-"Necessary cookies are always active and cannot be disabled. Choose which "
-"optional categories visitors can control."
-msgstr ""
-"ملفات تعريف الارتباط الضرورية تكون نشطة دائمًا ولا يمكن تعطيلها. اختر الفئات"
-" الاختيارية التي يمكن للزوار التحكم فيها."
-
-msgid ""
-"Need a language that is not bundled? Request it and we will generate it for "
-"your site. The translation file is stored in your uploads folder (never "
-"overwritten on update) and activated automatically."
-msgstr ""
-"هل تحتاج إلى لغة غير مضمّنة؟ اطلبها وسنقوم بإنشائها لموقعك. يتم تخزين ملف "
-"الترجمة في مجلد التحميلات لديك (ولا يُستبدل عند التحديث) ويُفعَّل تلقائيًا."
-
-msgid "No consent records yet."
-msgstr "لا توجد سجلات موافقة حتى الآن."
-
-msgid "No data yet."
-msgstr "لا توجد بيانات حتى الآن."
-
-msgid "No file was uploaded."
-msgstr "لم يتم رفع أي ملف."
-
-msgid "No thanks, don’t show this again"
-msgstr "لا شكرًا، لا تعرض هذا مرة أخرى"
-
-msgid "Notice only"
-msgstr "إشعار فقط"
-
-msgid "Off"
-msgstr "إيقاف"
-
-msgid "Offered languages"
-msgstr "اللغات المتاحة"
-
-msgid "Offset from corner (px)"
-msgstr "الإزاحة من الزاوية (px)"
-
-msgid "On"
-msgstr "تشغيل"
-
-msgid "Once Weekly"
-msgstr "مرة أسبوعيًا"
-
+#: admin/feedback-tab.php:59
 msgid "Only if you would like a reply. Leave empty to send anonymously."
 msgstr ""
 "إلا إذا كنت ترغب في تلقّي رد. اتركه فارغًا للإرسال دون الكشف عن هويتك."
 
-msgid "Opacity"
-msgstr "العتامة"
-
-msgid "Operating systems"
-msgstr "أنظمة التشغيل"
-
-msgid "Opt-in everywhere"
-msgstr "الموافقة المسبقة في كل مكان"
-
-msgid "Opt-in everywhere (GDPR — safest)"
-msgstr "الموافقة المسبقة في كل مكان (GDPR — الأكثر أمانًا)"
-
-msgid "Opt-out everywhere"
-msgstr "الانسحاب في كل مكان"
-
-msgid "Opt-out everywhere (CCPA style)"
-msgstr "الانسحاب في كل مكان (بنمط CCPA)"
-
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/feedback-tab.php:68
+#, php-format
 msgid ""
-"Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
-"selectors."
+"Your message, the plugin version and your site domain are sent to the Lynbro"
+" portal. See our %s."
 msgstr ""
-"شيفرة CSS اختيارية تُضاف إلى ورقة أنماط الشريط. استهدف محددات .lynbro-cc."
+"يتم إرسال رسالتك، وإصدار الإضافة، ونطاق موقعك إلى بوابة Lynbro. راجع %s."
 
-msgid "Other"
-msgstr "أخرى"
-
-msgid ""
-"Override any banner text for a specific language. Leave a field empty to use"
-" the bundled translation (or the English default). Priority: your override →"
-" bundled translation → default."
-msgstr ""
-"تجاوز أي نص في الشريط للغة محددة. اترك الحقل فارغًا لاستخدام الترجمة "
-"المضمّنة (أو النص الإنجليزي الافتراضي). الأولوية: تجاوزك → الترجمة المضمّنة "
-"→ الافتراضي."
-
-msgid "Overview"
-msgstr "نظرة عامة"
-
-msgid "Period"
-msgstr "الفترة"
-
-msgid "Please choose a valid language code."
-msgstr "يرجى اختيار رمز لغة صالح."
-
-msgid "Please enter a message before sending."
-msgstr "يرجى إدخال رسالة قبل الإرسال."
-
-msgid "Please upload a .json settings file."
-msgstr "يرجى رفع ملف إعدادات بصيغة .json."
-
-msgid "Plugin home page"
-msgstr "الصفحة الرئيسية للإضافة"
-
-msgid "Policy URL"
-msgstr "رابط السياسة"
-
-msgid "Policy version"
-msgstr "إصدار السياسة"
-
-msgid "Position"
-msgstr "الموضع"
-
-msgid "Preferences"
-msgstr "التفضيلات"
-
+#: admin/feedback-tab.php:69 admin/languages-tab.php:224
+#: admin/settings.php:433
 msgid "Privacy Policy & Terms"
 msgstr "سياسة الخصوصية والشروط"
 
-msgid "Privacy/Cookie policy URL"
-msgstr "رابط سياسة الخصوصية/ملفات تعريف الارتباط"
-
-msgid ""
-"Private, cookieless statistics stored only in your own database. They are "
-"fully aggregated — no IP address, no visitor identifier and no personal data"
-" is ever recorded. Because of that, these statistics do not by themselves "
-"require consent."
-msgstr ""
-"إحصاءات خاصة بلا ملفات تعريف ارتباط تُخزَّن فقط في قاعدة بياناتك الخاصة. وهي"
-" مجمَّعة بالكامل — فلا يُسجَّل أي عنوان IP ولا أي معرّف للزائر ولا أي بيانات"
-" شخصية على الإطلاق. لذلك، لا تتطلب هذه الإحصاءات بحد ذاتها الحصول على "
-"موافقة."
-
-msgid "Read more"
-msgstr "اقرأ المزيد"
-
-msgid "Recent consent records"
-msgstr "سجلات الموافقة الأخيرة"
-
-msgid ""
-"Records older than this are deleted automatically. Set to 0 to keep records "
-"indefinitely."
-msgstr ""
-"تُحذف السجلات الأقدم من هذه المدة تلقائيًا. اضبط القيمة على 0 للاحتفاظ "
-"بالسجلات إلى أجل غير مسمى."
-
-msgid "Region"
-msgstr "المنطقة"
-
-msgid ""
-"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
-"the safest opt-in model is used. No external geolocation API is called."
-msgstr ""
-"تُكتشف المنطقة من ترويسات CDN/الحافة (مثل Cloudflare). وعندما تكون غير "
-"معروفة، يُستخدم نموذج الموافقة المسبقة الأكثر أمانًا. لا تُستدعى أي واجهة "
-"برمجة تطبيقات خارجية لتحديد الموقع الجغرافي."
-
-msgid ""
-"Register as the consent provider for the WP Consent API plugin and notify "
-"other plugins of the visitor’s choice (functional, preferences, statistics, "
-"marketing)."
-msgstr ""
-"سجِّل هذه الإضافة كمزوّد للموافقة في إضافة WP Consent API وأبلِغ الإضافات "
-"الأخرى باختيار الزائر (الوظيفية، التفضيلات، الإحصاءات، التسويق)."
-
-msgid "Reject all"
-msgstr "رفض الكل"
-
-msgid "Reject button"
-msgstr "زر الرفض"
-
-msgid "Report a bug"
-msgstr "الإبلاغ عن خطأ"
-
-msgid "Request a language"
-msgstr "طلب لغة"
-
-msgid "Request this language"
-msgstr "اطلب هذه اللغة"
-
-msgid ""
-"Required for the website to function and cannot be switched off. They are "
-"usually set in response to actions you make, such as setting privacy "
-"preferences or logging in."
-msgstr ""
-"مطلوبة لعمل الموقع ولا يمكن إيقافها. تُعيَّن عادةً استجابةً لإجراءات تقوم "
-"بها، مثل ضبط تفضيلات الخصوصية أو تسجيل الدخول."
-
-msgid ""
-"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
-"focus. Default is 0.55."
-msgstr ""
-"الشفافية في الوضع العادي (0.2–1.0). يصبح الزر معتمًا بالكامل عند التحويم أو "
-"التركيز. القيمة الافتراضية 0.55."
-
-msgid "Retention (days)"
-msgstr "مدة الاحتفاظ (بالأيام)"
-
-msgid "Round"
-msgstr "دائري"
-
-msgid "Rounded"
-msgstr "مستدير الزوايا"
-
-msgid ""
-"Rounding of the banner, box and modal corners. Set 0 to use the default."
-msgstr ""
-"استدارة زوايا الشريط والمربع والنافذة المنبثقة. اضبط القيمة على 0 لاستخدام "
-"الإعداد الافتراضي."
-
-msgid "Save language settings"
-msgstr "حفظ إعدادات اللغة"
-
-msgid "Save preferences"
-msgstr "حفظ التفضيلات"
-
-msgid "Save-preferences button"
-msgstr "زر حفظ التفضيلات"
-
-msgid "Send feedback"
-msgstr "إرسال الملاحظات"
-
-#. translators: %s: link to the portal privacy/terms page.
-msgid ""
-"Sends only the plugin name, version and language code to the Lynbro portal. "
-"See our %s."
-msgstr "يرسل اسم الإضافة وإصدارها ورمز اللغة فقط إلى بوابة Lynbro. راجع %s."
-
-msgid "Set"
-msgstr "تعيين"
-
-msgid ""
-"Sets all consent signals to \"denied\" by default before consent, then "
-"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
-"ad_user_data, ad_personalization, functionality_storage, "
-"personalization_storage, security_storage)."
-msgstr ""
-"يضبط جميع إشارات الموافقة على \"مرفوضة\" افتراضيًا قبل الحصول على الموافقة، "
-"ثم يحدّثها بناءً على اختيار الزائر (ad_storage, analytics_storage, "
-"ad_user_data, ad_personalization, functionality_storage, "
-"personalization_storage, security_storage)."
-
-msgid "Settings"
-msgstr "الإعدادات"
-
-msgid "Settings imported successfully."
-msgstr "تم استيراد الإعدادات بنجاح."
-
-msgid "Shape"
-msgstr "الشكل"
-
-msgid ""
-"Share anonymous statistics to help improve the plugin — and see how your "
-"accept rate compares to the average. Off by default. Sends only aggregated "
-"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
-"a week."
-msgstr ""
-"شارك إحصاءات مجهولة الهوية للمساعدة في تحسين الإضافة — ولمعرفة كيف يُقارن "
-"معدل القبول لديك بالمتوسط. معطّل افتراضيًا. يرسل فقط أرقامًا مجمّعة ونطاق "
-"موقعك (وليس عناوين IP للزوار أبدًا) إلى بوابة Lynbro، مرة واحدة في الأسبوع."
-
-msgid ""
-"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
-"mode."
-msgstr ""
-"إظهار رابط \"عدم بيع معلوماتي الشخصية أو مشاركتها\" في وضع إلغاء الاشتراك."
-
-msgid "Show floating settings button on the site"
-msgstr "إظهار زر الإعدادات العائم على الموقع"
-
-msgid "Show language switcher"
-msgstr "إظهار مبدّل اللغة"
-
-msgid ""
-"Show the cookie icon (recommended). When off, the accessible label is shown "
-"as a small text button instead."
-msgstr ""
-"إظهار أيقونة ملفات تعريف الارتباط (موصى به). عند إيقافها، تُعرض تسمية "
-"إمكانية الوصول بدلًا من ذلك كزر نصي صغير."
-
-msgid "Size (px)"
-msgstr "الحجم (بكسل)"
-
-msgid ""
-"Sorry, that language could not be fetched right now. Please try again later."
-msgstr "عذرًا، تعذّر جلب هذه اللغة الآن. يُرجى المحاولة مرة أخرى لاحقًا."
-
-msgid "Sorry, the message could not be sent. Please try again later."
-msgstr "عذرًا، تعذّر إرسال الرسالة. يُرجى المحاولة مرة أخرى لاحقًا."
-
-msgid "Square"
-msgstr "مربع"
-
-msgid "Stacking (z-index base)"
-msgstr "التراص (أساس z-index)"
-
-msgid "Statistics"
-msgstr "الإحصاءات"
-
-msgid ""
-"Statistics are currently turned off. Enable “Collect anonymous statistics” "
-"in the General tab to start collecting aggregated numbers."
-msgstr ""
-"الإحصاءات متوقفة حاليًا. فعِّل «جمع إحصاءات مجهولة الهوية» في تبويب «عام» "
-"لبدء جمع الأرقام المجمّعة."
-
-msgid "Statistics are disabled."
-msgstr "الإحصاءات معطلة."
-
-msgid ""
-"Store a privacy-respecting proof of consent in your own database. No raw IP "
-"address is stored — only a salted, anonymised hash for de-duplication."
-msgstr ""
-"خزّن دليلًا على الموافقة يراعي الخصوصية في قاعدة بياناتك الخاصة. لا يُخزَّن "
-"عنوان IP الصريح — بل تُخزَّن فقط تجزئة مملّحة ومجهولة الهوية لإزالة التكرار."
-
-msgid "Tablet"
-msgstr "جهاز لوحي"
-
-msgid "Tell us what you think, what is missing, or what went wrong…"
-msgstr "أخبرنا برأيك، أو بما ينقص، أو بما حدث من خطأ…"
-
-msgid "Text color"
-msgstr "لون النص"
-
-msgid "Thank you! Your message was sent."
-msgstr "شكرًا لك! تم إرسال رسالتك."
-
-#. translators: %s: the average accept rate across opted-in sites.
-msgid ""
-"The average accept rate across opted-in sites is %s%%. Yours will show here "
-"once visitors start choosing."
-msgstr ""
-"متوسط معدل القبول في المواقع التي وافقت على المشاركة هو %s%%. سيظهر معدلك "
-"هنا بمجرد أن يبدأ الزوار بالاختيار."
-
+#: admin/languages-tab.php:31
 msgid ""
 "The banner language follows a cache-safe cascade: the current page language "
 "(Polylang/WPML/TranslatePress), then your site language, then English. "
@@ -914,12 +171,40 @@ msgstr ""
 "التلقائي للغة المتصفح ومبدّل اللغة الاختياري داخل الشريط بالكامل في متصفح "
 "الزائر، لذلك لا تتأثر ذاكرة التخزين المؤقت لصفحتك أبدًا."
 
-msgid "The file does not contain valid Lynbro Cookie Consent settings."
-msgstr "لا يحتوي الملف على إعدادات صالحة لـ Lynbro Cookie Consent."
+#: admin/languages-tab.php:40
+msgid "Auto-detect visitor language"
+msgstr "اكتشاف لغة الزائر تلقائيًا"
 
-msgid "Theme"
-msgstr "القالب"
+#: admin/languages-tab.php:44
+msgid ""
+"The banner speaks the language of the page. When the page language is not "
+"one of the offered languages, show the banner in the visitor’s browser "
+"language instead."
+msgstr ""
+"تتحدث الشريطة لغة الصفحة. عندما لا تكون لغة الصفحة إحدى اللغات المتاحة، اعرض"
+" الشريطة بلغة متصفح الزائر بدلًا من ذلك."
 
+#: admin/languages-tab.php:49
+msgid "Show language switcher"
+msgstr "إظهار مبدّل اللغة"
+
+#: admin/languages-tab.php:53
+msgid ""
+"Add a small language dropdown to the banner so visitors can switch language "
+"manually (their choice is remembered)."
+msgstr ""
+"أضِف قائمة منسدلة صغيرة للغات إلى الشريط حتى يتمكن الزوار من تبديل اللغة "
+"يدويًا (وسيُحفظ اختيارهم)."
+
+#: admin/languages-tab.php:58 admin/languages-tab.php:61
+msgid "Offered languages"
+msgstr "اللغات المتاحة"
+
+#: admin/languages-tab.php:71
+msgid "site language"
+msgstr "لغة الموقع"
+
+#: admin/languages-tab.php:78
 msgid ""
 "These are the languages prepared for browser auto-detection and the "
 "switcher. Languages with a bundled translation appear here automatically. "
@@ -928,20 +213,33 @@ msgstr ""
 "هذه هي اللغات المعدّة للاكتشاف التلقائي عبر المتصفح ولمبدّل اللغة. تظهر "
 "اللغات التي تتوفر لها ترجمة مضمّنة هنا تلقائيًا. تُدرج لغة موقعك دائمًا."
 
-msgid ""
-"This complements manual script marking. All detection is local; no external "
-"request is made."
-msgstr ""
-"هذا يكمل وسم البرامج النصية يدويًا. كل عمليات الاكتشاف محلية؛ ولا يتم إرسال "
-"أي طلب خارجي."
+#: admin/languages-tab.php:83
+msgid "Add a custom language"
+msgstr "إضافة لغة مخصصة"
 
+#: admin/languages-tab.php:88
 msgid ""
-"This plugin helps with cookie compliance but does not constitute legal "
-"advice."
+"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
+"that is not bundled. After saving, fill in its texts below."
 msgstr ""
-"تساعد هذه الإضافة في الامتثال لملفات تعريف الارتباط، لكنها لا تُعدّ استشارة "
-"قانونية."
+"أدخل رمز اللغة في WordPress (على سبيل المثال pt_PT أو ca) لإتاحة لغة غير "
+"مضمّنة. بعد الحفظ، أضف نصوصها أدناه."
 
+#: admin/languages-tab.php:94
+msgid "Edit texts per language"
+msgstr "تحرير النصوص حسب اللغة"
+
+#: admin/languages-tab.php:96
+msgid ""
+"Override any banner text for a specific language. Leave a field empty to use"
+" the bundled translation (or the English default). Priority: your override →"
+" bundled translation → default."
+msgstr ""
+"تجاوز أي نص في الشريط للغة محددة. اترك الحقل فارغًا لاستخدام الترجمة "
+"المضمّنة (أو النص الإنجليزي الافتراضي). الأولوية: تجاوزك → الترجمة المضمّنة "
+"→ الافتراضي."
+
+#: admin/languages-tab.php:147
 msgid ""
 "Tip: cookie/consent wording can have legal implications. Have the legal "
 "parts of any translation reviewed by a person familiar with your "
@@ -950,35 +248,815 @@ msgstr ""
 "تلميح: قد تكون لصياغة ملفات تعريف الارتباط/الموافقة آثار قانونية. اطلب "
 "مراجعة الجوانب القانونية لأي ترجمة من شخص على دراية باختصاصك القضائي."
 
+#: admin/languages-tab.php:150
+msgid "Save language settings"
+msgstr "حفظ إعدادات اللغة"
+
+#: admin/languages-tab.php:189
+msgid "Request a language"
+msgstr "طلب لغة"
+
+#: admin/languages-tab.php:191
 msgid ""
-"To view this content from %s, you need to accept the relevant cookies. The "
-"provider may set cookies and collect personal data."
+"Need a language that is not bundled? Request it and we will generate it for "
+"your site. The translation file is stored in your uploads folder (never "
+"overwritten on update) and activated automatically."
 msgstr ""
-"لعرض هذا المحتوى من %s، تحتاج إلى قبول ملفات تعريف الارتباط ذات الصلة. قد "
-"يعيّن المزوّد ملفات تعريف الارتباط ويجمع بيانات شخصية."
+"هل تحتاج إلى لغة غير مضمّنة؟ اطلبها وسنقوم بإنشائها لموقعك. يتم تخزين ملف "
+"الترجمة في مجلد التحميلات لديك (ولا يُستبدل عند التحديث) ويُفعَّل تلقائيًا."
 
-msgid "Today"
-msgstr "اليوم"
+#: admin/languages-tab.php:196
+msgid "Already downloaded on demand:"
+msgstr "تم تنزيله بالفعل عند الطلب:"
 
-msgid "Too many requests."
-msgstr "عدد كبير جدًا من الطلبات."
+#: admin/languages-tab.php:212 admin/settings.php:1119
+msgid "Language"
+msgstr "اللغة"
 
-msgid "Tools"
-msgstr "الأدوات"
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/languages-tab.php:223
+#, php-format
+msgid ""
+"Sends only the plugin name, version and language code to the Lynbro portal. "
+"See our %s."
+msgstr "يرسل اسم الإضافة وإصدارها ورمز اللغة فقط إلى بوابة Lynbro. راجع %s."
 
+#: admin/languages-tab.php:231
+msgid "Request this language"
+msgstr "اطلب هذه اللغة"
+
+#: admin/network-page.php:20 admin/network-page.php:282 admin/settings.php:251
+#: admin/settings.php:1118
+msgid "Categories"
+msgstr "الفئات"
+
+#: admin/network-page.php:20
+msgid "The ones set on the site"
+msgstr "المحددة على الموقع"
+
+#: admin/network-page.php:20 admin/settings.php:757
+msgid "Only what the site really uses (no banner when nothing needs consent)"
+msgstr ""
+"ما يستخدمه الموقع فعليًا فقط (لا يظهر شريط إذا لم يكن هناك ما يتطلب "
+"الموافقة)"
+
+#: admin/network-page.php:21 admin/settings.php:769
+msgid "Texts"
+msgstr "النصوص"
+
+#: admin/network-page.php:21
+msgid "Plugin default or the site's own"
+msgstr "الإعداد الافتراضي للإضافة أو إعدادات الموقع"
+
+#: admin/network-page.php:21 admin/settings.php:773
+msgid "Short texts that name only what the site uses"
+msgstr "نصوص قصيرة لا تذكر إلا ما يستخدمه الموقع"
+
+#: admin/network-page.php:22 admin/settings.php:344
+msgid "Consent mode"
+msgstr "وضع الموافقة"
+
+#: admin/network-page.php:23 admin/settings.php:455 admin/settings.php:639
+msgid "Position"
+msgstr "الموضع"
+
+#: admin/network-page.php:23 admin/settings.php:460
+msgid "Bottom bar"
+msgstr "الشريط السفلي"
+
+#: admin/network-page.php:23
+msgid "Box in a corner"
+msgstr "مربع في إحدى الزوايا"
+
+#: admin/network-page.php:23
+msgid "Centered dialog"
+msgstr "مربع حوار في الوسط"
+
+#: admin/network-page.php:23 admin/settings.php:461
 msgid "Top bar"
 msgstr "الشريط العلوي"
 
-msgid "Top left"
-msgstr "أعلى اليسار"
+#: admin/network-page.php:24
+msgid "Colour scheme"
+msgstr "نظام الألوان"
 
+#: admin/network-page.php:24
+msgid "Like the site (theme colours)"
+msgstr "مثل الموقع (ألوان القالب)"
+
+#: admin/network-page.php:24 admin/settings.php:497
+msgid "Light"
+msgstr "فاتح"
+
+#: admin/network-page.php:24 admin/settings.php:498
+msgid "Dark"
+msgstr "داكن"
+
+#: admin/network-page.php:24
+msgid "Light or dark, as the visitor's device"
+msgstr "فاتح أو داكن، حسب جهاز الزائر"
+
+#: admin/network-page.php:25 admin/settings.php:538
+msgid "Font"
+msgstr "الخط"
+
+#: admin/network-page.php:25 admin/settings.php:541
+msgid "As the page"
+msgstr "مثل الصفحة"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme body font"
+msgstr "خط متن القالب"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme heading font"
+msgstr "خط العناوين في القالب"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "System font"
+msgstr "خط النظام"
+
+#: admin/network-page.php:26
+msgid "Title font"
+msgstr "خط العنوان"
+
+#: admin/network-page.php:26
+msgid "As the text"
+msgstr "مثل النص"
+
+#: admin/network-page.php:27
+msgid "Edge"
+msgstr "الحافة"
+
+#: admin/network-page.php:27
+msgid "Shadow"
+msgstr "الظل"
+
+#: admin/network-page.php:27
+msgid "Line in the button colour"
+msgstr "خط بلون الزر"
+
+#: admin/network-page.php:27
+msgid "None"
+msgstr "بلا"
+
+#: admin/network-page.php:28
+msgid "Line width (px)"
+msgstr "سُمك الخط (بكسل)"
+
+#: admin/network-page.php:29
+msgid "Background"
+msgstr "الخلفية"
+
+#: admin/network-page.php:30
+msgid "Text"
+msgstr "النص"
+
+#: admin/network-page.php:31
+msgid "Allow button"
+msgstr "زر الموافقة"
+
+#: admin/network-page.php:32
+msgid "Decline button (keep it like Allow)"
+msgstr "زر الرفض (اجعله مثل زر الموافقة)"
+
+#: admin/network-page.php:33 admin/settings.php:583 admin/settings.php:608
+msgid "Button text"
+msgstr "نص الزر"
+
+#: admin/network-page.php:34
+msgid "Background (dark)"
+msgstr "الخلفية (داكن)"
+
+#: admin/network-page.php:35
+msgid "Text (dark)"
+msgstr "النص (داكن)"
+
+#: admin/network-page.php:36
+msgid "Allow button (dark)"
+msgstr "زر الموافقة (داكن)"
+
+#: admin/network-page.php:37
+msgid "Decline button (dark)"
+msgstr "زر الرفض (داكن)"
+
+#: admin/network-page.php:38
+msgid "Button text (dark)"
+msgstr "نص الزر (داكن)"
+
+#: admin/network-page.php:39
+msgid "Banner corner radius (px, 0 = default)"
+msgstr "استدارة زوايا الشريط (بالبكسل، 0 = افتراضي)"
+
+#: admin/network-page.php:40
+msgid "Button corner radius (px, -1 = as the banner/theme)"
+msgstr "استدارة زوايا الزر (بالبكسل، -1 = مثل الشريط/القالب)"
+
+#: admin/network-page.php:41
+msgid "Box/dialog width (px, 0 = default)"
+msgstr "عرض المربع/مربع الحوار (بالبكسل، 0 = افتراضي)"
+
+#: admin/network-page.php:42
+msgid "Compact on phones (about a fifth of the screen)"
+msgstr "مضغوط على الهواتف (نحو خُمس الشاشة)"
+
+#: admin/network-page.php:43
+msgid "Floating cookie button"
+msgstr "زر عائم لملفات تعريف الارتباط"
+
+#: admin/network-page.php:55 admin/network-page.php:56 admin/settings.php:59
+#: admin/settings.php:60 admin/settings.php:263
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "الموافقة على ملفات تعريف الارتباط"
+
+#: admin/network-page.php:93
+msgid "Sorry, you are not allowed to do that."
+msgstr "عذرًا، ليس مسموحًا لك بفعل ذلك."
+
+#: admin/network-page.php:185 admin/network-page.php:282
+msgid "Set for this site"
+msgstr "تعيين لهذا الموقع"
+
+#: admin/network-page.php:222
+msgid "Cookie Consent — network"
+msgstr "الموافقة على ملفات تعريف الارتباط — الشبكة"
+
+#. translators: %d: number of sites
+#: admin/network-page.php:225
+#, php-format
+msgid "Saved. %d site changed."
+msgid_plural "Saved. %d sites changed."
+msgstr[0] "تم الحفظ. تم تغيير %d موقع."
+msgstr[1] "تم الحفظ. تم تغيير %d موقعًا."
+msgstr[2] "تم الحفظ. تم تغيير %d موقعًا."
+msgstr[3] "تم الحفظ. تم تغيير %d موقعًا."
+msgstr[4] "تم الحفظ. تم تغيير %d موقعًا."
+msgstr[5] "تم الحفظ. تم تغيير %d موقعًا."
+
+#: admin/network-page.php:227
+msgid "Every site was checked again."
+msgstr "تمت إعادة التحقق من جميع المواقع."
+
+#: admin/network-page.php:230
+msgid "Defaults for every site"
+msgstr "الإعدادات الافتراضية لجميع المواقع"
+
+#: admin/network-page.php:230
+msgid "Sites"
+msgstr "المواقع"
+
+#: admin/network-page.php:254
+msgid ""
+"Every site uses these values unless it has its own. Saving shows what "
+"changes on each site first."
+msgstr ""
+"تستخدم جميع المواقع هذه القيم ما لم تكن لها إعداداتها الخاصة. عند الحفظ، "
+"ستظهر التغييرات على كل موقع أولًا."
+
+#: admin/network-page.php:263
+msgid ""
+"Also make every site use these values (drops what sites set for them on "
+"their own screen)"
+msgstr ""
+"اجعل جميع المواقع تستخدم هذه القيم أيضًا (سيؤدي ذلك إلى حذف القيم التي "
+"عيّنتها المواقع من شاشاتها الخاصة)"
+
+#: admin/network-page.php:264 admin/network-page.php:327
+msgid "Show what changes"
+msgstr "عرض التغييرات"
+
+#: admin/network-page.php:279
+msgid "Check every site again (chat, video and maps, tags)"
+msgstr "إعادة التحقق من جميع المواقع (الدردشة والفيديو والخرائط والعلامات)"
+
+#: admin/network-page.php:282 admin/network-page.php:347
+msgid "Site"
+msgstr "الموقع"
+
+#: admin/network-page.php:282
+msgid "Banner"
+msgstr "اللافتة"
+
+#: admin/network-page.php:282
+msgid "Found"
+msgstr "تم العثور عليه"
+
+#: admin/network-page.php:297
+msgid "yes"
+msgstr "نعم"
+
+#: admin/network-page.php:297
+msgid "no"
+msgstr "لا"
+
+#: admin/network-page.php:301
+msgid "Edit"
+msgstr "تحرير"
+
+#. translators: %s: site address
+#: admin/network-page.php:317
+#, php-format
+msgid "Set for %s"
+msgstr "تعيين لـ %s"
+
+#: admin/network-page.php:318
+msgid "Tick what this site sets itself; the rest follows the network."
+msgstr "حدّد ما يضبطه هذا الموقع بنفسه؛ أما الباقي فيتبع إعدادات الشبكة."
+
+#: admin/network-page.php:339
+msgid "Nothing to apply."
+msgstr "لا شيء لتطبيقه."
+
+#: admin/network-page.php:343
+msgid "No site would change."
+msgstr "لن تتغير أي مواقع."
+
+#. translators: %d: number of sites
+#: admin/network-page.php:346
+#, php-format
+msgid "%d site changes:"
+msgid_plural "%d sites change:"
+msgstr[0] "سيطرأ تغيير على %d موقع:"
+msgstr[1] "سيطرأ تغيير على %d مواقع:"
+msgstr[2] "سيطرأ تغيير على %d مواقع:"
+msgstr[3] "سيطرأ تغيير على %d مواقع:"
+msgstr[4] "سيطرأ تغيير على %d مواقع:"
+msgstr[5] "سيطرأ تغيير على %d مواقع:"
+
+#: admin/network-page.php:347
+msgid "Setting"
+msgstr "الإعداد"
+
+#: admin/network-page.php:347
+msgid "Before"
+msgstr "قبل"
+
+#: admin/network-page.php:347
+msgid "After"
+msgstr "بعد"
+
+#: admin/network-page.php:360
+msgid "Apply"
+msgstr "تطبيق"
+
+#: admin/network-page.php:361
+msgid "Cancel"
+msgstr "إلغاء"
+
+#: admin/settings.php:104 admin/statistics-tab.php:119
+#: includes/languages.php:290 public/banner.php:702
+msgid "Accept all"
+msgstr "قبول الكل"
+
+#: admin/settings.php:105 admin/statistics-tab.php:120
+#: includes/languages.php:294 public/banner.php:693
+msgid "Reject all"
+msgstr "رفض الكل"
+
+#: admin/settings.php:106 includes/languages.php:298 public/banner.php:696
+msgid "Manage preferences"
+msgstr "إدارة التفضيلات"
+
+#. translators: %s: WCAG contrast ratio, e.g. 3.1.
+#: admin/settings.php:108
+#, php-format
+msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
+msgstr ""
+"تباين منخفض (%s:1). احرص على نسبة لا تقل عن 4.5:1 للوفاء بمعيار WCAG AA."
+
+#. translators: %s: WCAG contrast ratio, e.g. 7.4.
+#: admin/settings.php:110
+#, php-format
+msgid "Good contrast (%s:1) — meets WCAG AA."
+msgstr "تباين جيد (%s:1) — يفي بمعيار WCAG AA."
+
+#: admin/settings.php:111
+msgid "Banner text on background"
+msgstr "نص الشريط فوق الخلفية"
+
+#: admin/settings.php:112
+msgid "Button text on Accept button"
+msgstr "نص زر القبول"
+
+#: admin/settings.php:113
+msgid "Button text on Reject button"
+msgstr "نص زر الرفض"
+
+#: admin/settings.php:114
+msgid "Colours meet WCAG AA accessibility"
+msgstr "الألوان تستوفي معيار إمكانية الوصول WCAG AA"
+
+#. translators: %s: number of colour pairs that fail the contrast check.
+#: admin/settings.php:116
+#, php-format
+msgid "Some colours have low contrast (%s) — see details."
+msgstr "بعض الألوان تباينها منخفض (%s) — اطّلع على التفاصيل."
+
+#: admin/settings.php:117
+msgid "Details"
+msgstr "التفاصيل"
+
+#: admin/settings.php:118
+msgid "Hide details"
+msgstr "إخفاء التفاصيل"
+
+#: admin/settings.php:119
+msgid ""
+"Apply this design preset? It will overwrite your current Design settings "
+"(you can still review before saving)."
+msgstr ""
+"هل تريد تطبيق إعداد التصميم المسبق هذا؟ سيؤدي ذلك إلى استبدال إعدادات "
+"التصميم الحالية لديك (لا يزال بإمكانك مراجعتها قبل الحفظ)."
+
+#: admin/settings.php:120
+msgid "Preset applied. Review the preview, then Save Changes to keep it."
+msgstr ""
+"تم تطبيق الإعداد المسبق. راجع المعاينة، ثم احفظ التغييرات للاحتفاظ به."
+
+#: admin/settings.php:146
+msgid "Full-width bar at the bottom, light and neutral."
+msgstr "شريط بعرض الصفحة في الأسفل، فاتح ومحايد."
+
+#: admin/settings.php:162
+msgid "Soft floating card in the bottom-right corner."
+msgstr "بطاقة عائمة ناعمة في الزاوية السفلية اليمنى."
+
+#: admin/settings.php:179
+msgid "Centered dialog with a dimmed overlay, dark theme."
+msgstr "نافذة حوارية في الوسط مع طبقة تعتيم ونسق داكن."
+
+#: admin/settings.php:195
+msgid "Slim, square bar pinned to the top of the page."
+msgstr "شريط نحيف بزوايا مربعة مثبت أعلى الصفحة."
+
+#: admin/settings.php:211
+msgid "Calm, low-contrast palette in a rounded corner box."
+msgstr "لوحة ألوان هادئة منخفضة التباين داخل صندوق بزوايا مستديرة."
+
+#: admin/settings.php:242 includes/competitors.php:203
+#: includes/consent-log.php:406 includes/feedback.php:35
+#: includes/i18n-ondemand.php:90 includes/import-export.php:22
+#: includes/import-export.php:50 includes/languages.php:529
+msgid "You do not have sufficient permissions to access this page."
+msgstr "ليس لديك الصلاحيات الكافية للوصول إلى هذه الصفحة."
+
+#: admin/settings.php:249
+msgid "General"
+msgstr "عام"
+
+#: admin/settings.php:250
+msgid "Design"
+msgstr "التصميم"
+
+#: admin/settings.php:252
+msgid "Blocking & Embeds"
+msgstr "الحظر والتضمينات"
+
+#: admin/settings.php:253
+msgid "Languages"
+msgstr "اللغات"
+
+#: admin/settings.php:254
+msgid "Consent Mode"
+msgstr "وضع الموافقة"
+
+#: admin/settings.php:255 admin/settings.php:411 includes/options.php:72
+#: includes/presets.php:213
+msgid "Statistics"
+msgstr "الإحصاءات"
+
+#: admin/settings.php:256
+msgid "Consent Log"
+msgstr "سجل الموافقات"
+
+#: admin/settings.php:257
+msgid "Feedback"
+msgstr "ملاحظات"
+
+#: admin/settings.php:258 includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "الأدوات"
+
+#: admin/settings.php:259
+msgid "About"
+msgstr "نبذة"
+
+#: admin/settings.php:275
+msgid ""
+"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
+"plugin helps with compliance but does not constitute legal advice."
+msgstr ""
+"قم بإعداد شريط موافقة ملفات تعريف الارتباط الخاص بـ GDPR/ePrivacy وGoogle "
+"Consent Mode v2. تساعد هذه الإضافة في الامتثال، لكنها لا تُعدّ مشورة "
+"قانونية."
+
+#: admin/settings.php:293
+msgid "Live preview (updates as you change Design and General settings):"
+msgstr ""
+"معاينة مباشرة (تُحدَّث أثناء تغيير إعدادات التصميم والإعدادات العامة):"
+
+#: admin/settings.php:295
+msgid "Preview device width"
+msgstr "عرض الجهاز في المعاينة"
+
+#: admin/settings.php:296 admin/settings.php:298 admin/statistics-tab.php:67
+msgid "Desktop"
+msgstr "سطح المكتب"
+
+#: admin/settings.php:300 admin/settings.php:302 admin/statistics-tab.php:68
+msgid "Tablet"
+msgstr "جهاز لوحي"
+
+#: admin/settings.php:304 admin/settings.php:306 admin/statistics-tab.php:69
+msgid "Mobile"
+msgstr "الجوال"
+
+#: admin/settings.php:330 includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "إمكانية الوصول"
+
+#: admin/settings.php:349
+msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
+msgstr ""
+"تلقائي حسب المنطقة (موافقة مسبقة في الاتحاد الأوروبي، وخيار الانسحاب في "
+"الولايات المتحدة، والباقي حسب الاختيار)"
+
+#: admin/settings.php:350
+msgid "Opt-in everywhere (GDPR — safest)"
+msgstr "الموافقة المسبقة في كل مكان (GDPR — الأكثر أمانًا)"
+
+#: admin/settings.php:351
+msgid "Opt-out everywhere (CCPA style)"
+msgstr "الانسحاب في كل مكان (بنمط CCPA)"
+
+#: admin/settings.php:352 admin/settings.php:1046
+msgid "Notice only"
+msgstr "إشعار فقط"
+
+#: admin/settings.php:359
+msgid ""
+"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
+"the safest opt-in model is used. No external geolocation API is called."
+msgstr ""
+"تُكتشف المنطقة من ترويسات CDN/الحافة (مثل Cloudflare). وعندما تكون غير "
+"معروفة، يُستخدم نموذج الموافقة المسبقة الأكثر أمانًا. لا تُستدعى أي واجهة "
+"برمجة تطبيقات خارجية لتحديد الموقع الجغرافي."
+
+#: admin/settings.php:363
+msgid "Privacy/Cookie policy URL"
+msgstr "رابط سياسة الخصوصية/ملفات تعريف الارتباط"
+
+#: admin/settings.php:372 includes/languages.php:283
+msgid "Banner title"
+msgstr "عنوان الشريط"
+
+#: admin/settings.php:378
+msgid "Leave empty to use the translated default."
+msgstr "اتركه فارغًا لاستخدام القيمة الافتراضية المترجمة."
+
+#: admin/settings.php:382 includes/languages.php:287
+msgid "Banner description"
+msgstr "وصف الشريط"
+
+#: admin/settings.php:387
+msgid ""
+"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
+"translated default."
+msgstr ""
+"يُسمح باستخدام HTML الأساسي: الروابط، والنص العريض، والمائل، وفواصل الأسطر. "
+"اتركه فارغًا لاستخدام الترجمة الافتراضية."
+
+#: admin/settings.php:391 admin/settings.php:1117
+msgid "Policy version"
+msgstr "إصدار السياسة"
+
+#: admin/settings.php:396
+msgid ""
+"Increase this number whenever your cookie policy changes. Visitors will be "
+"asked to consent again."
+msgstr ""
+"زد هذا الرقم كلما تغيرت سياسة ملفات تعريف الارتباط لديك. سيُطلب من الزوار "
+"الموافقة مرة أخرى."
+
+#: admin/settings.php:400
+msgid "Exclude pages/posts"
+msgstr "استبعاد الصفحات/المقالات"
+
+#: admin/settings.php:406
+msgid ""
+"Comma-separated page/post IDs where the banner should not be shown (e.g. "
+"landing pages)."
+msgstr ""
+"معرّفات الصفحات/المقالات التي لا ينبغي عرض الشريط فيها، مفصولة بفواصل (مثل "
+"صفحات الهبوط)."
+
+#: admin/settings.php:414
+msgid "Anonymous statistics"
+msgstr "إحصاءات مجهولة الهوية"
+
+#: admin/settings.php:420
+msgid ""
+"Collect anonymous statistics (how many visitors accept, reject or open "
+"preferences). Fully aggregated and cookieless — no IP address or personal "
+"data is stored. Shown in the Statistics tab."
+msgstr ""
+"جمع إحصاءات مجهولة المصدر (عدد الزوار الذين يوافقون أو يرفضون أو يفتحون "
+"التفضيلات). بيانات مجمعة بالكامل وبدون ملفات تعريف ارتباط — لا يتم تخزين "
+"عنوان IP أو أي بيانات شخصية. تُعرض في علامة التبويب الإحصاءات."
+
+#: admin/settings.php:425
+msgid "Benchmark sharing"
+msgstr "مشاركة المقارنة المعيارية"
+
+#: admin/settings.php:430
+msgid ""
+"Share anonymous statistics to help improve the plugin — and see how your "
+"accept rate compares to the average. Off by default. Sends only aggregated "
+"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
+"a week."
+msgstr ""
+"شارك إحصاءات مجهولة الهوية للمساعدة في تحسين الإضافة — ولمعرفة كيف يُقارن "
+"معدل القبول لديك بالمتوسط. معطّل افتراضيًا. يرسل فقط أرقامًا مجمّعة ونطاق "
+"موقعك (وليس عناوين IP للزوار أبدًا) إلى بوابة Lynbro، مرة واحدة في الأسبوع."
+
+#: admin/settings.php:442
+msgid "Design presets"
+msgstr "الإعدادات المسبقة للتصميم"
+
+#: admin/settings.php:443
+msgid ""
+"One-click starting points. Applying a preset fills the Design fields below "
+"and updates the live preview — review it, then Save Changes to keep it."
+msgstr ""
+"نقاط انطلاق بنقرة واحدة. يؤدي تطبيق إعداد مسبق إلى ملء حقول التصميم أدناه "
+"وتحديث المعاينة المباشرة — راجعه، ثم احفظ التغييرات للاحتفاظ به."
+
+#: admin/settings.php:462
+msgid "Floating box (corner)"
+msgstr "مربع عائم (في الزاوية)"
+
+#: admin/settings.php:463
+msgid "Center modal (with overlay)"
+msgstr "نافذة منبثقة وسطية (مع طبقة تعتيم)"
+
+#: admin/settings.php:473
+msgid "Box corner"
+msgstr "زاوية الصندوق"
+
+#: admin/settings.php:478 admin/settings.php:644
+msgid "Bottom right"
+msgstr "أسفل اليمين"
+
+#: admin/settings.php:479 admin/settings.php:645
+msgid "Bottom left"
+msgstr "أسفل اليسار"
+
+#: admin/settings.php:480 admin/settings.php:646
 msgid "Top right"
 msgstr "أعلى اليمين"
 
-#. translators: %d: total number of consent records.
-msgid "Total records: %d (showing the 50 most recent)."
-msgstr "إجمالي السجلات: %d (عرض أحدث 50 سجلًا)."
+#: admin/settings.php:481 admin/settings.php:647
+msgid "Top left"
+msgstr "أعلى اليسار"
 
+#: admin/settings.php:488
+msgid "Used only when Position is \"Floating box\"."
+msgstr "يُستخدم فقط عندما يكون الموضع \"صندوق عائم\"."
+
+#: admin/settings.php:492
+msgid "Theme"
+msgstr "القالب"
+
+#: admin/settings.php:499
+msgid "Auto (follow visitor’s system)"
+msgstr "تلقائي (يتبع نظام الزائر)"
+
+#: admin/settings.php:500
+msgid ""
+"Like the site (theme colours, font and corners; light and dark from the "
+"theme)"
+msgstr ""
+"مطابقة الموقع (ألوان القالب والخط والزوايا؛ الفاتح والداكن حسب القالب)"
+
+#: admin/settings.php:507
+msgid ""
+"Auto uses the light colors by default and the dark colors when the visitor’s"
+" device prefers a dark color scheme."
+msgstr ""
+"يستخدم الوضع التلقائي الألوان الفاتحة افتراضيًا والألوان الداكنة عندما يفضّل"
+" جهاز الزائر نسق ألوان داكنًا."
+
+#: admin/settings.php:511
+msgid "Banner max width (px)"
+msgstr "الحد الأقصى لعرض الشريط (بكسل)"
+
+#: admin/settings.php:516
+msgid ""
+"Maximum width of the floating box and center modal. Set 0 to use the "
+"default."
+msgstr ""
+"الحد الأقصى لعرض المربع العائم والنافذة المنبثقة الوسطية. اضبطه على 0 "
+"لاستخدام القيمة الافتراضية."
+
+#: admin/settings.php:520
+msgid "Corner radius (px)"
+msgstr "نصف قطر الزاوية (بكسل)"
+
+#: admin/settings.php:525
+msgid ""
+"Rounding of the banner, box and modal corners. Set 0 to use the default."
+msgstr ""
+"استدارة زوايا الشريط والمربع والنافذة المنبثقة. اضبط القيمة على 0 لاستخدام "
+"الإعداد الافتراضي."
+
+#: admin/settings.php:529
+msgid "Button corner radius (px)"
+msgstr "استدارة زوايا الأزرار (بكسل)"
+
+#: admin/settings.php:534
+msgid ""
+"-1 follows the banner (or the theme's buttons with the \"Like the site\" "
+"scheme)."
+msgstr ""
+"القيمة -1 تتبع اللافتة (أو أزرار القالب عند اختيار مخطط «مثل الموقع»)."
+
+#: admin/settings.php:548
+msgid "Phones"
+msgstr "الهواتف"
+
+#: admin/settings.php:552
+msgid "Compact: about a fifth of the screen, Decline and Allow side by side"
+msgstr "مصغّر: نحو خُمس الشاشة، مع زرَي «رفض» و«السماح» جنبًا إلى جنب"
+
+#: admin/settings.php:556
+msgid "Edge offset (px)"
+msgstr "إزاحة الحافة (بكسل)"
+
+#: admin/settings.php:561
+msgid "Gap from the screen edges for the floating box layout."
+msgstr "الهامش عن حواف الشاشة في تخطيط الصندوق العائم."
+
+#: admin/settings.php:565
+msgid "Stacking (z-index base)"
+msgstr "التراص (أساس z-index)"
+
+#: admin/settings.php:570
+msgid ""
+"Base z-index for the banner, overlay, modal and floating button. Increase it"
+" if another element covers the banner; lower it if the banner covers "
+"something it should not."
+msgstr ""
+"قيمة z-index الأساسية للشريط، والتراكب، والنافذة المنبثقة، والزر العائم. "
+"زدها إذا كان عنصر آخر يغطي الشريط؛ وخفّضها إذا كان الشريط يغطي شيئًا لا "
+"ينبغي أن يغطيه."
+
+#: admin/settings.php:575
+msgid "Light colors"
+msgstr "ألوان فاتحة"
+
+#: admin/settings.php:579 admin/settings.php:604
+msgid "Banner background"
+msgstr "خلفية الشريط"
+
+#: admin/settings.php:580 admin/settings.php:605
+msgid "Text color"
+msgstr "لون النص"
+
+#: admin/settings.php:581 admin/settings.php:606 includes/languages.php:291
+msgid "Accept button"
+msgstr "زر القبول"
+
+#: admin/settings.php:582 admin/settings.php:607 includes/languages.php:295
+msgid "Reject button"
+msgstr "زر الرفض"
+
+#: admin/settings.php:600
+msgid "Dark colors"
+msgstr "ألوان داكنة"
+
+#: admin/settings.php:625
+msgid "Floating settings button"
+msgstr "زر الإعدادات العائم"
+
+#: admin/settings.php:626
+msgid ""
+"A small icon-only button that lets visitors reopen the cookie settings after"
+" they have made a choice. It is automatically hidden while the banner or "
+"preferences dialog is open."
+msgstr ""
+"زر صغير بأيقونة فقط يتيح للزوار إعادة فتح إعدادات ملفات تعريف الارتباط بعد "
+"أن يحدّدوا اختيارهم. يُخفى تلقائيًا أثناء فتح الشريط أو مربع حوار التفضيلات."
+
+#: admin/settings.php:629
+msgid "Visibility"
+msgstr "الظهور"
+
+#: admin/settings.php:633
+msgid "Show floating settings button on the site"
+msgstr "إظهار زر الإعدادات العائم على الموقع"
+
+#: admin/settings.php:635
 msgid ""
 "Unchecking this hides the floating button completely — visitors will not see"
 " a way to reopen their cookie settings (unless you add the "
@@ -988,16 +1066,75 @@ msgstr ""
 "لإعادة فتح إعدادات ملفات تعريف الارتباط لديهم (إلا إذا أضفت الكود القصير "
 "[lynbro_cookie_settings] في مكان ما)."
 
-msgid "Updates"
-msgstr "التحديثات"
+#: admin/settings.php:657
+msgid "Shape"
+msgstr "الشكل"
 
+#: admin/settings.php:662
+msgid "Round"
+msgstr "دائري"
+
+#: admin/settings.php:663
+msgid "Rounded"
+msgstr "مستدير الزوايا"
+
+#: admin/settings.php:664
+msgid "Square"
+msgstr "مربع"
+
+#: admin/settings.php:674
+msgid "Size (px)"
+msgstr "الحجم (بكسل)"
+
+#: admin/settings.php:679
+msgid "Width and height of the button (24–96). Default is 40."
+msgstr "عرض وارتفاع الزر (24–96). الافتراضي هو 40."
+
+#: admin/settings.php:683
+msgid "Offset from corner (px)"
+msgstr "الإزاحة من الزاوية (px)"
+
+#: admin/settings.php:685
+msgid "Horizontal"
+msgstr "أفقي"
+
+#: admin/settings.php:689
+msgid "Vertical"
+msgstr "عمودي"
+
+#: admin/settings.php:696
+msgid "Background color"
+msgstr "لون الخلفية"
+
+#: admin/settings.php:703
+msgid "Leave empty to use the Accept button color."
+msgstr "اتركه فارغًا لاستخدام لون زر القبول."
+
+#: admin/settings.php:707
+msgid "Icon color"
+msgstr "لون الأيقونة"
+
+#: admin/settings.php:714
+msgid "Leave empty to use the Button text color."
+msgstr "اتركه فارغًا لاستخدام لون نص الزر."
+
+#: admin/settings.php:718
+msgid "Opacity"
+msgstr "العتامة"
+
+#: admin/settings.php:723
 msgid ""
-"Updates are delivered automatically through WordPress.org — there is no "
-"custom updater and the free version never phones home."
+"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
+"focus. Default is 0.55."
 msgstr ""
-"تُوفَّر التحديثات تلقائيًا عبر WordPress.org — لا يوجد مُحدِّث مخصّص، "
-"والإصدار المجاني لا يتصل أبدًا بخادم خارجي."
+"الشفافية في الوضع العادي (0.2–1.0). يصبح الزر معتمًا بالكامل عند التحويم أو "
+"التركيز. القيمة الافتراضية 0.55."
 
+#: admin/settings.php:727
+msgid "Accessible label"
+msgstr "تسمية إمكانية الوصول"
+
+#: admin/settings.php:733
 msgid ""
 "Used as the tooltip and screen-reader label. Leave empty for the translated "
 "default."
@@ -1005,695 +1142,80 @@ msgstr ""
 "يُستخدم كتلميح أداة وكتسمية لقارئ الشاشة. اتركه فارغًا لاستخدام القيمة "
 "الافتراضية المترجمة."
 
-msgid "Used only when Position is \"Floating box\"."
-msgstr "يُستخدم فقط عندما يكون الموضع \"صندوق عائم\"."
+#: admin/settings.php:737
+msgid "Icon"
+msgstr "أيقونة"
 
+#: admin/settings.php:741
 msgid ""
-"Used to track visitors across websites to display relevant advertising and "
-"measure campaign effectiveness."
+"Show the cookie icon (recommended). When off, the accessible label is shown "
+"as a small text button instead."
 msgstr ""
-"يُستخدم لتتبع الزوار عبر المواقع لعرض إعلانات ذات صلة وقياس فعالية الحملات."
+"إظهار أيقونة ملفات تعريف الارتباط (موصى به). عند إيقافها، تُعرض تسمية "
+"إمكانية الوصول بدلًا من ذلك كزر نصي صغير."
 
-msgid "Version & updates"
-msgstr "الإصدار والتحديثات"
-
-msgid "Vertical"
-msgstr "عمودي"
-
-msgid "View changelog"
-msgstr "عرض سجل التغييرات"
-
-msgid "Visibility"
-msgstr "الظهور"
-
-msgid "Visit Lynbro"
-msgstr "زُر Lynbro"
-
-msgid "WP Consent API"
-msgstr "WP Consent API"
-
+#: admin/settings.php:750
 msgid ""
-"We detected a Global Privacy Control signal and automatically opted you out "
-"of non-essential cookies."
+"Necessary cookies are always active and cannot be disabled. Choose which "
+"optional categories visitors can control."
 msgstr ""
-"اكتشفنا إشارة Global Privacy Control واستبعدناك تلقائيًا من ملفات تعريف "
-"الارتباط غير الأساسية."
+"ملفات تعريف الارتباط الضرورية تكون نشطة دائمًا ولا يمكن تعطيلها. اختر الفئات"
+" الاختيارية التي يمكن للزوار التحكم فيها."
 
+#: admin/settings.php:753
+msgid "Which categories"
+msgstr "الفئات التي"
+
+#: admin/settings.php:756
+msgid "The ones ticked below"
+msgstr "تم تحديدها أدناه"
+
+#: admin/settings.php:765
+msgid "Found on this site:"
+msgstr "ما تم العثور عليه في هذا الموقع:"
+
+#: admin/settings.php:765
+msgid "nothing that needs consent"
+msgstr "لا شيء يتطلب الموافقة"
+
+#: admin/settings.php:772
+msgid "Plugin default or your own"
+msgstr "الإعداد الافتراضي للإضافة أو إعدادك الخاص"
+
+#: admin/settings.php:784 includes/languages.php:318 public/banner.php:682
+msgid "Always on"
+msgstr "مفعّل دائمًا"
+
+#: admin/settings.php:792
+msgid "Enable this category"
+msgstr "فعّل هذه الفئة"
+
+#: admin/settings.php:806
+msgid "Automatic tracker blocking"
+msgstr "حظر أدوات التتبع تلقائيًا"
+
+#: admin/settings.php:810
 msgid ""
-"We use cookies to enhance your browsing experience, serve personalized "
-"content and analyze our traffic. You can accept all cookies, reject non-"
-"essential ones, or manage your preferences."
+"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
+"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
 msgstr ""
-"نستخدم ملفات تعريف الارتباط لتحسين تجربة تصفحك، وتقديم محتوى مخصص، وتحليل "
-"حركة الزيارات لدينا. يمكنك قبول جميع ملفات تعريف الارتباط، أو رفض غير "
-"الأساسية منها، أو إدارة تفضيلاتك."
+"حظر أدوات التتبع المعروفة التابعة لجهات خارجية تلقائيًا (Google Analytics "
+"وGTM وMeta Pixel وHotjar وClarity والمزيد) إلى أن تُمنح الموافقة للفئة "
+"المطابقة."
 
-msgid "We value your privacy"
-msgstr "نقدّر خصوصيتك"
-
-msgid "Width and height of the button (24–96). Default is 40."
-msgstr "عرض وارتفاع الزر (24–96). الافتراضي هو 40."
-
-msgid "Windows"
-msgstr "ويندوز"
-
-msgid "Write a review"
-msgstr "اكتب مراجعة"
-
-msgid "Yesterday"
-msgstr "أمس"
-
-msgid "You can still block your own scripts manually:"
-msgstr "لا يزال بإمكانك حظر النصوص البرمجية الخاصة بك يدويًا:"
-
-msgid "You do not have sufficient permissions to access this page."
-msgstr "ليس لديك الصلاحيات الكافية للوصول إلى هذه الصفحة."
-
-#. translators: 1: this site's accept rate, 2: the average accept rate across
-#. opted-in sites.
+#: admin/settings.php:812
 msgid ""
-"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
-" sites is %2$s%%."
+"This complements manual script marking. All detection is local; no external "
+"request is made."
 msgstr ""
-"معدل القبول لديك خلال آخر 7 أيام هو %1$s%%. المتوسط عبر المواقع التي اختارت "
-"الاشتراك هو %2$s%%."
+"هذا يكمل وسم البرامج النصية يدويًا. كل عمليات الاكتشاف محلية؛ ولا يتم إرسال "
+"أي طلب خارجي."
 
-msgid "Your consent banner is live"
-msgstr "شريط الموافقة لديك نشط"
-
-msgid "Your email (optional)"
-msgstr "بريدك الإلكتروني (اختياري)"
-
-#. translators: %s: link to the portal privacy/terms page.
-msgid ""
-"Your message, the plugin version and your site domain are sent to the Lynbro"
-" portal. See our %s."
-msgstr ""
-"يتم إرسال رسالتك، وإصدار الإضافة، ونطاق موقعك إلى بوابة Lynbro. راجع %s."
-
-msgid "\"Read more\" link"
-msgstr "رابط \"اقرأ المزيد\""
-
-msgid "iOS"
-msgstr "iOS"
-
-msgid "macOS"
-msgstr "macOS"
-
-msgid "site language"
-msgstr "لغة الموقع"
-
-msgid ""
-"Preparing your language… This can take about a minute the first time. It "
-"will be added automatically — you can keep working."
-msgstr ""
-"جارٍ إعداد لغتك… قد يستغرق ذلك نحو دقيقة في المرة الأولى. ستتم إضافتها "
-"تلقائيًا — يمكنك مواصلة العمل."
-
-#. %s: comma-separated list of language names.
-msgid "Language ready and activated: %s"
-msgstr "اللغة جاهزة وتم تفعيلها: %s"
-
-#. %s: comma-separated list of language names.
-msgid "Could not prepare: %s. Please try again later."
-msgstr "تعذّر الإعداد: %s. يُرجى المحاولة مرة أخرى لاحقًا."
-
-msgid "Accessibility"
-msgstr "إمكانية الوصول"
-
-msgid ""
-"Apply this design preset? It will overwrite your current Design settings "
-"(you can still review before saving)."
-msgstr ""
-"هل تريد تطبيق إعداد التصميم المسبق هذا؟ سيؤدي ذلك إلى استبدال إعدادات "
-"التصميم الحالية لديك (لا يزال بإمكانك مراجعتها قبل الحفظ)."
-
-msgid "Calm, low-contrast palette in a rounded corner box."
-msgstr "لوحة ألوان هادئة منخفضة التباين داخل صندوق بزوايا مستديرة."
-
-msgid "Centered dialog with a dimmed overlay, dark theme."
-msgstr "نافذة حوارية في الوسط مع طبقة تعتيم ونسق داكن."
-
-msgid "Colours meet WCAG AA accessibility"
-msgstr "الألوان تستوفي معيار إمكانية الوصول WCAG AA"
-
-msgid "Design presets"
-msgstr "الإعدادات المسبقة للتصميم"
-
-msgid "Details"
-msgstr "التفاصيل"
-
-msgid "Full-width bar at the bottom, light and neutral."
-msgstr "شريط بعرض الصفحة في الأسفل، فاتح ومحايد."
-
-msgid "Hide details"
-msgstr "إخفاء التفاصيل"
-
-msgid ""
-"One-click starting points. Applying a preset fills the Design fields below "
-"and updates the live preview — review it, then Save Changes to keep it."
-msgstr ""
-"نقاط انطلاق بنقرة واحدة. يؤدي تطبيق إعداد مسبق إلى ملء حقول التصميم أدناه "
-"وتحديث المعاينة المباشرة — راجعه، ثم احفظ التغييرات للاحتفاظ به."
-
-msgid "Preset applied. Review the preview, then Save Changes to keep it."
-msgstr ""
-"تم تطبيق الإعداد المسبق. راجع المعاينة، ثم احفظ التغييرات للاحتفاظ به."
-
-msgid "Preview device width"
-msgstr "عرض الجهاز في المعاينة"
-
-msgid "Slim, square bar pinned to the top of the page."
-msgstr "شريط نحيف بزوايا مربعة مثبت أعلى الصفحة."
-
-msgid "Soft floating card in the bottom-right corner."
-msgstr "بطاقة عائمة ناعمة في الزاوية السفلية اليمنى."
-
-msgid "Some colours have low contrast (%s) — see details."
-msgstr "بعض الألوان تباينها منخفض (%s) — اطّلع على التفاصيل."
-
-msgid "\"Always on\" badge on necessary cookies"
-msgstr "شارة \"دائمًا مفعّل\" على ملفات تعريف الارتباط الضرورية"
-
-msgid "Our plugins"
-msgstr "إضافاتنا"
-
-msgid "Insufficient permissions."
-msgstr "صلاحيات غير كافية."
-
-msgid "Lynbro plugins"
-msgstr "إضافات Lynbro"
-
-msgid ""
-"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
-" credits, your data stays on your site."
-msgstr ""
-"إضافات ووردبريس سخية وتركز على الخصوصية — صُممت في الدنمارك. نواة مجانية، "
-"بدون إشعارات، بياناتك تبقى في موقعك."
-
-msgid "More from Lynbro"
-msgstr "المزيد من Lynbro"
-
-msgid ""
-"The rest of the suite. What is already on this site is marked; nothing "
-"installs without you asking for it."
-msgstr ""
-"باقي المجموعة. ما هو موجود في هذا الموقع محدد؛ لا يتم تثبيت أي شيء دون طلبك."
-
-msgid "Active"
-msgstr "نشط"
-
-msgid "Installed"
-msgstr "مثبّت"
-
-msgid "On WordPress.org"
-msgstr "على WordPress.org"
-
-msgid "Coming soon"
-msgstr "قريبًا"
-
-msgid "Activate"
-msgstr "تفعيل"
-
-msgid "Install now"
-msgstr "ثبّت الآن"
-
-msgid "View on WordPress.org"
-msgstr "عرض على WordPress.org"
-
-msgid "Learn more"
-msgstr "اعرف المزيد"
-
-msgid "About Lynbro"
-msgstr "عن Lynbro"
-
-msgid ""
-"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
-"free cores — no credits, no paywalls on the essentials, your data on your "
-"own site. Made in Denmark."
-msgstr ""
-"Lynbro تصنع إضافات ووردبريس مجانية حقًا وتركز على الخصوصية مع نواة مجانية "
-"سخية — بدون إشعارات، لا حواجز دفع على الأساسيات، وبياناتك تبقى في موقعك. "
-"صُنع في الدنمارك."
-
-msgid "Suggest a feature or report a bug"
-msgstr "اقترح ميزة أو أبلغ عن خطأ"
-
-msgid ""
-"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
-"nothing is sent from your site."
-msgstr ""
-"الملاحظات تفتح خارطة الطريق العامة على plugins.lynbro.dk في تبويب جديد — لا "
-"يتم إرسال أي شيء من موقعك."
-
-msgid ""
-"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
-" this site)."
-msgstr ""
-"مكونات Lynbro المشتركة v%1$s، مقدمة من %2$s (أحدث من %3$d إصدار في هذا "
-"الموقع)."
-
-msgid "Is %s doing its job?"
-msgstr "هل يقوم %s بعمله؟"
-
-msgid ""
-"You have used it for a couple of weeks now. If it works for you, a short "
-"review on WordPress.org helps other site owners find it — honest ones, "
-"critical ones included."
-msgstr ""
-"لقد استخدمته لبضعة أسابيع الآن. إذا كان يعمل معك، مراجعة قصيرة على "
-"WordPress.org تساعد أصحاب المواقع الآخرين في العثور عليه — حتى المراجعات "
-"الصادقة أو النقدية."
-
-msgid ""
-"You have used it for a couple of weeks now. If it works for you — or if "
-"something is missing — tell us on our public roadmap. That is how we decide "
-"what to build next."
-msgstr ""
-"لقد استخدمته لبضعة أسابيع الآن. إذا كان يعمل معك — أو إذا كان هناك شيء ناقص "
-"— أخبرنا على خارطة الطريق العامة. هكذا نقرر ما نبنيه لاحقًا."
-
-msgid "(opens in a new tab)"
-msgstr "(يفتح في تبويب جديد)"
-
-msgid "Share feedback"
-msgstr "شارك ملاحظاتك"
-
-msgid "Maybe later"
-msgstr "ربما لاحقًا"
-
-msgid "Don't ask again"
-msgstr "لا تسأل مرة أخرى"
-
-msgid "Something not working? Ask for help"
-msgstr "هناك مشكلة؟ اطلب المساعدة"
-
-msgid "WooCommerce is active"
-msgstr "WooCommerce نشط"
-
-msgid "a form plugin is active"
-msgstr "إضافة نماذج نشطة"
-
-msgid "the site is set up for Denmark"
-msgstr "الموقع مضبوط للدنمارك"
-
-msgid "comments are open"
-msgstr "التعليقات مفتوحة"
-
-msgid "tracking tags are active"
-msgstr "وسوم التتبع نشطة"
-
-msgid "visitors can create accounts"
-msgstr "يمكن للزوار إنشاء حسابات"
-
-msgid "Suggested because %l."
-msgstr "مقترح لأن %l."
-
-msgid "Suggested for this site"
-msgstr "مقترح لهذا الموقع"
-
-msgid "Hide suggestions"
-msgstr "إخفاء الاقتراحات"
-
-msgid ""
-"Other Lynbro plugins that fit what this site uses. Nothing is installed "
-"unless you click."
-msgstr ""
-"إضافات Lynbro الأخرى التي تناسب استخدام هذا الموقع. لا يتم تثبيت أي شيء إلا "
-"إذا نقرت."
-
-msgid "All Lynbro plugins"
-msgstr "جميع إضافات Lynbro"
-
-msgid ""
-"Picked from what this site already uses — read on this site, nothing is sent"
-" anywhere."
-msgstr ""
-"مختار مما يستخدمه هذا الموقع بالفعل — يُقرأ على هذا الموقع، ولا يُرسل أي شيء"
-" لأي مكان."
-
-msgid ""
-"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
-"defaults. 100% local — nothing leaves your site."
-msgstr ""
-"صدّر إعدادات هذه الإضافة كنسخة احتياطية JSON، أو أعد ضبطها للإعدادات "
-"الافتراضية. محلي 100٪ — لا شيء يغادر موقعك."
-
-msgid "Reset all settings to defaults?"
-msgstr "هل تريد إعادة جميع الإعدادات إلى الوضع الافتراضي؟"
-
-msgid "Reset to defaults"
-msgstr "إعادة الضبط للإعدادات الافتراضية"
-
-msgid "Lynbro Cookie Consent"
-msgstr "موافقة ملفات تعريف الارتباط Lynbro"
-
-msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
-msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
-
-msgid ""
-"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
-" and Google Consent Mode v2 ready, with no pageview limits."
-msgstr ""
-"لافتة موافقة ملفات تعريف الارتباط مجانية ومتعددة اللغات وقابلة للتخصيص "
-"بالكامل — متوافقة مع GDPR/ePrivacy ووضع موافقة Google v2، بدون حدود لعدد "
-"المشاهدات."
-
-msgid "Lynbro"
-msgstr "Lynbro"
-
-msgid "https://lynbro.dk"
-msgstr "https://lynbro.dk"
-
-msgid "Image Optimizer"
-msgstr "محسن الصور"
-
-msgid ""
-"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
-"all on your own server."
-msgstr ""
-"حوّل الصور إلى WebP وAVIF، واضبط حجم الصور الكبيرة وحمّلها بشكل كسول — كل "
-"ذلك على خادمك الخاص."
-
-msgid "AI Studio"
-msgstr "استوديو الذكاء الاصطناعي"
-
-msgid ""
-"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
-" credits in between."
-msgstr ""
-"اكتب واصنع الرسوم التوضيحية للمشاركات باستخدام الذكاء الاصطناعي عبر مفتاح "
-"OpenAI الخاص بك — بتكلفة مباشرة، دون وسطاء."
-
-msgid "Analytics"
-msgstr "التحليلات"
-
-msgid ""
-"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
-"your database."
-msgstr ""
-"تحليلات مستضافة ذاتياً بدون ملفات تعريف الارتباط مع مسارات التحويل. بيانات "
-"الزوار لا تغادر قاعدة بياناتك."
-
-msgid "Tags"
-msgstr "الوسوم"
-
-msgid ""
-"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
-"waits for consent."
-msgstr ""
-"GA4، مدير العلامات، إعلانات Google، Meta Pixel والمزيد بدون كود — كل وسم "
-"ينتظر الموافقة."
-
-msgid "Forms"
-msgstr "النماذج"
-
-msgid ""
-"Forms with entries saved for free and no cap, conditional logic checked "
-"server-side, and signed webhooks."
-msgstr ""
-"نماذج مع حفظ الإدخالات مجاناً وبدون حد، منطق شرطي يُفحص على الخادم، "
-"وwebhooks موقعة."
-
-msgid "Verify"
-msgstr "التحقق"
-
-msgid ""
-"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
-" one-time code by e-mail or SMS."
-msgstr ""
-"التقاط أخطاء كتابة نطاقات البريد الإلكتروني وأرقام الهواتف غير الصحيحة، "
-"وتأكيدها برمز لمرة واحدة عبر البريد الإلكتروني أو الرسائل القصيرة."
-
-msgid "Cache"
-msgstr "التخزين المؤقت"
-
-msgid ""
-"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
-"every purge verified against the cache itself."
-msgstr ""
-"تطهير موثوق لذاكرة تخزين FastCGI على nginx وذاكرة Redis، مع التحقق من كل "
-"تطهير مقابل التخزين نفسه."
-
-msgid "Translate"
-msgstr "الترجمة"
-
-msgid ""
-"Run your site in several languages, with machine translation on your own "
-"OpenAI key — nothing metered, nothing sold by the word."
-msgstr ""
-"شغّل موقعك بعدة لغات مع الترجمة الآلية عبر مفتاح OpenAI الخاص بك — لا قيود، "
-"ولا بيع بالكلمة."
-
-msgid "Shield"
-msgstr "الدرع"
-
-msgid ""
-"Security headers, HTTPS with HSTS, a small firewall against injection probes"
-" and the hardening switches every site needs."
-msgstr ""
-"رؤوس أمان، HTTPS مع HSTS، جدار حماية صغير ضد محاولات الحقن ومفاتيح تقوية "
-"يحتاجها كل موقع."
-
-msgid "Anti-Spam"
-msgstr "مكافحة البريد المزعج"
-
-msgid ""
-"Spam checks that run on your own server. No account, no subscription, every "
-"block says why — and a held message is never lost."
-msgstr ""
-"فحوصات البريد المزعج تعمل على خادمك الخاص. لا حساب، لا اشتراك، كل حظر يوضح "
-"السبب — ولا تُفقد أي رسالة معلقة."
-
-msgid "Login Guard"
-msgstr "حارس تسجيل الدخول"
-
-msgid ""
-"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
-" three ways back in."
-msgstr ""
-"انقل wp-login.php، حد من محاولات الدخول الفاشلة وأضف مصادقة ثنائية عبر "
-"التطبيق — مع ثلاث طرق لاستعادة الوصول."
-
-msgid ""
-"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
-" button and 35 languages."
-msgstr ""
-"لافتة GDPR وePrivacy مع وضع الموافقة v2، وزر رفض بارز بنفس الوضوح و35 لغة."
-
-msgid "Activity Log"
-msgstr "سجل النشاط"
-
-msgid ""
-"Who did what, when and from where — written down on your own server, "
-"searchable, exportable, and deleted on your schedule."
-msgstr ""
-"من فعل ماذا ومتى ومن أين — يُسجل على خادمك الخاص، قابل للبحث والتصدير والحذف"
-" حسب جدولك."
-
-msgid "Data Retention"
-msgstr "الاحتفاظ بالبيانات"
-
-msgid ""
-"Find where personal data actually sits in your database, then delete it on a"
-" schedule — with a dry run before every deletion."
-msgstr ""
-"اعثر على مكان وجود البيانات الشخصية فعلياً في قاعدة بياناتك، ثم احذفها حسب "
-"جدول — مع تجربة جافة قبل كل حذف."
-
-msgid ""
-"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
-"overlay, no page limit."
-msgstr ""
-"افحص كل صفحة وفق معيار WCAG 2.2 AA وأصلح ما يمكن إصلاحه بأمان. لا تراكب، ولا"
-" حد للصفحات."
-
-msgid "SEO"
-msgstr "تحسين محركات البحث"
-
-msgid ""
-"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
-"phones home."
-msgstr ""
-"تحسين محركات بحث بسيط مع مخطط LocalBusiness مجاني، وخرائط مواقع وبطاقات "
-"اجتماعية. لا إرسال بيانات."
-
-msgid "SMTP Mailer"
-msgstr "مرسل البريد SMTP"
-
-msgid ""
-"WordPress email through your own SMTP server — with an email log, resend, a "
-"backup connection and failure alerts."
-msgstr ""
-"بريد ووردبريس عبر خادم SMTP الخاص بك — مع سجل بريد، إعادة إرسال، اتصال "
-"احتياطي وتنبيهات فشل."
-
-msgid "Social Feed"
-msgstr "تغذية اجتماعية"
-
-msgid ""
-"An Instagram feed on your site without a Meta token stored in WordPress."
-msgstr "تغذية إنستغرام على موقعك بدون تخزين رمز Meta في ووردبريس."
-
-msgid "Reviews Cache"
-msgstr "ذاكرة تقييمات"
-
-msgid "Show your Google reviews without putting an API key in WordPress."
-msgstr "اعرض تقييمات Google الخاصة بك بدون وضع مفتاح API في ووردبريس."
-
-msgid "Links"
-msgstr "الروابط"
-
-msgid ""
-"Find broken links and manage redirects on your own server, with the reason "
-"for every verdict."
-msgstr ""
-"اعثر على الروابط المعطلة وادِر التحويلات على خادمك الخاص، مع سبب كل قرار."
-
-msgid "Danadresse Autofill"
-msgstr "Danadresse Autofill"
-
-msgid ""
-"Danish address autocomplete and validation for WooCommerce, WPForms, "
-"Gravity, Fluent, Formidable and EDD."
-msgstr ""
-"إكمال وتحقق تلقائي للعناوين الدانماركية في WooCommerce وWPForms وGravity "
-"وFluent وFormidable وEDD."
-
-msgid "Soge Lookup"
-msgstr "بحث Soge"
-
-msgid ""
-"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
-"number."
-msgstr ""
-"ابحث عن المركبات الدنماركية (DMR) والشركات (CVR) باستخدام رقم اللوحة أو رقم "
-"الهيكل (VIN) أو رقم CVR."
-
-msgid "CVR Checkout"
-msgstr "إتمام شراء CVR"
-
-msgid ""
-"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
-" validation and an EAN/GLN field."
-msgstr ""
-"إتمام شراء بين الشركات في الدنمارك لـ WooCommerce: تعبئة تلقائية لبيانات "
-"الشركة باستخدام CVR، والتحقق من CVR/رقم ضريبة القيمة المضافة الأوروبي "
-"(VIES)، وحقل EAN/GLN."
-
-msgid "Danish Shipping"
-msgstr "الشحن في الدنمارك"
-
-msgid ""
-"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
-"checkout, plus clean shipping methods."
-msgstr ""
-"اختيار مجاني لنقطة استلام PostNord وGLS Denmark عند إتمام الشراء في "
-"WooCommerce، بالإضافة إلى طرق شحن واضحة."
-
-msgid "API Auth"
-msgstr "مصادقة API"
-
-msgid ""
-"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
-"and a journal of refusals."
-msgstr ""
-"رموز ويب JSON لواجهة REST API يمكنك إبطالها فعليًا، مع نطاقات وسجل لعمليات "
-"الرفض."
-
-msgid ""
-"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
-"categories can be brought over. The banner texts here start from Lynbro's "
-"own, translated defaults."
-msgstr ""
-"يحتفظ Cookiebot بنصوص اللافتة في حسابك على Cookiebot، لذا لا يمكن استيراد "
-"سوى الفئات. أما نصوص اللافتة هنا فتبدأ من النصوص الافتراضية المترجمة الخاصة "
-"بـ Lynbro."
-
-msgid ""
-"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
-"categories map to Preferences, Statistics and Marketing; set your texts on "
-"the Languages tab."
-msgstr ""
-"يحتفظ Borlabs Cookie بإعداداته بتنسيقه الخاص، ولا تتم قراءتها. تُطابق فئاته "
-"مع التفضيلات والإحصاءات والتسويق؛ اضبط النصوص في علامة تبويب اللغات."
-
-msgid "%s is active, so Lynbro Cookie Consent stays silent."
-msgstr "%s نشط، لذلك يلتزم Lynbro Cookie Consent الصمت."
-
-msgid ""
-"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
-"keeps no consent records while the other plugin is active."
-msgstr ""
-"يرى الزوار لافتة واحدة، لا لافتتين: لا تُعرض لافتتنا، ولا تحظر أي نصوص "
-"برمجية، ولا تحتفظ بسجلات الموافقة أثناء نشاط الإضافة الأخرى."
-
-msgid "See what can be brought over"
-msgstr "اطّلع على ما يمكن استيراده"
-
-msgid "Banner texts in: %s"
-msgstr "نصوص اللافتة في: %s"
-
-msgid "Categories: %s"
-msgstr "الفئات: %s"
-
-msgid "Policy link: %s"
-msgstr "رابط السياسة: %s"
-
-msgid "Bring over the texts and categories from %s"
-msgstr "استورد النصوص والفئات من %s"
-
-msgid ""
-"Nothing of the other plugin is changed. After bringing them over, check the "
-"result here, then deactivate the other plugin: our banner takes over from "
-"that moment."
-msgstr ""
-"لن يتغير أي شيء في الإضافة الأخرى. بعد الاستيراد، تحقّق من النتيجة هنا، ثم "
-"أوقف الإضافة الأخرى: ستتولى لافتتنا المهمة من تلك اللحظة."
-
-msgid "Booking"
-msgstr "الحجوزات"
-
-msgid ""
-"Appointment booking for one business on your own server: services, staff, "
-"schedules, reminders and a one-click move from Amelia."
-msgstr ""
-"حجز مواعيد لنشاط تجاري واحد على خادمك الخاص: الخدمات والموظفون والجداول "
-"الزمنية والتذكيرات، مع نقل بنقرة واحدة من Amelia."
-
-msgid "Contact Buttons"
-msgstr "أزرار التواصل"
-
-msgid ""
-"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
-"load only when a visitor asks."
-msgstr ""
-"WhatsApp وMessenger والهاتف والدردشة المباشرة في زر سريع واحد — لا تُحمّل "
-"نصوص الدردشة البرمجية إلا عندما يطلبها الزائر."
-
-msgid "Site Check"
-msgstr "فحص الموقع"
-
-msgid ""
-"A free website check for your visitors: HTTPS, headers, cookies before "
-"consent, accessibility, SPF/DKIM/DMARC — report on screen."
-msgstr ""
-"فحص مجاني للموقع الإلكتروني لزوارك: HTTPS والترويسات وملفات تعريف الارتباط "
-"قبل الموافقة وإمكانية الوصول وSPF/DKIM/DMARC — والتقرير على الشاشة."
-
-msgid "Newsletter"
-msgstr "النشرة البريدية"
-
-msgid ""
-"Self-hosted newsletters with safe sending: consent records, a test after the"
-" last edit and approval by typing the exact recipient count."
-msgstr ""
-"نشرات بريدية مستضافة ذاتيًا مع إرسال آمن: سجلات الموافقة، واختبار بعد آخر "
-"تعديل، وموافقة عبر كتابة العدد الدقيق للمستلمين."
-
+#: admin/settings.php:816
 msgid "Emoji images from WordPress.org"
 msgstr "صور الرموز التعبيرية من WordPress.org"
 
+#: admin/settings.php:820
 msgid ""
 "Do not load emoji images from WordPress.org; visitors see emoji in their own"
 " device font."
@@ -1701,6 +1223,7 @@ msgstr ""
 "لا تحمّل صور الرموز التعبيرية من WordPress.org؛ سيظهر للزوار الرمز التعبيري "
 "بخط أجهزتهم."
 
+#: admin/settings.php:822
 msgid ""
 "WordPress swaps emoji for images hosted on WordPress.org in browsers without"
 " an emoji font, which sends the visitor's IP address to WordPress.org before"
@@ -1711,45 +1234,61 @@ msgstr ""
 " WordPress.org قبل الحصول على أي موافقة. هذا الخيار مفعّل افتراضيًا؛ ولا "
 "يؤثر في المسؤول والمحرر."
 
-msgid "Remember the choice for (days)"
-msgstr "تذكّر الاختيار لمدة (أيام)"
+#: admin/settings.php:826
+msgid "Embed placeholders"
+msgstr "العناصر النائبة للتضمينات"
 
+#: admin/settings.php:830
 msgid ""
-"Accepting and rejecting are both remembered this long; after that the banner"
-" asks again. 1 to 365 days, 365 by default."
+"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
+"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
+"\"allow\" button."
 msgstr ""
-"يُحتفَظ بكلٍّ من القبول والرفض لهذه المدة؛ وبعدها يظهر الشريط مجددًا لطلب "
-"الاختيار. من يوم إلى 365 يومًا، والمدة الافتراضية 365 يومًا."
+"حظر المحتوى المضمّن (YouTube وVimeo وGoogle Maps والتضمينات الاجتماعية "
+"وreCAPTCHA والمزيد) حتى الحصول على الموافقة، مع عرض عنصر نائب منسّق يتضمن زر"
+" \"السماح\"."
 
+#: admin/settings.php:835
+msgid "Embed consent category"
+msgstr "فئة الموافقة للتضمينات"
+
+#: admin/settings.php:847
 msgid ""
-"The banner speaks the language of the page. When the page language is not "
-"one of the offered languages, show the banner in the visitor’s browser "
-"language instead."
+"Embeds are unblocked when the visitor grants this category (or clicks "
+"\"allow\" on the placeholder)."
 msgstr ""
-"تتحدث الشريطة لغة الصفحة. عندما لا تكون لغة الصفحة إحدى اللغات المتاحة، اعرض"
-" الشريطة بلغة متصفح الزائر بدلًا من ذلك."
+"يُلغى حظر التضمينات عندما يوافق الزائر على هذه الفئة (أو ينقر على \"السماح\""
+" في العنصر النائب)."
 
-msgid "Show more"
-msgstr "عرض المزيد"
+#: admin/settings.php:852
+msgid "You can still block your own scripts manually:"
+msgstr "لا يزال بإمكانك حظر النصوص البرمجية الخاصة بك يدويًا:"
 
-msgid "\"Show more\" toggle under the shortened text on phones"
-msgstr "زر \"عرض المزيد\" أسفل النص المختصر على الهواتف"
+#: admin/settings.php:861
+msgid "Google Consent Mode v2"
+msgstr "وضع موافقة Google v2"
 
-msgid "Show less"
-msgstr "عرض أقل"
+#: admin/settings.php:865
+msgid "Enable Google Consent Mode v2 signals"
+msgstr "تفعيل إشارات Google Consent Mode v2"
 
-msgid "\"Show less\" toggle on phones"
-msgstr "زر \"عرض أقل\" على الهواتف"
-
+#: admin/settings.php:868
 msgid ""
-"Like the site (theme colours, font and corners; light and dark from the "
-"theme)"
+"Sets all consent signals to \"denied\" by default before consent, then "
+"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
+"ad_user_data, ad_personalization, functionality_storage, "
+"personalization_storage, security_storage)."
 msgstr ""
-"مطابقة الموقع (ألوان القالب والخط والزوايا؛ الفاتح والداكن حسب القالب)"
+"يضبط جميع إشارات الموافقة على \"مرفوضة\" افتراضيًا قبل الحصول على الموافقة، "
+"ثم يحدّثها بناءً على اختيار الزائر (ad_storage, analytics_storage, "
+"ad_user_data, ad_personalization, functionality_storage, "
+"personalization_storage, security_storage)."
 
+#: admin/settings.php:873
 msgid "Google tags before consent"
 msgstr "علامات Google قبل الموافقة"
 
+#: admin/settings.php:878
 msgid ""
 "Basic: Google Analytics, Tag Manager and Google Ads wait until the visitor "
 "consents (recommended)"
@@ -1757,6 +1296,7 @@ msgstr ""
 "أساسي: تنتظر Google Analytics وTag Manager وGoogle Ads حتى يوافق الزائر "
 "(موصى به)"
 
+#: admin/settings.php:882
 msgid ""
 "Advanced: Google tags load at once with every signal \"denied\" and send "
 "cookieless pings, which Google uses for conversion modelling"
@@ -1764,6 +1304,7 @@ msgstr ""
 "متقدم: تُحمّل علامات Google فورًا مع ضبط جميع الإشارات على \"مرفوض\"، وترسل "
 "إشارات بلا ملفات تعريف ارتباط تستخدمها Google لنمذجة التحويلات"
 
+#: admin/settings.php:885
 msgid ""
 "Advanced mode sets no Google cookies before consent, but the visitor’s "
 "browser does contact Google. Other trackers wait for consent in both modes."
@@ -1771,15 +1312,18 @@ msgstr ""
 "لا ينشئ الوضع المتقدم ملفات تعريف ارتباط من Google قبل الموافقة، لكن متصفح "
 "الزائر يتصل بـGoogle. وتنتظر أدوات التتبع الأخرى الموافقة في كلا الوضعين."
 
+#: admin/settings.php:889
 msgid "Microsoft consent signals"
 msgstr "إشارات الموافقة من Microsoft"
 
+#: admin/settings.php:893
 msgid ""
 "Send the choice to Microsoft Advertising (UET Consent Mode) and Microsoft "
 "Clarity"
 msgstr ""
 "أرسل الاختيار إلى Microsoft Advertising (وضع موافقة UET) وMicrosoft Clarity"
 
+#: admin/settings.php:895
 msgid ""
 "Microsoft requires these signals for visitors from the EEA, the UK and "
 "Switzerland. Both start as \"denied\" and follow the Marketing and "
@@ -1788,3 +1332,1448 @@ msgstr ""
 "تتطلب Microsoft هذه الإشارات للزوار من المنطقة الاقتصادية الأوروبية والمملكة"
 " المتحدة وسويسرا. تبدأ الإشارتان بحالة \"مرفوض\" وتتبعان فئتَي التسويق "
 "والإحصاءات."
+
+#: admin/settings.php:899
+msgid "Remember the choice for (days)"
+msgstr "تذكّر الاختيار لمدة (أيام)"
+
+#: admin/settings.php:904
+msgid ""
+"Accepting and rejecting are both remembered this long; after that the banner"
+" asks again. 1 to 365 days, 365 by default."
+msgstr ""
+"يُحتفَظ بكلٍّ من القبول والرفض لهذه المدة؛ وبعدها يظهر الشريط مجددًا لطلب "
+"الاختيار. من يوم إلى 365 يومًا، والمدة الافتراضية 365 يومًا."
+
+#: admin/settings.php:908
+msgid "Global Privacy Control (GPC)"
+msgstr "التحكم العالمي في الخصوصية (GPC)"
+
+#: admin/settings.php:912
+msgid ""
+"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
+"visitors with GPC are automatically opted out and shown a visible "
+"confirmation (required by California from 2026)."
+msgstr ""
+"احترم إشارة التحكم العالمي في الخصوصية (GPC) في المتصفح. في وضع إلغاء "
+"الاشتراك (US/CCPA)، يتم إلغاء اشتراك الزوار الذين فعّلوا GPC تلقائيًا وتظهر "
+"لهم رسالة تأكيد مرئية (مطلوبة في كاليفورنيا اعتبارًا من 2026)."
+
+#: admin/settings.php:917
+msgid "CCPA / CPRA opt-out link"
+msgstr "رابط الانسحاب وفق CCPA / CPRA"
+
+#: admin/settings.php:921
+msgid ""
+"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
+"mode."
+msgstr ""
+"إظهار رابط \"عدم بيع معلوماتي الشخصية أو مشاركتها\" في وضع إلغاء الاشتراك."
+
+#: admin/settings.php:926
+msgid "WP Consent API"
+msgstr "WP Consent API"
+
+#: admin/settings.php:930
+msgid ""
+"Register as the consent provider for the WP Consent API plugin and notify "
+"other plugins of the visitor’s choice (functional, preferences, statistics, "
+"marketing)."
+msgstr ""
+"سجِّل هذه الإضافة كمزوّد للموافقة في إضافة WP Consent API وأبلِغ الإضافات "
+"الأخرى باختيار الزائر (الوظيفية، التفضيلات، الإحصاءات، التسويق)."
+
+#: admin/settings.php:947
+msgid "Local consent log"
+msgstr "سجل الموافقات المحلي"
+
+#: admin/settings.php:951
+msgid ""
+"Store a privacy-respecting proof of consent in your own database. No raw IP "
+"address is stored — only a salted, anonymised hash for de-duplication."
+msgstr ""
+"خزّن دليلًا على الموافقة يراعي الخصوصية في قاعدة بياناتك الخاصة. لا يُخزَّن "
+"عنوان IP الصريح — بل تُخزَّن فقط تجزئة مملّحة ومجهولة الهوية لإزالة التكرار."
+
+#: admin/settings.php:956
+msgid "Retention (days)"
+msgstr "مدة الاحتفاظ (بالأيام)"
+
+#: admin/settings.php:961
+msgid ""
+"Records older than this are deleted automatically. Set to 0 to keep records "
+"indefinitely."
+msgstr ""
+"تُحذف السجلات الأقدم من هذه المدة تلقائيًا. اضبط القيمة على 0 للاحتفاظ "
+"بالسجلات إلى أجل غير مسمى."
+
+#: admin/settings.php:977
+msgid "Export settings"
+msgstr "تصدير الإعدادات"
+
+#: admin/settings.php:978
+msgid "Download all settings as a JSON file to reuse on another site."
+msgstr "نزّل جميع الإعدادات كملف JSON لإعادة استخدامها على موقع آخر."
+
+#: admin/settings.php:981 includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "تصدير الإعدادات (JSON)"
+
+#: admin/settings.php:1005 admin/settings.php:1013
+msgid "Import settings"
+msgstr "استيراد الإعدادات"
+
+#: admin/settings.php:1012
+msgid "Importing overwrites your current settings."
+msgstr "سيؤدي الاستيراد إلى استبدال إعداداتك الحالية."
+
+#: admin/settings.php:1043
+msgid "Auto by region"
+msgstr "تلقائي حسب المنطقة"
+
+#: admin/settings.php:1044
+msgid "Opt-in everywhere"
+msgstr "الموافقة المسبقة في كل مكان"
+
+#: admin/settings.php:1045
+msgid "Opt-out everywhere"
+msgstr "الانسحاب في كل مكان"
+
+#: admin/settings.php:1058
+msgid "Your consent banner is live"
+msgstr "شريط الموافقة لديك نشط"
+
+#: admin/settings.php:1059
+msgid ""
+"It works out of the box with GDPR-ready defaults — an equal Reject button "
+"and non-essential cookies blocked until consent."
+msgstr ""
+"يعمل مباشرةً بإعدادات افتراضية جاهزة للامتثال لـ GDPR — مع زر «رفض» مساوٍ، "
+"وحظر ملفات تعريف الارتباط غير الضرورية حتى الحصول على الموافقة."
+
+#: admin/settings.php:1063
+msgid "Legal mode"
+msgstr "الوضع القانوني"
+
+#: admin/settings.php:1067
+msgid "Consent Mode v2"
+msgstr "وضع الموافقة v2"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "On"
+msgstr "تشغيل"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "Off"
+msgstr "إيقاف"
+
+#: admin/settings.php:1071
+msgid "Auto-block trackers"
+msgstr "حظر أدوات التتبع تلقائيًا"
+
+#: admin/settings.php:1075
+msgid "Policy URL"
+msgstr "رابط السياسة"
+
+#: admin/settings.php:1077
+msgid "Set"
+msgstr "تعيين"
+
+#: admin/settings.php:1079
+msgid "Add your privacy policy link"
+msgstr "أضِف رابط سياسة الخصوصية الخاصة بك"
+
+#: admin/settings.php:1099
+msgid "Recent consent records"
+msgstr "سجلات الموافقة الأخيرة"
+
+#. translators: %d: total number of consent records.
+#: admin/settings.php:1104
+#, php-format
+msgid "Total records: %d (showing the 50 most recent)."
+msgstr "إجمالي السجلات: %d (عرض أحدث 50 سجلًا)."
+
+#: admin/settings.php:1109
+msgid "Export CSV"
+msgstr "تصدير CSV"
+
+#: admin/settings.php:1115
+msgid "Date (UTC)"
+msgstr "التاريخ (UTC)"
+
+#: admin/settings.php:1116
+msgid "Method"
+msgstr "الطريقة"
+
+#: admin/settings.php:1120
+msgid "Region"
+msgstr "المنطقة"
+
+#: admin/settings.php:1125
+msgid "No consent records yet."
+msgstr "لا توجد سجلات موافقة حتى الآن."
+
+#: admin/statistics-tab.php:27 admin/statistics-tab.php:174
+msgid "No data yet."
+msgstr "لا توجد بيانات حتى الآن."
+
+#: admin/statistics-tab.php:59
+msgid "Today"
+msgstr "اليوم"
+
+#: admin/statistics-tab.php:60
+msgid "Yesterday"
+msgstr "أمس"
+
+#: admin/statistics-tab.php:61
+msgid "Last 7 days"
+msgstr "آخر 7 أيام"
+
+#: admin/statistics-tab.php:62
+msgid "Last 30 days"
+msgstr "آخر 30 يومًا"
+
+#: admin/statistics-tab.php:63
+msgid "Last 365 days"
+msgstr "آخر 365 يومًا"
+
+#: admin/statistics-tab.php:72
+msgid "Windows"
+msgstr "ويندوز"
+
+#: admin/statistics-tab.php:73
+msgid "macOS"
+msgstr "macOS"
+
+#: admin/statistics-tab.php:74
+msgid "Linux"
+msgstr "لينكس"
+
+#: admin/statistics-tab.php:75
+msgid "Android"
+msgstr "أندرويد"
+
+#: admin/statistics-tab.php:76
+msgid "iOS"
+msgstr "iOS"
+
+#: admin/statistics-tab.php:77 admin/statistics-tab.php:197
+msgid "Other"
+msgstr "أخرى"
+
+#: admin/statistics-tab.php:83
+msgid ""
+"Private, cookieless statistics stored only in your own database. They are "
+"fully aggregated — no IP address, no visitor identifier and no personal data"
+" is ever recorded. Because of that, these statistics do not by themselves "
+"require consent."
+msgstr ""
+"إحصاءات خاصة بلا ملفات تعريف ارتباط تُخزَّن فقط في قاعدة بياناتك الخاصة. وهي"
+" مجمَّعة بالكامل — فلا يُسجَّل أي عنوان IP ولا أي معرّف للزائر ولا أي بيانات"
+" شخصية على الإطلاق. لذلك، لا تتطلب هذه الإحصاءات بحد ذاتها الحصول على "
+"موافقة."
+
+#: admin/statistics-tab.php:88
+msgid ""
+"Statistics are currently turned off. Enable “Collect anonymous statistics” "
+"in the General tab to start collecting aggregated numbers."
+msgstr ""
+"الإحصاءات متوقفة حاليًا. فعِّل «جمع إحصاءات مجهولة الهوية» في تبويب «عام» "
+"لبدء جمع الأرقام المجمّعة."
+
+#: admin/statistics-tab.php:113
+msgid "Overview"
+msgstr "نظرة عامة"
+
+#: admin/statistics-tab.php:117
+msgid "Period"
+msgstr "الفترة"
+
+#: admin/statistics-tab.php:118
+msgid "Banner shown"
+msgstr "تم عرض الشريط"
+
+#: admin/statistics-tab.php:121
+msgid "Manage opened"
+msgstr "فُتحت إدارة التفضيلات"
+
+#: admin/statistics-tab.php:122
+msgid "Accept rate"
+msgstr "معدل القبول"
+
+#: admin/statistics-tab.php:160
+msgid "Engagement (last 30 days)"
+msgstr "التفاعل (آخر 30 يومًا)"
+
+#: admin/statistics-tab.php:163
+msgid "Average time to decision"
+msgstr "متوسط الوقت حتى اتخاذ القرار"
+
+#. translators: %s: number of seconds, e.g. 4.2.
+#: admin/statistics-tab.php:169
+#, php-format
+msgid "%s seconds (from banner shown to the visitor’s choice)."
+msgstr "%s ثانية (من ظهور الشريط إلى اختيار الزائر)."
+
+#: admin/statistics-tab.php:179
+msgid "Language switches"
+msgstr "مبدّلات اللغة"
+
+#: admin/statistics-tab.php:186
+msgid "Devices"
+msgstr "الأجهزة"
+
+#: admin/statistics-tab.php:190
+msgid "Operating systems"
+msgstr "أنظمة التشغيل"
+
+#: admin/statistics-tab.php:194
+msgid "Browser languages"
+msgstr "لغات المتصفح"
+
+#: admin/statistics-tab.php:226
+msgid ""
+"Benchmark sharing is on. Your first comparison will appear here after the "
+"weekly report has run."
+msgstr ""
+"مشاركة المقارنة المعيارية مفعّلة. ستظهر أول مقارنة لك هنا بعد تشغيل التقرير "
+"الأسبوعي."
+
+#: admin/statistics-tab.php:238
+msgid "How you compare"
+msgstr "كيف تُقارَن"
+
+#. translators: 1: this site's accept rate, 2: the average accept rate across
+#. opted-in sites.
+#: admin/statistics-tab.php:244
+#, php-format
+msgid ""
+"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
+" sites is %2$s%%."
+msgstr ""
+"معدل القبول لديك خلال آخر 7 أيام هو %1$s%%. المتوسط عبر المواقع التي اختارت "
+"الاشتراك هو %2$s%%."
+
+#. translators: %s: the average accept rate across opted-in sites.
+#: admin/statistics-tab.php:253
+#, php-format
+msgid ""
+"The average accept rate across opted-in sites is %s%%. Yours will show here "
+"once visitors start choosing."
+msgstr ""
+"متوسط معدل القبول في المواقع التي وافقت على المشاركة هو %s%%. سيظهر معدلك "
+"هنا بمجرد أن يبدأ الزوار بالاختيار."
+
+#: includes/competitors.php:166
+msgid ""
+"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
+"categories can be brought over. The banner texts here start from Lynbro's "
+"own, translated defaults."
+msgstr ""
+"يحتفظ Cookiebot بنصوص اللافتة في حسابك على Cookiebot، لذا لا يمكن استيراد "
+"سوى الفئات. أما نصوص اللافتة هنا فتبدأ من النصوص الافتراضية المترجمة الخاصة "
+"بـ Lynbro."
+
+#: includes/competitors.php:168
+msgid ""
+"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
+"categories map to Preferences, Statistics and Marketing; set your texts on "
+"the Languages tab."
+msgstr ""
+"يحتفظ Borlabs Cookie بإعداداته بتنسيقه الخاص، ولا تتم قراءتها. تُطابق فئاته "
+"مع التفضيلات والإحصاءات والتسويق؛ اضبط النصوص في علامة تبويب اللغات."
+
+#. translators: %s: name of the other consent plugin, e.g. Complianz.
+#: includes/competitors.php:249
+#, php-format
+msgid "%s is active, so Lynbro Cookie Consent stays silent."
+msgstr "%s نشط، لذلك يلتزم Lynbro Cookie Consent الصمت."
+
+#: includes/competitors.php:251
+msgid ""
+"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
+"keeps no consent records while the other plugin is active."
+msgstr ""
+"يرى الزوار لافتة واحدة، لا لافتتين: لا تُعرض لافتتنا، ولا تحظر أي نصوص "
+"برمجية، ولا تحتفظ بسجلات الموافقة أثناء نشاط الإضافة الأخرى."
+
+#: includes/competitors.php:254
+msgid "See what can be brought over"
+msgstr "اطّلع على ما يمكن استيراده"
+
+#. translators: %s: list of languages.
+#: includes/competitors.php:268
+#, php-format
+msgid "Banner texts in: %s"
+msgstr "نصوص اللافتة في: %s"
+
+#. translators: %s: list of category keys.
+#: includes/competitors.php:272
+#, php-format
+msgid "Categories: %s"
+msgstr "الفئات: %s"
+
+#. translators: %s: address of the cookie or privacy policy.
+#: includes/competitors.php:276
+#, php-format
+msgid "Policy link: %s"
+msgstr "رابط السياسة: %s"
+
+#. translators: %s: name of the other consent plugin.
+#: includes/competitors.php:286
+#, php-format
+msgid "Bring over the texts and categories from %s"
+msgstr "استورد النصوص والفئات من %s"
+
+#: includes/competitors.php:288
+msgid ""
+"Nothing of the other plugin is changed. After bringing them over, check the "
+"result here, then deactivate the other plugin: our banner takes over from "
+"that moment."
+msgstr ""
+"لن يتغير أي شيء في الإضافة الأخرى. بعد الاستيراد، تحقّق من النتيجة هنا، ثم "
+"أوقف الإضافة الأخرى: ستتولى لافتتنا المهمة من تلك اللحظة."
+
+#: includes/consent-log.php:205
+msgid "Consent logging is disabled."
+msgstr "تسجيل الموافقات معطّل."
+
+#: includes/consent-log.php:209 includes/stats.php:166
+msgid "Invalid security token."
+msgstr "رمز أمان غير صالح."
+
+#: includes/consent-log.php:212
+msgid "Too many requests."
+msgstr "عدد كبير جدًا من الطلبات."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:227
+#, php-format
+msgid "Content from %s is blocked"
+msgstr "تم حظر المحتوى من %s"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:229
+#, php-format
+msgid ""
+"To view this content from %s, you need to accept the relevant cookies. The "
+"provider may set cookies and collect personal data."
+msgstr ""
+"لعرض هذا المحتوى من %s، تحتاج إلى قبول ملفات تعريف الارتباط ذات الصلة. قد "
+"يعيّن المزوّد ملفات تعريف الارتباط ويجمع بيانات شخصية."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:231
+#, php-format
+msgid "Load content from %s"
+msgstr "تحميل المحتوى من %s"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:233
+#, php-format
+msgid "Always allow %s"
+msgstr "السماح دائمًا بـ %s"
+
+#: includes/feedback.php:22
+msgid "Feedback on this plugin"
+msgstr "ملاحظات حول هذه الإضافة"
+
+#: includes/feedback.php:23
+msgid "Idea for a new feature or plugin"
+msgstr "فكرة لميزة جديدة أو إضافة"
+
+#: includes/feedback.php:24
+msgid "Report a bug"
+msgstr "الإبلاغ عن خطأ"
+
+#: includes/feedback.php:124
+msgid "Thank you! Your message was sent."
+msgstr "شكرًا لك! تم إرسال رسالتك."
+
+#: includes/feedback.php:125
+msgid "Please enter a message before sending."
+msgstr "يرجى إدخال رسالة قبل الإرسال."
+
+#: includes/feedback.php:126
+msgid "Sorry, the message could not be sent. Please try again later."
+msgstr "عذرًا، تعذّر إرسال الرسالة. يُرجى المحاولة مرة أخرى لاحقًا."
+
+#: includes/i18n-ondemand.php:370
+msgid "Language downloaded and activated."
+msgstr "تم تنزيل اللغة وتفعيلها."
+
+#: includes/i18n-ondemand.php:371
+msgid ""
+"Preparing your language… This can take about a minute the first time. It "
+"will be added automatically — you can keep working."
+msgstr ""
+"جارٍ إعداد لغتك… قد يستغرق ذلك نحو دقيقة في المرة الأولى. ستتم إضافتها "
+"تلقائيًا — يمكنك مواصلة العمل."
+
+#: includes/i18n-ondemand.php:372
+msgid ""
+"Sorry, that language could not be fetched right now. Please try again later."
+msgstr "عذرًا، تعذّر جلب هذه اللغة الآن. يُرجى المحاولة مرة أخرى لاحقًا."
+
+#: includes/i18n-ondemand.php:373
+msgid "Please choose a valid language code."
+msgstr "يرجى اختيار رمز لغة صالح."
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:417
+#, php-format
+msgid "Language ready and activated: %s"
+msgstr "اللغة جاهزة وتم تفعيلها: %s"
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:429
+#, php-format
+msgid "Could not prepare: %s. Please try again later."
+msgstr "تعذّر الإعداد: %s. يُرجى المحاولة مرة أخرى لاحقًا."
+
+#: includes/import-export.php:102
+msgid "Settings imported successfully."
+msgstr "تم استيراد الإعدادات بنجاح."
+
+#: includes/import-export.php:103
+msgid "No file was uploaded."
+msgstr "لم يتم رفع أي ملف."
+
+#: includes/import-export.php:104
+msgid "Please upload a .json settings file."
+msgstr "يرجى رفع ملف إعدادات بصيغة .json."
+
+#: includes/import-export.php:105
+msgid "The file does not contain valid Lynbro Cookie Consent settings."
+msgstr "لا يحتوي الملف على إعدادات صالحة لـ Lynbro Cookie Consent."
+
+#: includes/languages.php:299
+msgid "Manage-preferences button"
+msgstr "زر «إدارة التفضيلات»"
+
+#: includes/languages.php:302 public/banner.php:699
+msgid "Save preferences"
+msgstr "حفظ التفضيلات"
+
+#: includes/languages.php:303
+msgid "Save-preferences button"
+msgstr "زر حفظ التفضيلات"
+
+#: includes/languages.php:306 public/banner.php:648
+msgid "Read more"
+msgstr "اقرأ المزيد"
+
+#: includes/languages.php:307
+msgid "\"Read more\" link"
+msgstr "رابط \"اقرأ المزيد\""
+
+#: includes/languages.php:310 public/banner.php:645
+msgid "Show more"
+msgstr "عرض المزيد"
+
+#: includes/languages.php:311
+msgid "\"Show more\" toggle under the shortened text on phones"
+msgstr "زر \"عرض المزيد\" أسفل النص المختصر على الهواتف"
+
+#: includes/languages.php:314
+msgid "Show less"
+msgstr "عرض أقل"
+
+#: includes/languages.php:315
+msgid "\"Show less\" toggle on phones"
+msgstr "زر \"عرض أقل\" على الهواتف"
+
+#: includes/languages.php:319
+msgid "\"Always on\" badge on necessary cookies"
+msgstr "شارة \"دائمًا مفعّل\" على ملفات تعريف الارتباط الضرورية"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:328
+#, php-format
+msgid "Category “%s” — name"
+msgstr "الفئة “%s” — الاسم"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:333
+#, php-format
+msgid "Category “%s” — description"
+msgstr "الفئة “%s” — الوصف"
+
+#: includes/languages.php:585
+msgid "Language settings saved."
+msgstr "تم حفظ إعدادات اللغة."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "إضافاتنا"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "محسن الصور"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"حوّل الصور إلى WebP وAVIF، واضبط حجم الصور الكبيرة وحمّلها بشكل كسول — كل "
+"ذلك على خادمك الخاص."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "استوديو الذكاء الاصطناعي"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"اكتب واصنع الرسوم التوضيحية للمشاركات باستخدام الذكاء الاصطناعي عبر مفتاح "
+"OpenAI الخاص بك — بتكلفة مباشرة، دون وسطاء."
+
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "التحليلات"
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"تحليلات مستضافة ذاتياً بدون ملفات تعريف الارتباط مع مسارات التحويل. بيانات "
+"الزوار لا تغادر قاعدة بياناتك."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "الوسوم"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4، مدير العلامات، إعلانات Google، Meta Pixel والمزيد بدون كود — كل وسم "
+"ينتظر الموافقة."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "النماذج"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"نماذج مع حفظ الإدخالات مجاناً وبدون حد، منطق شرطي يُفحص على الخادم، "
+"وwebhooks موقعة."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "التحقق"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"التقاط أخطاء كتابة نطاقات البريد الإلكتروني وأرقام الهواتف غير الصحيحة، "
+"وتأكيدها برمز لمرة واحدة عبر البريد الإلكتروني أو الرسائل القصيرة."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "التخزين المؤقت"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"تطهير موثوق لذاكرة تخزين FastCGI على nginx وذاكرة Redis، مع التحقق من كل "
+"تطهير مقابل التخزين نفسه."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "الحجوزات"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"حجز مواعيد لنشاط تجاري واحد على خادمك الخاص: الخدمات والموظفون والجداول "
+"الزمنية والتذكيرات، مع نقل بنقرة واحدة من Amelia."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "الترجمة"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"شغّل موقعك بعدة لغات مع الترجمة الآلية عبر مفتاح OpenAI الخاص بك — لا قيود، "
+"ولا بيع بالكلمة."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "أزرار التواصل"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp وMessenger والهاتف والدردشة المباشرة في زر سريع واحد — لا تُحمّل "
+"نصوص الدردشة البرمجية إلا عندما يطلبها الزائر."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "الدرع"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"رؤوس أمان، HTTPS مع HSTS، جدار حماية صغير ضد محاولات الحقن ومفاتيح تقوية "
+"يحتاجها كل موقع."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "مكافحة البريد المزعج"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"فحوصات البريد المزعج تعمل على خادمك الخاص. لا حساب، لا اشتراك، كل حظر يوضح "
+"السبب — ولا تُفقد أي رسالة معلقة."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "حارس تسجيل الدخول"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"انقل wp-login.php، حد من محاولات الدخول الفاشلة وأضف مصادقة ثنائية عبر "
+"التطبيق — مع ثلاث طرق لاستعادة الوصول."
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"لافتة GDPR وePrivacy مع وضع الموافقة v2، وزر رفض بارز بنفس الوضوح و35 لغة."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "سجل النشاط"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"من فعل ماذا ومتى ومن أين — يُسجل على خادمك الخاص، قابل للبحث والتصدير والحذف"
+" حسب جدولك."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "الاحتفاظ بالبيانات"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"اعثر على مكان وجود البيانات الشخصية فعلياً في قاعدة بياناتك، ثم احذفها حسب "
+"جدول — مع تجربة جافة قبل كل حذف."
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"افحص كل صفحة وفق معيار WCAG 2.2 AA وأصلح ما يمكن إصلاحه بأمان. لا تراكب، ولا"
+" حد للصفحات."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "فحص الموقع"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"فحص مجاني للموقع الإلكتروني لزوارك: HTTPS والترويسات وملفات تعريف الارتباط "
+"قبل الموافقة وإمكانية الوصول وSPF/DKIM/DMARC — والتقرير على الشاشة."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "تحسين محركات البحث"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"تحسين محركات بحث بسيط مع مخطط LocalBusiness مجاني، وخرائط مواقع وبطاقات "
+"اجتماعية. لا إرسال بيانات."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "مرسل البريد SMTP"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"بريد ووردبريس عبر خادم SMTP الخاص بك — مع سجل بريد، إعادة إرسال، اتصال "
+"احتياطي وتنبيهات فشل."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "النشرة البريدية"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"نشرات بريدية مستضافة ذاتيًا مع إرسال آمن: سجلات الموافقة، واختبار بعد آخر "
+"تعديل، وموافقة عبر كتابة العدد الدقيق للمستلمين."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "تغذية اجتماعية"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr "تغذية إنستغرام على موقعك بدون تخزين رمز Meta في ووردبريس."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "ذاكرة تقييمات"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "اعرض تقييمات Google الخاصة بك بدون وضع مفتاح API في ووردبريس."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "الروابط"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"اعثر على الروابط المعطلة وادِر التحويلات على خادمك الخاص، مع سبب كل قرار."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Danadresse Autofill"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"إكمال وتحقق تلقائي للعناوين الدانماركية في WooCommerce وWPForms وGravity "
+"وFluent وFormidable وEDD."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "بحث Soge"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"ابحث عن المركبات الدنماركية (DMR) والشركات (CVR) باستخدام رقم اللوحة أو رقم "
+"الهيكل (VIN) أو رقم CVR."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "إتمام شراء CVR"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"إتمام شراء بين الشركات في الدنمارك لـ WooCommerce: تعبئة تلقائية لبيانات "
+"الشركة باستخدام CVR، والتحقق من CVR/رقم ضريبة القيمة المضافة الأوروبي "
+"(VIES)، وحقل EAN/GLN."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "الشحن في الدنمارك"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"اختيار مجاني لنقطة استلام PostNord وGLS Denmark عند إتمام الشراء في "
+"WooCommerce، بالإضافة إلى طرق شحن واضحة."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "مصادقة API"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"رموز ويب JSON لواجهة REST API يمكنك إبطالها فعليًا، مع نطاقات وسجل لعمليات "
+"الرفض."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "صلاحيات غير كافية."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "إضافات Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"إضافات ووردبريس سخية وتركز على الخصوصية — صُممت في الدنمارك. نواة مجانية، "
+"بدون إشعارات، بياناتك تبقى في موقعك."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "المزيد من Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"باقي المجموعة. ما هو موجود في هذا الموقع محدد؛ لا يتم تثبيت أي شيء دون طلبك."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "نشط"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "مثبّت"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "على WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "قريبًا"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "تفعيل"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "ثبّت الآن"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "عرض على WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "اعرف المزيد"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "عن Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro تصنع إضافات ووردبريس مجانية حقًا وتركز على الخصوصية مع نواة مجانية "
+"سخية — بدون إشعارات، لا حواجز دفع على الأساسيات، وبياناتك تبقى في موقعك. "
+"صُنع في الدنمارك."
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "اقترح ميزة أو أبلغ عن خطأ"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"الملاحظات تفتح خارطة الطريق العامة على plugins.lynbro.dk في تبويب جديد — لا "
+"يتم إرسال أي شيء من موقعك."
+
+#. translators: 1: version number, 2: plugin folder name, 3: number of
+#. distinct versions found.
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"مكونات Lynbro المشتركة v%1$s، مقدمة من %2$s (أحدث من %3$d إصدار في هذا "
+"الموقع)."
+
+#. translators: %s: plugin name.
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "هل يقوم %s بعمله؟"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"لقد استخدمته لبضعة أسابيع الآن. إذا كان يعمل معك، مراجعة قصيرة على "
+"WordPress.org تساعد أصحاب المواقع الآخرين في العثور عليه — حتى المراجعات "
+"الصادقة أو النقدية."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"لقد استخدمته لبضعة أسابيع الآن. إذا كان يعمل معك — أو إذا كان هناك شيء ناقص "
+"— أخبرنا على خارطة الطريق العامة. هكذا نقرر ما نبنيه لاحقًا."
+
+#: includes/lynbro-core/lynbro-core.php:1361 includes/onboarding.php:114
+msgid "Write a review"
+msgstr "اكتب مراجعة"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(يفتح في تبويب جديد)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "شارك ملاحظاتك"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "ربما لاحقًا"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "لا تسأل مرة أخرى"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "هناك مشكلة؟ اطلب المساعدة"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce نشط"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "إضافة نماذج نشطة"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "الموقع مضبوط للدنمارك"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "التعليقات مفتوحة"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "وسوم التتبع نشطة"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "يمكن للزوار إنشاء حسابات"
+
+#. translators: %l: list of reasons, e.g. "WooCommerce is active and the site
+#. is set up for Denmark".
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "مقترح لأن %l."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "مقترح لهذا الموقع"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "إخفاء الاقتراحات"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"إضافات Lynbro الأخرى التي تناسب استخدام هذا الموقع. لا يتم تثبيت أي شيء إلا "
+"إذا نقرت."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "جميع إضافات Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"مختار مما يستخدمه هذا الموقع بالفعل — يُقرأ على هذا الموقع، ولا يُرسل أي شيء"
+" لأي مكان."
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"صدّر إعدادات هذه الإضافة كنسخة احتياطية JSON، أو أعد ضبطها للإعدادات "
+"الافتراضية. محلي 100٪ — لا شيء يغادر موقعك."
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "هل تريد إعادة جميع الإعدادات إلى الوضع الافتراضي؟"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "إعادة الضبط للإعدادات الافتراضية"
+
+#: includes/onboarding.php:30 includes/presets.php:66
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: includes/onboarding.php:110
+msgid ""
+"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
+"owners find it. No pressure — only if you have a minute."
+msgstr ""
+"هل يعجبك Lynbro Cookie Consent؟ تساعد مراجعة قصيرة وصادقة مالكي المواقع "
+"الآخرين على العثور عليه. بلا ضغط — فقط إذا كان لديك دقيقة."
+
+#: includes/onboarding.php:117
+msgid "No thanks, don’t show this again"
+msgstr "لا شكرًا، لا تعرض هذا مرة أخرى"
+
+#: includes/options.php:60 includes/presets.php:204
+msgid "Necessary"
+msgstr "الضرورية"
+
+#: includes/options.php:61
+msgid ""
+"Required for the website to function and cannot be switched off. They are "
+"usually set in response to actions you make, such as setting privacy "
+"preferences or logging in."
+msgstr ""
+"مطلوبة لعمل الموقع ولا يمكن إيقافها. تُعيَّن عادةً استجابةً لإجراءات تقوم "
+"بها، مثل ضبط تفضيلات الخصوصية أو تسجيل الدخول."
+
+#: includes/options.php:66
+msgid "Preferences"
+msgstr "التفضيلات"
+
+#: includes/options.php:67
+msgid ""
+"Allow the website to remember choices you make (such as language or region) "
+"to provide enhanced, personalized features."
+msgstr ""
+"السماح للموقع بتذكر الخيارات التي تختارها (مثل اللغة أو المنطقة) لتوفير "
+"ميزات محسّنة ومخصصة."
+
+#: includes/options.php:73
+msgid ""
+"Help us understand how visitors interact with the website by collecting and "
+"reporting information anonymously."
+msgstr ""
+"ساعدنا على فهم كيفية تفاعل الزوار مع الموقع من خلال جمع معلومات وإعداد "
+"تقارير عنها دون الكشف عن الهوية."
+
+#: includes/options.php:78 includes/presets.php:212
+msgid "Marketing"
+msgstr "التسويق"
+
+#: includes/options.php:79
+msgid ""
+"Used to track visitors across websites to display relevant advertising and "
+"measure campaign effectiveness."
+msgstr ""
+"يُستخدم لتتبع الزوار عبر المواقع لعرض إعلانات ذات صلة وقياس فعالية الحملات."
+
+#: includes/options.php:287
+msgid "We value your privacy"
+msgstr "نقدّر خصوصيتك"
+
+#: includes/options.php:302
+msgid ""
+"We use cookies to enhance your browsing experience, serve personalized "
+"content and analyze our traffic. You can accept all cookies, reject non-"
+"essential ones, or manage your preferences."
+msgstr ""
+"نستخدم ملفات تعريف الارتباط لتحسين تجربة تصفحك، وتقديم محتوى مخصص، وتحليل "
+"حركة الزيارات لدينا. يمكنك قبول جميع ملفات تعريف الارتباط، أو رفض غير "
+"الأساسية منها، أو إدارة تفضيلاتك."
+
+#: includes/options.php:557 includes/presets.php:224 includes/shortcode.php:32
+msgid "Cookie settings"
+msgstr "إعدادات ملفات تعريف الارتباط"
+
+#: includes/presets.php:56
+msgid ""
+"We only use cookies that the site needs to work and to remember your choices"
+" (such as language). Our visitor statistics are cookie-free and store "
+"nothing on your device. We do not use cookies for marketing or to follow you"
+" across other sites."
+msgstr ""
+"نستخدم فقط ملفات تعريف الارتباط اللازمة لعمل الموقع وتذكّر اختياراتك (مثل "
+"اللغة). إحصاءات الزوار لدينا لا تستخدم ملفات تعريف الارتباط ولا تخزّن أي "
+"بيانات على جهازك. ولا نستخدم ملفات تعريف الارتباط للتسويق أو لتتبعك عبر "
+"مواقع أخرى."
+
+#: includes/presets.php:57
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat, the provider sets its own cookies — only if you say yes. Our "
+"statistics are cookie-free."
+msgstr ""
+"يعمل الموقع دون ملفات تعريف ارتباط، باستثناء الضرورية منها. إذا أردت استخدام"
+" الدردشة، فسيستخدم مزوّد الخدمة ملفات تعريف الارتباط الخاصة به — وذلك فقط "
+"بعد موافقتك. إحصاءاتنا لا تستخدم ملفات تعريف الارتباط."
+
+#: includes/presets.php:58
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to "
+"watch videos and maps, the provider sets its own cookies — only if you say "
+"yes. Our statistics are cookie-free."
+msgstr ""
+"يعمل الموقع دون ملفات تعريف ارتباط، باستثناء الضرورية منها. إذا أردت مشاهدة "
+"الفيديوهات والخرائط، فسيستخدم مزوّدوها ملفات تعريف الارتباط الخاصة بهم — "
+"وذلك فقط بعد موافقتك. إحصاءاتنا لا تستخدم ملفات تعريف الارتباط."
+
+#: includes/presets.php:59
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat or watch videos and maps, the provider sets its own cookies — only"
+" if you say yes. Our statistics are cookie-free."
+msgstr ""
+"يعمل الموقع دون ملفات تعريف ارتباط، باستثناء الضرورية منها. إذا أردت استخدام"
+" الدردشة أو مشاهدة الفيديوهات والخرائط، فسيستخدم مزوّدوها ملفات تعريف "
+"الارتباط الخاصة بهم — وذلك فقط بعد موافقتك. إحصاءاتنا لا تستخدم ملفات تعريف "
+"الارتباط."
+
+#: includes/presets.php:62
+msgid "Cookies on this site"
+msgstr "ملفات تعريف الارتباط على هذا الموقع"
+
+#: includes/presets.php:64
+msgid "Allow"
+msgstr "السماح"
+
+#: includes/presets.php:65
+msgid "Decline"
+msgstr "رفض"
+
+#: includes/presets.php:79 includes/presets.php:210
+msgid "Chat"
+msgstr "الدردشة"
+
+#: includes/presets.php:80
+msgid ""
+"The chat is run by an outside provider. It loads, and sets the provider's "
+"cookies, only when you allow it."
+msgstr ""
+"تُدار خدمة الدردشة بواسطة مزوّد خارجي. ولا يتم تحميلها أو ضبط ملفات تعريف "
+"الارتباط الخاصة بالمزوّد إلا بعد موافقتك."
+
+#: includes/presets.php:83 includes/presets.php:211
+msgid "Content from others (video, maps)"
+msgstr "محتوى من جهات خارجية (فيديو وخرائط)"
+
+#: includes/presets.php:84
+msgid ""
+"Videos and maps come from their providers, who set their own cookies. They "
+"load only when you allow them; until then you see a placeholder."
+msgstr ""
+"تأتي الفيديوهات والخرائط من مزوّديها الذين يضبطون ملفات تعريف الارتباط "
+"الخاصة بهم. لا يتم تحميلها إلا بعد موافقتك؛ وحتى ذلك الحين، يظهر عنصر نائب."
+
+#: includes/presets.php:200
+msgid ""
+"This page lists what the site stores on your device and why. Cookies from "
+"outside services are set only after you allow them."
+msgstr ""
+"تعرض هذه الصفحة ما يخزّنه الموقع على جهازك والسبب وراء ذلك. ولا تُضبط ملفات "
+"تعريف الارتباط الخاصة بالخدمات الخارجية إلا بعد موافقتك."
+
+#: includes/presets.php:205
+msgid "remembers your cookie choice; set only when you make one."
+msgstr ""
+"يتذكّر اختيارك لملفات تعريف الارتباط؛ ولا يُضبط إلا بعد اتخاذك اختيارًا."
+
+#: includes/presets.php:206
+msgid "remembers the language you chose; set only when you pick one."
+msgstr "يتذكّر اللغة التي اخترتها؛ ولا يُضبط إلا بعد اختيارك لغة."
+
+#: includes/presets.php:221
+msgid "only after you allow it."
+msgstr "فقط بعد موافقتك."
+
+#: includes/stats.php:156
+msgid "Statistics are disabled."
+msgstr "الإحصاءات معطلة."
+
+#: includes/telemetry.php:65
+msgid "Once Weekly"
+msgstr "مرة أسبوعيًا"
+
+#: public/banner.php:184
+msgid ""
+"We detected a Global Privacy Control signal and automatically opted you out "
+"of non-essential cookies."
+msgstr ""
+"اكتشفنا إشارة Global Privacy Control واستبعدناك تلقائيًا من ملفات تعريف "
+"الارتباط غير الأساسية."
+
+#: public/banner.php:185 public/banner.php:633
+msgid "Choose language"
+msgstr "اختر اللغة"
+
+#: public/banner.php:659
+msgid "Do Not Sell or Share My Personal Information"
+msgstr "لا تبيعوا معلوماتي الشخصية أو تشاركوها"
+
+msgid "Box only from screen width (px, 0 = always)"
+msgstr "اعرض الصندوق فقط ابتداءً من عرض الشاشة (بالبكسل، 0 = دائمًا)"
+
+msgid ""
+"On narrower screens the box becomes the bottom bar. For example 980: a box "
+"on desktops, the bar on tablets and phones."
+msgstr ""
+"في الشاشات الأضيق، يتحول الصندوق إلى شريط سفلي. مثال: 980، يظهر كصندوق على "
+"أجهزة الكمبيوتر المكتبية وكشريط على الأجهزة اللوحية والهواتف."
+
+msgid "General texts (earlier versions)"
+msgstr "النصوص العامة (الإصدارات السابقة)"
+
+msgid "Chat (%s)"
+msgstr "الدردشة (%s)"
+
+msgid "Statistics (%s)"
+msgstr "الإحصاءات (%s)"
+
+msgid ""
+"Counts visits and how the site is used. The provider loads, and sets its "
+"cookies, only when you allow it."
+msgstr ""
+"تُحصي الزيارات وكيفية استخدام الموقع. لا يحمّل المزوّد خدماته ولا يضع ملفات "
+"تعريف الارتباط الخاصة به إلا بعد موافقتك."
+
+msgid "Advertising and content from others (%s)"
+msgstr "الإعلانات والمحتوى من جهات خارجية (%s)"
+
+msgid ""
+"Advertising services measure and show ads; videos and maps come from their "
+"providers. They load, and set their cookies, only when you allow them."
+msgstr ""
+"تقيس خدمات الإعلانات أداء الإعلانات وتعرضها؛ وتُقدَّم مقاطع الفيديو والخرائط"
+" من مزوّديها. لا تُحمّل هذه الخدمات ولا تضع ملفات تعريف الارتباط الخاصة بها "
+"إلا بعد موافقتك."
+
+msgid "Content from others (video, maps) — %s"
+msgstr "محتوى من جهات خارجية (فيديو وخرائط) — %s"
+
+msgid "The site works without cookies beyond the necessary ones."
+msgstr "يعمل الموقع دون ملفات تعريف ارتباط، باستثناء الضرورية منها."
+
+msgid ""
+"If you want to use the chat or watch videos and maps, the provider sets its "
+"own cookies — only if you say yes."
+msgstr ""
+"إذا أردت استخدام الدردشة أو مشاهدة مقاطع الفيديو والخرائط، فسيضع المزوّد "
+"ملفات تعريف الارتباط الخاصة به — وذلك فقط إذا وافقت."
+
+msgid ""
+"If you want to use the chat, the provider sets its own cookies — only if you"
+" say yes."
+msgstr ""
+"إذا أردت استخدام الدردشة، فسيضع المزوّد ملفات تعريف الارتباط الخاصة به — "
+"وذلك فقط إذا وافقت."
+
+msgid ""
+"If you want to watch videos and maps, the provider sets its own cookies — "
+"only if you say yes."
+msgstr ""
+"إذا أردت مشاهدة مقاطع الفيديو والخرائط، فسيضع المزوّد ملفات تعريف الارتباط "
+"الخاصة به — وذلك فقط إذا وافقت."
+
+msgid "Visitor statistics (%s) set cookies only if you allow them."
+msgstr "لا تضع إحصاءات الزوار (%s) ملفات تعريف الارتباط إلا بعد موافقتك."
+
+msgid "Advertising services (%s) set cookies only if you allow them."
+msgstr "لا تضع خدمات الإعلانات (%s) ملفات تعريف الارتباط إلا بعد موافقتك."
+
+msgid "Cookie declaration – %s"
+msgstr "بيان ملفات تعريف الارتباط – %s"
+
+msgid ""
+"Which cookies %s uses, why, and how to change your consent. Without your "
+"consent, only necessary cookies are set."
+msgstr ""
+"ملفات تعريف الارتباط التي يستخدمها %s وأسباب استخدامها وكيفية تغيير موافقتك."
+" لن تُستخدم دون موافقتك سوى ملفات تعريف الارتباط الضرورية."
+
+msgid ""
+"Which cookies %s uses and why: only necessary ones that remember your cookie"
+" choice and language, set when you choose."
+msgstr ""
+"ملفات تعريف الارتباط التي يستخدمها %s وأسباب استخدامها: ملفات ضرورية فقط "
+"لتذكّر اختيارك للكوكيز ولغتك، ويتم تعيينها عند اختيارك."
+
+#~ msgid "Additional CSS"
+#~ msgstr "CSS إضافي"
+
+#~ msgid ""
+#~ "Automatically show the banner in the visitor’s browser language when it is "
+#~ "one of the offered languages."
+#~ msgstr "اعرض الشريط تلقائيًا بلغة متصفح الزائر إذا كانت ضمن اللغات المتاحة."
+
+#~ msgid "Button icon"
+#~ msgstr "أيقونة الزر"
+
+#~ msgid "Custom CSS"
+#~ msgstr "CSS مخصص"
+
+#~ msgid ""
+#~ "Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
+#~ "selectors."
+#~ msgstr "CSS اختياري يُضاف إلى ورقة أنماط الشريط. استخدم محددات .lynbro-cc."

@@ -601,6 +601,9 @@
 	/* ---------- Apply / persist ---------- */
 
 	function applyConsent( categories, method, persist ) {
+		if ( cfg.preview ) {
+			persist = false; // Preview (?lynbro_cc_preview): nothing is stored, logged or counted.
+		}
 		if ( persist ) {
 			writeCookie( COOKIE, JSON.stringify( {
 				v: VERSION,
@@ -799,6 +802,9 @@
 			return;
 		}
 		wantBanner = true;
+		// Shared signal (html.lynbro-cc-open) while the banner waits for an answer: floating chat and contact
+		// buttons step aside instead of covering it or the page under it (lynbro-floating-buttons ≥ 0.1.2).
+		document.documentElement.classList.add( 'lynbro-cc-open' );
 		whenStyled( function () {
 			if ( wantBanner ) {
 				reallyShowBanner();
@@ -819,9 +825,14 @@
 		if ( isModal() ) {
 			document.body.classList.add( 'lynbro-cc-modal-open' );
 		}
-		var first = root.querySelector( '.lynbro-cc__btn--reject' );
-		if ( first ) {
-			first.focus();
+		// Focus the dialog itself, not its first button: a ring on Decline at
+		// first paint read as a pre-selected choice. Tab goes on to the buttons.
+		if ( dialog ) {
+			try {
+				dialog.focus( { preventScroll: true } );
+			} catch ( e ) {
+				dialog.focus();
+			}
 		}
 		watchInset();
 	}
@@ -832,6 +843,7 @@
 		}
 		wantBanner = false;
 		root.hidden = true;
+		document.documentElement.classList.remove( 'lynbro-cc-open' );
 		announceInset(); // Height 0: the bars above may move down again.
 		document.body.classList.remove( 'lynbro-cc-modal-open' );
 		revealFloat();
@@ -866,6 +878,16 @@
 		}
 		if ( prefsBtn ) {
 			prefsBtn.setAttribute( 'aria-expanded', open ? 'true' : 'false' );
+			// While the choices are open the buttons are Decline, Save and Allow
+			// only: "Settings" next to "Save" read as a second way to the same place.
+			var hadFocus = document.activeElement === prefsBtn;
+			prefsBtn.hidden = !! open;
+			if ( open && hadFocus ) {
+				var next = prefsPanel.querySelector( '.lynbro-cc__toggle:not([disabled])' ) || saveBtn;
+				if ( next ) {
+					next.focus();
+				}
+			}
 		}
 		announceInset();
 	}
@@ -987,10 +1009,177 @@
 		}
 	};
 
+	/* ---------- Site look on themes without colour presets ---------- */
+
+	function parseRgb( c ) {
+		var m = /rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+%?))?\s*\)/.exec( c || '' );
+		if ( ! m ) {
+			return null;
+		}
+		var a = undefined === m[ 4 ] ? 1 : ( /%$/.test( m[ 4 ] ) ? parseFloat( m[ 4 ] ) / 100 : parseFloat( m[ 4 ] ) );
+		return { r: +m[ 1 ], g: +m[ 2 ], b: +m[ 3 ], a: a };
+	}
+
+	function luminance( c ) {
+		var ch = [ c.r, c.g, c.b ].map( function ( v ) {
+			v /= 255;
+			return v <= 0.03928 ? v / 12.92 : Math.pow( ( v + 0.055 ) / 1.055, 2.4 );
+		} );
+		return 0.2126 * ch[ 0 ] + 0.7152 * ch[ 1 ] + 0.0722 * ch[ 2 ];
+	}
+
+	function contrastRatio( a, b ) {
+		var x = luminance( a ), y = luminance( b );
+		return ( Math.max( x, y ) + 0.05 ) / ( Math.min( x, y ) + 0.05 );
+	}
+
+	function rgb( c ) {
+		return 'rgb(' + Math.round( c.r ) + ',' + Math.round( c.g ) + ',' + Math.round( c.b ) + ')';
+	}
+
+	// Of near-black and white, the one that reads best on c.
+	function readable( c ) {
+		var black = { r: 17, g: 17, b: 17, a: 1 }, white = { r: 255, g: 255, b: 255, a: 1 };
+		return contrastRatio( black, c ) >= contrastRatio( white, c ) ? black : white;
+	}
+
+	// c moved toward black or white (whichever is farther from `against`) just
+	// enough to reach 4.5:1 against it: the same hue, a shade darker or lighter.
+	function pushAway( c, against ) {
+		var pole = luminance( against ) > 0.18 ? { r: 0, g: 0, b: 0 } : { r: 255, g: 255, b: 255 };
+		for ( var i = 0; i <= 20; i++ ) {
+			var t = i / 20, m = { r: c.r + ( pole.r - c.r ) * t, g: c.g + ( pole.g - c.g ) * t, b: c.b + ( pole.b - c.b ) * t, a: 1 };
+			if ( contrastRatio( m, against ) >= 4.5 ) {
+				return m;
+			}
+		}
+		return null;
+	}
+
+	// The page's own colours, fonts and primary button, as --lynbro-cc-s-* on
+	// <html>. Every pair is held to WCAG AA (4.5:1); where the page's own pair
+	// misses it, near-black or white takes over.
+	function sampleLook() {
+		var body = document.body, html = document.documentElement;
+		if ( ! body ) {
+			return;
+		}
+		var bs = getComputedStyle( body ), hs = getComputedStyle( html );
+		var bg = parseRgb( bs.backgroundColor );
+		if ( ! bg || bg.a < 0.5 ) {
+			bg = parseRgb( hs.backgroundColor );
+		}
+		if ( ! bg || bg.a < 0.5 ) {
+			bg = { r: 255, g: 255, b: 255, a: 1 };
+		}
+		var text = parseRgb( bs.color ) || readable( bg );
+		if ( contrastRatio( text, bg ) < 4.5 ) {
+			text = readable( bg );
+		}
+
+		var accent = null, accentText = null, radius = '';
+		var buttons = document.querySelectorAll( '.wp-element-button, .wp-block-button__link, .button, button[type="submit"], input[type="submit"]' );
+		for ( var i = 0; i < buttons.length && ! accent; i++ ) {
+			var el = buttons[ i ];
+			if ( el.closest( '#lynbro-cc-root, #lynbro-cc-float, #wpadminbar' ) || ! el.offsetParent ) {
+				continue;
+			}
+			var s = getComputedStyle( el ), b = parseRgb( s.backgroundColor ), t = parseRgb( s.color );
+			if ( b && b.a >= 0.9 && t && contrastRatio( b, bg ) >= 1.5 ) {
+				accent = b;
+				accentText = t;
+				radius = s.borderTopLeftRadius;
+			}
+		}
+		if ( ! accent ) {
+			// No filled button on the page: an inverted button in the text colour.
+			accent = text;
+			accentText = bg;
+		}
+		if ( contrastRatio( accentText, accent ) < 4.5 ) {
+			// Keep the page's button text; deepen the button colour instead.
+			accent = pushAway( accent, accentText ) || accent;
+			if ( contrastRatio( accentText, accent ) < 4.5 ) {
+				accentText = readable( accent );
+			}
+		}
+		// Links in the banner text use the button colour, held to 4.5:1 on the background.
+		var link = contrastRatio( accent, bg ) >= 4.5 ? accent : ( pushAway( accent, bg ) || text );
+
+		var heading = document.querySelector( 'h1, h2, h3' );
+		var set = function ( name, value ) {
+			html.style.setProperty( '--lynbro-cc-s-' + name, value );
+		};
+		set( 'bg', rgb( bg ) );
+		set( 'text', rgb( text ) );
+		set( 'accent', rgb( accent ) );
+		set( 'accent-text', rgb( accentText ) );
+		set( 'link', rgb( link ) );
+		set( 'border', 'rgba(' + Math.round( text.r ) + ',' + Math.round( text.g ) + ',' + Math.round( text.b ) + ',.22)' );
+		set( 'font', bs.fontFamily );
+		set( 'font-display', heading ? getComputedStyle( heading ).fontFamily : bs.fontFamily );
+		var px = parseFloat( radius );
+		if ( ! isNaN( px ) ) {
+			set( 'radius', Math.min( px, 999 ) + 'px' );
+			set( 'radius-lg', Math.min( Math.max( px, 0 ), 16 ) + 'px' );
+		}
+	}
+
+	// Sample now, after load (late styles) and whenever the colour scheme flips.
+	function watchLook() {
+		if ( ! cfg.sampleLook ) {
+			return;
+		}
+		var again = function () {
+			window.requestAnimationFrame( sampleLook );
+		};
+		sampleLook();
+		window.addEventListener( 'load', sampleLook );
+		if ( window.matchMedia ) {
+			var mq = window.matchMedia( '(prefers-color-scheme: dark)' );
+			if ( mq.addEventListener ) {
+				mq.addEventListener( 'change', again );
+			} else if ( mq.addListener ) {
+				mq.addListener( again );
+			}
+		}
+		if ( window.MutationObserver ) {
+			new MutationObserver( again ).observe( document.documentElement, { attributes: true, attributeFilter: [ 'data-theme', 'class' ] } );
+		}
+	}
+
 	/* ---------- Init ---------- */
+
+	/* ---------- Box only on wide screens (setting "box_from") ---------- */
+
+	// A box in a corner suits a wide screen; below the set width the banner is the
+	// bar (a bottom sheet on phones), as on every other site.
+	function placeBox() {
+		var from = root ? parseInt( root.getAttribute( 'data-lynbro-cc-box-from' ) || '0', 10 ) : 0;
+		if ( ! from || ! window.matchMedia ) {
+			return;
+		}
+		var mq = window.matchMedia( '(min-width: ' + from + 'px)' );
+		var apply = function () {
+			root.classList.toggle( 'lynbro-cc--box', mq.matches );
+			root.classList.toggle( 'lynbro-cc--bottom-bar', ! mq.matches );
+			if ( ! root.hidden ) {
+				announceInset();
+			}
+		};
+		apply();
+		if ( mq.addEventListener ) {
+			mq.addEventListener( 'change', apply );
+		} else if ( mq.addListener ) {
+			mq.addListener( apply );
+		}
+	}
 
 	function init() {
 		root = document.getElementById( 'lynbro-cc-root' );
+		if ( root ) {
+			watchLook();
+		}
 		floatBtn = document.getElementById( 'lynbro-cc-float' );
 
 		// The page already has its own way back to the settings (a footer link
@@ -1006,6 +1195,17 @@
 		bindEmbedButtons();
 
 		if ( ! root ) {
+			// No banner on this site (nothing that needs consent): the page's
+			// cookie links lead to the declaration instead of opening settings.
+			if ( cfg.noBanner && cfg.declarationUrl ) {
+				document.addEventListener( 'click', function ( e ) {
+					var opener = e.target.closest ? e.target.closest( '[data-lynbro-cc-open]' ) : null;
+					if ( opener ) {
+						e.preventDefault();
+						window.location.href = cfg.declarationUrl;
+					}
+				} );
+			}
 			return;
 		}
 		dialog = root.querySelector( '.lynbro-cc__dialog' );
@@ -1017,6 +1217,14 @@
 		initLanguage();
 
 		bindEvents();
+
+		placeBox();
+
+		// Preview: the banner shows even with a stored choice, and nothing is stored.
+		if ( cfg.preview ) {
+			showBanner();
+			return;
+		}
 
 		var stored = getStoredConsent();
 		if ( stored && stored.c ) {

@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Lynbro Cookie Consent 0.4.0\n"
-"Report-Msgid-Bugs-To: https://plugins-wp.lynbro.dk/lynbro-cookie-consent\n"
-"POT-Creation-Date: 2026-06-03T00:00:00+00:00\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lynbro-cookie-consent\n"
+"POT-Creation-Date: 2026-12-01T07:35:39+00:00\n"
 "PO-Revision-Date: 2026-06-03 00:00+0000\n"
 "Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
 "Language-Team: Lynbro <support@lynbro.dk>\n"
@@ -17,522 +17,41 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Domain: lynbro-cookie-consent\n"
 
-#. translators: %s: number of seconds, e.g. 4.2.
-msgid "%s seconds (from banner shown to the visitor’s choice)."
-msgstr "%s sekundi (od prikaza banera do odabira posjetitelja)."
+#. Plugin Name of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro Cookie Consent"
+msgstr "Lynbro Cookie Consent"
 
+#. Plugin URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
+msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
+
+#. Description of the plugin
+#: lynbro-cookie-consent.php
 msgid ""
-"A small icon-only button that lets visitors reopen the cookie settings after"
-" they have made a choice. It is automatically hidden while the banner or "
-"preferences dialog is open."
+"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
+" and Google Consent Mode v2 ready, with no pageview limits."
 msgstr ""
-"Mali gumb samo s ikonom koji posjetiteljima omogućuje ponovno otvaranje "
-"postavki kolačića nakon što su odabrali. Automatski je skriven dok su baner "
-"ili dijaloški okvir postavki otvoreni."
+"Besplatan, višejezičan i potpuno prilagodljiv banner za privolu kolačića — "
+"spreman za GDPR/ePrivacy i Google Consent Mode v2, bez ograničenja pregleda "
+"stranica."
 
-msgid "About"
-msgstr "O dodatku"
+#. Author of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro"
+msgstr "Lynbro"
 
+#. Author URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/about-tab.php:28
 msgid "About Lynbro Cookie Consent"
 msgstr "O dodatku Lynbro Cookie Consent"
 
-msgid "Accept all"
-msgstr "Prihvati sve"
-
-msgid "Accept button"
-msgstr "Gumb za prihvaćanje"
-
-msgid "Accept rate"
-msgstr "Stopa prihvaćanja"
-
-msgid "Accessible label"
-msgstr "Oznaka za pristupačnost"
-
-msgid "Add a custom language"
-msgstr "Dodaj prilagođeni jezik"
-
-msgid ""
-"Add a small language dropdown to the banner so visitors can switch language "
-"manually (their choice is remembered)."
-msgstr ""
-"Dodajte mali padajući izbornik jezika u baner kako bi posjetitelji mogli "
-"ručno promijeniti jezik (njihov se izbor pamti)."
-
-msgid "Add your privacy policy link"
-msgstr "Dodajte poveznicu na svoju politiku privatnosti"
-
-msgid "Additional CSS"
-msgstr "Dodatni CSS"
-
-msgid ""
-"Allow the website to remember choices you make (such as language or region) "
-"to provide enhanced, personalized features."
-msgstr ""
-"Dopustite web-mjestu da zapamti vaše odabire (kao što su jezik ili regija) "
-"kako bi omogućilo poboljšane, personalizirane značajke."
-
-msgid "Already downloaded on demand:"
-msgstr "Već preuzeto na zahtjev:"
-
-msgid "Always allow %s"
-msgstr "Uvijek dopusti %s"
-
-msgid "Always on"
-msgstr "Uvijek uključeno"
-
-msgid "Android"
-msgstr "Android"
-
-msgid "Anonymous statistics"
-msgstr "Anonimna statistika"
-
-msgid "Auto (follow visitor’s system)"
-msgstr "Automatski (slijedi sustav posjetitelja)"
-
-msgid "Auto by region"
-msgstr "Automatski prema regiji"
-
-msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
-msgstr ""
-"Automatski prema regiji (EU uz privolu, SAD uz mogućnost odbijanja, ostalo "
-"prema izboru)"
-
-msgid ""
-"Auto uses the light colors by default and the dark colors when the visitor’s"
-" device prefers a dark color scheme."
-msgstr ""
-"Automatski način prema zadanim postavkama koristi svijetle boje, a tamne "
-"boje kada uređaj posjetitelja preferira tamnu shemu boja."
-
-msgid "Auto-block trackers"
-msgstr "Automatsko blokiranje alata za praćenje"
-
-msgid "Auto-detect visitor language"
-msgstr "Automatsko otkrivanje jezika posjetitelja"
-
-msgid "Automatic tracker blocking"
-msgstr "Automatsko blokiranje alata za praćenje"
-
-msgid ""
-"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
-"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
-msgstr ""
-"Automatski blokirajte poznate alate za praćenje trećih strana (Google "
-"Analytics, GTM, Meta Pixel, Hotjar, Clarity i druge) dok se ne odobri "
-"odgovarajuća kategorija."
-
-msgid ""
-"Automatically show the banner in the visitor’s browser language when it is "
-"one of the offered languages."
-msgstr ""
-"Automatski prikažite baner na jeziku preglednika posjetitelja kada je taj "
-"jezik među ponuđenima."
-
-msgid "Average time to decision"
-msgstr "Prosječno vrijeme do odluke"
-
-msgid "Background color"
-msgstr "Boja pozadine"
-
-msgid "Banner background"
-msgstr "Pozadina banera"
-
-msgid "Banner description"
-msgstr "Opis banera"
-
-msgid "Banner max width (px)"
-msgstr "Maks. širina banera (px)"
-
-msgid "Banner shown"
-msgstr "Baner prikazan"
-
-msgid "Banner text on background"
-msgstr "Tekst banera na pozadini"
-
-msgid "Banner title"
-msgstr "Naslov banera"
-
-msgid ""
-"Base z-index for the banner, overlay, modal and floating button. Increase it"
-" if another element covers the banner; lower it if the banner covers "
-"something it should not."
-msgstr ""
-"Osnovni z-index za baner, prekrivanje, modal i plutajući gumb. Povećajte ga "
-"ako drugi element prekriva baner; smanjite ga ako baner prekriva nešto što "
-"ne bi trebao."
-
-msgid ""
-"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
-"translated default."
-msgstr ""
-"Dopušten je osnovni HTML: poveznice, podebljano, kurziv, prijelomi redaka. "
-"Ostavite prazno za prevedeni zadani tekst."
-
-msgid "Benchmark sharing"
-msgstr "Dijeljenje podataka za usporedbu"
-
-msgid ""
-"Benchmark sharing is on. Your first comparison will appear here after the "
-"weekly report has run."
-msgstr ""
-"Dijeljenje podataka za usporedbu je uključeno. Vaša prva usporedba pojavit "
-"će se ovdje nakon izrade tjednog izvješća."
-
-msgid ""
-"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
-"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
-"\"allow\" button."
-msgstr ""
-"Blokirajte ugrađeni sadržaj (YouTube, Vimeo, Google Maps, ugrađeni sadržaj s"
-" društvenih mreža, reCAPTCHA i drugo) dok se ne da privola, uz uredan "
-"zamjenski prikaz s gumbom „dopusti”."
-
-msgid "Blocking & Embeds"
-msgstr "Blokiranje i ugradnje"
-
-msgid "Bottom bar"
-msgstr "Donja traka"
-
-msgid "Bottom left"
-msgstr "Dolje lijevo"
-
-msgid "Bottom right"
-msgstr "Dolje desno"
-
-msgid "Box corner"
-msgstr "Okvir u kutu"
-
-msgid "Browser languages"
-msgstr "Jezici preglednika"
-
-msgid "Button icon"
-msgstr "Ikona gumba"
-
-msgid "Button text"
-msgstr "Tekst gumba"
-
-msgid "Button text on Accept button"
-msgstr "Tekst na gumbu Prihvati"
-
-msgid "Button text on Reject button"
-msgstr "Tekst na gumbu Odbij"
-
-msgid "CCPA / CPRA opt-out link"
-msgstr "CCPA / CPRA poveznica za isključivanje"
-
-msgid "Categories"
-msgstr "Kategorije"
-
-msgid "Category"
-msgstr "Kategorija"
-
-msgid "Category “%s” — description"
-msgstr "Kategorija “%s” — opis"
-
-msgid "Category “%s” — name"
-msgstr "Kategorija “%s” — naziv"
-
-msgid "Center modal (with overlay)"
-msgstr "Središnji modalni prozor (s prekrivnim slojem)"
-
-msgid "Choose language"
-msgstr "Odaberite jezik"
-
-msgid ""
-"Collect anonymous statistics (how many visitors accept, reject or open "
-"preferences). Fully aggregated and cookieless — no IP address or personal "
-"data is stored. Shown in the Statistics tab."
-msgstr ""
-"Prikupljanje anonimne statistike (koliko posjetitelja prihvati, odbije ili "
-"otvori postavke). Podaci su potpuno agregirani i bez kolačića — ne "
-"pohranjuju se IP adresa ni osobni podaci. Prikazuje se na kartici "
-"Statistika."
-
-msgid ""
-"Comma-separated page/post IDs where the banner should not be shown (e.g. "
-"landing pages)."
-msgstr ""
-"ID-ovi stranica/objava odvojeni zarezima na kojima se banner ne treba "
-"prikazivati (npr. odredišne stranice)."
-
-msgid ""
-"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
-"plugin helps with compliance but does not constitute legal advice."
-msgstr ""
-"Konfigurirajte svoj banner za kolačiće za GDPR/ePrivacy i Google Consent "
-"Mode v2. Ovaj dodatak pomaže u usklađivanju, ali ne predstavlja pravni "
-"savjet."
-
-msgid "Consent Log"
-msgstr "Dnevnik privola"
-
-msgid "Consent Mode"
-msgstr "Način privole"
-
-msgid "Consent Mode v2"
-msgstr "Način privole v2"
-
-msgid "Consent logging is disabled."
-msgstr "Evidentiranje privola je onemogućeno."
-
-msgid "Consent mode"
-msgstr "Način privole"
-
-msgid "Content from %s is blocked"
-msgstr "Sadržaj s %s je blokiran"
-
-msgid "Cookie Consent"
-msgstr "Privola za kolačiće"
-
-msgid "Cookie settings"
-msgstr "Postavke kolačića"
-
-msgid "Corner radius (px)"
-msgstr "Radijus zaobljenja kutova (px)"
-
-msgid "Custom CSS"
-msgstr "Prilagođeni CSS"
-
-msgid "Dark"
-msgstr "Tamno"
-
-msgid "Dark colors"
-msgstr "Tamne boje"
-
-msgid "Date (UTC)"
-msgstr "Datum (UTC)"
-
-msgid "Design"
-msgstr "Dizajn"
-
-msgid "Desktop"
-msgstr "Stolno računalo"
-
-msgid "Devices"
-msgstr "Uređaji"
-
-msgid "Do Not Sell or Share My Personal Information"
-msgstr "Nemojte prodavati ni dijeliti moje osobne podatke"
-
-msgid "Download all settings as a JSON file to reuse on another site."
-msgstr ""
-"Preuzmite sve postavke kao JSON datoteku za ponovnu upotrebu na drugom web-"
-"mjestu."
-
-msgid "Edge offset (px)"
-msgstr "Odmak od ruba (px)"
-
-msgid "Edit texts per language"
-msgstr "Uredi tekstove po jeziku"
-
-msgid "Embed consent category"
-msgstr "Kategorija pristanka za ugrađeni sadržaj"
-
-msgid "Embed placeholders"
-msgstr "Zamjenska mjesta za ugrađeni sadržaj"
-
-msgid ""
-"Embeds are unblocked when the visitor grants this category (or clicks "
-"\"allow\" on the placeholder)."
-msgstr ""
-"Ugrađeni se sadržaji deblokiraju kada posjetitelj odobri ovu kategoriju (ili"
-" klikne \"dopusti\" na zamjenskom mjestu)."
-
-msgid "Enable Google Consent Mode v2 signals"
-msgstr "Omogući signale za Google Consent Mode v2"
-
-msgid "Enable this category"
-msgstr "Omogući ovu kategoriju"
-
-msgid "Engagement (last 30 days)"
-msgstr "Angažman (posljednjih 30 dana)"
-
-msgid ""
-"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
-"owners find it. No pressure — only if you have a minute."
-msgstr ""
-"Sviđa vam se Lynbro Cookie Consent? Kratka, iskrena recenzija pomaže drugim "
-"vlasnicima web-mjesta da ga pronađu. Bez pritiska — samo ako imate minutu."
-
-msgid ""
-"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
-"that is not bundled. After saving, fill in its texts below."
-msgstr ""
-"Unesite WordPressov kôd lokalizacije (na primjer pt_PT ili ca) kako biste "
-"ponudili jezik koji nije uključen u paket. Nakon spremanja u nastavku "
-"unesite tekstove za taj jezik."
-
-msgid "Exclude pages/posts"
-msgstr "Izuzmi stranice/objave"
-
-msgid "Export CSV"
-msgstr "Izvezi CSV"
-
-msgid "Export settings"
-msgstr "Izvezi postavke"
-
-msgid "Export settings (JSON)"
-msgstr "Izvezi postavke (JSON)"
-
-msgid "Feedback"
-msgstr "Povratne informacije"
-
-msgid "Feedback on this plugin"
-msgstr "Povratne informacije o ovom dodatku"
-
-msgid "Floating box (corner)"
-msgstr "Plutajući okvir (u kutu)"
-
-msgid "Floating settings button"
-msgstr "Plutajući gumb za postavke"
-
-msgid "Gap from the screen edges for the floating box layout."
-msgstr "Razmak od rubova zaslona za izgled plutajućeg okvira."
-
-msgid "General"
-msgstr "Općenito"
-
-msgid "Get support"
-msgstr "Zatraži podršku"
-
-msgid "Global Privacy Control (GPC)"
-msgstr "Global Privacy Control (GPC)"
-
-msgid "Good contrast (%s:1) — meets WCAG AA."
-msgstr "Dobar kontrast (%s:1) — zadovoljava WCAG AA."
-
-msgid "Google Consent Mode v2"
-msgstr "Google Consent Mode v2"
-
-msgid ""
-"Have an idea, a problem or a request? Send it straight to the developers. "
-"This is entirely optional and only sent when you click Send."
-msgstr ""
-"Imate ideju, problem ili zahtjev? Pošaljite poruku izravno programerima. To "
-"je potpuno neobavezno i šalje se samo kada kliknete Pošalji."
-
-msgid ""
-"Help us understand how visitors interact with the website by collecting and "
-"reporting information anonymously."
-msgstr ""
-"Pomozite nam razumjeti kako posjetitelji stupaju u interakciju s web-"
-"stranicom prikupljanjem podataka i anonimnim izvješćivanjem o njima."
-
-msgid ""
-"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
-"visitors with GPC are automatically opted out and shown a visible "
-"confirmation (required by California from 2026)."
-msgstr ""
-"Poštujte preglednički signal Global Privacy Control. U načinu rada opt-out "
-"(SAD/CCPA) posjetitelji s GPC-om automatski se isključuju i prikazuje im se "
-"vidljiva potvrda (obavezno u Kaliforniji od 2026.)."
-
-msgid "Horizontal"
-msgstr "Horizontalno"
-
-msgid "How you compare"
-msgstr "Kako stojite u usporedbi"
-
-msgid "Icon"
-msgstr "Ikona"
-
-msgid "Icon color"
-msgstr "Boja ikone"
-
-msgid "Idea for a new feature or plugin"
-msgstr "Ideja za novu značajku ili dodatak"
-
-msgid "Import settings"
-msgstr "Uvezi postavke"
-
-msgid "Importing overwrites your current settings."
-msgstr "Uvoz će prebrisati vaše trenutačne postavke."
-
-msgid ""
-"Increase this number whenever your cookie policy changes. Visitors will be "
-"asked to consent again."
-msgstr ""
-"Povećajte ovaj broj kad god se vaša pravila o kolačićima promijene. Od "
-"posjetitelja će se zatražiti ponovna privola."
-
-msgid "Installed version"
-msgstr "Instalirana verzija"
-
-msgid "Invalid security token."
-msgstr "Nevažeći sigurnosni token."
-
-msgid ""
-"It works out of the box with GDPR-ready defaults — an equal Reject button "
-"and non-essential cookies blocked until consent."
-msgstr ""
-"Radi odmah nakon instalacije sa zadanim postavkama usklađenima s GDPR-om — "
-"ravnopravan gumb „Odbij” i kolačići koji nisu nužni blokirani su do davanja "
-"privole."
-
-msgid "Language"
-msgstr "Jezik"
-
-msgid "Language downloaded and activated."
-msgstr "Jezik je preuzet i aktiviran."
-
-msgid "Language settings saved."
-msgstr "Postavke jezika su spremljene."
-
-msgid "Language switches"
-msgstr "Prebacivanja jezika"
-
-msgid "Languages"
-msgstr "Jezici"
-
-msgid "Last 30 days"
-msgstr "Posljednjih 30 dana"
-
-msgid "Last 365 days"
-msgstr "Posljednjih 365 dana"
-
-msgid "Last 7 days"
-msgstr "Posljednjih 7 dana"
-
-msgid "Leave a review"
-msgstr "Ostavite recenziju"
-
-msgid "Leave empty to use the Accept button color."
-msgstr "Ostavite prazno za upotrebu boje gumba „Prihvati”."
-
-msgid "Leave empty to use the Button text color."
-msgstr "Ostavite prazno za upotrebu boje teksta gumba."
-
-msgid "Leave empty to use the translated default."
-msgstr "Ostavite prazno za upotrebu prevedene zadane vrijednosti."
-
-msgid "Legal mode"
-msgstr "Pravni način rada"
-
-msgid "Light"
-msgstr "Svijetla"
-
-msgid "Light colors"
-msgstr "Svijetle boje"
-
-msgid "Linux"
-msgstr "Linux"
-
-msgid "Live preview (updates as you change Design and General settings):"
-msgstr ""
-"Pretpregled uživo (ažurira se dok mijenjate postavke u odjeljcima Dizajn i "
-"Općenito):"
-
-msgid "Load content from %s"
-msgstr "Učitaj sadržaj s %s"
-
-msgid "Local consent log"
-msgstr "Lokalni zapisnik privola"
-
-msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
-msgstr ""
-"Nizak kontrast (%s:1). Težite omjeru od najmanje 4,5:1 kako biste "
-"zadovoljili WCAG AA."
-
+#: admin/about-tab.php:30
 msgid ""
 "Lynbro Cookie Consent is a free, privacy-first cookie banner built by "
 "Lynbro. Our goal is a beautiful, genuinely multilingual, GDPR/ePrivacy-ready"
@@ -545,384 +64,102 @@ msgstr ""
 "gumbom Odbij — i bez ograničenja pregleda stranica, bez naplatnog zida za "
 "osnovne funkcije i bez praćenja na prednjem sučelju."
 
-msgid "Manage opened"
-msgstr "Otvoreno upravljanje postavkama"
+#: admin/about-tab.php:35 includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Posjetite Lynbro"
 
-msgid "Manage preferences"
-msgstr "Upravljajte postavkama"
-
-msgid "Manage-preferences button"
-msgstr "Gumb za upravljanje postavkama"
-
-msgid "Marketing"
-msgstr "Marketing"
-
-msgid ""
-"Maximum width of the floating box and center modal. Set 0 to use the "
-"default."
-msgstr ""
-"Maksimalna širina plutajućeg okvira i središnjeg modalnog prozora. Postavite"
-" na 0 za korištenje zadane vrijednosti."
-
-msgid "Message"
-msgstr "Poruka"
-
-msgid "Method"
-msgstr "Metoda"
-
-msgid "Mobile"
-msgstr "Mobilni"
-
-msgid "Necessary"
-msgstr "Nužni"
-
-msgid ""
-"Necessary cookies are always active and cannot be disabled. Choose which "
-"optional categories visitors can control."
-msgstr ""
-"Nužni kolačići uvijek su aktivni i ne mogu se onemogućiti. Odaberite kojim "
-"neobaveznim kategorijama posjetitelji mogu upravljati."
-
-msgid ""
-"Need a language that is not bundled? Request it and we will generate it for "
-"your site. The translation file is stored in your uploads folder (never "
-"overwritten on update) and activated automatically."
-msgstr ""
-"Trebate jezik koji nije uključen? Zatražite ga i generirat ćemo ga za vaše "
-"web-mjesto. Datoteka prijevoda pohranjuje se u vašu mapu uploads (nikada se "
-"ne prepisuje prilikom ažuriranja) i automatski se aktivira."
-
-msgid "No consent records yet."
-msgstr "Još nema zapisa o privoli."
-
-msgid "No data yet."
-msgstr "Još nema podataka."
-
-msgid "No file was uploaded."
-msgstr "Nijedna datoteka nije prenesena."
-
-msgid "No thanks, don’t show this again"
-msgstr "Ne, hvala, ne prikazuj ovo ponovno"
-
-msgid "Notice only"
-msgstr "Samo obavijest"
-
-msgid "Off"
-msgstr "Isključeno"
-
-msgid "Offered languages"
-msgstr "Dostupni jezici"
-
-msgid "Offset from corner (px)"
-msgstr "Pomak od kuta (px)"
-
-msgid "On"
-msgstr "Uključeno"
-
-msgid "Once Weekly"
-msgstr "Jednom tjedno"
-
-msgid "Only if you would like a reply. Leave empty to send anonymously."
-msgstr "Samo ako želite odgovor. Ostavite prazno za anonimno slanje."
-
-msgid "Opacity"
-msgstr "Neprozirnost"
-
-msgid "Operating systems"
-msgstr "Operacijski sustavi"
-
-msgid "Opt-in everywhere"
-msgstr "Prethodni pristanak posvuda"
-
-msgid "Opt-in everywhere (GDPR — safest)"
-msgstr "Prethodni pristanak posvuda (GDPR — najsigurnije)"
-
-msgid "Opt-out everywhere"
-msgstr "Mogućnost odbijanja posvuda"
-
-msgid "Opt-out everywhere (CCPA style)"
-msgstr "Mogućnost odbijanja posvuda (u stilu CCPA-a)"
-
-msgid ""
-"Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
-"selectors."
-msgstr ""
-"Neobavezni CSS koji se dodaje tablici stilova bannera. Ciljajte selektore "
-".lynbro-cc."
-
-msgid "Other"
-msgstr "Ostalo"
-
-msgid ""
-"Override any banner text for a specific language. Leave a field empty to use"
-" the bundled translation (or the English default). Priority: your override →"
-" bundled translation → default."
-msgstr ""
-"Zamijenite bilo koji tekst bannera za određeni jezik. Ostavite polje prazno "
-"kako bi se upotrijebio ugrađeni prijevod (ili zadana vrijednost na "
-"engleskom). Prioritet: vaša zamjena → ugrađeni prijevod → zadana vrijednost."
-
-msgid "Overview"
-msgstr "Pregled"
-
-msgid "Period"
-msgstr "Razdoblje"
-
-msgid "Please choose a valid language code."
-msgstr "Odaberite valjani kod jezika."
-
-msgid "Please enter a message before sending."
-msgstr "Unesite poruku prije slanja."
-
-msgid "Please upload a .json settings file."
-msgstr "Prenesite .json datoteku postavki."
-
+#: admin/about-tab.php:38
 msgid "Plugin home page"
 msgstr "Početna stranica dodatka"
 
-msgid "Policy URL"
-msgstr "URL pravila"
+#: admin/about-tab.php:41
+msgid "Get support"
+msgstr "Zatraži podršku"
 
-msgid "Policy version"
-msgstr "Verzija pravila"
+#: admin/about-tab.php:44
+msgid "Leave a review"
+msgstr "Ostavite recenziju"
 
-msgid "Position"
-msgstr "Položaj"
+#: admin/about-tab.php:48
+msgid "Version & updates"
+msgstr "Verzija i ažuriranja"
 
-msgid "Preferences"
-msgstr "Postavke"
+#: admin/about-tab.php:51
+msgid "Installed version"
+msgstr "Instalirana verzija"
 
-msgid "Privacy Policy & Terms"
-msgstr "Pravila privatnosti i uvjeti"
+#: admin/about-tab.php:57
+msgid "Updates"
+msgstr "Ažuriranja"
 
-msgid "Privacy/Cookie policy URL"
-msgstr "URL pravila privatnosti / pravila o kolačićima"
-
+#: admin/about-tab.php:60
 msgid ""
-"Private, cookieless statistics stored only in your own database. They are "
-"fully aggregated — no IP address, no visitor identifier and no personal data"
-" is ever recorded. Because of that, these statistics do not by themselves "
-"require consent."
+"Updates are delivered automatically through WordPress.org — there is no "
+"custom updater and the free version never phones home."
 msgstr ""
-"Privatni statistički podaci bez kolačića, pohranjeni samo u vašoj vlastitoj "
-"bazi podataka. Potpuno su agregirani — nikada se ne bilježe IP adresa, "
-"identifikator posjetitelja ni osobni podaci. Zbog toga ti statistički podaci"
-" sami po sebi ne zahtijevaju privolu."
+"Ažuriranja se automatski isporučuju putem WordPress.org — nema prilagođenog "
+"sustava za ažuriranje, a besplatna verzija nikada ne šalje podatke natrag."
 
-msgid "Read more"
-msgstr "Saznajte više"
+#: admin/about-tab.php:62
+msgid "View changelog"
+msgstr "Prikaži zapis promjena"
 
-msgid "Recent consent records"
-msgstr "Nedavni zapisi o privoli"
-
+#: admin/about-tab.php:70
 msgid ""
-"Records older than this are deleted automatically. Set to 0 to keep records "
-"indefinitely."
+"This plugin helps with cookie compliance but does not constitute legal "
+"advice."
 msgstr ""
-"Zapisi stariji od ove vrijednosti automatski se brišu. Postavite na 0 kako "
-"biste zapise zadržali neograničeno."
+"Ovaj dodatak pomaže u usklađivanju s propisima o kolačićima, ali ne "
+"predstavlja pravni savjet."
 
-msgid "Region"
-msgstr "Regija"
-
-msgid ""
-"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
-"the safest opt-in model is used. No external geolocation API is called."
-msgstr ""
-"Regija se otkriva iz CDN/edge zaglavlja (npr. Cloudflare). Kada nije "
-"poznata, koristi se najsigurniji model prethodne privole. Ne poziva se "
-"nijedan vanjski API za geolokaciju."
-
-msgid ""
-"Register as the consent provider for the WP Consent API plugin and notify "
-"other plugins of the visitor’s choice (functional, preferences, statistics, "
-"marketing)."
-msgstr ""
-"Registrirajte dodatak kao pružatelja privole za dodatak WP Consent API i "
-"obavijestite druge dodatke o odabiru posjetitelja (funkcionalni, "
-"preferencije, statistika, marketing)."
-
-msgid "Reject all"
-msgstr "Odbij sve"
-
-msgid "Reject button"
-msgstr "Gumb za odbijanje"
-
-msgid "Report a bug"
-msgstr "Prijavite grešku"
-
-msgid "Request a language"
-msgstr "Zatražite jezik"
-
-msgid "Request this language"
-msgstr "Zatražite ovaj jezik"
-
-msgid ""
-"Required for the website to function and cannot be switched off. They are "
-"usually set in response to actions you make, such as setting privacy "
-"preferences or logging in."
-msgstr ""
-"Nužni su za funkcioniranje web-stranice i ne mogu se isključiti. Obično se "
-"postavljaju kao odgovor na radnje koje poduzmete, poput postavljanja "
-"postavki privatnosti ili prijave."
-
-msgid ""
-"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
-"focus. Default is 0.55."
-msgstr ""
-"Prozirnost u stanju mirovanja (0.2–1.0). Gumb postaje potpuno neproziran "
-"kada je pokazivač miša iznad njega ili kada je u fokusu. Zadana vrijednost "
-"je 0.55."
-
-msgid "Retention (days)"
-msgstr "Zadržavanje (dani)"
-
-msgid "Round"
-msgstr "Okruglo"
-
-msgid "Rounded"
-msgstr "Zaobljeno"
-
-msgid ""
-"Rounding of the banner, box and modal corners. Set 0 to use the default."
-msgstr ""
-"Zaobljenje kutova banera, okvira i modalnog prozora. Postavite na 0 za "
-"korištenje zadane vrijednosti."
-
-msgid "Save language settings"
-msgstr "Spremi postavke jezika"
-
-msgid "Save preferences"
-msgstr "Spremi postavke"
-
-msgid "Save-preferences button"
-msgstr "Gumb „Spremi postavke”"
-
+#: admin/feedback-tab.php:26 admin/feedback-tab.php:74
 msgid "Send feedback"
 msgstr "Pošalji povratne informacije"
 
-#. translators: %s: link to the portal privacy/terms page.
+#: admin/feedback-tab.php:28
 msgid ""
-"Sends only the plugin name, version and language code to the Lynbro portal. "
-"See our %s."
+"Have an idea, a problem or a request? Send it straight to the developers. "
+"This is entirely optional and only sent when you click Send."
 msgstr ""
-"Šalje samo naziv dodatka, verziju i jezični kod na portal Lynbro. Pogledajte"
-" %s."
+"Imate ideju, problem ili zahtjev? Pošaljite poruku izravno programerima. To "
+"je potpuno neobavezno i šalje se samo kada kliknete Pošalji."
 
-msgid "Set"
-msgstr "Postavi"
+#: admin/feedback-tab.php:37
+msgid "Category"
+msgstr "Kategorija"
 
-msgid ""
-"Sets all consent signals to \"denied\" by default before consent, then "
-"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
-"ad_user_data, ad_personalization, functionality_storage, "
-"personalization_storage, security_storage)."
-msgstr ""
-"Postavlja sve signale privole na \"denied\" prema zadanim postavkama prije "
-"davanja privole, a zatim ih ažurira na temelju odabira posjetitelja "
-"(ad_storage, analytics_storage, ad_user_data, ad_personalization, "
-"functionality_storage, personalization_storage, security_storage)."
+#: admin/feedback-tab.php:47
+msgid "Message"
+msgstr "Poruka"
 
-msgid "Settings"
-msgstr "Postavke"
-
-msgid "Settings imported successfully."
-msgstr "Postavke su uspješno uvezene."
-
-msgid "Shape"
-msgstr "Oblik"
-
-msgid ""
-"Share anonymous statistics to help improve the plugin — and see how your "
-"accept rate compares to the average. Off by default. Sends only aggregated "
-"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
-"a week."
-msgstr ""
-"Dijelite anonimnu statistiku kako biste pomogli poboljšati dodatak — i "
-"vidjeli kako se vaša stopa prihvaćanja uspoređuje s prosjekom. Isključeno "
-"prema zadanim postavkama. Šalje samo agregirane brojeve i domenu vaše web-"
-"lokacije (nikada IP adrese posjetitelja) na Lynbro portal, jednom tjedno."
-
-msgid ""
-"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
-"mode."
-msgstr ""
-"Prikaži poveznicu \"Nemojte prodavati ni dijeliti moje osobne podatke\" u "
-"načinu odbijanja."
-
-msgid "Show floating settings button on the site"
-msgstr "Prikaži plutajući gumb postavki na web-lokaciji"
-
-msgid "Show language switcher"
-msgstr "Prikaži izbornik za odabir jezika"
-
-msgid ""
-"Show the cookie icon (recommended). When off, the accessible label is shown "
-"as a small text button instead."
-msgstr ""
-"Prikaži ikonu kolačića (preporučeno). Kada je isključena, umjesto nje "
-"prikazuje se pristupačna oznaka kao mali tekstualni gumb."
-
-msgid "Size (px)"
-msgstr "Veličina (px)"
-
-msgid ""
-"Sorry, that language could not be fetched right now. Please try again later."
-msgstr ""
-"Nažalost, taj jezik trenutačno nije moguće dohvatiti. Pokušajte ponovno "
-"kasnije."
-
-msgid "Sorry, the message could not be sent. Please try again later."
-msgstr "Nažalost, poruku nije moguće poslati. Pokušajte ponovno kasnije."
-
-msgid "Square"
-msgstr "Kvadrat"
-
-msgid "Stacking (z-index base)"
-msgstr "Slaganje (osnovni z-index)"
-
-msgid "Statistics"
-msgstr "Statistika"
-
-msgid ""
-"Statistics are currently turned off. Enable “Collect anonymous statistics” "
-"in the General tab to start collecting aggregated numbers."
-msgstr ""
-"Statistika je trenutačno isključena. Na kartici Općenito omogućite "
-"„Prikupljaj anonimne statističke podatke” kako biste počeli prikupljati "
-"agregirane podatke."
-
-msgid "Statistics are disabled."
-msgstr "Statistika je onemogućena."
-
-msgid ""
-"Store a privacy-respecting proof of consent in your own database. No raw IP "
-"address is stored — only a salted, anonymised hash for de-duplication."
-msgstr ""
-"Pohranite dokaz privole kojim se poštuje privatnost u vlastitu bazu "
-"podataka. Ne pohranjuje se izvorna IP adresa — samo anonimizirani hash s "
-"dodanom soli za uklanjanje duplikata."
-
-msgid "Tablet"
-msgstr "Tablet"
-
+#: admin/feedback-tab.php:51
 msgid "Tell us what you think, what is missing, or what went wrong…"
 msgstr "Recite nam što mislite, što nedostaje ili što je pošlo po zlu…"
 
-msgid "Text color"
-msgstr "Boja teksta"
+#: admin/feedback-tab.php:55
+msgid "Your email (optional)"
+msgstr "Vaša e-pošta (neobavezno)"
 
-msgid "Thank you! Your message was sent."
-msgstr "Hvala! Vaša je poruka poslana."
+#: admin/feedback-tab.php:59
+msgid "Only if you would like a reply. Leave empty to send anonymously."
+msgstr "Samo ako želite odgovor. Ostavite prazno za anonimno slanje."
 
-#. translators: %s: the average accept rate across opted-in sites.
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/feedback-tab.php:68
+#, php-format
 msgid ""
-"The average accept rate across opted-in sites is %s%%. Yours will show here "
-"once visitors start choosing."
+"Your message, the plugin version and your site domain are sent to the Lynbro"
+" portal. See our %s."
 msgstr ""
-"Prosječna stopa prihvaćanja na web-mjestima koja su uključila tu opciju "
-"iznosi %s%%. Vaša će se prikazati ovdje kada posjetitelji počnu birati."
+"Vaša poruka, verzija dodatka i domena vašeg web-mjesta šalju se na portal "
+"Lynbro. Pogledajte %s."
 
+#: admin/feedback-tab.php:69 admin/languages-tab.php:224
+#: admin/settings.php:433
+msgid "Privacy Policy & Terms"
+msgstr "Pravila privatnosti i uvjeti"
+
+#: admin/languages-tab.php:31
 msgid ""
 "The banner language follows a cache-safe cascade: the current page language "
 "(Polylang/WPML/TranslatePress), then your site language, then English. "
@@ -936,12 +173,40 @@ msgstr ""
 "pregledniku posjetitelja, pa to nikada ne utječe na predmemoriju vaše "
 "stranice."
 
-msgid "The file does not contain valid Lynbro Cookie Consent settings."
-msgstr "Datoteka ne sadrži valjane postavke za Lynbro Cookie Consent."
+#: admin/languages-tab.php:40
+msgid "Auto-detect visitor language"
+msgstr "Automatsko otkrivanje jezika posjetitelja"
 
-msgid "Theme"
-msgstr "Tema"
+#: admin/languages-tab.php:44
+msgid ""
+"The banner speaks the language of the page. When the page language is not "
+"one of the offered languages, show the banner in the visitor’s browser "
+"language instead."
+msgstr ""
+"Zastavica koristi jezik stranice. Kad jezik stranice nije jedan od ponuđenih"
+" jezika, umjesto toga prikaži zastavicu na jeziku preglednika posjetitelja."
 
+#: admin/languages-tab.php:49
+msgid "Show language switcher"
+msgstr "Prikaži izbornik za odabir jezika"
+
+#: admin/languages-tab.php:53
+msgid ""
+"Add a small language dropdown to the banner so visitors can switch language "
+"manually (their choice is remembered)."
+msgstr ""
+"Dodajte mali padajući izbornik jezika u baner kako bi posjetitelji mogli "
+"ručno promijeniti jezik (njihov se izbor pamti)."
+
+#: admin/languages-tab.php:58 admin/languages-tab.php:61
+msgid "Offered languages"
+msgstr "Dostupni jezici"
+
+#: admin/languages-tab.php:71
+msgid "site language"
+msgstr "jezik web-mjesta"
+
+#: admin/languages-tab.php:78
 msgid ""
 "These are the languages prepared for browser auto-detection and the "
 "switcher. Languages with a bundled translation appear here automatically. "
@@ -951,20 +216,34 @@ msgstr ""
 "prebacivač jezika. Jezici s uključenim prijevodom automatski se pojavljuju "
 "ovdje. Jezik vaše web-stranice uvijek je uključen."
 
-msgid ""
-"This complements manual script marking. All detection is local; no external "
-"request is made."
-msgstr ""
-"Ovo nadopunjuje ručno označavanje skripti. Svo prepoznavanje odvija se "
-"lokalno; ne šalje se nijedan vanjski zahtjev."
+#: admin/languages-tab.php:83
+msgid "Add a custom language"
+msgstr "Dodaj prilagođeni jezik"
 
+#: admin/languages-tab.php:88
 msgid ""
-"This plugin helps with cookie compliance but does not constitute legal "
-"advice."
+"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
+"that is not bundled. After saving, fill in its texts below."
 msgstr ""
-"Ovaj dodatak pomaže u usklađivanju s propisima o kolačićima, ali ne "
-"predstavlja pravni savjet."
+"Unesite WordPressov kôd lokalizacije (na primjer pt_PT ili ca) kako biste "
+"ponudili jezik koji nije uključen u paket. Nakon spremanja u nastavku "
+"unesite tekstove za taj jezik."
 
+#: admin/languages-tab.php:94
+msgid "Edit texts per language"
+msgstr "Uredi tekstove po jeziku"
+
+#: admin/languages-tab.php:96
+msgid ""
+"Override any banner text for a specific language. Leave a field empty to use"
+" the bundled translation (or the English default). Priority: your override →"
+" bundled translation → default."
+msgstr ""
+"Zamijenite bilo koji tekst bannera za određeni jezik. Ostavite polje prazno "
+"kako bi se upotrijebio ugrađeni prijevod (ili zadana vrijednost na "
+"engleskom). Prioritet: vaša zamjena → ugrađeni prijevod → zadana vrijednost."
+
+#: admin/languages-tab.php:147
 msgid ""
 "Tip: cookie/consent wording can have legal implications. Have the legal "
 "parts of any translation reviewed by a person familiar with your "
@@ -974,35 +253,821 @@ msgstr ""
 " Pravne dijelove svakog prijevoda neka pregleda osoba upoznata s vašom "
 "jurisdikcijom."
 
+#: admin/languages-tab.php:150
+msgid "Save language settings"
+msgstr "Spremi postavke jezika"
+
+#: admin/languages-tab.php:189
+msgid "Request a language"
+msgstr "Zatražite jezik"
+
+#: admin/languages-tab.php:191
 msgid ""
-"To view this content from %s, you need to accept the relevant cookies. The "
-"provider may set cookies and collect personal data."
+"Need a language that is not bundled? Request it and we will generate it for "
+"your site. The translation file is stored in your uploads folder (never "
+"overwritten on update) and activated automatically."
 msgstr ""
-"Za prikaz ovog sadržaja pružatelja %s trebate prihvatiti relevantne "
-"kolačiće. Pružatelj može postaviti kolačiće i prikupljati osobne podatke."
+"Trebate jezik koji nije uključen? Zatražite ga i generirat ćemo ga za vaše "
+"web-mjesto. Datoteka prijevoda pohranjuje se u vašu mapu uploads (nikada se "
+"ne prepisuje prilikom ažuriranja) i automatski se aktivira."
 
-msgid "Today"
-msgstr "Danas"
+#: admin/languages-tab.php:196
+msgid "Already downloaded on demand:"
+msgstr "Već preuzeto na zahtjev:"
 
-msgid "Too many requests."
-msgstr "Previše zahtjeva."
+#: admin/languages-tab.php:212 admin/settings.php:1119
+msgid "Language"
+msgstr "Jezik"
 
-msgid "Tools"
-msgstr "Alati"
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/languages-tab.php:223
+#, php-format
+msgid ""
+"Sends only the plugin name, version and language code to the Lynbro portal. "
+"See our %s."
+msgstr ""
+"Šalje samo naziv dodatka, verziju i jezični kod na portal Lynbro. Pogledajte"
+" %s."
 
+#: admin/languages-tab.php:231
+msgid "Request this language"
+msgstr "Zatražite ovaj jezik"
+
+#: admin/network-page.php:20 admin/network-page.php:282 admin/settings.php:251
+#: admin/settings.php:1118
+msgid "Categories"
+msgstr "Kategorije"
+
+#: admin/network-page.php:20
+msgid "The ones set on the site"
+msgstr "Postavljene na web-stranici"
+
+#: admin/network-page.php:20 admin/settings.php:757
+msgid "Only what the site really uses (no banner when nothing needs consent)"
+msgstr ""
+"Samo ono što web-stranica doista upotrebljava (bez bannera ako nije potreban"
+" pristanak)"
+
+#: admin/network-page.php:21 admin/settings.php:769
+msgid "Texts"
+msgstr "Tekstovi"
+
+#: admin/network-page.php:21
+msgid "Plugin default or the site's own"
+msgstr "Zadane postavke dodatka ili vlastite postavke web-stranice"
+
+#: admin/network-page.php:21 admin/settings.php:773
+msgid "Short texts that name only what the site uses"
+msgstr "Kratki tekstovi koji navode samo ono što web-stranica upotrebljava"
+
+#: admin/network-page.php:22 admin/settings.php:344
+msgid "Consent mode"
+msgstr "Način privole"
+
+#: admin/network-page.php:23 admin/settings.php:455 admin/settings.php:639
+msgid "Position"
+msgstr "Položaj"
+
+#: admin/network-page.php:23 admin/settings.php:460
+msgid "Bottom bar"
+msgstr "Donja traka"
+
+#: admin/network-page.php:23
+msgid "Box in a corner"
+msgstr "Okvir u kutu"
+
+#: admin/network-page.php:23
+msgid "Centered dialog"
+msgstr "Dijaloški okvir u sredini"
+
+#: admin/network-page.php:23 admin/settings.php:461
 msgid "Top bar"
 msgstr "Gornja traka"
 
-msgid "Top left"
-msgstr "Gore lijevo"
+#: admin/network-page.php:24
+msgid "Colour scheme"
+msgstr "Shema boja"
 
+#: admin/network-page.php:24
+msgid "Like the site (theme colours)"
+msgstr "Kao na web-stranici (boje teme)"
+
+#: admin/network-page.php:24 admin/settings.php:497
+msgid "Light"
+msgstr "Svijetla"
+
+#: admin/network-page.php:24 admin/settings.php:498
+msgid "Dark"
+msgstr "Tamno"
+
+#: admin/network-page.php:24
+msgid "Light or dark, as the visitor's device"
+msgstr "Svijetla ili tamna, prema postavkama uređaja posjetitelja"
+
+#: admin/network-page.php:25 admin/settings.php:538
+msgid "Font"
+msgstr "Font"
+
+#: admin/network-page.php:25 admin/settings.php:541
+msgid "As the page"
+msgstr "Kao na stranici"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme body font"
+msgstr "Font osnovnog teksta teme"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme heading font"
+msgstr "Font naslova teme"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "System font"
+msgstr "Font sustava"
+
+#: admin/network-page.php:26
+msgid "Title font"
+msgstr "Font naslova"
+
+#: admin/network-page.php:26
+msgid "As the text"
+msgstr "Kao tekst"
+
+#: admin/network-page.php:27
+msgid "Edge"
+msgstr "Rub"
+
+#: admin/network-page.php:27
+msgid "Shadow"
+msgstr "Sjena"
+
+#: admin/network-page.php:27
+msgid "Line in the button colour"
+msgstr "Linija u boji gumba"
+
+#: admin/network-page.php:27
+msgid "None"
+msgstr "Nijedno"
+
+#: admin/network-page.php:28
+msgid "Line width (px)"
+msgstr "Širina linije (px)"
+
+#: admin/network-page.php:29
+msgid "Background"
+msgstr "Pozadina"
+
+#: admin/network-page.php:30
+msgid "Text"
+msgstr "Tekst"
+
+#: admin/network-page.php:31
+msgid "Allow button"
+msgstr "Gumb za prihvaćanje"
+
+#: admin/network-page.php:32
+msgid "Decline button (keep it like Allow)"
+msgstr "Gumb za odbijanje (neka bude kao gumb za prihvaćanje)"
+
+#: admin/network-page.php:33 admin/settings.php:583 admin/settings.php:608
+msgid "Button text"
+msgstr "Tekst gumba"
+
+#: admin/network-page.php:34
+msgid "Background (dark)"
+msgstr "Pozadina (tamna)"
+
+#: admin/network-page.php:35
+msgid "Text (dark)"
+msgstr "Tekst (tamni)"
+
+#: admin/network-page.php:36
+msgid "Allow button (dark)"
+msgstr "Gumb za prihvaćanje (tamni)"
+
+#: admin/network-page.php:37
+msgid "Decline button (dark)"
+msgstr "Gumb za odbijanje (tamni)"
+
+#: admin/network-page.php:38
+msgid "Button text (dark)"
+msgstr "Tekst gumba (tamni)"
+
+#: admin/network-page.php:39
+msgid "Banner corner radius (px, 0 = default)"
+msgstr "Zaobljenost kutova bannera (px, 0 = zadano)"
+
+#: admin/network-page.php:40
+msgid "Button corner radius (px, -1 = as the banner/theme)"
+msgstr "Zaobljenost kutova gumba (px, -1 = kao banner/tema)"
+
+#: admin/network-page.php:41
+msgid "Box/dialog width (px, 0 = default)"
+msgstr "Širina okvira/dijaloškog okvira (px, 0 = zadano)"
+
+#: admin/network-page.php:42
+msgid "Compact on phones (about a fifth of the screen)"
+msgstr "Kompaktno na telefonima (oko petine zaslona)"
+
+#: admin/network-page.php:43
+msgid "Floating cookie button"
+msgstr "Plutajući gumb za kolačiće"
+
+#: admin/network-page.php:55 admin/network-page.php:56 admin/settings.php:59
+#: admin/settings.php:60 admin/settings.php:263
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Privola za kolačiće"
+
+#: admin/network-page.php:93
+msgid "Sorry, you are not allowed to do that."
+msgstr "Nažalost, nemate dopuštenje za to."
+
+#: admin/network-page.php:185 admin/network-page.php:282
+msgid "Set for this site"
+msgstr "Postavljeno za ovu web-stranicu"
+
+#: admin/network-page.php:222
+msgid "Cookie Consent — network"
+msgstr "Privola za kolačiće — mreža"
+
+#. translators: %d: number of sites
+#: admin/network-page.php:225
+#, php-format
+msgid "Saved. %d site changed."
+msgid_plural "Saved. %d sites changed."
+msgstr[0] "Spremljeno. Promijenjena je %d web-stranica."
+msgstr[1] "Spremljeno. Promijenjene su %d web-stranice."
+msgstr[2] "Spremljeno. Promijenjene su %d web-stranice."
+
+#: admin/network-page.php:227
+msgid "Every site was checked again."
+msgstr "Sve su web-stranice ponovno provjerene."
+
+#: admin/network-page.php:230
+msgid "Defaults for every site"
+msgstr "Zadane postavke za svaku web-stranicu"
+
+#: admin/network-page.php:230
+msgid "Sites"
+msgstr "Web-stranice"
+
+#: admin/network-page.php:254
+msgid ""
+"Every site uses these values unless it has its own. Saving shows what "
+"changes on each site first."
+msgstr ""
+"Svaka web-stranica koristi ove vrijednosti ako nema vlastite. Prije "
+"spremanja prikazat će se promjene na svakoj web-stranici."
+
+#: admin/network-page.php:263
+msgid ""
+"Also make every site use these values (drops what sites set for them on "
+"their own screen)"
+msgstr ""
+"Neka sve web-stranice koriste i ove vrijednosti (uklanja postavke koje su "
+"web-stranice zadale na vlastitom zaslonu)"
+
+#: admin/network-page.php:264 admin/network-page.php:327
+msgid "Show what changes"
+msgstr "Prikaži promjene"
+
+#: admin/network-page.php:279
+msgid "Check every site again (chat, video and maps, tags)"
+msgstr "Ponovno provjeri sve web-stranice (chat, videozapise i karte, oznake)"
+
+#: admin/network-page.php:282 admin/network-page.php:347
+msgid "Site"
+msgstr "Web-mjesto"
+
+#: admin/network-page.php:282
+msgid "Banner"
+msgstr "Banner"
+
+#: admin/network-page.php:282
+msgid "Found"
+msgstr "Pronađeno"
+
+#: admin/network-page.php:297
+msgid "yes"
+msgstr "da"
+
+#: admin/network-page.php:297
+msgid "no"
+msgstr "ne"
+
+#: admin/network-page.php:301
+msgid "Edit"
+msgstr "Uredi"
+
+#. translators: %s: site address
+#: admin/network-page.php:317
+#, php-format
+msgid "Set for %s"
+msgstr "Postavi za %s"
+
+#: admin/network-page.php:318
+msgid "Tick what this site sets itself; the rest follows the network."
+msgstr "Označite što ovo web-mjesto postavlja samo; ostalo preuzima s mreže."
+
+#: admin/network-page.php:339
+msgid "Nothing to apply."
+msgstr "Nema ništa za primijeniti."
+
+#: admin/network-page.php:343
+msgid "No site would change."
+msgstr "Nijedno web-mjesto neće se promijeniti."
+
+#. translators: %d: number of sites
+#: admin/network-page.php:346
+#, php-format
+msgid "%d site changes:"
+msgid_plural "%d sites change:"
+msgstr[0] "Mijenja se %d web-mjesto:"
+msgstr[1] "Mijenja se %d web-mjesta:"
+msgstr[2] "Mijenja se %d web-mjesta:"
+
+#: admin/network-page.php:347
+msgid "Setting"
+msgstr "Postavka"
+
+#: admin/network-page.php:347
+msgid "Before"
+msgstr "Prije"
+
+#: admin/network-page.php:347
+msgid "After"
+msgstr "Poslije"
+
+#: admin/network-page.php:360
+msgid "Apply"
+msgstr "Primijeni"
+
+#: admin/network-page.php:361
+msgid "Cancel"
+msgstr "Odustani"
+
+#: admin/settings.php:104 admin/statistics-tab.php:119
+#: includes/languages.php:290 public/banner.php:702
+msgid "Accept all"
+msgstr "Prihvati sve"
+
+#: admin/settings.php:105 admin/statistics-tab.php:120
+#: includes/languages.php:294 public/banner.php:693
+msgid "Reject all"
+msgstr "Odbij sve"
+
+#: admin/settings.php:106 includes/languages.php:298 public/banner.php:696
+msgid "Manage preferences"
+msgstr "Upravljajte postavkama"
+
+#. translators: %s: WCAG contrast ratio, e.g. 3.1.
+#: admin/settings.php:108
+#, php-format
+msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
+msgstr ""
+"Nizak kontrast (%s:1). Težite omjeru od najmanje 4,5:1 kako biste "
+"zadovoljili WCAG AA."
+
+#. translators: %s: WCAG contrast ratio, e.g. 7.4.
+#: admin/settings.php:110
+#, php-format
+msgid "Good contrast (%s:1) — meets WCAG AA."
+msgstr "Dobar kontrast (%s:1) — zadovoljava WCAG AA."
+
+#: admin/settings.php:111
+msgid "Banner text on background"
+msgstr "Tekst banera na pozadini"
+
+#: admin/settings.php:112
+msgid "Button text on Accept button"
+msgstr "Tekst na gumbu Prihvati"
+
+#: admin/settings.php:113
+msgid "Button text on Reject button"
+msgstr "Tekst na gumbu Odbij"
+
+#: admin/settings.php:114
+msgid "Colours meet WCAG AA accessibility"
+msgstr "Boje zadovoljavaju WCAG AA kriterije pristupačnosti"
+
+#. translators: %s: number of colour pairs that fail the contrast check.
+#: admin/settings.php:116
+#, php-format
+msgid "Some colours have low contrast (%s) — see details."
+msgstr "Neke boje imaju nizak kontrast (%s) — pogledajte detalje."
+
+#: admin/settings.php:117
+msgid "Details"
+msgstr "Detalji"
+
+#: admin/settings.php:118
+msgid "Hide details"
+msgstr "Sakrij detalje"
+
+#: admin/settings.php:119
+msgid ""
+"Apply this design preset? It will overwrite your current Design settings "
+"(you can still review before saving)."
+msgstr ""
+"Primijeniti ovu unaprijed definiranu postavku dizajna? Time će se prebrisati"
+" vaše trenutačne postavke dizajna (još ih možete pregledati prije "
+"spremanja)."
+
+#: admin/settings.php:120
+msgid "Preset applied. Review the preview, then Save Changes to keep it."
+msgstr ""
+"Predložak je primijenjen. Provjerite pretpregled, a zatim odaberite Spremi "
+"promjene da biste ga zadržali."
+
+#: admin/settings.php:146
+msgid "Full-width bar at the bottom, light and neutral."
+msgstr "Traka pune širine pri dnu, svijetla i neutralna."
+
+#: admin/settings.php:162
+msgid "Soft floating card in the bottom-right corner."
+msgstr "Nježna lebdeća kartica u donjem desnom kutu."
+
+#: admin/settings.php:179
+msgid "Centered dialog with a dimmed overlay, dark theme."
+msgstr "Centrirani dijaloški okvir sa zatamnjenim prekrivačem, tamna tema."
+
+#: admin/settings.php:195
+msgid "Slim, square bar pinned to the top of the page."
+msgstr "Uska traka s oštrim kutovima prikvačena na vrh stranice."
+
+#: admin/settings.php:211
+msgid "Calm, low-contrast palette in a rounded corner box."
+msgstr "Smirena paleta niskog kontrasta u okviru sa zaobljenim kutovima."
+
+#: admin/settings.php:242 includes/competitors.php:203
+#: includes/consent-log.php:406 includes/feedback.php:35
+#: includes/i18n-ondemand.php:90 includes/import-export.php:22
+#: includes/import-export.php:50 includes/languages.php:529
+msgid "You do not have sufficient permissions to access this page."
+msgstr "Nemate dovoljne ovlasti za pristup ovoj stranici."
+
+#: admin/settings.php:249
+msgid "General"
+msgstr "Općenito"
+
+#: admin/settings.php:250
+msgid "Design"
+msgstr "Dizajn"
+
+#: admin/settings.php:252
+msgid "Blocking & Embeds"
+msgstr "Blokiranje i ugradnje"
+
+#: admin/settings.php:253
+msgid "Languages"
+msgstr "Jezici"
+
+#: admin/settings.php:254
+msgid "Consent Mode"
+msgstr "Način privole"
+
+#: admin/settings.php:255 admin/settings.php:411 includes/options.php:72
+#: includes/presets.php:213
+msgid "Statistics"
+msgstr "Statistika"
+
+#: admin/settings.php:256
+msgid "Consent Log"
+msgstr "Dnevnik privola"
+
+#: admin/settings.php:257
+msgid "Feedback"
+msgstr "Povratne informacije"
+
+#: admin/settings.php:258 includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "Alati"
+
+#: admin/settings.php:259
+msgid "About"
+msgstr "O dodatku"
+
+#: admin/settings.php:275
+msgid ""
+"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
+"plugin helps with compliance but does not constitute legal advice."
+msgstr ""
+"Konfigurirajte svoj banner za kolačiće za GDPR/ePrivacy i Google Consent "
+"Mode v2. Ovaj dodatak pomaže u usklađivanju, ali ne predstavlja pravni "
+"savjet."
+
+#: admin/settings.php:293
+msgid "Live preview (updates as you change Design and General settings):"
+msgstr ""
+"Pretpregled uživo (ažurira se dok mijenjate postavke u odjeljcima Dizajn i "
+"Općenito):"
+
+#: admin/settings.php:295
+msgid "Preview device width"
+msgstr "Širina uređaja u pretpregledu"
+
+#: admin/settings.php:296 admin/settings.php:298 admin/statistics-tab.php:67
+msgid "Desktop"
+msgstr "Stolno računalo"
+
+#: admin/settings.php:300 admin/settings.php:302 admin/statistics-tab.php:68
+msgid "Tablet"
+msgstr "Tablet"
+
+#: admin/settings.php:304 admin/settings.php:306 admin/statistics-tab.php:69
+msgid "Mobile"
+msgstr "Mobilni"
+
+#: admin/settings.php:330 includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "Pristupačnost"
+
+#: admin/settings.php:349
+msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
+msgstr ""
+"Automatski prema regiji (EU uz privolu, SAD uz mogućnost odbijanja, ostalo "
+"prema izboru)"
+
+#: admin/settings.php:350
+msgid "Opt-in everywhere (GDPR — safest)"
+msgstr "Prethodni pristanak posvuda (GDPR — najsigurnije)"
+
+#: admin/settings.php:351
+msgid "Opt-out everywhere (CCPA style)"
+msgstr "Mogućnost odbijanja posvuda (u stilu CCPA-a)"
+
+#: admin/settings.php:352 admin/settings.php:1046
+msgid "Notice only"
+msgstr "Samo obavijest"
+
+#: admin/settings.php:359
+msgid ""
+"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
+"the safest opt-in model is used. No external geolocation API is called."
+msgstr ""
+"Regija se otkriva iz CDN/edge zaglavlja (npr. Cloudflare). Kada nije "
+"poznata, koristi se najsigurniji model prethodne privole. Ne poziva se "
+"nijedan vanjski API za geolokaciju."
+
+#: admin/settings.php:363
+msgid "Privacy/Cookie policy URL"
+msgstr "URL pravila privatnosti / pravila o kolačićima"
+
+#: admin/settings.php:372 includes/languages.php:283
+msgid "Banner title"
+msgstr "Naslov banera"
+
+#: admin/settings.php:378
+msgid "Leave empty to use the translated default."
+msgstr "Ostavite prazno za upotrebu prevedene zadane vrijednosti."
+
+#: admin/settings.php:382 includes/languages.php:287
+msgid "Banner description"
+msgstr "Opis banera"
+
+#: admin/settings.php:387
+msgid ""
+"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
+"translated default."
+msgstr ""
+"Dopušten je osnovni HTML: poveznice, podebljano, kurziv, prijelomi redaka. "
+"Ostavite prazno za prevedeni zadani tekst."
+
+#: admin/settings.php:391 admin/settings.php:1117
+msgid "Policy version"
+msgstr "Verzija pravila"
+
+#: admin/settings.php:396
+msgid ""
+"Increase this number whenever your cookie policy changes. Visitors will be "
+"asked to consent again."
+msgstr ""
+"Povećajte ovaj broj kad god se vaša pravila o kolačićima promijene. Od "
+"posjetitelja će se zatražiti ponovna privola."
+
+#: admin/settings.php:400
+msgid "Exclude pages/posts"
+msgstr "Izuzmi stranice/objave"
+
+#: admin/settings.php:406
+msgid ""
+"Comma-separated page/post IDs where the banner should not be shown (e.g. "
+"landing pages)."
+msgstr ""
+"ID-ovi stranica/objava odvojeni zarezima na kojima se banner ne treba "
+"prikazivati (npr. odredišne stranice)."
+
+#: admin/settings.php:414
+msgid "Anonymous statistics"
+msgstr "Anonimna statistika"
+
+#: admin/settings.php:420
+msgid ""
+"Collect anonymous statistics (how many visitors accept, reject or open "
+"preferences). Fully aggregated and cookieless — no IP address or personal "
+"data is stored. Shown in the Statistics tab."
+msgstr ""
+"Prikupljanje anonimne statistike (koliko posjetitelja prihvati, odbije ili "
+"otvori postavke). Podaci su potpuno agregirani i bez kolačića — ne "
+"pohranjuju se IP adresa ni osobni podaci. Prikazuje se na kartici "
+"Statistika."
+
+#: admin/settings.php:425
+msgid "Benchmark sharing"
+msgstr "Dijeljenje podataka za usporedbu"
+
+#: admin/settings.php:430
+msgid ""
+"Share anonymous statistics to help improve the plugin — and see how your "
+"accept rate compares to the average. Off by default. Sends only aggregated "
+"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
+"a week."
+msgstr ""
+"Dijelite anonimnu statistiku kako biste pomogli poboljšati dodatak — i "
+"vidjeli kako se vaša stopa prihvaćanja uspoređuje s prosjekom. Isključeno "
+"prema zadanim postavkama. Šalje samo agregirane brojeve i domenu vaše web-"
+"lokacije (nikada IP adrese posjetitelja) na Lynbro portal, jednom tjedno."
+
+#: admin/settings.php:442
+msgid "Design presets"
+msgstr "Predlošci dizajna"
+
+#: admin/settings.php:443
+msgid ""
+"One-click starting points. Applying a preset fills the Design fields below "
+"and updates the live preview — review it, then Save Changes to keep it."
+msgstr ""
+"Polazišne točke jednim klikom. Primjenom predloška popunit će se polja "
+"dizajna u nastavku i ažurirati pregled uživo — pregledajte ga, a zatim "
+"odaberite Spremi promjene da biste ih zadržali."
+
+#: admin/settings.php:462
+msgid "Floating box (corner)"
+msgstr "Plutajući okvir (u kutu)"
+
+#: admin/settings.php:463
+msgid "Center modal (with overlay)"
+msgstr "Središnji modalni prozor (s prekrivnim slojem)"
+
+#: admin/settings.php:473
+msgid "Box corner"
+msgstr "Okvir u kutu"
+
+#: admin/settings.php:478 admin/settings.php:644
+msgid "Bottom right"
+msgstr "Dolje desno"
+
+#: admin/settings.php:479 admin/settings.php:645
+msgid "Bottom left"
+msgstr "Dolje lijevo"
+
+#: admin/settings.php:480 admin/settings.php:646
 msgid "Top right"
 msgstr "Gore desno"
 
-#. translators: %d: total number of consent records.
-msgid "Total records: %d (showing the 50 most recent)."
-msgstr "Ukupno zapisa: %d (prikazuje se 50 najnovijih)."
+#: admin/settings.php:481 admin/settings.php:647
+msgid "Top left"
+msgstr "Gore lijevo"
 
+#: admin/settings.php:488
+msgid "Used only when Position is \"Floating box\"."
+msgstr "Koristi se samo kada je Položaj postavljen na \"Plutajući okvir\"."
+
+#: admin/settings.php:492
+msgid "Theme"
+msgstr "Tema"
+
+#: admin/settings.php:499
+msgid "Auto (follow visitor’s system)"
+msgstr "Automatski (slijedi sustav posjetitelja)"
+
+#: admin/settings.php:500
+msgid ""
+"Like the site (theme colours, font and corners; light and dark from the "
+"theme)"
+msgstr ""
+"Usklađeno s web-mjestom (boje teme, font i kutovi; svijetli i tamni način "
+"prema temi)"
+
+#: admin/settings.php:507
+msgid ""
+"Auto uses the light colors by default and the dark colors when the visitor’s"
+" device prefers a dark color scheme."
+msgstr ""
+"Automatski način prema zadanim postavkama koristi svijetle boje, a tamne "
+"boje kada uređaj posjetitelja preferira tamnu shemu boja."
+
+#: admin/settings.php:511
+msgid "Banner max width (px)"
+msgstr "Maks. širina banera (px)"
+
+#: admin/settings.php:516
+msgid ""
+"Maximum width of the floating box and center modal. Set 0 to use the "
+"default."
+msgstr ""
+"Maksimalna širina plutajućeg okvira i središnjeg modalnog prozora. Postavite"
+" na 0 za korištenje zadane vrijednosti."
+
+#: admin/settings.php:520
+msgid "Corner radius (px)"
+msgstr "Radijus zaobljenja kutova (px)"
+
+#: admin/settings.php:525
+msgid ""
+"Rounding of the banner, box and modal corners. Set 0 to use the default."
+msgstr ""
+"Zaobljenje kutova banera, okvira i modalnog prozora. Postavite na 0 za "
+"korištenje zadane vrijednosti."
+
+#: admin/settings.php:529
+msgid "Button corner radius (px)"
+msgstr "Polumjer zaobljenja kuta gumba (px)"
+
+#: admin/settings.php:534
+msgid ""
+"-1 follows the banner (or the theme's buttons with the \"Like the site\" "
+"scheme)."
+msgstr ""
+"-1 preuzima postavke bannera (ili gumba teme uz shemu „Poput web-mjesta”)."
+
+#: admin/settings.php:548
+msgid "Phones"
+msgstr "Telefoni"
+
+#: admin/settings.php:552
+msgid "Compact: about a fifth of the screen, Decline and Allow side by side"
+msgstr "Kompaktno: oko petine zaslona, „Odbij” i „Dopusti” jedno uz drugo"
+
+#: admin/settings.php:556
+msgid "Edge offset (px)"
+msgstr "Odmak od ruba (px)"
+
+#: admin/settings.php:561
+msgid "Gap from the screen edges for the floating box layout."
+msgstr "Razmak od rubova zaslona za izgled plutajućeg okvira."
+
+#: admin/settings.php:565
+msgid "Stacking (z-index base)"
+msgstr "Slaganje (osnovni z-index)"
+
+#: admin/settings.php:570
+msgid ""
+"Base z-index for the banner, overlay, modal and floating button. Increase it"
+" if another element covers the banner; lower it if the banner covers "
+"something it should not."
+msgstr ""
+"Osnovni z-index za baner, prekrivanje, modal i plutajući gumb. Povećajte ga "
+"ako drugi element prekriva baner; smanjite ga ako baner prekriva nešto što "
+"ne bi trebao."
+
+#: admin/settings.php:575
+msgid "Light colors"
+msgstr "Svijetle boje"
+
+#: admin/settings.php:579 admin/settings.php:604
+msgid "Banner background"
+msgstr "Pozadina banera"
+
+#: admin/settings.php:580 admin/settings.php:605
+msgid "Text color"
+msgstr "Boja teksta"
+
+#: admin/settings.php:581 admin/settings.php:606 includes/languages.php:291
+msgid "Accept button"
+msgstr "Gumb za prihvaćanje"
+
+#: admin/settings.php:582 admin/settings.php:607 includes/languages.php:295
+msgid "Reject button"
+msgstr "Gumb za odbijanje"
+
+#: admin/settings.php:600
+msgid "Dark colors"
+msgstr "Tamne boje"
+
+#: admin/settings.php:625
+msgid "Floating settings button"
+msgstr "Plutajući gumb za postavke"
+
+#: admin/settings.php:626
+msgid ""
+"A small icon-only button that lets visitors reopen the cookie settings after"
+" they have made a choice. It is automatically hidden while the banner or "
+"preferences dialog is open."
+msgstr ""
+"Mali gumb samo s ikonom koji posjetiteljima omogućuje ponovno otvaranje "
+"postavki kolačića nakon što su odabrali. Automatski je skriven dok su baner "
+"ili dijaloški okvir postavki otvoreni."
+
+#: admin/settings.php:629
+msgid "Visibility"
+msgstr "Vidljivost"
+
+#: admin/settings.php:633
+msgid "Show floating settings button on the site"
+msgstr "Prikaži plutajući gumb postavki na web-lokaciji"
+
+#: admin/settings.php:635
 msgid ""
 "Unchecking this hides the floating button completely — visitors will not see"
 " a way to reopen their cookie settings (unless you add the "
@@ -1012,16 +1077,76 @@ msgstr ""
 "posjetitelji neće vidjeti način za ponovno otvaranje svojih postavki "
 "kolačića (osim ako negdje ne dodate kratki kod [lynbro_cookie_settings])."
 
-msgid "Updates"
-msgstr "Ažuriranja"
+#: admin/settings.php:657
+msgid "Shape"
+msgstr "Oblik"
 
+#: admin/settings.php:662
+msgid "Round"
+msgstr "Okruglo"
+
+#: admin/settings.php:663
+msgid "Rounded"
+msgstr "Zaobljeno"
+
+#: admin/settings.php:664
+msgid "Square"
+msgstr "Kvadrat"
+
+#: admin/settings.php:674
+msgid "Size (px)"
+msgstr "Veličina (px)"
+
+#: admin/settings.php:679
+msgid "Width and height of the button (24–96). Default is 40."
+msgstr "Širina i visina gumba (24–96). Zadano je 40."
+
+#: admin/settings.php:683
+msgid "Offset from corner (px)"
+msgstr "Pomak od kuta (px)"
+
+#: admin/settings.php:685
+msgid "Horizontal"
+msgstr "Horizontalno"
+
+#: admin/settings.php:689
+msgid "Vertical"
+msgstr "Okomito"
+
+#: admin/settings.php:696
+msgid "Background color"
+msgstr "Boja pozadine"
+
+#: admin/settings.php:703
+msgid "Leave empty to use the Accept button color."
+msgstr "Ostavite prazno za upotrebu boje gumba „Prihvati”."
+
+#: admin/settings.php:707
+msgid "Icon color"
+msgstr "Boja ikone"
+
+#: admin/settings.php:714
+msgid "Leave empty to use the Button text color."
+msgstr "Ostavite prazno za upotrebu boje teksta gumba."
+
+#: admin/settings.php:718
+msgid "Opacity"
+msgstr "Neprozirnost"
+
+#: admin/settings.php:723
 msgid ""
-"Updates are delivered automatically through WordPress.org — there is no "
-"custom updater and the free version never phones home."
+"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
+"focus. Default is 0.55."
 msgstr ""
-"Ažuriranja se automatski isporučuju putem WordPress.org — nema prilagođenog "
-"sustava za ažuriranje, a besplatna verzija nikada ne šalje podatke natrag."
+"Prozirnost u stanju mirovanja (0.2–1.0). Gumb postaje potpuno neproziran "
+"kada je pokazivač miša iznad njega ili kada je u fokusu. Zadana vrijednost "
+"je 0.55."
 
+#: admin/settings.php:727
+msgid "Accessible label"
+msgstr "Oznaka za pristupačnost"
+
+#: admin/settings.php:733
 msgid ""
 "Used as the tooltip and screen-reader label. Leave empty for the translated "
 "default."
@@ -1029,708 +1154,80 @@ msgstr ""
 "Koristi se kao opis alata i oznaka za čitače zaslona. Ostavite prazno za "
 "prevedenu zadanu vrijednost."
 
-msgid "Used only when Position is \"Floating box\"."
-msgstr "Koristi se samo kada je Položaj postavljen na \"Plutajući okvir\"."
+#: admin/settings.php:737
+msgid "Icon"
+msgstr "Ikona"
 
+#: admin/settings.php:741
 msgid ""
-"Used to track visitors across websites to display relevant advertising and "
-"measure campaign effectiveness."
+"Show the cookie icon (recommended). When off, the accessible label is shown "
+"as a small text button instead."
 msgstr ""
-"Koristi se za praćenje posjetitelja na različitim web-mjestima radi "
-"prikazivanja relevantnih oglasa i mjerenja učinkovitosti kampanja."
+"Prikaži ikonu kolačića (preporučeno). Kada je isključena, umjesto nje "
+"prikazuje se pristupačna oznaka kao mali tekstualni gumb."
 
-msgid "Version & updates"
-msgstr "Verzija i ažuriranja"
-
-msgid "Vertical"
-msgstr "Okomito"
-
-msgid "View changelog"
-msgstr "Prikaži zapis promjena"
-
-msgid "Visibility"
-msgstr "Vidljivost"
-
-msgid "Visit Lynbro"
-msgstr "Posjetite Lynbro"
-
-msgid "WP Consent API"
-msgstr "WP Consent API"
-
+#: admin/settings.php:750
 msgid ""
-"We detected a Global Privacy Control signal and automatically opted you out "
-"of non-essential cookies."
+"Necessary cookies are always active and cannot be disabled. Choose which "
+"optional categories visitors can control."
 msgstr ""
-"Otkrili smo signal Global Privacy Control i automatski isključili neobavezne"
-" kolačiće za vas."
+"Nužni kolačići uvijek su aktivni i ne mogu se onemogućiti. Odaberite kojim "
+"neobaveznim kategorijama posjetitelji mogu upravljati."
 
+#: admin/settings.php:753
+msgid "Which categories"
+msgstr "Koje kategorije"
+
+#: admin/settings.php:756
+msgid "The ones ticked below"
+msgstr "One označene u nastavku"
+
+#: admin/settings.php:765
+msgid "Found on this site:"
+msgstr "Pronađeno na ovom web-mjestu:"
+
+#: admin/settings.php:765
+msgid "nothing that needs consent"
+msgstr "ništa za što je potreban pristanak"
+
+#: admin/settings.php:772
+msgid "Plugin default or your own"
+msgstr "Zadane postavke dodatka ili vaše vlastite"
+
+#: admin/settings.php:784 includes/languages.php:318 public/banner.php:682
+msgid "Always on"
+msgstr "Uvijek uključeno"
+
+#: admin/settings.php:792
+msgid "Enable this category"
+msgstr "Omogući ovu kategoriju"
+
+#: admin/settings.php:806
+msgid "Automatic tracker blocking"
+msgstr "Automatsko blokiranje alata za praćenje"
+
+#: admin/settings.php:810
 msgid ""
-"We use cookies to enhance your browsing experience, serve personalized "
-"content and analyze our traffic. You can accept all cookies, reject non-"
-"essential ones, or manage your preferences."
+"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
+"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
 msgstr ""
-"Koristimo kolačiće kako bismo poboljšali vaše iskustvo pregledavanja, "
-"prikazivali personalizirani sadržaj i analizirali naš promet. Možete "
-"prihvatiti sve kolačiće, odbiti neobavezne ili upravljati svojim postavkama."
+"Automatski blokirajte poznate alate za praćenje trećih strana (Google "
+"Analytics, GTM, Meta Pixel, Hotjar, Clarity i druge) dok se ne odobri "
+"odgovarajuća kategorija."
 
-msgid "We value your privacy"
-msgstr "Cijenimo vašu privatnost"
-
-msgid "Width and height of the button (24–96). Default is 40."
-msgstr "Širina i visina gumba (24–96). Zadano je 40."
-
-msgid "Windows"
-msgstr "Windows"
-
-msgid "Write a review"
-msgstr "Napišite recenziju"
-
-msgid "Yesterday"
-msgstr "Jučer"
-
-msgid "You can still block your own scripts manually:"
-msgstr "I dalje možete ručno blokirati svoje skripte:"
-
-msgid "You do not have sufficient permissions to access this page."
-msgstr "Nemate dovoljne ovlasti za pristup ovoj stranici."
-
-#. translators: 1: this site's accept rate, 2: the average accept rate across
-#. opted-in sites.
+#: admin/settings.php:812
 msgid ""
-"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
-" sites is %2$s%%."
+"This complements manual script marking. All detection is local; no external "
+"request is made."
 msgstr ""
-"Vaša stopa prihvaćanja u posljednjih 7 dana iznosi %1$s%%. Prosjek među "
-"uključenim web-mjestima iznosi %2$s%%."
+"Ovo nadopunjuje ručno označavanje skripti. Svo prepoznavanje odvija se "
+"lokalno; ne šalje se nijedan vanjski zahtjev."
 
-msgid "Your consent banner is live"
-msgstr "Vaš banner za privolu je aktivan"
-
-msgid "Your email (optional)"
-msgstr "Vaša e-pošta (neobavezno)"
-
-#. translators: %s: link to the portal privacy/terms page.
-msgid ""
-"Your message, the plugin version and your site domain are sent to the Lynbro"
-" portal. See our %s."
-msgstr ""
-"Vaša poruka, verzija dodatka i domena vašeg web-mjesta šalju se na portal "
-"Lynbro. Pogledajte %s."
-
-msgid "\"Read more\" link"
-msgstr "Poveznica „Pročitaj više”"
-
-msgid "iOS"
-msgstr "iOS"
-
-msgid "macOS"
-msgstr "macOS"
-
-msgid "site language"
-msgstr "jezik web-mjesta"
-
-msgid ""
-"Preparing your language… This can take about a minute the first time. It "
-"will be added automatically — you can keep working."
-msgstr ""
-"Pripremamo vaš jezik… Prvi put to može potrajati otprilike minutu. Bit će "
-"dodan automatski — možete nastaviti raditi."
-
-#. %s: comma-separated list of language names.
-msgid "Language ready and activated: %s"
-msgstr "Jezik je spreman i aktiviran: %s"
-
-#. %s: comma-separated list of language names.
-msgid "Could not prepare: %s. Please try again later."
-msgstr "Nije bilo moguće pripremiti: %s. Pokušajte ponovno kasnije."
-
-msgid "Accessibility"
-msgstr "Pristupačnost"
-
-msgid ""
-"Apply this design preset? It will overwrite your current Design settings "
-"(you can still review before saving)."
-msgstr ""
-"Primijeniti ovu unaprijed definiranu postavku dizajna? Time će se prebrisati"
-" vaše trenutačne postavke dizajna (još ih možete pregledati prije "
-"spremanja)."
-
-msgid "Calm, low-contrast palette in a rounded corner box."
-msgstr "Smirena paleta niskog kontrasta u okviru sa zaobljenim kutovima."
-
-msgid "Centered dialog with a dimmed overlay, dark theme."
-msgstr "Centrirani dijaloški okvir sa zatamnjenim prekrivačem, tamna tema."
-
-msgid "Colours meet WCAG AA accessibility"
-msgstr "Boje zadovoljavaju WCAG AA kriterije pristupačnosti"
-
-msgid "Design presets"
-msgstr "Predlošci dizajna"
-
-msgid "Details"
-msgstr "Detalji"
-
-msgid "Full-width bar at the bottom, light and neutral."
-msgstr "Traka pune širine pri dnu, svijetla i neutralna."
-
-msgid "Hide details"
-msgstr "Sakrij detalje"
-
-msgid ""
-"One-click starting points. Applying a preset fills the Design fields below "
-"and updates the live preview — review it, then Save Changes to keep it."
-msgstr ""
-"Polazišne točke jednim klikom. Primjenom predloška popunit će se polja "
-"dizajna u nastavku i ažurirati pregled uživo — pregledajte ga, a zatim "
-"odaberite Spremi promjene da biste ih zadržali."
-
-msgid "Preset applied. Review the preview, then Save Changes to keep it."
-msgstr ""
-"Predložak je primijenjen. Provjerite pretpregled, a zatim odaberite Spremi "
-"promjene da biste ga zadržali."
-
-msgid "Preview device width"
-msgstr "Širina uređaja u pretpregledu"
-
-msgid "Slim, square bar pinned to the top of the page."
-msgstr "Uska traka s oštrim kutovima prikvačena na vrh stranice."
-
-msgid "Soft floating card in the bottom-right corner."
-msgstr "Nježna lebdeća kartica u donjem desnom kutu."
-
-msgid "Some colours have low contrast (%s) — see details."
-msgstr "Neke boje imaju nizak kontrast (%s) — pogledajte detalje."
-
-msgid "\"Always on\" badge on necessary cookies"
-msgstr "Značka \"Uvijek uključeno\" na nužnim kolačićima"
-
-msgid "Our plugins"
-msgstr "Naši dodaci"
-
-msgid "Insufficient permissions."
-msgstr "Nedovoljna dopuštenja."
-
-msgid "Lynbro plugins"
-msgstr "Lynbro dodaci"
-
-msgid ""
-"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
-" credits, your data stays on your site."
-msgstr ""
-"Velikodušni WordPress dodaci s naglaskom na privatnost — razvijeni u "
-"Danskoj. Besplatna jezgra, bez kredita, vaši podaci ostaju na vašoj "
-"stranici."
-
-msgid "More from Lynbro"
-msgstr "Više od Lynbro"
-
-msgid ""
-"The rest of the suite. What is already on this site is marked; nothing "
-"installs without you asking for it."
-msgstr ""
-"Ostatak paketa. Što je već na ovoj stranici je označeno; ništa se ne "
-"instalira bez vašeg odobrenja."
-
-msgid "Active"
-msgstr "Aktivan"
-
-msgid "Installed"
-msgstr "Instaliran"
-
-msgid "On WordPress.org"
-msgstr "Na WordPress.org"
-
-msgid "Coming soon"
-msgstr "Uskoro dostupno"
-
-msgid "Activate"
-msgstr "Aktiviraj"
-
-msgid "Install now"
-msgstr "Instaliraj sada"
-
-msgid "View on WordPress.org"
-msgstr "Pogledaj na WordPress.org"
-
-msgid "Learn more"
-msgstr "Saznaj više"
-
-msgid "About Lynbro"
-msgstr "O Lynbro"
-
-msgid ""
-"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
-"free cores — no credits, no paywalls on the essentials, your data on your "
-"own site. Made in Denmark."
-msgstr ""
-"Lynbro razvija istinski besplatne WordPress dodatke s naglaskom na "
-"privatnost i velikodušnom besplatnom jezgrom — bez kredita, bez ograničenja "
-"na osnovnim funkcijama, vaši podaci ostaju na vašoj stranici. Izrađeno u "
-"Danskoj."
-
-msgid "Suggest a feature or report a bug"
-msgstr "Predložite funkciju ili prijavite grešku"
-
-msgid ""
-"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
-"nothing is sent from your site."
-msgstr ""
-"Povratne informacije otvaraju našu javnu mapu razvoja na plugins.lynbro.dk u"
-" novoj kartici — ništa se ne šalje s vaše stranice."
-
-msgid ""
-"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
-" this site)."
-msgstr ""
-"Dijeljene Lynbro komponente v%1$s, pruža %2$s (najnovija od %3$d verzija na "
-"ovoj stranici)."
-
-msgid "Is %s doing its job?"
-msgstr "Radi li %s svoj posao?"
-
-msgid ""
-"You have used it for a couple of weeks now. If it works for you, a short "
-"review on WordPress.org helps other site owners find it — honest ones, "
-"critical ones included."
-msgstr ""
-"Koristite ga već nekoliko tjedana. Ako vam odgovara, kratka recenzija na "
-"WordPress.org pomaže drugim vlasnicima stranica da ga pronađu — uključujući "
-"iskrene i kritične recenzije."
-
-msgid ""
-"You have used it for a couple of weeks now. If it works for you — or if "
-"something is missing — tell us on our public roadmap. That is how we decide "
-"what to build next."
-msgstr ""
-"Koristite ga već nekoliko tjedana. Ako vam odgovara — ili nešto nedostaje — "
-"javite nam na našoj javnoj mapi razvoja. Tako odlučujemo što ćemo dalje "
-"razvijati."
-
-msgid "(opens in a new tab)"
-msgstr "(otvara se u novoj kartici)"
-
-msgid "Share feedback"
-msgstr "Pošalji povratnu informaciju"
-
-msgid "Maybe later"
-msgstr "Možda kasnije"
-
-msgid "Don't ask again"
-msgstr "Ne pitaj ponovno"
-
-msgid "Something not working? Ask for help"
-msgstr "Nešto ne radi? Zatražite pomoć"
-
-msgid "WooCommerce is active"
-msgstr "WooCommerce je aktivan"
-
-msgid "a form plugin is active"
-msgstr "dodatak za obrasce je aktivan"
-
-msgid "the site is set up for Denmark"
-msgstr "stranica je postavljena za Dansku"
-
-msgid "comments are open"
-msgstr "komentari su otvoreni"
-
-msgid "tracking tags are active"
-msgstr "oznake za praćenje su aktivne"
-
-msgid "visitors can create accounts"
-msgstr "posjetitelji mogu kreirati račune"
-
-msgid "Suggested because %l."
-msgstr "Predloženo zbog %l."
-
-msgid "Suggested for this site"
-msgstr "Predloženo za ovu stranicu"
-
-msgid "Hide suggestions"
-msgstr "Sakrij prijedloge"
-
-msgid ""
-"Other Lynbro plugins that fit what this site uses. Nothing is installed "
-"unless you click."
-msgstr ""
-"Ostali Lynbro dodaci koji odgovaraju onome što ova stranica koristi. Ništa "
-"se ne instalira dok ne kliknete."
-
-msgid "All Lynbro plugins"
-msgstr "Svi Lynbro dodaci"
-
-msgid ""
-"Picked from what this site already uses — read on this site, nothing is sent"
-" anywhere."
-msgstr ""
-"Odabrano prema onome što ova stranica već koristi — čita se na ovoj "
-"stranici, ništa se ne šalje nigdje."
-
-msgid ""
-"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
-"defaults. 100% local — nothing leaves your site."
-msgstr ""
-"Izvezite postavke ovog dodatka kao JSON sigurnosnu kopiju ili ih vratite na "
-"zadane vrijednosti. 100% lokalno — ništa ne napušta vašu stranicu."
-
-msgid "Reset all settings to defaults?"
-msgstr "Vratiti sve postavke na zadane vrijednosti?"
-
-msgid "Reset to defaults"
-msgstr "Vrati na zadane vrijednosti"
-
-msgid "Lynbro Cookie Consent"
-msgstr "Lynbro Cookie Consent"
-
-msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
-msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
-
-msgid ""
-"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
-" and Google Consent Mode v2 ready, with no pageview limits."
-msgstr ""
-"Besplatan, višejezičan i potpuno prilagodljiv banner za privolu kolačića — "
-"spreman za GDPR/ePrivacy i Google Consent Mode v2, bez ograničenja pregleda "
-"stranica."
-
-msgid "Lynbro"
-msgstr "Lynbro"
-
-msgid "https://lynbro.dk"
-msgstr "https://lynbro.dk"
-
-msgid "Image Optimizer"
-msgstr "Optimizator slika"
-
-msgid ""
-"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
-"all on your own server."
-msgstr ""
-"Pretvorite slike u WebP i AVIF, prilagodite prevelike slike i učitavajte ih "
-"lijeno — sve na vlastitom serveru."
-
-msgid "AI Studio"
-msgstr "AI Studio"
-
-msgid ""
-"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
-" credits in between."
-msgstr ""
-"Pišite i ilustrirajte objave pomoću AI-a na vlastitom OpenAI ključu — bez "
-"posrednih kredita, po stvarnim troškovima."
-
-msgid "Analytics"
-msgstr "Analitika"
-
-msgid ""
-"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
-"your database."
-msgstr ""
-"Analitika bez kolačića, hostana na vašem serveru, s lijevcima. Podaci "
-"posjetitelja nikada ne napuštaju vašu bazu."
-
-msgid "Tags"
-msgstr "Oznake"
-
-msgid ""
-"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
-"waits for consent."
-msgstr ""
-"GA4, Tag Manager, Google Ads, Meta Pixel i više bez koda — svaka oznaka čeka"
-" privolu."
-
-msgid "Forms"
-msgstr "Obrasci"
-
-msgid ""
-"Forms with entries saved for free and no cap, conditional logic checked "
-"server-side, and signed webhooks."
-msgstr ""
-"Obrasci s besplatnim spremanjem unosa bez ograničenja, uvjetnom logikom na "
-"serveru i potpisanim webhookovima."
-
-msgid "Verify"
-msgstr "Verifikacija"
-
-msgid ""
-"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
-" one-time code by e-mail or SMS."
-msgstr ""
-"Uhvatite pogrešno upisane e-mail domene i loše brojeve, te ih potvrdite "
-"jednokratnim kodom putem e-maila ili SMS-a."
-
-msgid "Cache"
-msgstr "Predmemorija"
-
-msgid ""
-"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
-"every purge verified against the cache itself."
-msgstr ""
-"Pouzdano čišćenje nginx FastCGI i Redis predmemorije, uz provjeru svakog "
-"čišćenja na samoj predmemoriji."
-
-msgid "Translate"
-msgstr "Prevoditelj"
-
-msgid ""
-"Run your site in several languages, with machine translation on your own "
-"OpenAI key — nothing metered, nothing sold by the word."
-msgstr ""
-"Pokrenite stranicu na više jezika, uz strojni prijevod na vlastitom OpenAI "
-"ključu — bez ograničenja i naplate po riječi."
-
-msgid "Shield"
-msgstr "Zaštita"
-
-msgid ""
-"Security headers, HTTPS with HSTS, a small firewall against injection probes"
-" and the hardening switches every site needs."
-msgstr ""
-"Sigurnosni zaglavlja, HTTPS s HSTS-om, mali vatrozid protiv napada i "
-"sigurnosne postavke koje svaka stranica treba."
-
-msgid "Anti-Spam"
-msgstr "Anti-Spam"
-
-msgid ""
-"Spam checks that run on your own server. No account, no subscription, every "
-"block says why — and a held message is never lost."
-msgstr ""
-"Provjera spama na vašem serveru. Bez računa, bez pretplate, svaki blok "
-"navodi razlog — i nijedna zadržana poruka nije izgubljena."
-
-msgid "Login Guard"
-msgstr "Zaštita prijave"
-
-msgid ""
-"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
-" three ways back in."
-msgstr ""
-"Premjestite wp-login.php, ograničite neuspjele prijave i dodajte "
-"dvofaktorsku autentikaciju — s tri načina povratka."
-
-msgid ""
-"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
-" button and 35 languages."
-msgstr ""
-"GDPR i ePrivacy banner s Consent Mode v2, jednako vidljivim gumbom Odbij i "
-"35 jezika."
-
-msgid "Activity Log"
-msgstr "Dnevnik aktivnosti"
-
-msgid ""
-"Who did what, when and from where — written down on your own server, "
-"searchable, exportable, and deleted on your schedule."
-msgstr ""
-"Tko je što, kada i odakle radio — zapisano na vašem serveru, pretraživo, "
-"izvozivo i briše se prema vašem rasporedu."
-
-msgid "Data Retention"
-msgstr "Zadržavanje podataka"
-
-msgid ""
-"Find where personal data actually sits in your database, then delete it on a"
-" schedule — with a dry run before every deletion."
-msgstr ""
-"Pronađite gdje se osobni podaci nalaze u bazi, pa ih brišite po rasporedu — "
-"s probnim brisanjem prije svakog brisanja."
-
-msgid ""
-"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
-"overlay, no page limit."
-msgstr ""
-"Skenirajte svaku stranicu prema WCAG 2.2 AA i popravite što se može sigurno "
-"popraviti. Bez preklapanja, bez ograničenja stranica."
-
-msgid "SEO"
-msgstr "SEO"
-
-msgid ""
-"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
-"phones home."
-msgstr ""
-"Jednostavan SEO s besplatnim LocalBusiness shemom, sitemapama i društvenim "
-"karticama. Ništa se ne šalje van."
-
-msgid "SMTP Mailer"
-msgstr "SMTP pošiljatelj"
-
-msgid ""
-"WordPress email through your own SMTP server — with an email log, resend, a "
-"backup connection and failure alerts."
-msgstr ""
-"WordPress e-pošta preko vašeg SMTP servera — s dnevnikom, ponovnim slanjem, "
-"rezervnom vezom i upozorenjima o greškama."
-
-msgid "Social Feed"
-msgstr "Društveni feed"
-
-msgid ""
-"An Instagram feed on your site without a Meta token stored in WordPress."
-msgstr ""
-"Instagram feed na vašoj stranici bez Meta tokena pohranjenog u WordPressu."
-
-msgid "Reviews Cache"
-msgstr "Predmemorija recenzija"
-
-msgid "Show your Google reviews without putting an API key in WordPress."
-msgstr "Prikažite Google recenzije bez API ključa u WordPressu."
-
-msgid "Links"
-msgstr "Linkovi"
-
-msgid ""
-"Find broken links and manage redirects on your own server, with the reason "
-"for every verdict."
-msgstr ""
-"Pronađite neispravne linkove i upravljajte preusmjeravanjima na svom "
-"serveru, s razlogom za svaku odluku."
-
-msgid "Danadresse Autofill"
-msgstr "Danadresse automatsko popunjavanje"
-
-msgid ""
-"Danish address autocomplete and validation for WooCommerce, WPForms, "
-"Gravity, Fluent, Formidable and EDD."
-msgstr ""
-"Dansko automatsko dovršavanje i provjera adresa za WooCommerce, WPForms, "
-"Gravity, Fluent, Formidable i EDD."
-
-msgid "Soge Lookup"
-msgstr "Soge pretraga"
-
-msgid ""
-"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
-"number."
-msgstr ""
-"Pretražite danske automobile (DMR) i tvrtke (CVR) po registarskoj oznaci, "
-"VIN-u ili CVR broju."
-
-msgid "CVR Checkout"
-msgstr "CVR naplata"
-
-msgid ""
-"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
-" validation and an EAN/GLN field."
-msgstr ""
-"Danska B2B naplata za WooCommerce: automatsko popunjavanje podataka tvrtke "
-"putem CVR-a, provjera CVR/EU-PDV (VIES) i polje za EAN/GLN."
-
-msgid "Danish Shipping"
-msgstr "Danska dostava"
-
-msgid ""
-"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
-"checkout, plus clean shipping methods."
-msgstr ""
-"Besplatan odabir mjesta preuzimanja za PostNord i GLS Danska na WooCommerce "
-"naplati, uz čiste metode dostave."
-
-msgid "API Auth"
-msgstr "API autentikacija"
-
-msgid ""
-"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
-"and a journal of refusals."
-msgstr ""
-"JSON Web Tokeni za REST API koje možete opozvati, s opsegom i dnevnikom "
-"odbijanja."
-
-msgid ""
-"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
-"categories can be brought over. The banner texts here start from Lynbro's "
-"own, translated defaults."
-msgstr ""
-"Cookiebot čuva tekstove bannera na vašem Cookiebot računu, pa se mogu "
-"prenijeti samo njegove kategorije. Tekstovi bannera ovdje temelje se na "
-"Lynbroovim vlastitim, prevedenim zadanim tekstovima."
-
-msgid ""
-"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
-"categories map to Preferences, Statistics and Marketing; set your texts on "
-"the Languages tab."
-msgstr ""
-"Borlabs Cookie čuva postavke u vlastitom formatu koji se ne može pročitati. "
-"Njegove kategorije odgovaraju kategorijama Preferences, Statistics i "
-"Marketing; tekstove postavite na kartici Jezici."
-
-msgid "%s is active, so Lynbro Cookie Consent stays silent."
-msgstr "%s je aktivan, stoga Lynbro Cookie Consent ne prikazuje obavijesti."
-
-msgid ""
-"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
-"keeps no consent records while the other plugin is active."
-msgstr ""
-"Posjetitelji vide jedan banner, a ne dva: naš se ne prikazuje, ne blokira "
-"skripte i ne pohranjuje zapise o privolama dok je drugi dodatak aktivan."
-
-msgid "See what can be brought over"
-msgstr "Pogledajte što se može prenijeti"
-
-msgid "Banner texts in: %s"
-msgstr "Tekstovi bannera u: %s"
-
-msgid "Categories: %s"
-msgstr "Kategorije: %s"
-
-msgid "Policy link: %s"
-msgstr "Poveznica na pravila: %s"
-
-msgid "Bring over the texts and categories from %s"
-msgstr "Prenesite tekstove i kategorije iz dodatka %s"
-
-msgid ""
-"Nothing of the other plugin is changed. After bringing them over, check the "
-"result here, then deactivate the other plugin: our banner takes over from "
-"that moment."
-msgstr ""
-"Postavke drugog dodatka neće se promijeniti. Nakon prijenosa provjerite "
-"rezultat ovdje, a zatim deaktivirajte drugi dodatak: naš banner preuzima "
-"prikaz od tog trenutka."
-
-msgid "Booking"
-msgstr "Rezervacije"
-
-msgid ""
-"Appointment booking for one business on your own server: services, staff, "
-"schedules, reminders and a one-click move from Amelia."
-msgstr ""
-"Rezervacija termina za jednu tvrtku na vlastitom poslužitelju: usluge, "
-"osoblje, rasporedi, podsjetnici i prijenos jednim klikom iz dodatka Amelia."
-
-msgid "Contact Buttons"
-msgstr "Gumbi za kontakt"
-
-msgid ""
-"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
-"load only when a visitor asks."
-msgstr ""
-"WhatsApp, Messenger, telefon i razgovor uživo u jednom brzom gumbu — skripte"
-" za razgovor učitavaju se samo kada ih posjetitelj zatraži."
-
-msgid "Site Check"
-msgstr "Provjera web-mjesta"
-
-msgid ""
-"A free website check for your visitors: HTTPS, headers, cookies before "
-"consent, accessibility, SPF/DKIM/DMARC — report on screen."
-msgstr ""
-"Besplatna provjera web-mjesta za vaše posjetitelje: HTTPS, zaglavlja, "
-"kolačići prije privole, pristupačnost, SPF/DKIM/DMARC — izvješće na zaslonu."
-
-msgid "Newsletter"
-msgstr "Bilten"
-
-msgid ""
-"Self-hosted newsletters with safe sending: consent records, a test after the"
-" last edit and approval by typing the exact recipient count."
-msgstr ""
-"Bilteni koje sami hostirate uz sigurno slanje: zapisi o privolama, test "
-"nakon posljednje izmjene i odobrenje unosom točnog broja primatelja."
-
+#: admin/settings.php:816
 msgid "Emoji images from WordPress.org"
 msgstr "Emoji slike s WordPress.org"
 
+#: admin/settings.php:820
 msgid ""
 "Do not load emoji images from WordPress.org; visitors see emoji in their own"
 " device font."
@@ -1738,6 +1235,7 @@ msgstr ""
 "Nemojte učitavati emoji slike s WordPress.org; posjetitelji će vidjeti emoji"
 " u fontu na svom uređaju."
 
+#: admin/settings.php:822
 msgid ""
 "WordPress swaps emoji for images hosted on WordPress.org in browsers without"
 " an emoji font, which sends the visitor's IP address to WordPress.org before"
@@ -1748,46 +1246,61 @@ msgstr ""
 " davanja privole. Uključeno prema zadanim postavkama; ne utječe na "
 "administratora ni uređivač."
 
-msgid "Remember the choice for (days)"
-msgstr "Zapamti odabir na (broj dana)"
+#: admin/settings.php:826
+msgid "Embed placeholders"
+msgstr "Zamjenska mjesta za ugrađeni sadržaj"
 
+#: admin/settings.php:830
 msgid ""
-"Accepting and rejecting are both remembered this long; after that the banner"
-" asks again. 1 to 365 days, 365 by default."
+"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
+"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
+"\"allow\" button."
 msgstr ""
-"Prihvaćanje i odbijanje pamte se jednako dugo; nakon toga banner ponovno "
-"traži odabir. Od 1 do 365 dana, zadano 365 dana."
+"Blokirajte ugrađeni sadržaj (YouTube, Vimeo, Google Maps, ugrađeni sadržaj s"
+" društvenih mreža, reCAPTCHA i drugo) dok se ne da privola, uz uredan "
+"zamjenski prikaz s gumbom „dopusti”."
 
+#: admin/settings.php:835
+msgid "Embed consent category"
+msgstr "Kategorija pristanka za ugrađeni sadržaj"
+
+#: admin/settings.php:847
 msgid ""
-"The banner speaks the language of the page. When the page language is not "
-"one of the offered languages, show the banner in the visitor’s browser "
-"language instead."
+"Embeds are unblocked when the visitor grants this category (or clicks "
+"\"allow\" on the placeholder)."
 msgstr ""
-"Zastavica koristi jezik stranice. Kad jezik stranice nije jedan od ponuđenih"
-" jezika, umjesto toga prikaži zastavicu na jeziku preglednika posjetitelja."
+"Ugrađeni se sadržaji deblokiraju kada posjetitelj odobri ovu kategoriju (ili"
+" klikne \"dopusti\" na zamjenskom mjestu)."
 
-msgid "Show more"
-msgstr "Prikaži više"
+#: admin/settings.php:852
+msgid "You can still block your own scripts manually:"
+msgstr "I dalje možete ručno blokirati svoje skripte:"
 
-msgid "\"Show more\" toggle under the shortened text on phones"
-msgstr "Preklopnik „Prikaži više” ispod skraćenog teksta na telefonima"
+#: admin/settings.php:861
+msgid "Google Consent Mode v2"
+msgstr "Google Consent Mode v2"
 
-msgid "Show less"
-msgstr "Prikaži manje"
+#: admin/settings.php:865
+msgid "Enable Google Consent Mode v2 signals"
+msgstr "Omogući signale za Google Consent Mode v2"
 
-msgid "\"Show less\" toggle on phones"
-msgstr "Preklopnik „Prikaži manje” na telefonima"
-
+#: admin/settings.php:868
 msgid ""
-"Like the site (theme colours, font and corners; light and dark from the "
-"theme)"
+"Sets all consent signals to \"denied\" by default before consent, then "
+"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
+"ad_user_data, ad_personalization, functionality_storage, "
+"personalization_storage, security_storage)."
 msgstr ""
-"Usklađeno s web-mjestom (boje teme, font i kutovi; svijetli i tamni način "
-"prema temi)"
+"Postavlja sve signale privole na \"denied\" prema zadanim postavkama prije "
+"davanja privole, a zatim ih ažurira na temelju odabira posjetitelja "
+"(ad_storage, analytics_storage, ad_user_data, ad_personalization, "
+"functionality_storage, personalization_storage, security_storage)."
 
+#: admin/settings.php:873
 msgid "Google tags before consent"
 msgstr "Google oznake prije pristanka"
 
+#: admin/settings.php:878
 msgid ""
 "Basic: Google Analytics, Tag Manager and Google Ads wait until the visitor "
 "consents (recommended)"
@@ -1795,6 +1308,7 @@ msgstr ""
 "Osnovno: Google Analytics, Tag Manager i Google Ads čekaju dok posjetitelj "
 "ne da privolu (preporučeno)"
 
+#: admin/settings.php:882
 msgid ""
 "Advanced: Google tags load at once with every signal \"denied\" and send "
 "cookieless pings, which Google uses for conversion modelling"
@@ -1803,6 +1317,7 @@ msgstr ""
 "na „odbijeno” i šalju pingove bez kolačića koje Google upotrebljava za "
 "modeliranje konverzija"
 
+#: admin/settings.php:885
 msgid ""
 "Advanced mode sets no Google cookies before consent, but the visitor’s "
 "browser does contact Google. Other trackers wait for consent in both modes."
@@ -1811,9 +1326,11 @@ msgstr ""
 "preglednik posjetitelja ipak kontaktira Google. Ostali alati za praćenje u "
 "oba načina rada čekaju privolu."
 
+#: admin/settings.php:889
 msgid "Microsoft consent signals"
 msgstr "Microsoftovi signali privole"
 
+#: admin/settings.php:893
 msgid ""
 "Send the choice to Microsoft Advertising (UET Consent Mode) and Microsoft "
 "Clarity"
@@ -1821,6 +1338,7 @@ msgstr ""
 "Pošaljite odabir usluzi Microsoft Advertising (UET Consent Mode) i alatu "
 "Microsoft Clarity"
 
+#: admin/settings.php:895
 msgid ""
 "Microsoft requires these signals for visitors from the EEA, the UK and "
 "Switzerland. Both start as \"denied\" and follow the Marketing and "
@@ -1829,3 +1347,1471 @@ msgstr ""
 "Microsoft zahtijeva ove signale za posjetitelje iz EGP-a, Ujedinjene "
 "Kraljevine i Švicarske. Oba su prema zadanim postavkama postavljena na "
 "„odbijeno” i prate kategorije Marketing i Statistika."
+
+#: admin/settings.php:899
+msgid "Remember the choice for (days)"
+msgstr "Zapamti odabir na (broj dana)"
+
+#: admin/settings.php:904
+msgid ""
+"Accepting and rejecting are both remembered this long; after that the banner"
+" asks again. 1 to 365 days, 365 by default."
+msgstr ""
+"Prihvaćanje i odbijanje pamte se jednako dugo; nakon toga banner ponovno "
+"traži odabir. Od 1 do 365 dana, zadano 365 dana."
+
+#: admin/settings.php:908
+msgid "Global Privacy Control (GPC)"
+msgstr "Global Privacy Control (GPC)"
+
+#: admin/settings.php:912
+msgid ""
+"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
+"visitors with GPC are automatically opted out and shown a visible "
+"confirmation (required by California from 2026)."
+msgstr ""
+"Poštujte preglednički signal Global Privacy Control. U načinu rada opt-out "
+"(SAD/CCPA) posjetitelji s GPC-om automatski se isključuju i prikazuje im se "
+"vidljiva potvrda (obavezno u Kaliforniji od 2026.)."
+
+#: admin/settings.php:917
+msgid "CCPA / CPRA opt-out link"
+msgstr "CCPA / CPRA poveznica za isključivanje"
+
+#: admin/settings.php:921
+msgid ""
+"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
+"mode."
+msgstr ""
+"Prikaži poveznicu \"Nemojte prodavati ni dijeliti moje osobne podatke\" u "
+"načinu odbijanja."
+
+#: admin/settings.php:926
+msgid "WP Consent API"
+msgstr "WP Consent API"
+
+#: admin/settings.php:930
+msgid ""
+"Register as the consent provider for the WP Consent API plugin and notify "
+"other plugins of the visitor’s choice (functional, preferences, statistics, "
+"marketing)."
+msgstr ""
+"Registrirajte dodatak kao pružatelja privole za dodatak WP Consent API i "
+"obavijestite druge dodatke o odabiru posjetitelja (funkcionalni, "
+"preferencije, statistika, marketing)."
+
+#: admin/settings.php:947
+msgid "Local consent log"
+msgstr "Lokalni zapisnik privola"
+
+#: admin/settings.php:951
+msgid ""
+"Store a privacy-respecting proof of consent in your own database. No raw IP "
+"address is stored — only a salted, anonymised hash for de-duplication."
+msgstr ""
+"Pohranite dokaz privole kojim se poštuje privatnost u vlastitu bazu "
+"podataka. Ne pohranjuje se izvorna IP adresa — samo anonimizirani hash s "
+"dodanom soli za uklanjanje duplikata."
+
+#: admin/settings.php:956
+msgid "Retention (days)"
+msgstr "Zadržavanje (dani)"
+
+#: admin/settings.php:961
+msgid ""
+"Records older than this are deleted automatically. Set to 0 to keep records "
+"indefinitely."
+msgstr ""
+"Zapisi stariji od ove vrijednosti automatski se brišu. Postavite na 0 kako "
+"biste zapise zadržali neograničeno."
+
+#: admin/settings.php:977
+msgid "Export settings"
+msgstr "Izvezi postavke"
+
+#: admin/settings.php:978
+msgid "Download all settings as a JSON file to reuse on another site."
+msgstr ""
+"Preuzmite sve postavke kao JSON datoteku za ponovnu upotrebu na drugom web-"
+"mjestu."
+
+#: admin/settings.php:981 includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "Izvezi postavke (JSON)"
+
+#: admin/settings.php:1005 admin/settings.php:1013
+msgid "Import settings"
+msgstr "Uvezi postavke"
+
+#: admin/settings.php:1012
+msgid "Importing overwrites your current settings."
+msgstr "Uvoz će prebrisati vaše trenutačne postavke."
+
+#: admin/settings.php:1043
+msgid "Auto by region"
+msgstr "Automatski prema regiji"
+
+#: admin/settings.php:1044
+msgid "Opt-in everywhere"
+msgstr "Prethodni pristanak posvuda"
+
+#: admin/settings.php:1045
+msgid "Opt-out everywhere"
+msgstr "Mogućnost odbijanja posvuda"
+
+#: admin/settings.php:1058
+msgid "Your consent banner is live"
+msgstr "Vaš banner za privolu je aktivan"
+
+#: admin/settings.php:1059
+msgid ""
+"It works out of the box with GDPR-ready defaults — an equal Reject button "
+"and non-essential cookies blocked until consent."
+msgstr ""
+"Radi odmah nakon instalacije sa zadanim postavkama usklađenima s GDPR-om — "
+"ravnopravan gumb „Odbij” i kolačići koji nisu nužni blokirani su do davanja "
+"privole."
+
+#: admin/settings.php:1063
+msgid "Legal mode"
+msgstr "Pravni način rada"
+
+#: admin/settings.php:1067
+msgid "Consent Mode v2"
+msgstr "Način privole v2"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "On"
+msgstr "Uključeno"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "Off"
+msgstr "Isključeno"
+
+#: admin/settings.php:1071
+msgid "Auto-block trackers"
+msgstr "Automatsko blokiranje alata za praćenje"
+
+#: admin/settings.php:1075
+msgid "Policy URL"
+msgstr "URL pravila"
+
+#: admin/settings.php:1077
+msgid "Set"
+msgstr "Postavi"
+
+#: admin/settings.php:1079
+msgid "Add your privacy policy link"
+msgstr "Dodajte poveznicu na svoju politiku privatnosti"
+
+#: admin/settings.php:1099
+msgid "Recent consent records"
+msgstr "Nedavni zapisi o privoli"
+
+#. translators: %d: total number of consent records.
+#: admin/settings.php:1104
+#, php-format
+msgid "Total records: %d (showing the 50 most recent)."
+msgstr "Ukupno zapisa: %d (prikazuje se 50 najnovijih)."
+
+#: admin/settings.php:1109
+msgid "Export CSV"
+msgstr "Izvezi CSV"
+
+#: admin/settings.php:1115
+msgid "Date (UTC)"
+msgstr "Datum (UTC)"
+
+#: admin/settings.php:1116
+msgid "Method"
+msgstr "Metoda"
+
+#: admin/settings.php:1120
+msgid "Region"
+msgstr "Regija"
+
+#: admin/settings.php:1125
+msgid "No consent records yet."
+msgstr "Još nema zapisa o privoli."
+
+#: admin/statistics-tab.php:27 admin/statistics-tab.php:174
+msgid "No data yet."
+msgstr "Još nema podataka."
+
+#: admin/statistics-tab.php:59
+msgid "Today"
+msgstr "Danas"
+
+#: admin/statistics-tab.php:60
+msgid "Yesterday"
+msgstr "Jučer"
+
+#: admin/statistics-tab.php:61
+msgid "Last 7 days"
+msgstr "Posljednjih 7 dana"
+
+#: admin/statistics-tab.php:62
+msgid "Last 30 days"
+msgstr "Posljednjih 30 dana"
+
+#: admin/statistics-tab.php:63
+msgid "Last 365 days"
+msgstr "Posljednjih 365 dana"
+
+#: admin/statistics-tab.php:72
+msgid "Windows"
+msgstr "Windows"
+
+#: admin/statistics-tab.php:73
+msgid "macOS"
+msgstr "macOS"
+
+#: admin/statistics-tab.php:74
+msgid "Linux"
+msgstr "Linux"
+
+#: admin/statistics-tab.php:75
+msgid "Android"
+msgstr "Android"
+
+#: admin/statistics-tab.php:76
+msgid "iOS"
+msgstr "iOS"
+
+#: admin/statistics-tab.php:77 admin/statistics-tab.php:197
+msgid "Other"
+msgstr "Ostalo"
+
+#: admin/statistics-tab.php:83
+msgid ""
+"Private, cookieless statistics stored only in your own database. They are "
+"fully aggregated — no IP address, no visitor identifier and no personal data"
+" is ever recorded. Because of that, these statistics do not by themselves "
+"require consent."
+msgstr ""
+"Privatni statistički podaci bez kolačića, pohranjeni samo u vašoj vlastitoj "
+"bazi podataka. Potpuno su agregirani — nikada se ne bilježe IP adresa, "
+"identifikator posjetitelja ni osobni podaci. Zbog toga ti statistički podaci"
+" sami po sebi ne zahtijevaju privolu."
+
+#: admin/statistics-tab.php:88
+msgid ""
+"Statistics are currently turned off. Enable “Collect anonymous statistics” "
+"in the General tab to start collecting aggregated numbers."
+msgstr ""
+"Statistika je trenutačno isključena. Na kartici Općenito omogućite "
+"„Prikupljaj anonimne statističke podatke” kako biste počeli prikupljati "
+"agregirane podatke."
+
+#: admin/statistics-tab.php:113
+msgid "Overview"
+msgstr "Pregled"
+
+#: admin/statistics-tab.php:117
+msgid "Period"
+msgstr "Razdoblje"
+
+#: admin/statistics-tab.php:118
+msgid "Banner shown"
+msgstr "Baner prikazan"
+
+#: admin/statistics-tab.php:121
+msgid "Manage opened"
+msgstr "Otvoreno upravljanje postavkama"
+
+#: admin/statistics-tab.php:122
+msgid "Accept rate"
+msgstr "Stopa prihvaćanja"
+
+#: admin/statistics-tab.php:160
+msgid "Engagement (last 30 days)"
+msgstr "Angažman (posljednjih 30 dana)"
+
+#: admin/statistics-tab.php:163
+msgid "Average time to decision"
+msgstr "Prosječno vrijeme do odluke"
+
+#. translators: %s: number of seconds, e.g. 4.2.
+#: admin/statistics-tab.php:169
+#, php-format
+msgid "%s seconds (from banner shown to the visitor’s choice)."
+msgstr "%s sekundi (od prikaza banera do odabira posjetitelja)."
+
+#: admin/statistics-tab.php:179
+msgid "Language switches"
+msgstr "Prebacivanja jezika"
+
+#: admin/statistics-tab.php:186
+msgid "Devices"
+msgstr "Uređaji"
+
+#: admin/statistics-tab.php:190
+msgid "Operating systems"
+msgstr "Operacijski sustavi"
+
+#: admin/statistics-tab.php:194
+msgid "Browser languages"
+msgstr "Jezici preglednika"
+
+#: admin/statistics-tab.php:226
+msgid ""
+"Benchmark sharing is on. Your first comparison will appear here after the "
+"weekly report has run."
+msgstr ""
+"Dijeljenje podataka za usporedbu je uključeno. Vaša prva usporedba pojavit "
+"će se ovdje nakon izrade tjednog izvješća."
+
+#: admin/statistics-tab.php:238
+msgid "How you compare"
+msgstr "Kako stojite u usporedbi"
+
+#. translators: 1: this site's accept rate, 2: the average accept rate across
+#. opted-in sites.
+#: admin/statistics-tab.php:244
+#, php-format
+msgid ""
+"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
+" sites is %2$s%%."
+msgstr ""
+"Vaša stopa prihvaćanja u posljednjih 7 dana iznosi %1$s%%. Prosjek među "
+"uključenim web-mjestima iznosi %2$s%%."
+
+#. translators: %s: the average accept rate across opted-in sites.
+#: admin/statistics-tab.php:253
+#, php-format
+msgid ""
+"The average accept rate across opted-in sites is %s%%. Yours will show here "
+"once visitors start choosing."
+msgstr ""
+"Prosječna stopa prihvaćanja na web-mjestima koja su uključila tu opciju "
+"iznosi %s%%. Vaša će se prikazati ovdje kada posjetitelji počnu birati."
+
+#: includes/competitors.php:166
+msgid ""
+"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
+"categories can be brought over. The banner texts here start from Lynbro's "
+"own, translated defaults."
+msgstr ""
+"Cookiebot čuva tekstove bannera na vašem Cookiebot računu, pa se mogu "
+"prenijeti samo njegove kategorije. Tekstovi bannera ovdje temelje se na "
+"Lynbroovim vlastitim, prevedenim zadanim tekstovima."
+
+#: includes/competitors.php:168
+msgid ""
+"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
+"categories map to Preferences, Statistics and Marketing; set your texts on "
+"the Languages tab."
+msgstr ""
+"Borlabs Cookie čuva postavke u vlastitom formatu koji se ne može pročitati. "
+"Njegove kategorije odgovaraju kategorijama Preferences, Statistics i "
+"Marketing; tekstove postavite na kartici Jezici."
+
+#. translators: %s: name of the other consent plugin, e.g. Complianz.
+#: includes/competitors.php:249
+#, php-format
+msgid "%s is active, so Lynbro Cookie Consent stays silent."
+msgstr "%s je aktivan, stoga Lynbro Cookie Consent ne prikazuje obavijesti."
+
+#: includes/competitors.php:251
+msgid ""
+"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
+"keeps no consent records while the other plugin is active."
+msgstr ""
+"Posjetitelji vide jedan banner, a ne dva: naš se ne prikazuje, ne blokira "
+"skripte i ne pohranjuje zapise o privolama dok je drugi dodatak aktivan."
+
+#: includes/competitors.php:254
+msgid "See what can be brought over"
+msgstr "Pogledajte što se može prenijeti"
+
+#. translators: %s: list of languages.
+#: includes/competitors.php:268
+#, php-format
+msgid "Banner texts in: %s"
+msgstr "Tekstovi bannera u: %s"
+
+#. translators: %s: list of category keys.
+#: includes/competitors.php:272
+#, php-format
+msgid "Categories: %s"
+msgstr "Kategorije: %s"
+
+#. translators: %s: address of the cookie or privacy policy.
+#: includes/competitors.php:276
+#, php-format
+msgid "Policy link: %s"
+msgstr "Poveznica na pravila: %s"
+
+#. translators: %s: name of the other consent plugin.
+#: includes/competitors.php:286
+#, php-format
+msgid "Bring over the texts and categories from %s"
+msgstr "Prenesite tekstove i kategorije iz dodatka %s"
+
+#: includes/competitors.php:288
+msgid ""
+"Nothing of the other plugin is changed. After bringing them over, check the "
+"result here, then deactivate the other plugin: our banner takes over from "
+"that moment."
+msgstr ""
+"Postavke drugog dodatka neće se promijeniti. Nakon prijenosa provjerite "
+"rezultat ovdje, a zatim deaktivirajte drugi dodatak: naš banner preuzima "
+"prikaz od tog trenutka."
+
+#: includes/consent-log.php:205
+msgid "Consent logging is disabled."
+msgstr "Evidentiranje privola je onemogućeno."
+
+#: includes/consent-log.php:209 includes/stats.php:166
+msgid "Invalid security token."
+msgstr "Nevažeći sigurnosni token."
+
+#: includes/consent-log.php:212
+msgid "Too many requests."
+msgstr "Previše zahtjeva."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:227
+#, php-format
+msgid "Content from %s is blocked"
+msgstr "Sadržaj s %s je blokiran"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:229
+#, php-format
+msgid ""
+"To view this content from %s, you need to accept the relevant cookies. The "
+"provider may set cookies and collect personal data."
+msgstr ""
+"Za prikaz ovog sadržaja pružatelja %s trebate prihvatiti relevantne "
+"kolačiće. Pružatelj može postaviti kolačiće i prikupljati osobne podatke."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:231
+#, php-format
+msgid "Load content from %s"
+msgstr "Učitaj sadržaj s %s"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:233
+#, php-format
+msgid "Always allow %s"
+msgstr "Uvijek dopusti %s"
+
+#: includes/feedback.php:22
+msgid "Feedback on this plugin"
+msgstr "Povratne informacije o ovom dodatku"
+
+#: includes/feedback.php:23
+msgid "Idea for a new feature or plugin"
+msgstr "Ideja za novu značajku ili dodatak"
+
+#: includes/feedback.php:24
+msgid "Report a bug"
+msgstr "Prijavite grešku"
+
+#: includes/feedback.php:124
+msgid "Thank you! Your message was sent."
+msgstr "Hvala! Vaša je poruka poslana."
+
+#: includes/feedback.php:125
+msgid "Please enter a message before sending."
+msgstr "Unesite poruku prije slanja."
+
+#: includes/feedback.php:126
+msgid "Sorry, the message could not be sent. Please try again later."
+msgstr "Nažalost, poruku nije moguće poslati. Pokušajte ponovno kasnije."
+
+#: includes/i18n-ondemand.php:370
+msgid "Language downloaded and activated."
+msgstr "Jezik je preuzet i aktiviran."
+
+#: includes/i18n-ondemand.php:371
+msgid ""
+"Preparing your language… This can take about a minute the first time. It "
+"will be added automatically — you can keep working."
+msgstr ""
+"Pripremamo vaš jezik… Prvi put to može potrajati otprilike minutu. Bit će "
+"dodan automatski — možete nastaviti raditi."
+
+#: includes/i18n-ondemand.php:372
+msgid ""
+"Sorry, that language could not be fetched right now. Please try again later."
+msgstr ""
+"Nažalost, taj jezik trenutačno nije moguće dohvatiti. Pokušajte ponovno "
+"kasnije."
+
+#: includes/i18n-ondemand.php:373
+msgid "Please choose a valid language code."
+msgstr "Odaberite valjani kod jezika."
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:417
+#, php-format
+msgid "Language ready and activated: %s"
+msgstr "Jezik je spreman i aktiviran: %s"
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:429
+#, php-format
+msgid "Could not prepare: %s. Please try again later."
+msgstr "Nije bilo moguće pripremiti: %s. Pokušajte ponovno kasnije."
+
+#: includes/import-export.php:102
+msgid "Settings imported successfully."
+msgstr "Postavke su uspješno uvezene."
+
+#: includes/import-export.php:103
+msgid "No file was uploaded."
+msgstr "Nijedna datoteka nije prenesena."
+
+#: includes/import-export.php:104
+msgid "Please upload a .json settings file."
+msgstr "Prenesite .json datoteku postavki."
+
+#: includes/import-export.php:105
+msgid "The file does not contain valid Lynbro Cookie Consent settings."
+msgstr "Datoteka ne sadrži valjane postavke za Lynbro Cookie Consent."
+
+#: includes/languages.php:299
+msgid "Manage-preferences button"
+msgstr "Gumb za upravljanje postavkama"
+
+#: includes/languages.php:302 public/banner.php:699
+msgid "Save preferences"
+msgstr "Spremi postavke"
+
+#: includes/languages.php:303
+msgid "Save-preferences button"
+msgstr "Gumb „Spremi postavke”"
+
+#: includes/languages.php:306 public/banner.php:648
+msgid "Read more"
+msgstr "Saznajte više"
+
+#: includes/languages.php:307
+msgid "\"Read more\" link"
+msgstr "Poveznica „Pročitaj više”"
+
+#: includes/languages.php:310 public/banner.php:645
+msgid "Show more"
+msgstr "Prikaži više"
+
+#: includes/languages.php:311
+msgid "\"Show more\" toggle under the shortened text on phones"
+msgstr "Preklopnik „Prikaži više” ispod skraćenog teksta na telefonima"
+
+#: includes/languages.php:314
+msgid "Show less"
+msgstr "Prikaži manje"
+
+#: includes/languages.php:315
+msgid "\"Show less\" toggle on phones"
+msgstr "Preklopnik „Prikaži manje” na telefonima"
+
+#: includes/languages.php:319
+msgid "\"Always on\" badge on necessary cookies"
+msgstr "Značka \"Uvijek uključeno\" na nužnim kolačićima"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:328
+#, php-format
+msgid "Category “%s” — name"
+msgstr "Kategorija “%s” — naziv"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:333
+#, php-format
+msgid "Category “%s” — description"
+msgstr "Kategorija “%s” — opis"
+
+#: includes/languages.php:585
+msgid "Language settings saved."
+msgstr "Postavke jezika su spremljene."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "Naši dodaci"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "Optimizator slika"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Pretvorite slike u WebP i AVIF, prilagodite prevelike slike i učitavajte ih "
+"lijeno — sve na vlastitom serveru."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "AI Studio"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Pišite i ilustrirajte objave pomoću AI-a na vlastitom OpenAI ključu — bez "
+"posrednih kredita, po stvarnim troškovima."
+
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "Analitika"
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Analitika bez kolačića, hostana na vašem serveru, s lijevcima. Podaci "
+"posjetitelja nikada ne napuštaju vašu bazu."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "Oznake"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel i više bez koda — svaka oznaka čeka"
+" privolu."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "Obrasci"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Obrasci s besplatnim spremanjem unosa bez ograničenja, uvjetnom logikom na "
+"serveru i potpisanim webhookovima."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "Verifikacija"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Uhvatite pogrešno upisane e-mail domene i loše brojeve, te ih potvrdite "
+"jednokratnim kodom putem e-maila ili SMS-a."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "Predmemorija"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Pouzdano čišćenje nginx FastCGI i Redis predmemorije, uz provjeru svakog "
+"čišćenja na samoj predmemoriji."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "Rezervacije"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Rezervacija termina za jednu tvrtku na vlastitom poslužitelju: usluge, "
+"osoblje, rasporedi, podsjetnici i prijenos jednim klikom iz dodatka Amelia."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "Prevoditelj"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Pokrenite stranicu na više jezika, uz strojni prijevod na vlastitom OpenAI "
+"ključu — bez ograničenja i naplate po riječi."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "Gumbi za kontakt"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, telefon i razgovor uživo u jednom brzom gumbu — skripte"
+" za razgovor učitavaju se samo kada ih posjetitelj zatraži."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "Zaštita"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Sigurnosni zaglavlja, HTTPS s HSTS-om, mali vatrozid protiv napada i "
+"sigurnosne postavke koje svaka stranica treba."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "Anti-Spam"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Provjera spama na vašem serveru. Bez računa, bez pretplate, svaki blok "
+"navodi razlog — i nijedna zadržana poruka nije izgubljena."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "Zaštita prijave"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"Premjestite wp-login.php, ograničite neuspjele prijave i dodajte "
+"dvofaktorsku autentikaciju — s tri načina povratka."
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"GDPR i ePrivacy banner s Consent Mode v2, jednako vidljivim gumbom Odbij i "
+"35 jezika."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "Dnevnik aktivnosti"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Tko je što, kada i odakle radio — zapisano na vašem serveru, pretraživo, "
+"izvozivo i briše se prema vašem rasporedu."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "Zadržavanje podataka"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Pronađite gdje se osobni podaci nalaze u bazi, pa ih brišite po rasporedu — "
+"s probnim brisanjem prije svakog brisanja."
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Skenirajte svaku stranicu prema WCAG 2.2 AA i popravite što se može sigurno "
+"popraviti. Bez preklapanja, bez ograničenja stranica."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "Provjera web-mjesta"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"Besplatna provjera web-mjesta za vaše posjetitelje: HTTPS, zaglavlja, "
+"kolačići prije privole, pristupačnost, SPF/DKIM/DMARC — izvješće na zaslonu."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Jednostavan SEO s besplatnim LocalBusiness shemom, sitemapama i društvenim "
+"karticama. Ništa se ne šalje van."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP pošiljatelj"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"WordPress e-pošta preko vašeg SMTP servera — s dnevnikom, ponovnim slanjem, "
+"rezervnom vezom i upozorenjima o greškama."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "Bilten"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"Bilteni koje sami hostirate uz sigurno slanje: zapisi o privolama, test "
+"nakon posljednje izmjene i odobrenje unosom točnog broja primatelja."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "Društveni feed"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr ""
+"Instagram feed na vašoj stranici bez Meta tokena pohranjenog u WordPressu."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "Predmemorija recenzija"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "Prikažite Google recenzije bez API ključa u WordPressu."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "Linkovi"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Pronađite neispravne linkove i upravljajte preusmjeravanjima na svom "
+"serveru, s razlogom za svaku odluku."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Danadresse automatsko popunjavanje"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"Dansko automatsko dovršavanje i provjera adresa za WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable i EDD."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Soge pretraga"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Pretražite danske automobile (DMR) i tvrtke (CVR) po registarskoj oznaci, "
+"VIN-u ili CVR broju."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR naplata"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"Danska B2B naplata za WooCommerce: automatsko popunjavanje podataka tvrtke "
+"putem CVR-a, provjera CVR/EU-PDV (VIES) i polje za EAN/GLN."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "Danska dostava"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Besplatan odabir mjesta preuzimanja za PostNord i GLS Danska na WooCommerce "
+"naplati, uz čiste metode dostave."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "API autentikacija"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON Web Tokeni za REST API koje možete opozvati, s opsegom i dnevnikom "
+"odbijanja."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "Nedovoljna dopuštenja."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Lynbro dodaci"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Velikodušni WordPress dodaci s naglaskom na privatnost — razvijeni u "
+"Danskoj. Besplatna jezgra, bez kredita, vaši podaci ostaju na vašoj "
+"stranici."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Više od Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Ostatak paketa. Što je već na ovoj stranici je označeno; ništa se ne "
+"instalira bez vašeg odobrenja."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "Aktivan"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "Instaliran"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "Na WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "Uskoro dostupno"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "Aktiviraj"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "Instaliraj sada"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "Pogledaj na WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "Saznaj više"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "O Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro razvija istinski besplatne WordPress dodatke s naglaskom na "
+"privatnost i velikodušnom besplatnom jezgrom — bez kredita, bez ograničenja "
+"na osnovnim funkcijama, vaši podaci ostaju na vašoj stranici. Izrađeno u "
+"Danskoj."
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "Predložite funkciju ili prijavite grešku"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Povratne informacije otvaraju našu javnu mapu razvoja na plugins.lynbro.dk u"
+" novoj kartici — ništa se ne šalje s vaše stranice."
+
+#. translators: 1: version number, 2: plugin folder name, 3: number of
+#. distinct versions found.
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Dijeljene Lynbro komponente v%1$s, pruža %2$s (najnovija od %3$d verzija na "
+"ovoj stranici)."
+
+#. translators: %s: plugin name.
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "Radi li %s svoj posao?"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Koristite ga već nekoliko tjedana. Ako vam odgovara, kratka recenzija na "
+"WordPress.org pomaže drugim vlasnicima stranica da ga pronađu — uključujući "
+"iskrene i kritične recenzije."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Koristite ga već nekoliko tjedana. Ako vam odgovara — ili nešto nedostaje — "
+"javite nam na našoj javnoj mapi razvoja. Tako odlučujemo što ćemo dalje "
+"razvijati."
+
+#: includes/lynbro-core/lynbro-core.php:1361 includes/onboarding.php:114
+msgid "Write a review"
+msgstr "Napišite recenziju"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(otvara se u novoj kartici)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "Pošalji povratnu informaciju"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "Možda kasnije"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "Ne pitaj ponovno"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "Nešto ne radi? Zatražite pomoć"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce je aktivan"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "dodatak za obrasce je aktivan"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "stranica je postavljena za Dansku"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "komentari su otvoreni"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "oznake za praćenje su aktivne"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "posjetitelji mogu kreirati račune"
+
+#. translators: %l: list of reasons, e.g. "WooCommerce is active and the site
+#. is set up for Denmark".
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "Predloženo zbog %l."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "Predloženo za ovu stranicu"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "Sakrij prijedloge"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Ostali Lynbro dodaci koji odgovaraju onome što ova stranica koristi. Ništa "
+"se ne instalira dok ne kliknete."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "Svi Lynbro dodaci"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Odabrano prema onome što ova stranica već koristi — čita se na ovoj "
+"stranici, ništa se ne šalje nigdje."
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Izvezite postavke ovog dodatka kao JSON sigurnosnu kopiju ili ih vratite na "
+"zadane vrijednosti. 100% lokalno — ništa ne napušta vašu stranicu."
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "Vratiti sve postavke na zadane vrijednosti?"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "Vrati na zadane vrijednosti"
+
+#: includes/onboarding.php:30 includes/presets.php:66
+msgid "Settings"
+msgstr "Postavke"
+
+#: includes/onboarding.php:110
+msgid ""
+"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
+"owners find it. No pressure — only if you have a minute."
+msgstr ""
+"Sviđa vam se Lynbro Cookie Consent? Kratka, iskrena recenzija pomaže drugim "
+"vlasnicima web-mjesta da ga pronađu. Bez pritiska — samo ako imate minutu."
+
+#: includes/onboarding.php:117
+msgid "No thanks, don’t show this again"
+msgstr "Ne, hvala, ne prikazuj ovo ponovno"
+
+#: includes/options.php:60 includes/presets.php:204
+msgid "Necessary"
+msgstr "Nužni"
+
+#: includes/options.php:61
+msgid ""
+"Required for the website to function and cannot be switched off. They are "
+"usually set in response to actions you make, such as setting privacy "
+"preferences or logging in."
+msgstr ""
+"Nužni su za funkcioniranje web-stranice i ne mogu se isključiti. Obično se "
+"postavljaju kao odgovor na radnje koje poduzmete, poput postavljanja "
+"postavki privatnosti ili prijave."
+
+#: includes/options.php:66
+msgid "Preferences"
+msgstr "Postavke"
+
+#: includes/options.php:67
+msgid ""
+"Allow the website to remember choices you make (such as language or region) "
+"to provide enhanced, personalized features."
+msgstr ""
+"Dopustite web-mjestu da zapamti vaše odabire (kao što su jezik ili regija) "
+"kako bi omogućilo poboljšane, personalizirane značajke."
+
+#: includes/options.php:73
+msgid ""
+"Help us understand how visitors interact with the website by collecting and "
+"reporting information anonymously."
+msgstr ""
+"Pomozite nam razumjeti kako posjetitelji stupaju u interakciju s web-"
+"stranicom prikupljanjem podataka i anonimnim izvješćivanjem o njima."
+
+#: includes/options.php:78 includes/presets.php:212
+msgid "Marketing"
+msgstr "Marketing"
+
+#: includes/options.php:79
+msgid ""
+"Used to track visitors across websites to display relevant advertising and "
+"measure campaign effectiveness."
+msgstr ""
+"Koristi se za praćenje posjetitelja na različitim web-mjestima radi "
+"prikazivanja relevantnih oglasa i mjerenja učinkovitosti kampanja."
+
+#: includes/options.php:287
+msgid "We value your privacy"
+msgstr "Cijenimo vašu privatnost"
+
+#: includes/options.php:302
+msgid ""
+"We use cookies to enhance your browsing experience, serve personalized "
+"content and analyze our traffic. You can accept all cookies, reject non-"
+"essential ones, or manage your preferences."
+msgstr ""
+"Koristimo kolačiće kako bismo poboljšali vaše iskustvo pregledavanja, "
+"prikazivali personalizirani sadržaj i analizirali naš promet. Možete "
+"prihvatiti sve kolačiće, odbiti neobavezne ili upravljati svojim postavkama."
+
+#: includes/options.php:557 includes/presets.php:224 includes/shortcode.php:32
+msgid "Cookie settings"
+msgstr "Postavke kolačića"
+
+#: includes/presets.php:56
+msgid ""
+"We only use cookies that the site needs to work and to remember your choices"
+" (such as language). Our visitor statistics are cookie-free and store "
+"nothing on your device. We do not use cookies for marketing or to follow you"
+" across other sites."
+msgstr ""
+"Upotrebljavamo samo kolačiće potrebne za rad web-mjesta i pamćenje vaših "
+"odabira (primjerice, jezika). Statistika posjetitelja ne koristi kolačiće i "
+"ne pohranjuje ništa na vaš uređaj. Ne upotrebljavamo kolačiće za marketing "
+"niti za praćenje na drugim web-mjestima."
+
+#: includes/presets.php:57
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat, the provider sets its own cookies — only if you say yes. Our "
+"statistics are cookie-free."
+msgstr ""
+"Web-mjesto radi bez kolačića osim onih nužnih. Ako želite upotrebljavati "
+"chat, pružatelj usluge postavit će vlastite kolačiće — samo ako pristanete. "
+"Naša statistika ne koristi kolačiće."
+
+#: includes/presets.php:58
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to "
+"watch videos and maps, the provider sets its own cookies — only if you say "
+"yes. Our statistics are cookie-free."
+msgstr ""
+"Web-mjesto radi bez kolačića osim onih nužnih. Ako želite gledati "
+"videozapise i karte, pružatelj usluge postavit će vlastite kolačiće — samo "
+"ako pristanete. Naša statistika ne koristi kolačiće."
+
+#: includes/presets.php:59
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat or watch videos and maps, the provider sets its own cookies — only"
+" if you say yes. Our statistics are cookie-free."
+msgstr ""
+"Web-mjesto radi bez kolačića osim onih nužnih. Ako želite upotrebljavati "
+"chat ili gledati videozapise i karte, pružatelj usluge postavit će vlastite "
+"kolačiće — samo ako pristanete. Naša statistika ne koristi kolačiće."
+
+#: includes/presets.php:62
+msgid "Cookies on this site"
+msgstr "Kolačići na ovom web-mjestu"
+
+#: includes/presets.php:64
+msgid "Allow"
+msgstr "Dopusti"
+
+#: includes/presets.php:65
+msgid "Decline"
+msgstr "Odbij"
+
+#: includes/presets.php:79 includes/presets.php:210
+msgid "Chat"
+msgstr "Chat"
+
+#: includes/presets.php:80
+msgid ""
+"The chat is run by an outside provider. It loads, and sets the provider's "
+"cookies, only when you allow it."
+msgstr ""
+"Chat pruža vanjski pružatelj usluge. Učitava se i postavlja kolačiće "
+"pružatelja samo ako to dopustite."
+
+#: includes/presets.php:83 includes/presets.php:211
+msgid "Content from others (video, maps)"
+msgstr "Sadržaj drugih pružatelja (videozapisi, karte)"
+
+#: includes/presets.php:84
+msgid ""
+"Videos and maps come from their providers, who set their own cookies. They "
+"load only when you allow them; until then you see a placeholder."
+msgstr ""
+"Videozapisi i karte dolaze od svojih pružatelja, koji postavljaju vlastite "
+"kolačiće. Učitavaju se samo ako ih dopustite; do tada se prikazuje zamjenski"
+" sadržaj."
+
+#: includes/presets.php:200
+msgid ""
+"This page lists what the site stores on your device and why. Cookies from "
+"outside services are set only after you allow them."
+msgstr ""
+"Na ovoj su stranici navedeni podaci koje web-mjesto pohranjuje na vaš uređaj"
+" i razlozi za to. Kolačići vanjskih usluga postavljaju se tek nakon što ih "
+"dopustite."
+
+#: includes/presets.php:205
+msgid "remembers your cookie choice; set only when you make one."
+msgstr "pamti vaš odabir kolačića; postavlja se samo kada ga odaberete."
+
+#: includes/presets.php:206
+msgid "remembers the language you chose; set only when you pick one."
+msgstr "pamti jezik koji ste odabrali; postavlja se samo kada ga odaberete."
+
+#: includes/presets.php:221
+msgid "only after you allow it."
+msgstr "tek nakon što to dopustite."
+
+#: includes/stats.php:156
+msgid "Statistics are disabled."
+msgstr "Statistika je onemogućena."
+
+#: includes/telemetry.php:65
+msgid "Once Weekly"
+msgstr "Jednom tjedno"
+
+#: public/banner.php:184
+msgid ""
+"We detected a Global Privacy Control signal and automatically opted you out "
+"of non-essential cookies."
+msgstr ""
+"Otkrili smo signal Global Privacy Control i automatski isključili neobavezne"
+" kolačiće za vas."
+
+#: public/banner.php:185 public/banner.php:633
+msgid "Choose language"
+msgstr "Odaberite jezik"
+
+#: public/banner.php:659
+msgid "Do Not Sell or Share My Personal Information"
+msgstr "Nemojte prodavati ni dijeliti moje osobne podatke"
+
+msgid "Box only from screen width (px, 0 = always)"
+msgstr "Okvir se prikazuje samo iznad širine zaslona (px, 0 = uvijek)"
+
+msgid ""
+"On narrower screens the box becomes the bottom bar. For example 980: a box "
+"on desktops, the bar on tablets and phones."
+msgstr ""
+"Na užim zaslonima okvir se pretvara u donju traku. Na primjer, 980: okvir na"
+" stolnim računalima, traka na tabletima i telefonima."
+
+msgid "General texts (earlier versions)"
+msgstr "Opći tekstovi (starije verzije)"
+
+msgid "Chat (%s)"
+msgstr "Razgovor (%s)"
+
+msgid "Statistics (%s)"
+msgstr "Statistika (%s)"
+
+msgid ""
+"Counts visits and how the site is used. The provider loads, and sets its "
+"cookies, only when you allow it."
+msgstr ""
+"Bilježi posjete i način na koji se web-stranica upotrebljava. Pružatelj "
+"učitava sadržaj i postavlja kolačiće samo ako to dopustite."
+
+msgid "Advertising and content from others (%s)"
+msgstr "Oglašavanje i sadržaj trećih strana (%s)"
+
+msgid ""
+"Advertising services measure and show ads; videos and maps come from their "
+"providers. They load, and set their cookies, only when you allow them."
+msgstr ""
+"Oglašivačke usluge mjere i prikazuju oglase; videozapisi i karte dolaze od "
+"njihovih pružatelja. Učitavaju se i postavljaju kolačiće samo ako to "
+"dopustite."
+
+msgid "Content from others (video, maps) — %s"
+msgstr "Sadržaj trećih strana (videozapisi, karte) — %s"
+
+msgid "The site works without cookies beyond the necessary ones."
+msgstr "Web-stranica funkcionira bez kolačića, osim nužnih."
+
+msgid ""
+"If you want to use the chat or watch videos and maps, the provider sets its "
+"own cookies — only if you say yes."
+msgstr ""
+"Ako želite koristiti razgovor ili gledati videozapise i karte, pružatelj "
+"postavlja vlastite kolačiće — samo ako pristanete."
+
+msgid ""
+"If you want to use the chat, the provider sets its own cookies — only if you"
+" say yes."
+msgstr ""
+"Ako želite koristiti razgovor, pružatelj postavlja vlastite kolačiće — samo "
+"ako pristanete."
+
+msgid ""
+"If you want to watch videos and maps, the provider sets its own cookies — "
+"only if you say yes."
+msgstr ""
+"Ako želite gledati videozapise i karte, pružatelj postavlja vlastite "
+"kolačiće — samo ako pristanete."
+
+msgid "Visitor statistics (%s) set cookies only if you allow them."
+msgstr ""
+"Statistika posjetitelja (%s) postavlja kolačiće samo ako to dopustite."
+
+msgid "Advertising services (%s) set cookies only if you allow them."
+msgstr "Oglašivačke usluge (%s) postavljaju kolačiće samo ako to dopustite."
+
+msgid "Cookie declaration – %s"
+msgstr "Izjava o kolačićima – %s"
+
+msgid ""
+"Which cookies %s uses, why, and how to change your consent. Without your "
+"consent, only necessary cookies are set."
+msgstr ""
+"Koje kolačiće %s upotrebljava, zašto i kako promijeniti svoju privolu. Bez "
+"vaše privole postavljaju se samo nužni kolačići."
+
+msgid ""
+"Which cookies %s uses and why: only necessary ones that remember your cookie"
+" choice and language, set when you choose."
+msgstr ""
+"Koje kolačiće %s upotrebljava i zašto: samo nužne kolačiće koji pamte vaš "
+"odabir kolačića i jezik, a postavljaju se kada odaberete."
+
+#~ msgid "Additional CSS"
+#~ msgstr "Dodatni CSS"
+
+#~ msgid ""
+#~ "Automatically show the banner in the visitor’s browser language when it is "
+#~ "one of the offered languages."
+#~ msgstr ""
+#~ "Automatski prikaži banner na jeziku preglednika posjetitelja ako je taj "
+#~ "jezik među ponuđenima."
+
+#~ msgid "Button icon"
+#~ msgstr "Ikona gumba"
+
+#~ msgid "Custom CSS"
+#~ msgstr "Prilagođeni CSS"
+
+#~ msgid ""
+#~ "Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
+#~ "selectors."
+#~ msgstr ""
+#~ "Neobavezni CSS koji se dodaje stilu bannera. Koristite selektore .lynbro-cc."

@@ -120,6 +120,7 @@ function lynbro_cookie_consent_default_options() {
 		'consent_mode'   => 'geo', // geo|opt-in|opt-out|notice.
 		'position'       => 'bottom-bar', // bottom-bar|top|box|center-modal.
 		'box_corner'     => 'bottom-right', // bottom-right|bottom-left|top-right|top-left (box position only).
+		'box_from'       => 0,              // Box only from this screen width in px; narrower = bar (0 = always the box).
 		'policy_url'     => '',
 		'policy_version' => 1, // Owner-controlled policy version; bump to re-ask consent.
 		'enable_gcm'     => 1,
@@ -158,6 +159,28 @@ function lynbro_cookie_consent_default_options() {
 
 		// Categories enabled by the site owner (necessary always on).
 		'categories'     => array( 'preferences', 'statistics', 'marketing' ),
+		// manual = the categories above; auto = only what the site really uses
+		// (chat, embedded video and maps, ad and statistics tags), found by
+		// includes/detect.php. With nothing found there is no banner at all,
+		// trackers stay blocked, and the cookie link leads to the declaration.
+		'categories_mode' => 'manual',
+
+		// Ready-made texts. lean (default; '' means the same) = short texts that name
+		// only what the site uses (da/en/uk); classic = the general texts of earlier
+		// versions. The owner's own title/description wins over both.
+		'text_preset'    => 'lean',
+
+		// Look (CSS variables; 0/'' = stylesheet default).
+		'font'           => 'inherit', // inherit|system|theme-body|theme-heading.
+		'font_heading'   => 'inherit', // Title font; inherit = as 'font'.
+		'edge'           => 'shadow',  // shadow|line|none: how the banner stands off the page.
+		'edge_width'     => 2,         // px, the line with edge=line (accent colour).
+		'button_radius'  => -1,        // px; -1 = follow banner_radius / theme.
+		'mobile_compact' => 1,         // Phones: one short line, equal buttons side by side (~20% of the screen).
+		// Page with the cookie declaration ([lynbro_cookie_declaration]); 0 = none.
+		'declaration_page' => 0,
+		// Old addresses of a cookie page that now forward (301) to the declaration, e.g. /cookie-policy/.
+		'declaration_aliases' => array(),
 
 		// Floating re-open button (icon-only by default).
 		'float_button'           => 1,
@@ -224,6 +247,25 @@ function lynbro_cookie_consent_default_options() {
 }
 
 /**
+ * Clean a list of site paths ("/cookie-policy/"): at most 10, each with leading
+ * and trailing slashes, no host, no query. Pure.
+ *
+ * @param mixed $paths List (or one string).
+ * @return string[]
+ */
+function lynbro_cookie_consent_clean_paths( $paths ) {
+	$out = array();
+	foreach ( (array) $paths as $path ) {
+		$path = (string) wp_parse_url( trim( (string) $path ), PHP_URL_PATH );
+		$path = trim( preg_replace( '#[^A-Za-z0-9/_.%-]#', '', $path ), '/' );
+		if ( '' !== $path ) {
+			$out[] = '/' . strtolower( $path ) . '/';
+		}
+	}
+	return array_slice( array_values( array_unique( $out ) ), 0, 10 );
+}
+
+/**
  * Get all options merged with defaults.
  *
  * @return array<string,mixed>
@@ -233,7 +275,15 @@ function lynbro_cookie_consent_get_options() {
 	if ( ! is_array( $stored ) ) {
 		$stored = array();
 	}
-	return wp_parse_args( $stored, lynbro_cookie_consent_default_options() );
+	$options = wp_parse_args( $stored, lynbro_cookie_consent_default_options() );
+
+	/**
+	 * Filter the effective settings of this site (after its own stored values):
+	 * network overrides for one site, the categories found in auto mode.
+	 *
+	 * @param array $options Settings.
+	 */
+	return (array) apply_filters( 'lynbro_cookie_consent_options', $options );
 }
 
 /**
@@ -256,7 +306,8 @@ function lynbro_cookie_consent_get_option( $key, $default = '' ) {
 function lynbro_cookie_consent_get_title() {
 	$title = (string) lynbro_cookie_consent_get_option( 'title', '' );
 	if ( '' === trim( $title ) ) {
-		$title = __( 'We value your privacy', 'lynbro-cookie-consent' );
+		$lean  = function_exists( 'lynbro_cookie_consent_lean_text' ) ? lynbro_cookie_consent_lean_text( 'title' ) : '';
+		$title = '' !== $lean ? $lean : __( 'We value your privacy', 'lynbro-cookie-consent' ); // Only with text_preset=classic.
 	}
 	return $title;
 }
@@ -268,7 +319,10 @@ function lynbro_cookie_consent_get_title() {
  */
 function lynbro_cookie_consent_get_description() {
 	$desc = (string) lynbro_cookie_consent_get_option( 'description', '' );
-	if ( '' === trim( $desc ) ) {
+	if ( '' === trim( $desc ) && function_exists( 'lynbro_cookie_consent_lean_text' ) && '' !== lynbro_cookie_consent_lean_text( 'description' ) ) {
+		$desc = lynbro_cookie_consent_lean_text( 'description' );
+	} elseif ( '' === trim( $desc ) ) {
+		// Only with text_preset=classic: the lean texts cover every other case.
 		$desc = __( 'We use cookies to enhance your browsing experience, serve personalized content and analyze our traffic. You can accept all cookies, reject non-essential ones, or manage your preferences.', 'lynbro-cookie-consent' );
 	}
 	return $desc;
@@ -302,6 +356,7 @@ function lynbro_cookie_consent_sanitize_options( $input ) {
 	$allowed_corners     = array( 'bottom-right', 'bottom-left', 'top-right', 'top-left' );
 	$box_corner          = isset( $input['box_corner'] ) ? sanitize_key( $input['box_corner'] ) : $defaults['box_corner'];
 	$clean['box_corner'] = in_array( $box_corner, $allowed_corners, true ) ? $box_corner : $defaults['box_corner'];
+	$clean['box_from']   = isset( $input['box_from'] ) ? min( 2000, absint( $input['box_from'] ) ) : (int) $defaults['box_from'];
 
 	// Policy URL.
 	$clean['policy_url'] = isset( $input['policy_url'] ) ? esc_url_raw( trim( (string) $input['policy_url'] ) ) : '';
@@ -438,6 +493,28 @@ function lynbro_cookie_consent_sanitize_options( $input ) {
 	} else {
 		$clean['telemetry_enabled'] = ! empty( $current_d['telemetry_enabled'] ) ? 1 : 0;
 	}
+
+	// Categories mode, text preset, look (0.6.0).
+	$cmode                    = isset( $input['categories_mode'] ) ? sanitize_key( $input['categories_mode'] ) : $defaults['categories_mode'];
+	$clean['categories_mode'] = in_array( $cmode, array( 'manual', 'auto' ), true ) ? $cmode : 'manual';
+	$preset                   = isset( $input['text_preset'] ) ? sanitize_key( $input['text_preset'] ) : $defaults['text_preset'];
+	$clean['text_preset']     = 'classic' === $preset ? 'classic' : 'lean';
+	$font                     = isset( $input['font'] ) ? sanitize_key( $input['font'] ) : $defaults['font'];
+	$clean['font']            = in_array( $font, array( 'inherit', 'system', 'theme-body', 'theme-heading' ), true ) ? $font : 'inherit';
+	$fhead                    = isset( $input['font_heading'] ) ? sanitize_key( $input['font_heading'] ) : $defaults['font_heading'];
+	$clean['font_heading']    = in_array( $fhead, array( 'inherit', 'system', 'theme-body', 'theme-heading' ), true ) ? $fhead : 'inherit';
+	$edge                     = isset( $input['edge'] ) ? sanitize_key( $input['edge'] ) : $defaults['edge'];
+	$clean['edge']            = in_array( $edge, array( 'shadow', 'line', 'none' ), true ) ? $edge : 'shadow';
+	$clean['edge_width']      = isset( $input['edge_width'] ) ? max( 1, min( 8, absint( $input['edge_width'] ) ) ) : (int) $defaults['edge_width'];
+	$clean['button_radius']   = isset( $input['button_radius'] ) && '' !== (string) $input['button_radius'] ? max( -1, min( 40, (int) $input['button_radius'] ) ) : (int) $defaults['button_radius'];
+	$clean['mobile_compact']  = array_key_exists( 'mobile_compact', $input ) ? ( empty( $input['mobile_compact'] ) ? 0 : 1 ) : (int) $defaults['mobile_compact'];
+	// Not on the settings form (set by `wp lynbro-cookie declaration-page`): keep the stored page when absent. Only a
+	// page is kept; an attachment or a revision ID (seen on 19 sites) is dropped, so the detected page is used.
+	$stored_now                = get_option( LYNBRO_COOKIE_CONSENT_OPTION, array() );
+	$page_in                   = array_key_exists( 'declaration_page', (array) $input ) ? absint( $input['declaration_page'] ) : ( is_array( $stored_now ) ? absint( $stored_now['declaration_page'] ?? 0 ) : 0 );
+	$clean['declaration_page'] = $page_in && 'page' === get_post_type( $page_in ) ? $page_in : 0;
+	// Not on the settings form (set by `wp lynbro-cookie declaration-page --replaces`): keep the stored list when absent.
+	$clean['declaration_aliases'] = lynbro_cookie_consent_clean_paths( array_key_exists( 'declaration_aliases', (array) $input ) ? $input['declaration_aliases'] : ( is_array( $stored_now ) ? ( $stored_now['declaration_aliases'] ?? array() ) : array() ) );
 
 	// Languages (Wave C). These are normally managed by a dedicated form
 	// (admin-post handler), so when they are absent from the submitted input
@@ -579,6 +656,11 @@ function lynbro_cookie_consent_allowed_text_html() {
 function lynbro_cookie_consent_maybe_upgrade() {
 	$stored = (string) get_option( 'lynbro_cookie_consent_version', '' );
 	if ( '' !== $stored && version_compare( $stored, '0.5.0', '>=' ) ) {
+		// Nothing to migrate, but the stored version follows the code (it stayed
+		// at the first activated version: only add_option() ran on activation).
+		if ( LYNBRO_COOKIE_CONSENT_VERSION !== $stored ) {
+			update_option( 'lynbro_cookie_consent_version', LYNBRO_COOKIE_CONSENT_VERSION );
+		}
 		return;
 	}
 	$options = get_option( LYNBRO_COOKIE_CONSENT_OPTION, false );

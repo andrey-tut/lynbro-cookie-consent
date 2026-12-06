@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Lynbro Cookie Consent 0.4.0\n"
-"Report-Msgid-Bugs-To: https://plugins-wp.lynbro.dk/lynbro-cookie-consent\n"
-"POT-Creation-Date: 2026-06-03T00:00:00+00:00\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lynbro-cookie-consent\n"
+"POT-Creation-Date: 2026-12-01T07:35:39+00:00\n"
 "PO-Revision-Date: 2026-06-03 00:00+0000\n"
 "Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
 "Language-Team: Lynbro <support@lynbro.dk>\n"
@@ -17,521 +17,41 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Domain: lynbro-cookie-consent\n"
 
-#. translators: %s: number of seconds, e.g. 4.2.
-msgid "%s seconds (from banner shown to the visitor’s choice)."
-msgstr "%s sekúnd (od zobrazenia bannera po voľbu návštevníka)."
+#. Plugin Name of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro Cookie Consent"
+msgstr "Lynbro Cookie Consent"
 
+#. Plugin URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
+msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
+
+#. Description of the plugin
+#: lynbro-cookie-consent.php
 msgid ""
-"A small icon-only button that lets visitors reopen the cookie settings after"
-" they have made a choice. It is automatically hidden while the banner or "
-"preferences dialog is open."
+"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
+" and Google Consent Mode v2 ready, with no pageview limits."
 msgstr ""
-"Malé tlačidlo iba s ikonou, ktoré návštevníkom umožní znova otvoriť "
-"nastavenia súborov cookie po tom, čo urobili voľbu. Automaticky sa skryje, "
-"keď je otvorený banner alebo dialógové okno predvolieb."
+"Bezplatný, viacjazyčný a plne konfigurovateľný banner na súhlas s cookies — "
+"pripravený na GDPR/ePrivacy a Google Consent Mode v2, bez obmedzenia "
+"zobrazení stránok."
 
-msgid "About"
-msgstr "O"
+#. Author of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro"
+msgstr "Lynbro"
 
+#. Author URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/about-tab.php:28
 msgid "About Lynbro Cookie Consent"
 msgstr "O doplnku Lynbro Cookie Consent"
 
-msgid "Accept all"
-msgstr "Prijať všetko"
-
-msgid "Accept button"
-msgstr "Tlačidlo „Prijať“"
-
-msgid "Accept rate"
-msgstr "Miera prijatia"
-
-msgid "Accessible label"
-msgstr "Prístupný štítok"
-
-msgid "Add a custom language"
-msgstr "Pridať vlastný jazyk"
-
-msgid ""
-"Add a small language dropdown to the banner so visitors can switch language "
-"manually (their choice is remembered)."
-msgstr ""
-"Pridajte do bannera malý rozbaľovací zoznam jazykov, aby si návštevníci "
-"mohli jazyk prepnúť manuálne (ich voľba sa zapamätá)."
-
-msgid "Add your privacy policy link"
-msgstr "Pridajte odkaz na zásady ochrany osobných údajov"
-
-msgid "Additional CSS"
-msgstr "Dodatočné CSS"
-
-msgid ""
-"Allow the website to remember choices you make (such as language or region) "
-"to provide enhanced, personalized features."
-msgstr ""
-"Umožniť webovej stránke zapamätať si vaše voľby (napríklad jazyk alebo "
-"región) a poskytovať vylepšené, prispôsobené funkcie."
-
-msgid "Already downloaded on demand:"
-msgstr "Už stiahnuté na vyžiadanie:"
-
-msgid "Always allow %s"
-msgstr "Vždy povoliť %s"
-
-msgid "Always on"
-msgstr "Vždy zapnuté"
-
-msgid "Android"
-msgstr "Android"
-
-msgid "Anonymous statistics"
-msgstr "Anonymné štatistiky"
-
-msgid "Auto (follow visitor’s system)"
-msgstr "Automaticky (podľa systému návštevníka)"
-
-msgid "Auto by region"
-msgstr "Automaticky podľa regiónu"
-
-msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
-msgstr ""
-"Automaticky podľa regiónu (EÚ – súhlas vopred, USA – možnosť odmietnuť, "
-"zvyšok podľa voľby)"
-
-msgid ""
-"Auto uses the light colors by default and the dark colors when the visitor’s"
-" device prefers a dark color scheme."
-msgstr ""
-"Automatický režim predvolene používa svetlé farby a tmavé farby, keď "
-"zariadenie návštevníka uprednostňuje tmavú farebnú schému."
-
-msgid "Auto-block trackers"
-msgstr "Automaticky blokovať sledovacie nástroje"
-
-msgid "Auto-detect visitor language"
-msgstr "Automaticky rozpoznať jazyk návštevníka"
-
-msgid "Automatic tracker blocking"
-msgstr "Automatické blokovanie sledovacích nástrojov"
-
-msgid ""
-"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
-"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
-msgstr ""
-"Automaticky blokovať známe sledovacie nástroje tretích strán (Google "
-"Analytics, GTM, Meta Pixel, Hotjar, Clarity a ďalšie), kým nie je udelený "
-"súhlas pre príslušnú kategóriu."
-
-msgid ""
-"Automatically show the banner in the visitor’s browser language when it is "
-"one of the offered languages."
-msgstr ""
-"Automaticky zobraziť banner v jazyku prehliadača návštevníka, ak je medzi "
-"ponúkanými jazykmi."
-
-msgid "Average time to decision"
-msgstr "Priemerný čas do rozhodnutia"
-
-msgid "Background color"
-msgstr "Farba pozadia"
-
-msgid "Banner background"
-msgstr "Pozadie bannera"
-
-msgid "Banner description"
-msgstr "Popis bannera"
-
-msgid "Banner max width (px)"
-msgstr "Maximálna šírka bannera (px)"
-
-msgid "Banner shown"
-msgstr "Banner zobrazený"
-
-msgid "Banner text on background"
-msgstr "Text bannera na pozadí"
-
-msgid "Banner title"
-msgstr "Nadpis bannera"
-
-msgid ""
-"Base z-index for the banner, overlay, modal and floating button. Increase it"
-" if another element covers the banner; lower it if the banner covers "
-"something it should not."
-msgstr ""
-"Základný z-index pre banner, prekrytie, modálne okno a plávajúce tlačidlo. "
-"Zvýšte ho, ak iný prvok prekrýva banner; znížte ho, ak banner prekrýva "
-"niečo, čo by nemal."
-
-msgid ""
-"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
-"translated default."
-msgstr ""
-"Povolené je základné HTML: odkazy, tučné písmo, kurzíva, zalomenia riadkov. "
-"Ak chcete použiť predvolený preklad, ponechajte prázdne."
-
-msgid "Benchmark sharing"
-msgstr "Zdieľanie porovnávacích údajov"
-
-msgid ""
-"Benchmark sharing is on. Your first comparison will appear here after the "
-"weekly report has run."
-msgstr ""
-"Zdieľanie porovnávacích údajov je zapnuté. Vaše prvé porovnanie sa tu "
-"zobrazí po vygenerovaní týždenného prehľadu."
-
-msgid ""
-"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
-"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
-"\"allow\" button."
-msgstr ""
-"Blokovať vložený obsah (YouTube, Vimeo, Google Maps, vloženia zo sociálnych "
-"sietí, reCAPTCHA a ďalšie) až do udelenia súhlasu a zobraziť prehľadný "
-"zástupný prvok s tlačidlom „povoliť“."
-
-msgid "Blocking & Embeds"
-msgstr "Blokovanie a vložený obsah"
-
-msgid "Bottom bar"
-msgstr "Spodný panel"
-
-msgid "Bottom left"
-msgstr "Vľavo dole"
-
-msgid "Bottom right"
-msgstr "Vpravo dole"
-
-msgid "Box corner"
-msgstr "Box v rohu"
-
-msgid "Browser languages"
-msgstr "Jazyky prehliadača"
-
-msgid "Button icon"
-msgstr "Ikona tlačidla"
-
-msgid "Button text"
-msgstr "Text tlačidla"
-
-msgid "Button text on Accept button"
-msgstr "Text na tlačidle „Prijať“"
-
-msgid "Button text on Reject button"
-msgstr "Text na tlačidle „Odmietnuť“"
-
-msgid "CCPA / CPRA opt-out link"
-msgstr "Odkaz na odmietnutie podľa CCPA / CPRA"
-
-msgid "Categories"
-msgstr "Kategórie"
-
-msgid "Category"
-msgstr "Kategória"
-
-msgid "Category “%s” — description"
-msgstr "Kategória „%s“ — popis"
-
-msgid "Category “%s” — name"
-msgstr "Kategória „%s“ — názov"
-
-msgid "Center modal (with overlay)"
-msgstr "Modálne okno v strede (s prekrytím)"
-
-msgid "Choose language"
-msgstr "Vyberte jazyk"
-
-msgid ""
-"Collect anonymous statistics (how many visitors accept, reject or open "
-"preferences). Fully aggregated and cookieless — no IP address or personal "
-"data is stored. Shown in the Statistics tab."
-msgstr ""
-"Zhromažďovať anonymné štatistiky (koľko návštevníkov prijme, odmietne alebo "
-"otvorí predvoľby). Úplne agregované a bez súborov cookie — neukladá sa "
-"žiadna IP adresa ani osobné údaje. Zobrazujú sa na karte Štatistiky."
-
-msgid ""
-"Comma-separated page/post IDs where the banner should not be shown (e.g. "
-"landing pages)."
-msgstr ""
-"Čiarkou oddelené ID stránok/príspevkov, na ktorých sa banner nemá zobrazovať"
-" (napr. vstupné stránky)."
-
-msgid ""
-"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
-"plugin helps with compliance but does not constitute legal advice."
-msgstr ""
-"Nastavte banner so súhlasom so súbormi cookie pre GDPR/ePrivacy a Google "
-"Consent Mode v2. Tento plugin pomáha s dodržiavaním predpisov, ale "
-"nepredstavuje právne poradenstvo."
-
-msgid "Consent Log"
-msgstr "Záznam súhlasov"
-
-msgid "Consent Mode"
-msgstr "Režim súhlasu"
-
-msgid "Consent Mode v2"
-msgstr "Režim súhlasu v2"
-
-msgid "Consent logging is disabled."
-msgstr "Zaznamenávanie súhlasov je vypnuté."
-
-msgid "Consent mode"
-msgstr "Režim súhlasu"
-
-msgid "Content from %s is blocked"
-msgstr "Obsah z %s je zablokovaný"
-
-msgid "Cookie Consent"
-msgstr "Súhlas so súbormi cookie"
-
-msgid "Cookie settings"
-msgstr "Nastavenia súborov cookie"
-
-msgid "Corner radius (px)"
-msgstr "Polomer zaoblenia (px)"
-
-msgid "Custom CSS"
-msgstr "Vlastné CSS"
-
-msgid "Dark"
-msgstr "Tmavý"
-
-msgid "Dark colors"
-msgstr "Tmavé farby"
-
-msgid "Date (UTC)"
-msgstr "Dátum (UTC)"
-
-msgid "Design"
-msgstr "Dizajn"
-
-msgid "Desktop"
-msgstr "Počítač"
-
-msgid "Devices"
-msgstr "Zariadenia"
-
-msgid "Do Not Sell or Share My Personal Information"
-msgstr "Nepredávajte ani nezdieľajte moje osobné údaje"
-
-msgid "Download all settings as a JSON file to reuse on another site."
-msgstr ""
-"Stiahnite si všetky nastavenia ako súbor JSON, aby ste ich mohli opätovne "
-"použiť na inom webe."
-
-msgid "Edge offset (px)"
-msgstr "Odsadenie od okraja (px)"
-
-msgid "Edit texts per language"
-msgstr "Upraviť texty pre jednotlivé jazyky"
-
-msgid "Embed consent category"
-msgstr "Kategória súhlasu pre vložený obsah"
-
-msgid "Embed placeholders"
-msgstr "Zástupné symboly pre vložený obsah"
-
-msgid ""
-"Embeds are unblocked when the visitor grants this category (or clicks "
-"\"allow\" on the placeholder)."
-msgstr ""
-"Vložený obsah sa odblokuje, keď návštevník udelí súhlas s touto kategóriou "
-"(alebo klikne na „Povoliť“ v zástupnom symbole)."
-
-msgid "Enable Google Consent Mode v2 signals"
-msgstr "Povoliť signály Google Consent Mode v2"
-
-msgid "Enable this category"
-msgstr "Povoliť túto kategóriu"
-
-msgid "Engagement (last 30 days)"
-msgstr "Zapojenie (posledných 30 dní)"
-
-msgid ""
-"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
-"owners find it. No pressure — only if you have a minute."
-msgstr ""
-"Páči sa vám Lynbro Cookie Consent? Krátka úprimná recenzia pomôže ostatným "
-"vlastníkom webov nájsť ho. Bez nátlaku — iba ak máte chvíľu."
-
-msgid ""
-"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
-"that is not bundled. After saving, fill in its texts below."
-msgstr ""
-"Zadajte kód miestneho nastavenia WordPressu (napríklad pt_PT alebo ca), aby "
-"ste ponúkli jazyk, ktorý nie je súčasťou balíka. Po uložení nižšie vyplňte "
-"jeho texty."
-
-msgid "Exclude pages/posts"
-msgstr "Vylúčiť stránky/príspevky"
-
-msgid "Export CSV"
-msgstr "Exportovať CSV"
-
-msgid "Export settings"
-msgstr "Exportovať nastavenia"
-
-msgid "Export settings (JSON)"
-msgstr "Exportovať nastavenia (JSON)"
-
-msgid "Feedback"
-msgstr "Spätná väzba"
-
-msgid "Feedback on this plugin"
-msgstr "Spätná väzba k tomuto pluginu"
-
-msgid "Floating box (corner)"
-msgstr "Plávajúci box (v rohu)"
-
-msgid "Floating settings button"
-msgstr "Plávajúce tlačidlo nastavení"
-
-msgid "Gap from the screen edges for the floating box layout."
-msgstr "Odstup plávajúceho boxu od okrajov obrazovky."
-
-msgid "General"
-msgstr "Všeobecné"
-
-msgid "Get support"
-msgstr "Získať podporu"
-
-msgid "Global Privacy Control (GPC)"
-msgstr "Global Privacy Control (GPC)"
-
-msgid "Good contrast (%s:1) — meets WCAG AA."
-msgstr "Dobrý kontrast (%s:1) — spĺňa WCAG AA."
-
-msgid "Google Consent Mode v2"
-msgstr "Google Consent Mode v2"
-
-msgid ""
-"Have an idea, a problem or a request? Send it straight to the developers. "
-"This is entirely optional and only sent when you click Send."
-msgstr ""
-"Máte nápad, problém alebo požiadavku? Pošlite ju priamo vývojárom. Je to "
-"úplne dobrovoľné a odošle sa až po kliknutí na Odoslať."
-
-msgid ""
-"Help us understand how visitors interact with the website by collecting and "
-"reporting information anonymously."
-msgstr ""
-"Pomôžte nám pochopiť, ako návštevníci používajú web, a to anonymným "
-"zhromažďovaním a odosielaním informácií."
-
-msgid ""
-"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
-"visitors with GPC are automatically opted out and shown a visible "
-"confirmation (required by California from 2026)."
-msgstr ""
-"Rešpektovať signál Global Privacy Control z prehliadača. V režime "
-"odmietnutia (US/CCPA) sa návštevníkom s GPC automaticky nastaví odmietnutie "
-"a zobrazí sa im viditeľné potvrdenie (v Kalifornii povinné od roku 2026)."
-
-msgid "Horizontal"
-msgstr "Horizontálne"
-
-msgid "How you compare"
-msgstr "Ako si vediete"
-
-msgid "Icon"
-msgstr "Ikona"
-
-msgid "Icon color"
-msgstr "Farba ikony"
-
-msgid "Idea for a new feature or plugin"
-msgstr "Nápad na novú funkciu alebo plugin"
-
-msgid "Import settings"
-msgstr "Import nastavení"
-
-msgid "Importing overwrites your current settings."
-msgstr "Import prepíše vaše aktuálne nastavenia."
-
-msgid ""
-"Increase this number whenever your cookie policy changes. Visitors will be "
-"asked to consent again."
-msgstr ""
-"Toto číslo zvýšte vždy, keď sa zmenia zásady používania súborov cookie. "
-"Návštevníci budú znova požiadaní o súhlas."
-
-msgid "Installed version"
-msgstr "Nainštalovaná verzia"
-
-msgid "Invalid security token."
-msgstr "Neplatný bezpečnostný token."
-
-msgid ""
-"It works out of the box with GDPR-ready defaults — an equal Reject button "
-"and non-essential cookies blocked until consent."
-msgstr ""
-"Funguje hneď po nainštalovaní s predvolenými nastaveniami pripravenými na "
-"GDPR — rovnocenným tlačidlom Odmietnuť a voliteľnými súbormi cookie "
-"blokovanými až do udelenia súhlasu."
-
-msgid "Language"
-msgstr "Jazyk"
-
-msgid "Language downloaded and activated."
-msgstr "Jazyk bol stiahnutý a aktivovaný."
-
-msgid "Language settings saved."
-msgstr "Nastavenia jazyka boli uložené."
-
-msgid "Language switches"
-msgstr "Prepnutia jazyka"
-
-msgid "Languages"
-msgstr "Jazyky"
-
-msgid "Last 30 days"
-msgstr "Posledných 30 dní"
-
-msgid "Last 365 days"
-msgstr "Posledných 365 dní"
-
-msgid "Last 7 days"
-msgstr "Posledných 7 dní"
-
-msgid "Leave a review"
-msgstr "Napísať recenziu"
-
-msgid "Leave empty to use the Accept button color."
-msgstr "Nechajte prázdne, ak chcete použiť farbu tlačidla Prijať."
-
-msgid "Leave empty to use the Button text color."
-msgstr "Nechajte prázdne, ak chcete použiť farbu textu tlačidla."
-
-msgid "Leave empty to use the translated default."
-msgstr "Nechajte prázdne, ak chcete použiť predvolený preklad."
-
-msgid "Legal mode"
-msgstr "Právny režim"
-
-msgid "Light"
-msgstr "Svetlý"
-
-msgid "Light colors"
-msgstr "Svetlé farby"
-
-msgid "Linux"
-msgstr "Linux"
-
-msgid "Live preview (updates as you change Design and General settings):"
-msgstr ""
-"Živý náhľad (aktualizuje sa pri zmene nastavení v častiach Dizajn a "
-"Všeobecné):"
-
-msgid "Load content from %s"
-msgstr "Načítať obsah z %s"
-
-msgid "Local consent log"
-msgstr "Miestny záznam súhlasov"
-
-msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
-msgstr ""
-"Nízky kontrast (%s:1). Snažte sa dosiahnuť aspoň 4,5:1, aby ste splnili WCAG"
-" AA."
-
+#: admin/about-tab.php:30
 msgid ""
 "Lynbro Cookie Consent is a free, privacy-first cookie banner built by "
 "Lynbro. Our goal is a beautiful, genuinely multilingual, GDPR/ePrivacy-ready"
@@ -544,383 +64,104 @@ msgstr ""
 "rovnocenným tlačidlom Odmietnuť — bez limitov zobrazení stránok, bez "
 "spoplatnenia základných funkcií a bez sledovania na front-ende."
 
-msgid "Manage opened"
-msgstr "Otvorenie správy nastavení"
+#: admin/about-tab.php:35 includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Navštíviť Lynbro"
 
-msgid "Manage preferences"
-msgstr "Spravovať nastavenia"
+#: admin/about-tab.php:38
+msgid "Plugin home page"
+msgstr "Domovská stránka pluginu"
 
-msgid "Manage-preferences button"
-msgstr "Tlačidlo Spravovať nastavenia"
+#: admin/about-tab.php:41
+msgid "Get support"
+msgstr "Získať podporu"
 
-msgid "Marketing"
-msgstr "Marketingové"
+#: admin/about-tab.php:44
+msgid "Leave a review"
+msgstr "Napísať recenziu"
 
+#: admin/about-tab.php:48
+msgid "Version & updates"
+msgstr "Verzia a aktualizácie"
+
+#: admin/about-tab.php:51
+msgid "Installed version"
+msgstr "Nainštalovaná verzia"
+
+#: admin/about-tab.php:57
+msgid "Updates"
+msgstr "Aktualizácie"
+
+#: admin/about-tab.php:60
 msgid ""
-"Maximum width of the floating box and center modal. Set 0 to use the "
-"default."
+"Updates are delivered automatically through WordPress.org — there is no "
+"custom updater and the free version never phones home."
 msgstr ""
-"Maximálna šírka plávajúceho boxu a modálneho okna v strede. Nastavte 0, ak "
-"chcete použiť predvolenú hodnotu."
+"Aktualizácie sa doručujú automaticky cez WordPress.org — neexistuje žiadny "
+"vlastný aktualizačný nástroj a bezplatná verzia nikdy neposiela údaje späť "
+"autorovi."
 
+#: admin/about-tab.php:62
+msgid "View changelog"
+msgstr "Zobraziť zoznam zmien"
+
+#: admin/about-tab.php:70
+msgid ""
+"This plugin helps with cookie compliance but does not constitute legal "
+"advice."
+msgstr ""
+"Tento plugin pomáha s dodržiavaním pravidiel pre súbory cookie, ale "
+"nepredstavuje právne poradenstvo."
+
+#: admin/feedback-tab.php:26 admin/feedback-tab.php:74
+msgid "Send feedback"
+msgstr "Odoslať spätnú väzbu"
+
+#: admin/feedback-tab.php:28
+msgid ""
+"Have an idea, a problem or a request? Send it straight to the developers. "
+"This is entirely optional and only sent when you click Send."
+msgstr ""
+"Máte nápad, problém alebo požiadavku? Pošlite ju priamo vývojárom. Je to "
+"úplne dobrovoľné a odošle sa až po kliknutí na Odoslať."
+
+#: admin/feedback-tab.php:37
+msgid "Category"
+msgstr "Kategória"
+
+#: admin/feedback-tab.php:47
 msgid "Message"
 msgstr "Správa"
 
-msgid "Method"
-msgstr "Metóda"
+#: admin/feedback-tab.php:51
+msgid "Tell us what you think, what is missing, or what went wrong…"
+msgstr "Napíšte nám, čo si myslíte, čo chýba alebo čo sa pokazilo…"
 
-msgid "Mobile"
-msgstr "Mobilné zariadenie"
+#: admin/feedback-tab.php:55
+msgid "Your email (optional)"
+msgstr "Váš e-mail (voliteľné)"
 
-msgid "Necessary"
-msgstr "Nevyhnutné"
-
-msgid ""
-"Necessary cookies are always active and cannot be disabled. Choose which "
-"optional categories visitors can control."
-msgstr ""
-"Nevyhnutné súbory cookie sú vždy aktívne a nemožno ich vypnúť. Vyberte, "
-"ktoré voliteľné kategórie môžu návštevníci spravovať."
-
-msgid ""
-"Need a language that is not bundled? Request it and we will generate it for "
-"your site. The translation file is stored in your uploads folder (never "
-"overwritten on update) and activated automatically."
-msgstr ""
-"Potrebujete jazyk, ktorý nie je súčasťou balíka? Požiadajte oň a my ho "
-"vygenerujeme pre váš web. Súbor s prekladom je uložený v priečinku uploads "
-"(pri aktualizácii sa nikdy neprepíše) a automaticky sa aktivuje."
-
-msgid "No consent records yet."
-msgstr "Zatiaľ žiadne záznamy o súhlase."
-
-msgid "No data yet."
-msgstr "Zatiaľ žiadne údaje."
-
-msgid "No file was uploaded."
-msgstr "Nebol nahratý žiadny súbor."
-
-msgid "No thanks, don’t show this again"
-msgstr "Nie, ďakujem, nezobrazovať to znova"
-
-msgid "Notice only"
-msgstr "Iba oznámenie"
-
-msgid "Off"
-msgstr "Vypnuté"
-
-msgid "Offered languages"
-msgstr "Ponúkané jazyky"
-
-msgid "Offset from corner (px)"
-msgstr "Odsadenie od rohu (px)"
-
-msgid "On"
-msgstr "Zapnuté"
-
-msgid "Once Weekly"
-msgstr "Raz týždenne"
-
+#: admin/feedback-tab.php:59
 msgid "Only if you would like a reply. Leave empty to send anonymously."
 msgstr ""
 "Iba ak chcete dostať odpoveď. Ak chcete odoslať anonymne, nechajte prázdne."
 
-msgid "Opacity"
-msgstr "Nepriehľadnosť"
-
-msgid "Operating systems"
-msgstr "Operačné systémy"
-
-msgid "Opt-in everywhere"
-msgstr "Opt-in všade"
-
-msgid "Opt-in everywhere (GDPR — safest)"
-msgstr "Opt-in všade (GDPR — najbezpečnejšie)"
-
-msgid "Opt-out everywhere"
-msgstr "Opt-out všade"
-
-msgid "Opt-out everywhere (CCPA style)"
-msgstr "Opt-out všade (štýl CCPA)"
-
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/feedback-tab.php:68
+#, php-format
 msgid ""
-"Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
-"selectors."
+"Your message, the plugin version and your site domain are sent to the Lynbro"
+" portal. See our %s."
 msgstr ""
-"Voliteľný kód CSS pripojený k súboru štýlov bannera. Zacieľte na selektory "
-".lynbro-cc."
+"Vaša správa, verzia pluginu a doména vašej stránky sa odošlú do portálu "
+"Lynbro. Pozrite si naše %s."
 
-msgid "Other"
-msgstr "Iné"
-
-msgid ""
-"Override any banner text for a specific language. Leave a field empty to use"
-" the bundled translation (or the English default). Priority: your override →"
-" bundled translation → default."
-msgstr ""
-"Prepíšte ľubovoľný text bannera pre konkrétny jazyk. Ak chcete použiť "
-"pribalený preklad (alebo predvolený anglický text), nechajte pole prázdne. "
-"Priorita: vaše prepísanie → pribalený preklad → predvolený text."
-
-msgid "Overview"
-msgstr "Prehľad"
-
-msgid "Period"
-msgstr "Obdobie"
-
-msgid "Please choose a valid language code."
-msgstr "Vyberte platný kód jazyka."
-
-msgid "Please enter a message before sending."
-msgstr "Pred odoslaním zadajte správu."
-
-msgid "Please upload a .json settings file."
-msgstr "Nahrajte súbor nastavení vo formáte .json."
-
-msgid "Plugin home page"
-msgstr "Domovská stránka pluginu"
-
-msgid "Policy URL"
-msgstr "URL zásad"
-
-msgid "Policy version"
-msgstr "Verzia zásad"
-
-msgid "Position"
-msgstr "Umiestnenie"
-
-msgid "Preferences"
-msgstr "Preferencie"
-
+#: admin/feedback-tab.php:69 admin/languages-tab.php:224
+#: admin/settings.php:433
 msgid "Privacy Policy & Terms"
 msgstr "Zásady ochrany osobných údajov a podmienky"
 
-msgid "Privacy/Cookie policy URL"
-msgstr "URL zásad ochrany osobných údajov/súborov cookie"
-
-msgid ""
-"Private, cookieless statistics stored only in your own database. They are "
-"fully aggregated — no IP address, no visitor identifier and no personal data"
-" is ever recorded. Because of that, these statistics do not by themselves "
-"require consent."
-msgstr ""
-"Štatistiky šetrné k súkromiu a bez súborov cookie, uložené iba vo vašej "
-"vlastnej databáze. Sú plne agregované — neukladá sa žiadna IP adresa, "
-"identifikátor návštevníka ani osobné údaje. Preto tieto štatistiky samy "
-"osebe nevyžadujú súhlas."
-
-msgid "Read more"
-msgstr "Čítať viac"
-
-msgid "Recent consent records"
-msgstr "Nedávne záznamy o súhlase"
-
-msgid ""
-"Records older than this are deleted automatically. Set to 0 to keep records "
-"indefinitely."
-msgstr ""
-"Záznamy staršie ako táto hodnota sa automaticky vymažú. Nastavte na 0, ak "
-"chcete záznamy uchovávať neobmedzene."
-
-msgid "Region"
-msgstr "Región"
-
-msgid ""
-"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
-"the safest opt-in model is used. No external geolocation API is called."
-msgstr ""
-"Región sa zisťuje z hlavičiek CDN/edge (napr. Cloudflare). Ak je neznámy, "
-"použije sa najbezpečnejší model opt-in. Nepoužíva sa žiadne externé "
-"geolokačné API."
-
-msgid ""
-"Register as the consent provider for the WP Consent API plugin and notify "
-"other plugins of the visitor’s choice (functional, preferences, statistics, "
-"marketing)."
-msgstr ""
-"Zaregistrovať ako poskytovateľa súhlasu pre plugin WP Consent API a "
-"informovať ostatné pluginy o voľbe návštevníka (funkčné, preferencie, "
-"štatistiky, marketing)."
-
-msgid "Reject all"
-msgstr "Odmietnuť všetko"
-
-msgid "Reject button"
-msgstr "Tlačidlo „Odmietnuť“"
-
-msgid "Report a bug"
-msgstr "Nahlásiť chybu"
-
-msgid "Request a language"
-msgstr "Požiadať o jazyk"
-
-msgid "Request this language"
-msgstr "Požiadať o tento jazyk"
-
-msgid ""
-"Required for the website to function and cannot be switched off. They are "
-"usually set in response to actions you make, such as setting privacy "
-"preferences or logging in."
-msgstr ""
-"Sú nevyhnutné na fungovanie webovej stránky a nemožno ich vypnúť. Zvyčajne "
-"sa nastavujú v reakcii na vaše akcie, napríklad pri nastavení preferencií "
-"ochrany súkromia alebo prihlásení."
-
-msgid ""
-"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
-"focus. Default is 0.55."
-msgstr ""
-"Priehľadnosť v pokojovom stave (0.2–1.0). Tlačidlo sa pri prejdení kurzorom "
-"alebo zameraní stane úplne nepriehľadným. Predvolená hodnota je 0.55."
-
-msgid "Retention (days)"
-msgstr "Uchovávanie (dni)"
-
-msgid "Round"
-msgstr "Okrúhle"
-
-msgid "Rounded"
-msgstr "Zaoblené"
-
-msgid ""
-"Rounding of the banner, box and modal corners. Set 0 to use the default."
-msgstr ""
-"Zaoblenie rohov bannera, boxu a modálneho okna. Nastavením hodnoty 0 sa "
-"použije predvolená hodnota."
-
-msgid "Save language settings"
-msgstr "Uložiť nastavenia jazyka"
-
-msgid "Save preferences"
-msgstr "Uložiť preferencie"
-
-msgid "Save-preferences button"
-msgstr "Tlačidlo „Uložiť predvoľby“"
-
-msgid "Send feedback"
-msgstr "Odoslať spätnú väzbu"
-
-#. translators: %s: link to the portal privacy/terms page.
-msgid ""
-"Sends only the plugin name, version and language code to the Lynbro portal. "
-"See our %s."
-msgstr ""
-"Do portálu Lynbro odošle iba názov pluginu, verziu a kód jazyka. Pozrite si "
-"naše %s."
-
-msgid "Set"
-msgstr "Nastaviť"
-
-msgid ""
-"Sets all consent signals to \"denied\" by default before consent, then "
-"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
-"ad_user_data, ad_personalization, functionality_storage, "
-"personalization_storage, security_storage)."
-msgstr ""
-"Predvolene nastaví všetky signály súhlasu na „zamietnuté“ ešte pred udelením"
-" súhlasu a potom ich aktualizuje podľa voľby návštevníka (ad_storage, "
-"analytics_storage, ad_user_data, ad_personalization, functionality_storage, "
-"personalization_storage, security_storage)."
-
-msgid "Settings"
-msgstr "Nastavenia"
-
-msgid "Settings imported successfully."
-msgstr "Nastavenia boli úspešne importované."
-
-msgid "Shape"
-msgstr "Tvar"
-
-msgid ""
-"Share anonymous statistics to help improve the plugin — and see how your "
-"accept rate compares to the average. Off by default. Sends only aggregated "
-"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
-"a week."
-msgstr ""
-"Zdieľajte anonymné štatistiky, ktoré pomôžu zlepšiť plugin — a zistite, aká "
-"je vaša miera prijatia v porovnaní s priemerom. Predvolene je vypnuté. Do "
-"portálu Lynbro odosiela iba súhrnné čísla a doménu vášho webu (nikdy nie IP "
-"adresy návštevníkov), a to raz týždenne."
-
-msgid ""
-"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
-"mode."
-msgstr ""
-"Zobraziť odkaz „Nepredávať ani nezdieľať moje osobné údaje“ v režime opt-"
-"out."
-
-msgid "Show floating settings button on the site"
-msgstr "Zobraziť plávajúce tlačidlo nastavení na webe"
-
-msgid "Show language switcher"
-msgstr "Zobraziť prepínač jazyka"
-
-msgid ""
-"Show the cookie icon (recommended). When off, the accessible label is shown "
-"as a small text button instead."
-msgstr ""
-"Zobraziť ikonu súborov cookie (odporúčané). Keď je vypnutá, namiesto nej sa "
-"zobrazí prístupné označenie ako malé textové tlačidlo."
-
-msgid "Size (px)"
-msgstr "Veľkosť (px)"
-
-msgid ""
-"Sorry, that language could not be fetched right now. Please try again later."
-msgstr ""
-"Prepáčte, tento jazyk sa teraz nepodarilo načítať. Skúste to znova neskôr."
-
-msgid "Sorry, the message could not be sent. Please try again later."
-msgstr "Prepáčte, správu sa nepodarilo odoslať. Skúste to znova neskôr."
-
-msgid "Square"
-msgstr "Štvorcový"
-
-msgid "Stacking (z-index base)"
-msgstr "Vrstvenie (základ z-indexu)"
-
-msgid "Statistics"
-msgstr "Štatistiky"
-
-msgid ""
-"Statistics are currently turned off. Enable “Collect anonymous statistics” "
-"in the General tab to start collecting aggregated numbers."
-msgstr ""
-"Štatistiky sú momentálne vypnuté. Ak chcete začať zhromažďovať súhrnné "
-"údaje, na karte Všeobecné povoľte možnosť „Zhromažďovať anonymné "
-"štatistiky“."
-
-msgid "Statistics are disabled."
-msgstr "Štatistiky sú vypnuté."
-
-msgid ""
-"Store a privacy-respecting proof of consent in your own database. No raw IP "
-"address is stored — only a salted, anonymised hash for de-duplication."
-msgstr ""
-"Ukladajte vo vlastnej databáze dôkaz o súhlase rešpektujúci súkromie. "
-"Neukladá sa žiadna nespracovaná IP adresa — iba anonymizovaný hash so soľou "
-"na odstránenie duplicít."
-
-msgid "Tablet"
-msgstr "Tablet"
-
-msgid "Tell us what you think, what is missing, or what went wrong…"
-msgstr "Napíšte nám, čo si myslíte, čo chýba alebo čo sa pokazilo…"
-
-msgid "Text color"
-msgstr "Farba textu"
-
-msgid "Thank you! Your message was sent."
-msgstr "Ďakujeme! Vaša správa bola odoslaná."
-
-#. translators: %s: the average accept rate across opted-in sites.
-msgid ""
-"The average accept rate across opted-in sites is %s%%. Yours will show here "
-"once visitors start choosing."
-msgstr ""
-"Priemerná miera prijatia naprieč zapojenými webmi je %s%%. Tá vaša sa tu "
-"zobrazí, keď si návštevníci začnú vyberať."
-
+#: admin/languages-tab.php:31
 msgid ""
 "The banner language follows a cache-safe cascade: the current page language "
 "(Polylang/WPML/TranslatePress), then your site language, then English. "
@@ -933,12 +174,40 @@ msgstr ""
 "prepínač v bannere fungujú výlučne v prehliadači návštevníka, takže "
 "vyrovnávacia pamäť vašej stránky nebude nikdy ovplyvnená."
 
-msgid "The file does not contain valid Lynbro Cookie Consent settings."
-msgstr "Súbor neobsahuje platné nastavenia Lynbro Cookie Consent."
+#: admin/languages-tab.php:40
+msgid "Auto-detect visitor language"
+msgstr "Automaticky rozpoznať jazyk návštevníka"
 
-msgid "Theme"
-msgstr "Téma"
+#: admin/languages-tab.php:44
+msgid ""
+"The banner speaks the language of the page. When the page language is not "
+"one of the offered languages, show the banner in the visitor’s browser "
+"language instead."
+msgstr ""
+"Banner používa jazyk stránky. Keď jazyk stránky nie je jedným z ponúkaných "
+"jazykov, zobrazte banner namiesto toho v jazyku prehliadača návštevníka."
 
+#: admin/languages-tab.php:49
+msgid "Show language switcher"
+msgstr "Zobraziť prepínač jazyka"
+
+#: admin/languages-tab.php:53
+msgid ""
+"Add a small language dropdown to the banner so visitors can switch language "
+"manually (their choice is remembered)."
+msgstr ""
+"Pridajte do bannera malý rozbaľovací zoznam jazykov, aby si návštevníci "
+"mohli jazyk prepnúť manuálne (ich voľba sa zapamätá)."
+
+#: admin/languages-tab.php:58 admin/languages-tab.php:61
+msgid "Offered languages"
+msgstr "Ponúkané jazyky"
+
+#: admin/languages-tab.php:71
+msgid "site language"
+msgstr "jazyk stránky"
+
+#: admin/languages-tab.php:78
 msgid ""
 "These are the languages prepared for browser auto-detection and the "
 "switcher. Languages with a bundled translation appear here automatically. "
@@ -948,20 +217,34 @@ msgstr ""
 "prepínač. Jazyky s pribaleným prekladom sa tu zobrazia automaticky. Jazyk "
 "vášho webu je vždy zahrnutý."
 
-msgid ""
-"This complements manual script marking. All detection is local; no external "
-"request is made."
-msgstr ""
-"Toto dopĺňa manuálne označovanie skriptov. Všetka detekcia je lokálna; "
-"žiadna externá požiadavka sa neodosiela."
+#: admin/languages-tab.php:83
+msgid "Add a custom language"
+msgstr "Pridať vlastný jazyk"
 
+#: admin/languages-tab.php:88
 msgid ""
-"This plugin helps with cookie compliance but does not constitute legal "
-"advice."
+"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
+"that is not bundled. After saving, fill in its texts below."
 msgstr ""
-"Tento plugin pomáha s dodržiavaním pravidiel pre súbory cookie, ale "
-"nepredstavuje právne poradenstvo."
+"Zadajte kód miestneho nastavenia WordPressu (napríklad pt_PT alebo ca), aby "
+"ste ponúkli jazyk, ktorý nie je súčasťou balíka. Po uložení nižšie vyplňte "
+"jeho texty."
 
+#: admin/languages-tab.php:94
+msgid "Edit texts per language"
+msgstr "Upraviť texty pre jednotlivé jazyky"
+
+#: admin/languages-tab.php:96
+msgid ""
+"Override any banner text for a specific language. Leave a field empty to use"
+" the bundled translation (or the English default). Priority: your override →"
+" bundled translation → default."
+msgstr ""
+"Prepíšte ľubovoľný text bannera pre konkrétny jazyk. Ak chcete použiť "
+"pribalený preklad (alebo predvolený anglický text), nechajte pole prázdne. "
+"Priorita: vaše prepísanie → pribalený preklad → predvolený text."
+
+#: admin/languages-tab.php:147
 msgid ""
 "Tip: cookie/consent wording can have legal implications. Have the legal "
 "parts of any translation reviewed by a person familiar with your "
@@ -971,35 +254,824 @@ msgstr ""
 " Právne časti akéhokoľvek prekladu nechajte skontrolovať osobou oboznámenou "
 "s právnym prostredím vo vašej krajine."
 
+#: admin/languages-tab.php:150
+msgid "Save language settings"
+msgstr "Uložiť nastavenia jazyka"
+
+#: admin/languages-tab.php:189
+msgid "Request a language"
+msgstr "Požiadať o jazyk"
+
+#: admin/languages-tab.php:191
 msgid ""
-"To view this content from %s, you need to accept the relevant cookies. The "
-"provider may set cookies and collect personal data."
+"Need a language that is not bundled? Request it and we will generate it for "
+"your site. The translation file is stored in your uploads folder (never "
+"overwritten on update) and activated automatically."
 msgstr ""
-"Ak chcete zobraziť tento obsah od %s, musíte prijať príslušné súbory cookie."
-" Poskytovateľ môže ukladať súbory cookie a zhromažďovať osobné údaje."
+"Potrebujete jazyk, ktorý nie je súčasťou balíka? Požiadajte oň a my ho "
+"vygenerujeme pre váš web. Súbor s prekladom je uložený v priečinku uploads "
+"(pri aktualizácii sa nikdy neprepíše) a automaticky sa aktivuje."
 
-msgid "Today"
-msgstr "Dnes"
+#: admin/languages-tab.php:196
+msgid "Already downloaded on demand:"
+msgstr "Už stiahnuté na vyžiadanie:"
 
-msgid "Too many requests."
-msgstr "Príliš veľa požiadaviek."
+#: admin/languages-tab.php:212 admin/settings.php:1119
+msgid "Language"
+msgstr "Jazyk"
 
-msgid "Tools"
-msgstr "Nástroje"
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/languages-tab.php:223
+#, php-format
+msgid ""
+"Sends only the plugin name, version and language code to the Lynbro portal. "
+"See our %s."
+msgstr ""
+"Do portálu Lynbro odošle iba názov pluginu, verziu a kód jazyka. Pozrite si "
+"naše %s."
 
+#: admin/languages-tab.php:231
+msgid "Request this language"
+msgstr "Požiadať o tento jazyk"
+
+#: admin/network-page.php:20 admin/network-page.php:282 admin/settings.php:251
+#: admin/settings.php:1118
+msgid "Categories"
+msgstr "Kategórie"
+
+#: admin/network-page.php:20
+msgid "The ones set on the site"
+msgstr "Tie nastavené na webe"
+
+#: admin/network-page.php:20 admin/settings.php:757
+msgid "Only what the site really uses (no banner when nothing needs consent)"
+msgstr ""
+"Len to, čo web skutočne používa (banner sa nezobrazí, keď nie je potrebný "
+"súhlas)"
+
+#: admin/network-page.php:21 admin/settings.php:769
+msgid "Texts"
+msgstr "Texty"
+
+#: admin/network-page.php:21
+msgid "Plugin default or the site's own"
+msgstr "Predvolené nastavenie pluginu alebo vlastné nastavenie webu"
+
+#: admin/network-page.php:21 admin/settings.php:773
+msgid "Short texts that name only what the site uses"
+msgstr "Krátke texty, ktoré uvádzajú len to, čo web používa"
+
+#: admin/network-page.php:22 admin/settings.php:344
+msgid "Consent mode"
+msgstr "Režim súhlasu"
+
+#: admin/network-page.php:23 admin/settings.php:455 admin/settings.php:639
+msgid "Position"
+msgstr "Umiestnenie"
+
+#: admin/network-page.php:23 admin/settings.php:460
+msgid "Bottom bar"
+msgstr "Spodný panel"
+
+#: admin/network-page.php:23
+msgid "Box in a corner"
+msgstr "Okno v rohu"
+
+#: admin/network-page.php:23
+msgid "Centered dialog"
+msgstr "Dialógové okno uprostred"
+
+#: admin/network-page.php:23 admin/settings.php:461
 msgid "Top bar"
 msgstr "Horná lišta"
 
-msgid "Top left"
-msgstr "Hore vľavo"
+#: admin/network-page.php:24
+msgid "Colour scheme"
+msgstr "Farebná schéma"
 
+#: admin/network-page.php:24
+msgid "Like the site (theme colours)"
+msgstr "Podľa webu (farby témy)"
+
+#: admin/network-page.php:24 admin/settings.php:497
+msgid "Light"
+msgstr "Svetlý"
+
+#: admin/network-page.php:24 admin/settings.php:498
+msgid "Dark"
+msgstr "Tmavý"
+
+#: admin/network-page.php:24
+msgid "Light or dark, as the visitor's device"
+msgstr "Svetlý alebo tmavý režim podľa zariadenia návštevníka"
+
+#: admin/network-page.php:25 admin/settings.php:538
+msgid "Font"
+msgstr "Písmo"
+
+#: admin/network-page.php:25 admin/settings.php:541
+msgid "As the page"
+msgstr "Ako na stránke"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme body font"
+msgstr "Základné písmo témy"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme heading font"
+msgstr "Písmo nadpisov témy"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "System font"
+msgstr "Systémové písmo"
+
+#: admin/network-page.php:26
+msgid "Title font"
+msgstr "Písmo nadpisu"
+
+#: admin/network-page.php:26
+msgid "As the text"
+msgstr "Rovnako ako text"
+
+#: admin/network-page.php:27
+msgid "Edge"
+msgstr "Okraj"
+
+#: admin/network-page.php:27
+msgid "Shadow"
+msgstr "Tieň"
+
+#: admin/network-page.php:27
+msgid "Line in the button colour"
+msgstr "Čiara vo farbe tlačidla"
+
+#: admin/network-page.php:27
+msgid "None"
+msgstr "Žiadny"
+
+#: admin/network-page.php:28
+msgid "Line width (px)"
+msgstr "Šírka čiary (px)"
+
+#: admin/network-page.php:29
+msgid "Background"
+msgstr "Pozadie"
+
+#: admin/network-page.php:30
+msgid "Text"
+msgstr "Text"
+
+#: admin/network-page.php:31
+msgid "Allow button"
+msgstr "Tlačidlo Povoliť"
+
+#: admin/network-page.php:32
+msgid "Decline button (keep it like Allow)"
+msgstr "Tlačidlo Odmietnuť (ponechať ako Povoliť)"
+
+#: admin/network-page.php:33 admin/settings.php:583 admin/settings.php:608
+msgid "Button text"
+msgstr "Text tlačidla"
+
+#: admin/network-page.php:34
+msgid "Background (dark)"
+msgstr "Pozadie (tmavé)"
+
+#: admin/network-page.php:35
+msgid "Text (dark)"
+msgstr "Text (tmavý)"
+
+#: admin/network-page.php:36
+msgid "Allow button (dark)"
+msgstr "Tlačidlo Povoliť (tmavé)"
+
+#: admin/network-page.php:37
+msgid "Decline button (dark)"
+msgstr "Tlačidlo Odmietnuť (tmavé)"
+
+#: admin/network-page.php:38
+msgid "Button text (dark)"
+msgstr "Text tlačidla (tmavý)"
+
+#: admin/network-page.php:39
+msgid "Banner corner radius (px, 0 = default)"
+msgstr "Zaoblenie rohov banneru (px, 0 = predvolené)"
+
+#: admin/network-page.php:40
+msgid "Button corner radius (px, -1 = as the banner/theme)"
+msgstr "Zaoblenie rohov tlačidla (px, -1 = ako banner/téma)"
+
+#: admin/network-page.php:41
+msgid "Box/dialog width (px, 0 = default)"
+msgstr "Šírka okna/dialógového okna (px, 0 = predvolená)"
+
+#: admin/network-page.php:42
+msgid "Compact on phones (about a fifth of the screen)"
+msgstr "Kompaktné zobrazenie na telefónoch (približne pätina obrazovky)"
+
+#: admin/network-page.php:43
+msgid "Floating cookie button"
+msgstr "Plávajúce tlačidlo cookies"
+
+#: admin/network-page.php:55 admin/network-page.php:56 admin/settings.php:59
+#: admin/settings.php:60 admin/settings.php:263
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Súhlas so súbormi cookie"
+
+#: admin/network-page.php:93
+msgid "Sorry, you are not allowed to do that."
+msgstr "Ľutujeme, nemáte oprávnenie vykonať túto akciu."
+
+#: admin/network-page.php:185 admin/network-page.php:282
+msgid "Set for this site"
+msgstr "Nastaviť pre tento web"
+
+#: admin/network-page.php:222
+msgid "Cookie Consent — network"
+msgstr "Cookie Consent — sieť"
+
+#. translators: %d: number of sites
+#: admin/network-page.php:225
+#, php-format
+msgid "Saved. %d site changed."
+msgid_plural "Saved. %d sites changed."
+msgstr[0] "Uložené. Zmenil sa %d web."
+msgstr[1] "Uložené. Zmenilo sa %d webov."
+msgstr[2] "Uložené. Zmenilo sa %d webov."
+
+#: admin/network-page.php:227
+msgid "Every site was checked again."
+msgstr "Všetky weby boli znova skontrolované."
+
+#: admin/network-page.php:230
+msgid "Defaults for every site"
+msgstr "Predvolené nastavenia pre všetky weby"
+
+#: admin/network-page.php:230
+msgid "Sites"
+msgstr "Weby"
+
+#: admin/network-page.php:254
+msgid ""
+"Every site uses these values unless it has its own. Saving shows what "
+"changes on each site first."
+msgstr ""
+"Každý web používa tieto hodnoty, ak nemá vlastné nastavenia. Po uložení sa "
+"najprv zobrazí, čo sa na jednotlivých weboch zmení."
+
+#: admin/network-page.php:263
+msgid ""
+"Also make every site use these values (drops what sites set for them on "
+"their own screen)"
+msgstr ""
+"Nastaviť tieto hodnoty pre všetky weby (odstráni nastavenia, ktoré si weby "
+"určujú na vlastnej obrazovke)"
+
+#: admin/network-page.php:264 admin/network-page.php:327
+msgid "Show what changes"
+msgstr "Zobraziť zmeny"
+
+#: admin/network-page.php:279
+msgid "Check every site again (chat, video and maps, tags)"
+msgstr "Znova skontrolovať každý web (chat, video, mapy, značky)"
+
+#: admin/network-page.php:282 admin/network-page.php:347
+msgid "Site"
+msgstr "Web"
+
+#: admin/network-page.php:282
+msgid "Banner"
+msgstr "Banner"
+
+#: admin/network-page.php:282
+msgid "Found"
+msgstr "Nájdené"
+
+#: admin/network-page.php:297
+msgid "yes"
+msgstr "áno"
+
+#: admin/network-page.php:297
+msgid "no"
+msgstr "nie"
+
+#: admin/network-page.php:301
+msgid "Edit"
+msgstr "Upraviť"
+
+#. translators: %s: site address
+#: admin/network-page.php:317
+#, php-format
+msgid "Set for %s"
+msgstr "Nastaviť pre %s"
+
+#: admin/network-page.php:318
+msgid "Tick what this site sets itself; the rest follows the network."
+msgstr ""
+"Začiarknite, čo nastavuje tento web samostatne; ostatné prevezme z celej "
+"siete."
+
+#: admin/network-page.php:339
+msgid "Nothing to apply."
+msgstr "Nie je čo použiť."
+
+#: admin/network-page.php:343
+msgid "No site would change."
+msgstr "Žiadny web sa nezmení."
+
+#. translators: %d: number of sites
+#: admin/network-page.php:346
+#, php-format
+msgid "%d site changes:"
+msgid_plural "%d sites change:"
+msgstr[0] "Zmení sa %d web:"
+msgstr[1] "Zmení sa %d webov:"
+msgstr[2] "Zmení sa %d webov:"
+
+#: admin/network-page.php:347
+msgid "Setting"
+msgstr "Nastavenie"
+
+#: admin/network-page.php:347
+msgid "Before"
+msgstr "Predtým"
+
+#: admin/network-page.php:347
+msgid "After"
+msgstr "Potom"
+
+#: admin/network-page.php:360
+msgid "Apply"
+msgstr "Použiť"
+
+#: admin/network-page.php:361
+msgid "Cancel"
+msgstr "Zrušiť"
+
+#: admin/settings.php:104 admin/statistics-tab.php:119
+#: includes/languages.php:290 public/banner.php:702
+msgid "Accept all"
+msgstr "Prijať všetko"
+
+#: admin/settings.php:105 admin/statistics-tab.php:120
+#: includes/languages.php:294 public/banner.php:693
+msgid "Reject all"
+msgstr "Odmietnuť všetko"
+
+#: admin/settings.php:106 includes/languages.php:298 public/banner.php:696
+msgid "Manage preferences"
+msgstr "Spravovať nastavenia"
+
+#. translators: %s: WCAG contrast ratio, e.g. 3.1.
+#: admin/settings.php:108
+#, php-format
+msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
+msgstr ""
+"Nízky kontrast (%s:1). Snažte sa dosiahnuť aspoň 4,5:1, aby ste splnili WCAG"
+" AA."
+
+#. translators: %s: WCAG contrast ratio, e.g. 7.4.
+#: admin/settings.php:110
+#, php-format
+msgid "Good contrast (%s:1) — meets WCAG AA."
+msgstr "Dobrý kontrast (%s:1) — spĺňa WCAG AA."
+
+#: admin/settings.php:111
+msgid "Banner text on background"
+msgstr "Text bannera na pozadí"
+
+#: admin/settings.php:112
+msgid "Button text on Accept button"
+msgstr "Text na tlačidle „Prijať“"
+
+#: admin/settings.php:113
+msgid "Button text on Reject button"
+msgstr "Text na tlačidle „Odmietnuť“"
+
+#: admin/settings.php:114
+msgid "Colours meet WCAG AA accessibility"
+msgstr "Farby spĺňajú požiadavky prístupnosti WCAG AA"
+
+#. translators: %s: number of colour pairs that fail the contrast check.
+#: admin/settings.php:116
+#, php-format
+msgid "Some colours have low contrast (%s) — see details."
+msgstr "Niektoré farby majú nízky kontrast (%s) — pozrite si podrobnosti."
+
+#: admin/settings.php:117
+msgid "Details"
+msgstr "Podrobnosti"
+
+#: admin/settings.php:118
+msgid "Hide details"
+msgstr "Skryť podrobnosti"
+
+#: admin/settings.php:119
+msgid ""
+"Apply this design preset? It will overwrite your current Design settings "
+"(you can still review before saving)."
+msgstr ""
+"Použiť túto predvoľbu dizajnu? Prepíše vaše aktuálne nastavenia dizajnu "
+"(pred uložením si ich ešte môžete skontrolovať)."
+
+#: admin/settings.php:120
+msgid "Preset applied. Review the preview, then Save Changes to keep it."
+msgstr ""
+"Predvoľba sa použila. Skontrolujte náhľad a potom kliknite na Uložiť zmeny, "
+"aby ste ju zachovali."
+
+#: admin/settings.php:146
+msgid "Full-width bar at the bottom, light and neutral."
+msgstr "Lišta na celú šírku v spodnej časti, svetlá a neutrálna."
+
+#: admin/settings.php:162
+msgid "Soft floating card in the bottom-right corner."
+msgstr "Jemná plávajúca karta v pravom dolnom rohu."
+
+#: admin/settings.php:179
+msgid "Centered dialog with a dimmed overlay, dark theme."
+msgstr "Dialóg v strede so stmaveným prekrytím, tmavá téma."
+
+#: admin/settings.php:195
+msgid "Slim, square bar pinned to the top of the page."
+msgstr "Úzka, hranatá lišta ukotvená v hornej časti stránky."
+
+#: admin/settings.php:211
+msgid "Calm, low-contrast palette in a rounded corner box."
+msgstr "Pokojná paleta s nízkym kontrastom v rámčeku so zaoblenými rohmi."
+
+#: admin/settings.php:242 includes/competitors.php:203
+#: includes/consent-log.php:406 includes/feedback.php:35
+#: includes/i18n-ondemand.php:90 includes/import-export.php:22
+#: includes/import-export.php:50 includes/languages.php:529
+msgid "You do not have sufficient permissions to access this page."
+msgstr "Na prístup na túto stránku nemáte dostatočné oprávnenia."
+
+#: admin/settings.php:249
+msgid "General"
+msgstr "Všeobecné"
+
+#: admin/settings.php:250
+msgid "Design"
+msgstr "Dizajn"
+
+#: admin/settings.php:252
+msgid "Blocking & Embeds"
+msgstr "Blokovanie a vložený obsah"
+
+#: admin/settings.php:253
+msgid "Languages"
+msgstr "Jazyky"
+
+#: admin/settings.php:254
+msgid "Consent Mode"
+msgstr "Režim súhlasu"
+
+#: admin/settings.php:255 admin/settings.php:411 includes/options.php:72
+#: includes/presets.php:213
+msgid "Statistics"
+msgstr "Štatistiky"
+
+#: admin/settings.php:256
+msgid "Consent Log"
+msgstr "Záznam súhlasov"
+
+#: admin/settings.php:257
+msgid "Feedback"
+msgstr "Spätná väzba"
+
+#: admin/settings.php:258 includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "Nástroje"
+
+#: admin/settings.php:259
+msgid "About"
+msgstr "O"
+
+#: admin/settings.php:275
+msgid ""
+"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
+"plugin helps with compliance but does not constitute legal advice."
+msgstr ""
+"Nastavte banner so súhlasom so súbormi cookie pre GDPR/ePrivacy a Google "
+"Consent Mode v2. Tento plugin pomáha s dodržiavaním predpisov, ale "
+"nepredstavuje právne poradenstvo."
+
+#: admin/settings.php:293
+msgid "Live preview (updates as you change Design and General settings):"
+msgstr ""
+"Živý náhľad (aktualizuje sa pri zmene nastavení v častiach Dizajn a "
+"Všeobecné):"
+
+#: admin/settings.php:295
+msgid "Preview device width"
+msgstr "Šírka zariadenia v náhľade"
+
+#: admin/settings.php:296 admin/settings.php:298 admin/statistics-tab.php:67
+msgid "Desktop"
+msgstr "Počítač"
+
+#: admin/settings.php:300 admin/settings.php:302 admin/statistics-tab.php:68
+msgid "Tablet"
+msgstr "Tablet"
+
+#: admin/settings.php:304 admin/settings.php:306 admin/statistics-tab.php:69
+msgid "Mobile"
+msgstr "Mobilné zariadenie"
+
+#: admin/settings.php:330 includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "Prístupnosť"
+
+#: admin/settings.php:349
+msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
+msgstr ""
+"Automaticky podľa regiónu (EÚ – súhlas vopred, USA – možnosť odmietnuť, "
+"zvyšok podľa voľby)"
+
+#: admin/settings.php:350
+msgid "Opt-in everywhere (GDPR — safest)"
+msgstr "Opt-in všade (GDPR — najbezpečnejšie)"
+
+#: admin/settings.php:351
+msgid "Opt-out everywhere (CCPA style)"
+msgstr "Opt-out všade (štýl CCPA)"
+
+#: admin/settings.php:352 admin/settings.php:1046
+msgid "Notice only"
+msgstr "Iba oznámenie"
+
+#: admin/settings.php:359
+msgid ""
+"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
+"the safest opt-in model is used. No external geolocation API is called."
+msgstr ""
+"Región sa zisťuje z hlavičiek CDN/edge (napr. Cloudflare). Ak je neznámy, "
+"použije sa najbezpečnejší model opt-in. Nepoužíva sa žiadne externé "
+"geolokačné API."
+
+#: admin/settings.php:363
+msgid "Privacy/Cookie policy URL"
+msgstr "URL zásad ochrany osobných údajov/súborov cookie"
+
+#: admin/settings.php:372 includes/languages.php:283
+msgid "Banner title"
+msgstr "Nadpis bannera"
+
+#: admin/settings.php:378
+msgid "Leave empty to use the translated default."
+msgstr "Nechajte prázdne, ak chcete použiť predvolený preklad."
+
+#: admin/settings.php:382 includes/languages.php:287
+msgid "Banner description"
+msgstr "Popis bannera"
+
+#: admin/settings.php:387
+msgid ""
+"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
+"translated default."
+msgstr ""
+"Povolené je základné HTML: odkazy, tučné písmo, kurzíva, zalomenia riadkov. "
+"Ak chcete použiť predvolený preklad, ponechajte prázdne."
+
+#: admin/settings.php:391 admin/settings.php:1117
+msgid "Policy version"
+msgstr "Verzia zásad"
+
+#: admin/settings.php:396
+msgid ""
+"Increase this number whenever your cookie policy changes. Visitors will be "
+"asked to consent again."
+msgstr ""
+"Toto číslo zvýšte vždy, keď sa zmenia zásady používania súborov cookie. "
+"Návštevníci budú znova požiadaní o súhlas."
+
+#: admin/settings.php:400
+msgid "Exclude pages/posts"
+msgstr "Vylúčiť stránky/príspevky"
+
+#: admin/settings.php:406
+msgid ""
+"Comma-separated page/post IDs where the banner should not be shown (e.g. "
+"landing pages)."
+msgstr ""
+"Čiarkou oddelené ID stránok/príspevkov, na ktorých sa banner nemá zobrazovať"
+" (napr. vstupné stránky)."
+
+#: admin/settings.php:414
+msgid "Anonymous statistics"
+msgstr "Anonymné štatistiky"
+
+#: admin/settings.php:420
+msgid ""
+"Collect anonymous statistics (how many visitors accept, reject or open "
+"preferences). Fully aggregated and cookieless — no IP address or personal "
+"data is stored. Shown in the Statistics tab."
+msgstr ""
+"Zhromažďovať anonymné štatistiky (koľko návštevníkov prijme, odmietne alebo "
+"otvorí predvoľby). Úplne agregované a bez súborov cookie — neukladá sa "
+"žiadna IP adresa ani osobné údaje. Zobrazujú sa na karte Štatistiky."
+
+#: admin/settings.php:425
+msgid "Benchmark sharing"
+msgstr "Zdieľanie porovnávacích údajov"
+
+#: admin/settings.php:430
+msgid ""
+"Share anonymous statistics to help improve the plugin — and see how your "
+"accept rate compares to the average. Off by default. Sends only aggregated "
+"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
+"a week."
+msgstr ""
+"Zdieľajte anonymné štatistiky, ktoré pomôžu zlepšiť plugin — a zistite, aká "
+"je vaša miera prijatia v porovnaní s priemerom. Predvolene je vypnuté. Do "
+"portálu Lynbro odosiela iba súhrnné čísla a doménu vášho webu (nikdy nie IP "
+"adresy návštevníkov), a to raz týždenne."
+
+#: admin/settings.php:442
+msgid "Design presets"
+msgstr "Predvoľby dizajnu"
+
+#: admin/settings.php:443
+msgid ""
+"One-click starting points. Applying a preset fills the Design fields below "
+"and updates the live preview — review it, then Save Changes to keep it."
+msgstr ""
+"Východiskové body na jedno kliknutie. Použitím predvoľby sa vyplnia polia "
+"dizajnu nižšie a aktualizuje sa živý náhľad — skontrolujte ho a potom "
+"kliknite na Uložiť zmeny, aby ste ho zachovali."
+
+#: admin/settings.php:462
+msgid "Floating box (corner)"
+msgstr "Plávajúci box (v rohu)"
+
+#: admin/settings.php:463
+msgid "Center modal (with overlay)"
+msgstr "Modálne okno v strede (s prekrytím)"
+
+#: admin/settings.php:473
+msgid "Box corner"
+msgstr "Box v rohu"
+
+#: admin/settings.php:478 admin/settings.php:644
+msgid "Bottom right"
+msgstr "Vpravo dole"
+
+#: admin/settings.php:479 admin/settings.php:645
+msgid "Bottom left"
+msgstr "Vľavo dole"
+
+#: admin/settings.php:480 admin/settings.php:646
 msgid "Top right"
 msgstr "Hore vpravo"
 
-#. translators: %d: total number of consent records.
-msgid "Total records: %d (showing the 50 most recent)."
-msgstr "Celkový počet záznamov: %d (zobrazuje sa 50 najnovších)."
+#: admin/settings.php:481 admin/settings.php:647
+msgid "Top left"
+msgstr "Hore vľavo"
 
+#: admin/settings.php:488
+msgid "Used only when Position is \"Floating box\"."
+msgstr "Používa sa iba vtedy, keď je Poloha nastavená na „Plávajúce pole“."
+
+#: admin/settings.php:492
+msgid "Theme"
+msgstr "Téma"
+
+#: admin/settings.php:499
+msgid "Auto (follow visitor’s system)"
+msgstr "Automaticky (podľa systému návštevníka)"
+
+#: admin/settings.php:500
+msgid ""
+"Like the site (theme colours, font and corners; light and dark from the "
+"theme)"
+msgstr ""
+"Páči sa vám vzhľad stránky (farby motívu, písmo a rohy; svetlý a tmavý "
+"vzhľad podľa motívu)"
+
+#: admin/settings.php:507
+msgid ""
+"Auto uses the light colors by default and the dark colors when the visitor’s"
+" device prefers a dark color scheme."
+msgstr ""
+"Automatický režim predvolene používa svetlé farby a tmavé farby, keď "
+"zariadenie návštevníka uprednostňuje tmavú farebnú schému."
+
+#: admin/settings.php:511
+msgid "Banner max width (px)"
+msgstr "Maximálna šírka bannera (px)"
+
+#: admin/settings.php:516
+msgid ""
+"Maximum width of the floating box and center modal. Set 0 to use the "
+"default."
+msgstr ""
+"Maximálna šírka plávajúceho boxu a modálneho okna v strede. Nastavte 0, ak "
+"chcete použiť predvolenú hodnotu."
+
+#: admin/settings.php:520
+msgid "Corner radius (px)"
+msgstr "Polomer zaoblenia (px)"
+
+#: admin/settings.php:525
+msgid ""
+"Rounding of the banner, box and modal corners. Set 0 to use the default."
+msgstr ""
+"Zaoblenie rohov bannera, boxu a modálneho okna. Nastavením hodnoty 0 sa "
+"použije predvolená hodnota."
+
+#: admin/settings.php:529
+msgid "Button corner radius (px)"
+msgstr "Zaoblenie rohov tlačidla (px)"
+
+#: admin/settings.php:534
+msgid ""
+"-1 follows the banner (or the theme's buttons with the \"Like the site\" "
+"scheme)."
+msgstr ""
+"-1 prevezme hodnotu z bannera (alebo z tlačidiel témy pri schéme „Ako na "
+"webe“)."
+
+#: admin/settings.php:548
+msgid "Phones"
+msgstr "Telefóny"
+
+#: admin/settings.php:552
+msgid "Compact: about a fifth of the screen, Decline and Allow side by side"
+msgstr ""
+"Kompaktné: približne pätina obrazovky, tlačidlá Odmietnuť a Povoliť vedľa "
+"seba"
+
+#: admin/settings.php:556
+msgid "Edge offset (px)"
+msgstr "Odsadenie od okraja (px)"
+
+#: admin/settings.php:561
+msgid "Gap from the screen edges for the floating box layout."
+msgstr "Odstup plávajúceho boxu od okrajov obrazovky."
+
+#: admin/settings.php:565
+msgid "Stacking (z-index base)"
+msgstr "Vrstvenie (základ z-indexu)"
+
+#: admin/settings.php:570
+msgid ""
+"Base z-index for the banner, overlay, modal and floating button. Increase it"
+" if another element covers the banner; lower it if the banner covers "
+"something it should not."
+msgstr ""
+"Základný z-index pre banner, prekrytie, modálne okno a plávajúce tlačidlo. "
+"Zvýšte ho, ak iný prvok prekrýva banner; znížte ho, ak banner prekrýva "
+"niečo, čo by nemal."
+
+#: admin/settings.php:575
+msgid "Light colors"
+msgstr "Svetlé farby"
+
+#: admin/settings.php:579 admin/settings.php:604
+msgid "Banner background"
+msgstr "Pozadie bannera"
+
+#: admin/settings.php:580 admin/settings.php:605
+msgid "Text color"
+msgstr "Farba textu"
+
+#: admin/settings.php:581 admin/settings.php:606 includes/languages.php:291
+msgid "Accept button"
+msgstr "Tlačidlo „Prijať“"
+
+#: admin/settings.php:582 admin/settings.php:607 includes/languages.php:295
+msgid "Reject button"
+msgstr "Tlačidlo „Odmietnuť“"
+
+#: admin/settings.php:600
+msgid "Dark colors"
+msgstr "Tmavé farby"
+
+#: admin/settings.php:625
+msgid "Floating settings button"
+msgstr "Plávajúce tlačidlo nastavení"
+
+#: admin/settings.php:626
+msgid ""
+"A small icon-only button that lets visitors reopen the cookie settings after"
+" they have made a choice. It is automatically hidden while the banner or "
+"preferences dialog is open."
+msgstr ""
+"Malé tlačidlo iba s ikonou, ktoré návštevníkom umožní znova otvoriť "
+"nastavenia súborov cookie po tom, čo urobili voľbu. Automaticky sa skryje, "
+"keď je otvorený banner alebo dialógové okno predvolieb."
+
+#: admin/settings.php:629
+msgid "Visibility"
+msgstr "Viditeľnosť"
+
+#: admin/settings.php:633
+msgid "Show floating settings button on the site"
+msgstr "Zobraziť plávajúce tlačidlo nastavení na webe"
+
+#: admin/settings.php:635
 msgid ""
 "Unchecking this hides the floating button completely — visitors will not see"
 " a way to reopen their cookie settings (unless you add the "
@@ -1009,17 +1081,75 @@ msgstr ""
 "návštevníci neuvidia spôsob, ako znova otvoriť nastavenia súborov cookie "
 "(pokiaľ niekde nepridáte shortcode [lynbro_cookie_settings])."
 
-msgid "Updates"
-msgstr "Aktualizácie"
+#: admin/settings.php:657
+msgid "Shape"
+msgstr "Tvar"
 
+#: admin/settings.php:662
+msgid "Round"
+msgstr "Okrúhle"
+
+#: admin/settings.php:663
+msgid "Rounded"
+msgstr "Zaoblené"
+
+#: admin/settings.php:664
+msgid "Square"
+msgstr "Štvorcový"
+
+#: admin/settings.php:674
+msgid "Size (px)"
+msgstr "Veľkosť (px)"
+
+#: admin/settings.php:679
+msgid "Width and height of the button (24–96). Default is 40."
+msgstr "Šírka a výška tlačidla (24–96). Predvolená hodnota je 40."
+
+#: admin/settings.php:683
+msgid "Offset from corner (px)"
+msgstr "Odsadenie od rohu (px)"
+
+#: admin/settings.php:685
+msgid "Horizontal"
+msgstr "Horizontálne"
+
+#: admin/settings.php:689
+msgid "Vertical"
+msgstr "Zvislé"
+
+#: admin/settings.php:696
+msgid "Background color"
+msgstr "Farba pozadia"
+
+#: admin/settings.php:703
+msgid "Leave empty to use the Accept button color."
+msgstr "Nechajte prázdne, ak chcete použiť farbu tlačidla Prijať."
+
+#: admin/settings.php:707
+msgid "Icon color"
+msgstr "Farba ikony"
+
+#: admin/settings.php:714
+msgid "Leave empty to use the Button text color."
+msgstr "Nechajte prázdne, ak chcete použiť farbu textu tlačidla."
+
+#: admin/settings.php:718
+msgid "Opacity"
+msgstr "Nepriehľadnosť"
+
+#: admin/settings.php:723
 msgid ""
-"Updates are delivered automatically through WordPress.org — there is no "
-"custom updater and the free version never phones home."
+"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
+"focus. Default is 0.55."
 msgstr ""
-"Aktualizácie sa doručujú automaticky cez WordPress.org — neexistuje žiadny "
-"vlastný aktualizačný nástroj a bezplatná verzia nikdy neposiela údaje späť "
-"autorovi."
+"Priehľadnosť v pokojovom stave (0.2–1.0). Tlačidlo sa pri prejdení kurzorom "
+"alebo zameraní stane úplne nepriehľadným. Predvolená hodnota je 0.55."
 
+#: admin/settings.php:727
+msgid "Accessible label"
+msgstr "Prístupný štítok"
+
+#: admin/settings.php:733
 msgid ""
 "Used as the tooltip and screen-reader label. Leave empty for the translated "
 "default."
@@ -1027,703 +1157,80 @@ msgstr ""
 "Používa sa ako popisok a označenie pre čítačku obrazovky. Ak chcete použiť "
 "predvolený preklad, nechajte prázdne."
 
-msgid "Used only when Position is \"Floating box\"."
-msgstr "Používa sa iba vtedy, keď je Poloha nastavená na „Plávajúce pole“."
+#: admin/settings.php:737
+msgid "Icon"
+msgstr "Ikona"
 
+#: admin/settings.php:741
 msgid ""
-"Used to track visitors across websites to display relevant advertising and "
-"measure campaign effectiveness."
+"Show the cookie icon (recommended). When off, the accessible label is shown "
+"as a small text button instead."
 msgstr ""
-"Používa sa na sledovanie návštevníkov naprieč webmi na zobrazovanie "
-"relevantnej reklamy a meranie účinnosti kampaní."
+"Zobraziť ikonu súborov cookie (odporúčané). Keď je vypnutá, namiesto nej sa "
+"zobrazí prístupné označenie ako malé textové tlačidlo."
 
-msgid "Version & updates"
-msgstr "Verzia a aktualizácie"
-
-msgid "Vertical"
-msgstr "Zvislé"
-
-msgid "View changelog"
-msgstr "Zobraziť zoznam zmien"
-
-msgid "Visibility"
-msgstr "Viditeľnosť"
-
-msgid "Visit Lynbro"
-msgstr "Navštíviť Lynbro"
-
-msgid "WP Consent API"
-msgstr "WP Consent API"
-
+#: admin/settings.php:750
 msgid ""
-"We detected a Global Privacy Control signal and automatically opted you out "
-"of non-essential cookies."
+"Necessary cookies are always active and cannot be disabled. Choose which "
+"optional categories visitors can control."
 msgstr ""
-"Zistili sme signál Global Privacy Control a automaticky sme za vás odmietli "
-"nepovinné súbory cookie."
+"Nevyhnutné súbory cookie sú vždy aktívne a nemožno ich vypnúť. Vyberte, "
+"ktoré voliteľné kategórie môžu návštevníci spravovať."
 
+#: admin/settings.php:753
+msgid "Which categories"
+msgstr "Ktoré kategórie"
+
+#: admin/settings.php:756
+msgid "The ones ticked below"
+msgstr "Tie, ktoré sú začiarknuté nižšie"
+
+#: admin/settings.php:765
+msgid "Found on this site:"
+msgstr "Nájdené na tomto webe:"
+
+#: admin/settings.php:765
+msgid "nothing that needs consent"
+msgstr "nič, čo by vyžadovalo súhlas"
+
+#: admin/settings.php:772
+msgid "Plugin default or your own"
+msgstr "Predvolené nastavenie doplnku alebo vlastné nastavenie"
+
+#: admin/settings.php:784 includes/languages.php:318 public/banner.php:682
+msgid "Always on"
+msgstr "Vždy zapnuté"
+
+#: admin/settings.php:792
+msgid "Enable this category"
+msgstr "Povoliť túto kategóriu"
+
+#: admin/settings.php:806
+msgid "Automatic tracker blocking"
+msgstr "Automatické blokovanie sledovacích nástrojov"
+
+#: admin/settings.php:810
 msgid ""
-"We use cookies to enhance your browsing experience, serve personalized "
-"content and analyze our traffic. You can accept all cookies, reject non-"
-"essential ones, or manage your preferences."
+"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
+"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
 msgstr ""
-"Používame súbory cookie na zlepšenie vášho zážitku z prehliadania, "
-"zobrazovanie personalizovaného obsahu a analýzu návštevnosti. Môžete prijať "
-"všetky súbory cookie, odmietnuť nepovinné alebo spravovať svoje predvoľby."
+"Automaticky blokovať známe sledovacie nástroje tretích strán (Google "
+"Analytics, GTM, Meta Pixel, Hotjar, Clarity a ďalšie), kým nie je udelený "
+"súhlas pre príslušnú kategóriu."
 
-msgid "We value your privacy"
-msgstr "Na vašom súkromí nám záleží"
-
-msgid "Width and height of the button (24–96). Default is 40."
-msgstr "Šírka a výška tlačidla (24–96). Predvolená hodnota je 40."
-
-msgid "Windows"
-msgstr "Windows"
-
-msgid "Write a review"
-msgstr "Napísať recenziu"
-
-msgid "Yesterday"
-msgstr "Včera"
-
-msgid "You can still block your own scripts manually:"
-msgstr "Stále môžete manuálne zablokovať svoje vlastné skripty:"
-
-msgid "You do not have sufficient permissions to access this page."
-msgstr "Na prístup na túto stránku nemáte dostatočné oprávnenia."
-
-#. translators: 1: this site's accept rate, 2: the average accept rate across
-#. opted-in sites.
+#: admin/settings.php:812
 msgid ""
-"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
-" sites is %2$s%%."
+"This complements manual script marking. All detection is local; no external "
+"request is made."
 msgstr ""
-"Vaša miera prijatia za posledných 7 dní je %1$s%%. Priemer na zapojených "
-"stránkach je %2$s%%."
+"Toto dopĺňa manuálne označovanie skriptov. Všetka detekcia je lokálna; "
+"žiadna externá požiadavka sa neodosiela."
 
-msgid "Your consent banner is live"
-msgstr "Váš banner súhlasu je aktívny"
-
-msgid "Your email (optional)"
-msgstr "Váš e-mail (voliteľné)"
-
-#. translators: %s: link to the portal privacy/terms page.
-msgid ""
-"Your message, the plugin version and your site domain are sent to the Lynbro"
-" portal. See our %s."
-msgstr ""
-"Vaša správa, verzia pluginu a doména vašej stránky sa odošlú do portálu "
-"Lynbro. Pozrite si naše %s."
-
-msgid "\"Read more\" link"
-msgstr "Odkaz „Prečítať viac“"
-
-msgid "iOS"
-msgstr "iOS"
-
-msgid "macOS"
-msgstr "macOS"
-
-msgid "site language"
-msgstr "jazyk stránky"
-
-msgid ""
-"Preparing your language… This can take about a minute the first time. It "
-"will be added automatically — you can keep working."
-msgstr ""
-"Pripravuje sa váš jazyk… Pri prvom použití to môže trvať približne minútu. "
-"Bude pridaný automaticky — môžete ďalej pracovať."
-
-#. %s: comma-separated list of language names.
-msgid "Language ready and activated: %s"
-msgstr "Jazyk je pripravený a aktivovaný: %s"
-
-#. %s: comma-separated list of language names.
-msgid "Could not prepare: %s. Please try again later."
-msgstr "Nepodarilo sa pripraviť jazyk: %s. Skúste to znova neskôr."
-
-msgid "Accessibility"
-msgstr "Prístupnosť"
-
-msgid ""
-"Apply this design preset? It will overwrite your current Design settings "
-"(you can still review before saving)."
-msgstr ""
-"Použiť túto predvoľbu dizajnu? Prepíše vaše aktuálne nastavenia dizajnu "
-"(pred uložením si ich ešte môžete skontrolovať)."
-
-msgid "Calm, low-contrast palette in a rounded corner box."
-msgstr "Pokojná paleta s nízkym kontrastom v rámčeku so zaoblenými rohmi."
-
-msgid "Centered dialog with a dimmed overlay, dark theme."
-msgstr "Dialóg v strede so stmaveným prekrytím, tmavá téma."
-
-msgid "Colours meet WCAG AA accessibility"
-msgstr "Farby spĺňajú požiadavky prístupnosti WCAG AA"
-
-msgid "Design presets"
-msgstr "Predvoľby dizajnu"
-
-msgid "Details"
-msgstr "Podrobnosti"
-
-msgid "Full-width bar at the bottom, light and neutral."
-msgstr "Lišta na celú šírku v spodnej časti, svetlá a neutrálna."
-
-msgid "Hide details"
-msgstr "Skryť podrobnosti"
-
-msgid ""
-"One-click starting points. Applying a preset fills the Design fields below "
-"and updates the live preview — review it, then Save Changes to keep it."
-msgstr ""
-"Východiskové body na jedno kliknutie. Použitím predvoľby sa vyplnia polia "
-"dizajnu nižšie a aktualizuje sa živý náhľad — skontrolujte ho a potom "
-"kliknite na Uložiť zmeny, aby ste ho zachovali."
-
-msgid "Preset applied. Review the preview, then Save Changes to keep it."
-msgstr ""
-"Predvoľba sa použila. Skontrolujte náhľad a potom kliknite na Uložiť zmeny, "
-"aby ste ju zachovali."
-
-msgid "Preview device width"
-msgstr "Šírka zariadenia v náhľade"
-
-msgid "Slim, square bar pinned to the top of the page."
-msgstr "Úzka, hranatá lišta ukotvená v hornej časti stránky."
-
-msgid "Soft floating card in the bottom-right corner."
-msgstr "Jemná plávajúca karta v pravom dolnom rohu."
-
-msgid "Some colours have low contrast (%s) — see details."
-msgstr "Niektoré farby majú nízky kontrast (%s) — pozrite si podrobnosti."
-
-msgid "\"Always on\" badge on necessary cookies"
-msgstr "Odznak „Vždy povolené“ pri nevyhnutných cookies"
-
-msgid "Our plugins"
-msgstr "Naše pluginy"
-
-msgid "Insufficient permissions."
-msgstr "Nedostatočné oprávnenia."
-
-msgid "Lynbro plugins"
-msgstr "Lynbro pluginy"
-
-msgid ""
-"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
-" credits, your data stays on your site."
-msgstr ""
-"Štedré, súkromie rešpektujúce WordPress pluginy — vytvorené v Dánsku. Základ"
-" zdarma, žiadne kredity, vaše údaje zostávajú na vašom webe."
-
-msgid "More from Lynbro"
-msgstr "Viac od Lynbro"
-
-msgid ""
-"The rest of the suite. What is already on this site is marked; nothing "
-"installs without you asking for it."
-msgstr ""
-"Zvyšok balíka. Čo už je na tomto webe, je označené; nič sa neinštaluje bez "
-"vášho súhlasu."
-
-msgid "Active"
-msgstr "Aktívne"
-
-msgid "Installed"
-msgstr "Nainštalované"
-
-msgid "On WordPress.org"
-msgstr "Na WordPress.org"
-
-msgid "Coming soon"
-msgstr "Už čoskoro"
-
-msgid "Activate"
-msgstr "Aktivovať"
-
-msgid "Install now"
-msgstr "Inštalovať teraz"
-
-msgid "View on WordPress.org"
-msgstr "Zobraziť na WordPress.org"
-
-msgid "Learn more"
-msgstr "Viac informácií"
-
-msgid "About Lynbro"
-msgstr "O Lynbro"
-
-msgid ""
-"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
-"free cores — no credits, no paywalls on the essentials, your data on your "
-"own site. Made in Denmark."
-msgstr ""
-"Lynbro vytvára skutočne bezplatné, súkromie rešpektujúce WordPress pluginy "
-"so štedrým základom zdarma — bez kreditov, bez platených múrov pri "
-"základných funkciách, vaše údaje ostávajú na vašom webe. Vyrobené v Dánsku."
-
-msgid "Suggest a feature or report a bug"
-msgstr "Navrhnite funkciu alebo nahláste chybu"
-
-msgid ""
-"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
-"nothing is sent from your site."
-msgstr ""
-"Spätná väzba otvorí našu verejnú roadmapu na plugins.lynbro.dk v novom okne "
-"— nič sa neposiela z vášho webu."
-
-msgid ""
-"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
-" this site)."
-msgstr ""
-"Zdieľané komponenty Lynbro v%1$s, poskytuje %2$s (najnovšia z %3$d verzií na"
-" tomto webe)."
-
-msgid "Is %s doing its job?"
-msgstr "Plní %s svoju úlohu?"
-
-msgid ""
-"You have used it for a couple of weeks now. If it works for you, a short "
-"review on WordPress.org helps other site owners find it — honest ones, "
-"critical ones included."
-msgstr ""
-"Používate ho už niekoľko týždňov. Ak vám vyhovuje, krátka recenzia na "
-"WordPress.org pomôže ostatným nájsť ho — aj úprimná, aj kritická."
-
-msgid ""
-"You have used it for a couple of weeks now. If it works for you — or if "
-"something is missing — tell us on our public roadmap. That is how we decide "
-"what to build next."
-msgstr ""
-"Používate ho už niekoľko týždňov. Ak vám vyhovuje — alebo niečo chýba — "
-"napíšte nám na našu verejnú roadmapu. Tak rozhodujeme, čo budeme vyvíjať "
-"ďalej."
-
-msgid "(opens in a new tab)"
-msgstr "(otvorí sa v novom okne)"
-
-msgid "Share feedback"
-msgstr "Odoslať spätnú väzbu"
-
-msgid "Maybe later"
-msgstr "Možno neskôr"
-
-msgid "Don't ask again"
-msgstr "Nezobrazovať znova"
-
-msgid "Something not working? Ask for help"
-msgstr "Niečo nefunguje? Požiadajte o pomoc"
-
-msgid "WooCommerce is active"
-msgstr "WooCommerce je aktívny"
-
-msgid "a form plugin is active"
-msgstr "plugin pre formuláre je aktívny"
-
-msgid "the site is set up for Denmark"
-msgstr "web je nastavený pre Dánsko"
-
-msgid "comments are open"
-msgstr "komentáre sú povolené"
-
-msgid "tracking tags are active"
-msgstr "sú aktívne sledovacie tagy"
-
-msgid "visitors can create accounts"
-msgstr "návštevníci si môžu vytvárať účty"
-
-msgid "Suggested because %l."
-msgstr "Navrhnuté, pretože %l."
-
-msgid "Suggested for this site"
-msgstr "Odporúčané pre tento web"
-
-msgid "Hide suggestions"
-msgstr "Skryť odporúčania"
-
-msgid ""
-"Other Lynbro plugins that fit what this site uses. Nothing is installed "
-"unless you click."
-msgstr ""
-"Ďalšie Lynbro pluginy, ktoré sa hodia k tomu, čo tento web používa. Nič sa "
-"neinštaluje, pokiaľ nekliknete."
-
-msgid "All Lynbro plugins"
-msgstr "Všetky Lynbro pluginy"
-
-msgid ""
-"Picked from what this site already uses — read on this site, nothing is sent"
-" anywhere."
-msgstr ""
-"Vybrané z toho, čo už tento web používa — číta sa len na tomto webe, nič sa "
-"neposiela nikam."
-
-msgid ""
-"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
-"defaults. 100% local — nothing leaves your site."
-msgstr ""
-"Exportujte nastavenia tohto pluginu ako JSON zálohu alebo ich obnovte na "
-"predvolené hodnoty. 100% lokálne — nič neopúšťa vašu stránku."
-
-msgid "Reset all settings to defaults?"
-msgstr "Obnoviť všetky nastavenia na predvolené hodnoty?"
-
-msgid "Reset to defaults"
-msgstr "Obnoviť na predvolené"
-
-msgid "Lynbro Cookie Consent"
-msgstr "Lynbro Cookie Consent"
-
-msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
-msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
-
-msgid ""
-"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
-" and Google Consent Mode v2 ready, with no pageview limits."
-msgstr ""
-"Bezplatný, viacjazyčný a plne konfigurovateľný banner na súhlas s cookies — "
-"pripravený na GDPR/ePrivacy a Google Consent Mode v2, bez obmedzenia "
-"zobrazení stránok."
-
-msgid "Lynbro"
-msgstr "Lynbro"
-
-msgid "https://lynbro.dk"
-msgstr "https://lynbro.dk"
-
-msgid "Image Optimizer"
-msgstr "Optimalizácia obrázkov"
-
-msgid ""
-"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
-"all on your own server."
-msgstr ""
-"Konvertujte do WebP a AVIF, zmenšite príliš veľké obrázky a načítavajte ich "
-"len pri potrebe — všetko na vlastnom serveri."
-
-msgid "AI Studio"
-msgstr "AI Studio"
-
-msgid ""
-"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
-" credits in between."
-msgstr ""
-"Píšte a ilustrujte príspevky pomocou AI na vlastnom OpenAI kľúči — za "
-"náklady, bez sprostredkovateľských kreditov."
-
-msgid "Analytics"
-msgstr "Analytika"
-
-msgid ""
-"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
-"your database."
-msgstr ""
-"Vlastné analytiky bez cookies s funnelmi. Údaje návštevníkov nikdy neopustia"
-" vašu databázu."
-
-msgid "Tags"
-msgstr "Značky"
-
-msgid ""
-"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
-"waits for consent."
-msgstr ""
-"GA4, Tag Manager, Google Ads, Meta Pixel a ďalšie bez kódu — každá značka "
-"čaká na súhlas."
-
-msgid "Forms"
-msgstr "Formuláre"
-
-msgid ""
-"Forms with entries saved for free and no cap, conditional logic checked "
-"server-side, and signed webhooks."
-msgstr ""
-"Formuláre s neobmedzeným ukladaním odpovedí zdarma, podmienkovou logikou na "
-"serveri a podpísanými webhookmi."
-
-msgid "Verify"
-msgstr "Overenie"
-
-msgid ""
-"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
-" one-time code by e-mail or SMS."
-msgstr ""
-"Zachytí preklepy v e-mailoch a nesprávne telefónne čísla, potvrdí ich "
-"jednorazovým kódom cez e-mail alebo SMS."
-
-msgid "Cache"
-msgstr "Cache"
-
-msgid ""
-"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
-"every purge verified against the cache itself."
-msgstr ""
-"Spoľahlivé vymazanie cache pre nginx FastCGI a Redis objektovú cache, každé "
-"vymazanie je overené priamo v cache."
-
-msgid "Translate"
-msgstr "Preklad"
-
-msgid ""
-"Run your site in several languages, with machine translation on your own "
-"OpenAI key — nothing metered, nothing sold by the word."
-msgstr ""
-"Prevádzkujte web vo viacerých jazykoch s automatickým prekladom cez vlastný "
-"OpenAI kľúč — bez obmedzení a poplatkov za slová."
-
-msgid "Shield"
-msgstr "Ochrana"
-
-msgid ""
-"Security headers, HTTPS with HSTS, a small firewall against injection probes"
-" and the hardening switches every site needs."
-msgstr ""
-"Bezpečnostné hlavičky, HTTPS s HSTS, malý firewall proti útokom a "
-"bezpečnostné prepínače, ktoré potrebuje každý web."
-
-msgid "Anti-Spam"
-msgstr "Anti-Spam"
-
-msgid ""
-"Spam checks that run on your own server. No account, no subscription, every "
-"block says why — and a held message is never lost."
-msgstr ""
-"Kontrola spamu priamo na vašom serveri. Bez účtu, bez predplatného, každý "
-"blok má dôvod — a žiadna zadržaná správa sa nestratí."
-
-msgid "Login Guard"
-msgstr "Login Guard"
-
-msgid ""
-"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
-" three ways back in."
-msgstr ""
-"Presuňte wp-login.php, obmedzte neúspešné prihlásenia a pridajte dvojfaktor "
-"cez aplikáciu — s tromi spôsobmi návratu."
-
-msgid ""
-"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
-" button and 35 languages."
-msgstr ""
-"Banner GDPR a ePrivacy s Consent Mode v2, rovnako viditeľným tlačidlom "
-"Odmietnuť a v 35 jazykoch."
-
-msgid "Activity Log"
-msgstr "Záznam aktivít"
-
-msgid ""
-"Who did what, when and from where — written down on your own server, "
-"searchable, exportable, and deleted on your schedule."
-msgstr ""
-"Kto čo, kedy a odkiaľ — zaznamenané na vašom serveri, vyhľadateľné, "
-"exportovateľné a vymazateľné podľa vášho plánu."
-
-msgid "Data Retention"
-msgstr "Uchovávanie údajov"
-
-msgid ""
-"Find where personal data actually sits in your database, then delete it on a"
-" schedule — with a dry run before every deletion."
-msgstr ""
-"Nájdite, kde sa osobné údaje skutočne nachádzajú vo vašej databáze, a "
-"naplánujte ich vymazanie — s testovacím náhľadom pred každým vymazaním."
-
-msgid ""
-"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
-"overlay, no page limit."
-msgstr ""
-"Skenujte každú stránku podľa WCAG 2.2 AA a opravte, čo je bezpečné opraviť. "
-"Bez prekrytia, bez limitu stránok."
-
-msgid "SEO"
-msgstr "SEO"
-
-msgid ""
-"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
-"phones home."
-msgstr ""
-"Jednoduché SEO s bezplatným LocalBusiness schémou, sitemapami a sociálnymi "
-"kartami. Žiadne odosielanie údajov."
-
-msgid "SMTP Mailer"
-msgstr "SMTP Mailer"
-
-msgid ""
-"WordPress email through your own SMTP server — with an email log, resend, a "
-"backup connection and failure alerts."
-msgstr ""
-"WordPress e-maily cez vlastný SMTP server — s logom e-mailov, opätovným "
-"odoslaním, záložným pripojením a upozorneniami na chyby."
-
-msgid "Social Feed"
-msgstr "Sociálny feed"
-
-msgid ""
-"An Instagram feed on your site without a Meta token stored in WordPress."
-msgstr "Instagram feed na vašom webe bez uloženého Meta tokenu vo WordPress."
-
-msgid "Reviews Cache"
-msgstr "Cache recenzií"
-
-msgid "Show your Google reviews without putting an API key in WordPress."
-msgstr "Zobrazte svoje Google recenzie bez zadania API kľúča do WordPress."
-
-msgid "Links"
-msgstr "Odkazy"
-
-msgid ""
-"Find broken links and manage redirects on your own server, with the reason "
-"for every verdict."
-msgstr ""
-"Nájdite nefunkčné odkazy a spravujte presmerovania na vlastnom serveri, s "
-"dôvodom každého rozhodnutia."
-
-msgid "Danadresse Autofill"
-msgstr "Danadresse Autofill"
-
-msgid ""
-"Danish address autocomplete and validation for WooCommerce, WPForms, "
-"Gravity, Fluent, Formidable and EDD."
-msgstr ""
-"Dánske automatické dopĺňanie a overenie adries pre WooCommerce, WPForms, "
-"Gravity, Fluent, Formidable a EDD."
-
-msgid "Soge Lookup"
-msgstr "Soge Lookup"
-
-msgid ""
-"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
-"number."
-msgstr ""
-"Vyhľadávanie dánskych vozidiel (DMR) a firiem (CVR) podľa ŠPZ, VIN alebo "
-"čísla CVR."
-
-msgid "CVR Checkout"
-msgstr "CVR Checkout"
-
-msgid ""
-"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
-" validation and an EAN/GLN field."
-msgstr ""
-"Dánsky B2B checkout pre WooCommerce: automatické doplnenie údajov firmy "
-"podľa CVR, overenie CVR/EU-VAT (VIES) a pole pre EAN/GLN."
-
-msgid "Danish Shipping"
-msgstr "Danish Shipping"
-
-msgid ""
-"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
-"checkout, plus clean shipping methods."
-msgstr ""
-"Výber odberného miesta zdarma pre PostNord a GLS Denmark pri pokladni "
-"WooCommerce, vrátane prehľadných spôsobov doručenia."
-
-msgid "API Auth"
-msgstr "API Auth"
-
-msgid ""
-"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
-"and a journal of refusals."
-msgstr ""
-"JSON Web Tokeny pre REST API, ktoré môžete skutočne odvolať, so scope-mi a "
-"záznamom odmietnutí."
-
-msgid ""
-"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
-"categories can be brought over. The banner texts here start from Lynbro's "
-"own, translated defaults."
-msgstr ""
-"Cookiebot uchováva texty bannera vo vašom účte Cookiebot, preto možno "
-"preniesť iba jeho kategórie. Texty bannera tu vychádzajú z vlastných "
-"predvolených prekladov Lynbro."
-
-msgid ""
-"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
-"categories map to Preferences, Statistics and Marketing; set your texts on "
-"the Languages tab."
-msgstr ""
-"Borlabs Cookie uchováva nastavenia vo vlastnom formáte, ktorý sa nenačítava."
-" Jeho kategórie zodpovedajú kategóriám Preferencie, Štatistiky a Marketing; "
-"texty nastavte na karte Jazyky."
-
-msgid "%s is active, so Lynbro Cookie Consent stays silent."
-msgstr "Doplnok %s je aktívny, preto Lynbro Cookie Consent zostáva nečinný."
-
-msgid ""
-"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
-"keeps no consent records while the other plugin is active."
-msgstr ""
-"Návštevníci uvidia jeden banner, nie dva: náš sa nezobrazí, nebude blokovať "
-"žiadne skripty ani ukladať záznamy o súhlase, kým je aktívny druhý doplnok."
-
-msgid "See what can be brought over"
-msgstr "Pozrite si, čo možno preniesť"
-
-msgid "Banner texts in: %s"
-msgstr "Texty bannera v jazyku: %s"
-
-msgid "Categories: %s"
-msgstr "Kategórie: %s"
-
-msgid "Policy link: %s"
-msgstr "Odkaz na zásady: %s"
-
-msgid "Bring over the texts and categories from %s"
-msgstr "Preniesť texty a kategórie z doplnku %s"
-
-msgid ""
-"Nothing of the other plugin is changed. After bringing them over, check the "
-"result here, then deactivate the other plugin: our banner takes over from "
-"that moment."
-msgstr ""
-"V druhom doplnku sa nič nezmení. Po prenesení skontrolujte výsledok tu a "
-"potom druhý doplnok deaktivujte: náš banner ho od tej chvíle nahradí."
-
-msgid "Booking"
-msgstr "Rezervácie"
-
-msgid ""
-"Appointment booking for one business on your own server: services, staff, "
-"schedules, reminders and a one-click move from Amelia."
-msgstr ""
-"Rezervácia termínov pre jednu firmu na vlastnom serveri: služby, personál, "
-"rozvrhy, pripomienky a jednorazový prechod z Amelia."
-
-msgid "Contact Buttons"
-msgstr "Kontaktné tlačidlá"
-
-msgid ""
-"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
-"load only when a visitor asks."
-msgstr ""
-"WhatsApp, Messenger, telefón a živý chat v jednom rýchlom tlačidle — skripty"
-" chatu sa načítajú až na požiadanie návštevníka."
-
-msgid "Site Check"
-msgstr "Kontrola webu"
-
-msgid ""
-"A free website check for your visitors: HTTPS, headers, cookies before "
-"consent, accessibility, SPF/DKIM/DMARC — report on screen."
-msgstr ""
-"Bezplatná kontrola webovej stránky pre vašich návštevníkov: HTTPS, hlavičky,"
-" súbory cookie pred udelením súhlasu, prístupnosť, SPF/DKIM/DMARC — správa "
-"sa zobrazí na obrazovke."
-
-msgid "Newsletter"
-msgstr "Newsletter"
-
-msgid ""
-"Self-hosted newsletters with safe sending: consent records, a test after the"
-" last edit and approval by typing the exact recipient count."
-msgstr ""
-"Newslettery na vlastnom serveri s bezpečným odosielaním: záznamy o súhlase, "
-"test po poslednej úprave a schválenie zadaním presného počtu príjemcov."
-
+#: admin/settings.php:816
 msgid "Emoji images from WordPress.org"
 msgstr "Obrázky emotikonov z WordPress.org"
 
+#: admin/settings.php:820
 msgid ""
 "Do not load emoji images from WordPress.org; visitors see emoji in their own"
 " device font."
@@ -1731,6 +1238,7 @@ msgstr ""
 "Nenačítavajte obrázky emotikonov z WordPress.org; návštevníci uvidia "
 "emotikony písmom svojho zariadenia."
 
+#: admin/settings.php:822
 msgid ""
 "WordPress swaps emoji for images hosted on WordPress.org in browsers without"
 " an emoji font, which sends the visitor's IP address to WordPress.org before"
@@ -1741,46 +1249,61 @@ msgstr ""
 "návštevníka na WordPress.org. Predvolene zapnuté; správcov ani editorov sa "
 "to netýka."
 
-msgid "Remember the choice for (days)"
-msgstr "Zapamätať si voľbu na (dni)"
+#: admin/settings.php:826
+msgid "Embed placeholders"
+msgstr "Zástupné symboly pre vložený obsah"
 
+#: admin/settings.php:830
 msgid ""
-"Accepting and rejecting are both remembered this long; after that the banner"
-" asks again. 1 to 365 days, 365 by default."
+"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
+"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
+"\"allow\" button."
 msgstr ""
-"Prijatie aj odmietnutie sa zapamätajú na takýto čas; potom sa banner opýta "
-"znova. 1 až 365 dní, predvolene 365."
+"Blokovať vložený obsah (YouTube, Vimeo, Google Maps, vloženia zo sociálnych "
+"sietí, reCAPTCHA a ďalšie) až do udelenia súhlasu a zobraziť prehľadný "
+"zástupný prvok s tlačidlom „povoliť“."
 
+#: admin/settings.php:835
+msgid "Embed consent category"
+msgstr "Kategória súhlasu pre vložený obsah"
+
+#: admin/settings.php:847
 msgid ""
-"The banner speaks the language of the page. When the page language is not "
-"one of the offered languages, show the banner in the visitor’s browser "
-"language instead."
+"Embeds are unblocked when the visitor grants this category (or clicks "
+"\"allow\" on the placeholder)."
 msgstr ""
-"Banner používa jazyk stránky. Keď jazyk stránky nie je jedným z ponúkaných "
-"jazykov, zobrazte banner namiesto toho v jazyku prehliadača návštevníka."
+"Vložený obsah sa odblokuje, keď návštevník udelí súhlas s touto kategóriou "
+"(alebo klikne na „Povoliť“ v zástupnom symbole)."
 
-msgid "Show more"
-msgstr "Zobraziť viac"
+#: admin/settings.php:852
+msgid "You can still block your own scripts manually:"
+msgstr "Stále môžete manuálne zablokovať svoje vlastné skripty:"
 
-msgid "\"Show more\" toggle under the shortened text on phones"
-msgstr "Prepínač „Zobraziť viac“ pod skráteným textom v telefónoch"
+#: admin/settings.php:861
+msgid "Google Consent Mode v2"
+msgstr "Google Consent Mode v2"
 
-msgid "Show less"
-msgstr "Zobraziť menej"
+#: admin/settings.php:865
+msgid "Enable Google Consent Mode v2 signals"
+msgstr "Povoliť signály Google Consent Mode v2"
 
-msgid "\"Show less\" toggle on phones"
-msgstr "Prepínač „Zobraziť menej“ v telefónoch"
-
+#: admin/settings.php:868
 msgid ""
-"Like the site (theme colours, font and corners; light and dark from the "
-"theme)"
+"Sets all consent signals to \"denied\" by default before consent, then "
+"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
+"ad_user_data, ad_personalization, functionality_storage, "
+"personalization_storage, security_storage)."
 msgstr ""
-"Páči sa vám vzhľad stránky (farby motívu, písmo a rohy; svetlý a tmavý "
-"vzhľad podľa motívu)"
+"Predvolene nastaví všetky signály súhlasu na „zamietnuté“ ešte pred udelením"
+" súhlasu a potom ich aktualizuje podľa voľby návštevníka (ad_storage, "
+"analytics_storage, ad_user_data, ad_personalization, functionality_storage, "
+"personalization_storage, security_storage)."
 
+#: admin/settings.php:873
 msgid "Google tags before consent"
 msgstr "Značky Google pred udelením súhlasu"
 
+#: admin/settings.php:878
 msgid ""
 "Basic: Google Analytics, Tag Manager and Google Ads wait until the visitor "
 "consents (recommended)"
@@ -1788,6 +1311,7 @@ msgstr ""
 "Základný: Google Analytics, Tag Manager a Google Ads počkajú, kým návštevník"
 " neudelí súhlas (odporúčané)"
 
+#: admin/settings.php:882
 msgid ""
 "Advanced: Google tags load at once with every signal \"denied\" and send "
 "cookieless pings, which Google uses for conversion modelling"
@@ -1796,6 +1320,7 @@ msgstr ""
 "nastavenými na „denied“ a odosielajú požiadavky bez súborov cookie, ktoré "
 "Google používa na modelovanie konverzií"
 
+#: admin/settings.php:885
 msgid ""
 "Advanced mode sets no Google cookies before consent, but the visitor’s "
 "browser does contact Google. Other trackers wait for consent in both modes."
@@ -1804,9 +1329,11 @@ msgstr ""
 " Google, prehliadač návštevníka však komunikuje so spoločnosťou Google. "
 "Ostatné sledovacie nástroje v oboch režimoch čakajú na súhlas."
 
+#: admin/settings.php:889
 msgid "Microsoft consent signals"
 msgstr "Signály súhlasu Microsoftu"
 
+#: admin/settings.php:893
 msgid ""
 "Send the choice to Microsoft Advertising (UET Consent Mode) and Microsoft "
 "Clarity"
@@ -1814,6 +1341,7 @@ msgstr ""
 "Odosielať výber do Microsoft Advertising (UET Consent Mode) a Microsoft "
 "Clarity"
 
+#: admin/settings.php:895
 msgid ""
 "Microsoft requires these signals for visitors from the EEA, the UK and "
 "Switzerland. Both start as \"denied\" and follow the Marketing and "
@@ -1822,3 +1350,1472 @@ msgstr ""
 "Microsoft vyžaduje tieto signály pre návštevníkov z EHP, Spojeného "
 "kráľovstva a Švajčiarska. Oba signály sú na začiatku nastavené na „denied“ a"
 " riadia sa kategóriami Marketing a Štatistiky."
+
+#: admin/settings.php:899
+msgid "Remember the choice for (days)"
+msgstr "Zapamätať si voľbu na (dni)"
+
+#: admin/settings.php:904
+msgid ""
+"Accepting and rejecting are both remembered this long; after that the banner"
+" asks again. 1 to 365 days, 365 by default."
+msgstr ""
+"Prijatie aj odmietnutie sa zapamätajú na takýto čas; potom sa banner opýta "
+"znova. 1 až 365 dní, predvolene 365."
+
+#: admin/settings.php:908
+msgid "Global Privacy Control (GPC)"
+msgstr "Global Privacy Control (GPC)"
+
+#: admin/settings.php:912
+msgid ""
+"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
+"visitors with GPC are automatically opted out and shown a visible "
+"confirmation (required by California from 2026)."
+msgstr ""
+"Rešpektovať signál Global Privacy Control z prehliadača. V režime "
+"odmietnutia (US/CCPA) sa návštevníkom s GPC automaticky nastaví odmietnutie "
+"a zobrazí sa im viditeľné potvrdenie (v Kalifornii povinné od roku 2026)."
+
+#: admin/settings.php:917
+msgid "CCPA / CPRA opt-out link"
+msgstr "Odkaz na odmietnutie podľa CCPA / CPRA"
+
+#: admin/settings.php:921
+msgid ""
+"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
+"mode."
+msgstr ""
+"Zobraziť odkaz „Nepredávať ani nezdieľať moje osobné údaje“ v režime opt-"
+"out."
+
+#: admin/settings.php:926
+msgid "WP Consent API"
+msgstr "WP Consent API"
+
+#: admin/settings.php:930
+msgid ""
+"Register as the consent provider for the WP Consent API plugin and notify "
+"other plugins of the visitor’s choice (functional, preferences, statistics, "
+"marketing)."
+msgstr ""
+"Zaregistrovať ako poskytovateľa súhlasu pre plugin WP Consent API a "
+"informovať ostatné pluginy o voľbe návštevníka (funkčné, preferencie, "
+"štatistiky, marketing)."
+
+#: admin/settings.php:947
+msgid "Local consent log"
+msgstr "Miestny záznam súhlasov"
+
+#: admin/settings.php:951
+msgid ""
+"Store a privacy-respecting proof of consent in your own database. No raw IP "
+"address is stored — only a salted, anonymised hash for de-duplication."
+msgstr ""
+"Ukladajte vo vlastnej databáze dôkaz o súhlase rešpektujúci súkromie. "
+"Neukladá sa žiadna nespracovaná IP adresa — iba anonymizovaný hash so soľou "
+"na odstránenie duplicít."
+
+#: admin/settings.php:956
+msgid "Retention (days)"
+msgstr "Uchovávanie (dni)"
+
+#: admin/settings.php:961
+msgid ""
+"Records older than this are deleted automatically. Set to 0 to keep records "
+"indefinitely."
+msgstr ""
+"Záznamy staršie ako táto hodnota sa automaticky vymažú. Nastavte na 0, ak "
+"chcete záznamy uchovávať neobmedzene."
+
+#: admin/settings.php:977
+msgid "Export settings"
+msgstr "Exportovať nastavenia"
+
+#: admin/settings.php:978
+msgid "Download all settings as a JSON file to reuse on another site."
+msgstr ""
+"Stiahnite si všetky nastavenia ako súbor JSON, aby ste ich mohli opätovne "
+"použiť na inom webe."
+
+#: admin/settings.php:981 includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "Exportovať nastavenia (JSON)"
+
+#: admin/settings.php:1005 admin/settings.php:1013
+msgid "Import settings"
+msgstr "Import nastavení"
+
+#: admin/settings.php:1012
+msgid "Importing overwrites your current settings."
+msgstr "Import prepíše vaše aktuálne nastavenia."
+
+#: admin/settings.php:1043
+msgid "Auto by region"
+msgstr "Automaticky podľa regiónu"
+
+#: admin/settings.php:1044
+msgid "Opt-in everywhere"
+msgstr "Opt-in všade"
+
+#: admin/settings.php:1045
+msgid "Opt-out everywhere"
+msgstr "Opt-out všade"
+
+#: admin/settings.php:1058
+msgid "Your consent banner is live"
+msgstr "Váš banner súhlasu je aktívny"
+
+#: admin/settings.php:1059
+msgid ""
+"It works out of the box with GDPR-ready defaults — an equal Reject button "
+"and non-essential cookies blocked until consent."
+msgstr ""
+"Funguje hneď po nainštalovaní s predvolenými nastaveniami pripravenými na "
+"GDPR — rovnocenným tlačidlom Odmietnuť a voliteľnými súbormi cookie "
+"blokovanými až do udelenia súhlasu."
+
+#: admin/settings.php:1063
+msgid "Legal mode"
+msgstr "Právny režim"
+
+#: admin/settings.php:1067
+msgid "Consent Mode v2"
+msgstr "Režim súhlasu v2"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "On"
+msgstr "Zapnuté"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "Off"
+msgstr "Vypnuté"
+
+#: admin/settings.php:1071
+msgid "Auto-block trackers"
+msgstr "Automaticky blokovať sledovacie nástroje"
+
+#: admin/settings.php:1075
+msgid "Policy URL"
+msgstr "URL zásad"
+
+#: admin/settings.php:1077
+msgid "Set"
+msgstr "Nastaviť"
+
+#: admin/settings.php:1079
+msgid "Add your privacy policy link"
+msgstr "Pridajte odkaz na zásady ochrany osobných údajov"
+
+#: admin/settings.php:1099
+msgid "Recent consent records"
+msgstr "Nedávne záznamy o súhlase"
+
+#. translators: %d: total number of consent records.
+#: admin/settings.php:1104
+#, php-format
+msgid "Total records: %d (showing the 50 most recent)."
+msgstr "Celkový počet záznamov: %d (zobrazuje sa 50 najnovších)."
+
+#: admin/settings.php:1109
+msgid "Export CSV"
+msgstr "Exportovať CSV"
+
+#: admin/settings.php:1115
+msgid "Date (UTC)"
+msgstr "Dátum (UTC)"
+
+#: admin/settings.php:1116
+msgid "Method"
+msgstr "Metóda"
+
+#: admin/settings.php:1120
+msgid "Region"
+msgstr "Región"
+
+#: admin/settings.php:1125
+msgid "No consent records yet."
+msgstr "Zatiaľ žiadne záznamy o súhlase."
+
+#: admin/statistics-tab.php:27 admin/statistics-tab.php:174
+msgid "No data yet."
+msgstr "Zatiaľ žiadne údaje."
+
+#: admin/statistics-tab.php:59
+msgid "Today"
+msgstr "Dnes"
+
+#: admin/statistics-tab.php:60
+msgid "Yesterday"
+msgstr "Včera"
+
+#: admin/statistics-tab.php:61
+msgid "Last 7 days"
+msgstr "Posledných 7 dní"
+
+#: admin/statistics-tab.php:62
+msgid "Last 30 days"
+msgstr "Posledných 30 dní"
+
+#: admin/statistics-tab.php:63
+msgid "Last 365 days"
+msgstr "Posledných 365 dní"
+
+#: admin/statistics-tab.php:72
+msgid "Windows"
+msgstr "Windows"
+
+#: admin/statistics-tab.php:73
+msgid "macOS"
+msgstr "macOS"
+
+#: admin/statistics-tab.php:74
+msgid "Linux"
+msgstr "Linux"
+
+#: admin/statistics-tab.php:75
+msgid "Android"
+msgstr "Android"
+
+#: admin/statistics-tab.php:76
+msgid "iOS"
+msgstr "iOS"
+
+#: admin/statistics-tab.php:77 admin/statistics-tab.php:197
+msgid "Other"
+msgstr "Iné"
+
+#: admin/statistics-tab.php:83
+msgid ""
+"Private, cookieless statistics stored only in your own database. They are "
+"fully aggregated — no IP address, no visitor identifier and no personal data"
+" is ever recorded. Because of that, these statistics do not by themselves "
+"require consent."
+msgstr ""
+"Štatistiky šetrné k súkromiu a bez súborov cookie, uložené iba vo vašej "
+"vlastnej databáze. Sú plne agregované — neukladá sa žiadna IP adresa, "
+"identifikátor návštevníka ani osobné údaje. Preto tieto štatistiky samy "
+"osebe nevyžadujú súhlas."
+
+#: admin/statistics-tab.php:88
+msgid ""
+"Statistics are currently turned off. Enable “Collect anonymous statistics” "
+"in the General tab to start collecting aggregated numbers."
+msgstr ""
+"Štatistiky sú momentálne vypnuté. Ak chcete začať zhromažďovať súhrnné "
+"údaje, na karte Všeobecné povoľte možnosť „Zhromažďovať anonymné "
+"štatistiky“."
+
+#: admin/statistics-tab.php:113
+msgid "Overview"
+msgstr "Prehľad"
+
+#: admin/statistics-tab.php:117
+msgid "Period"
+msgstr "Obdobie"
+
+#: admin/statistics-tab.php:118
+msgid "Banner shown"
+msgstr "Banner zobrazený"
+
+#: admin/statistics-tab.php:121
+msgid "Manage opened"
+msgstr "Otvorenie správy nastavení"
+
+#: admin/statistics-tab.php:122
+msgid "Accept rate"
+msgstr "Miera prijatia"
+
+#: admin/statistics-tab.php:160
+msgid "Engagement (last 30 days)"
+msgstr "Zapojenie (posledných 30 dní)"
+
+#: admin/statistics-tab.php:163
+msgid "Average time to decision"
+msgstr "Priemerný čas do rozhodnutia"
+
+#. translators: %s: number of seconds, e.g. 4.2.
+#: admin/statistics-tab.php:169
+#, php-format
+msgid "%s seconds (from banner shown to the visitor’s choice)."
+msgstr "%s sekúnd (od zobrazenia bannera po voľbu návštevníka)."
+
+#: admin/statistics-tab.php:179
+msgid "Language switches"
+msgstr "Prepnutia jazyka"
+
+#: admin/statistics-tab.php:186
+msgid "Devices"
+msgstr "Zariadenia"
+
+#: admin/statistics-tab.php:190
+msgid "Operating systems"
+msgstr "Operačné systémy"
+
+#: admin/statistics-tab.php:194
+msgid "Browser languages"
+msgstr "Jazyky prehliadača"
+
+#: admin/statistics-tab.php:226
+msgid ""
+"Benchmark sharing is on. Your first comparison will appear here after the "
+"weekly report has run."
+msgstr ""
+"Zdieľanie porovnávacích údajov je zapnuté. Vaše prvé porovnanie sa tu "
+"zobrazí po vygenerovaní týždenného prehľadu."
+
+#: admin/statistics-tab.php:238
+msgid "How you compare"
+msgstr "Ako si vediete"
+
+#. translators: 1: this site's accept rate, 2: the average accept rate across
+#. opted-in sites.
+#: admin/statistics-tab.php:244
+#, php-format
+msgid ""
+"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
+" sites is %2$s%%."
+msgstr ""
+"Vaša miera prijatia za posledných 7 dní je %1$s%%. Priemer na zapojených "
+"stránkach je %2$s%%."
+
+#. translators: %s: the average accept rate across opted-in sites.
+#: admin/statistics-tab.php:253
+#, php-format
+msgid ""
+"The average accept rate across opted-in sites is %s%%. Yours will show here "
+"once visitors start choosing."
+msgstr ""
+"Priemerná miera prijatia naprieč zapojenými webmi je %s%%. Tá vaša sa tu "
+"zobrazí, keď si návštevníci začnú vyberať."
+
+#: includes/competitors.php:166
+msgid ""
+"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
+"categories can be brought over. The banner texts here start from Lynbro's "
+"own, translated defaults."
+msgstr ""
+"Cookiebot uchováva texty bannera vo vašom účte Cookiebot, preto možno "
+"preniesť iba jeho kategórie. Texty bannera tu vychádzajú z vlastných "
+"predvolených prekladov Lynbro."
+
+#: includes/competitors.php:168
+msgid ""
+"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
+"categories map to Preferences, Statistics and Marketing; set your texts on "
+"the Languages tab."
+msgstr ""
+"Borlabs Cookie uchováva nastavenia vo vlastnom formáte, ktorý sa nenačítava."
+" Jeho kategórie zodpovedajú kategóriám Preferencie, Štatistiky a Marketing; "
+"texty nastavte na karte Jazyky."
+
+#. translators: %s: name of the other consent plugin, e.g. Complianz.
+#: includes/competitors.php:249
+#, php-format
+msgid "%s is active, so Lynbro Cookie Consent stays silent."
+msgstr "Doplnok %s je aktívny, preto Lynbro Cookie Consent zostáva nečinný."
+
+#: includes/competitors.php:251
+msgid ""
+"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
+"keeps no consent records while the other plugin is active."
+msgstr ""
+"Návštevníci uvidia jeden banner, nie dva: náš sa nezobrazí, nebude blokovať "
+"žiadne skripty ani ukladať záznamy o súhlase, kým je aktívny druhý doplnok."
+
+#: includes/competitors.php:254
+msgid "See what can be brought over"
+msgstr "Pozrite si, čo možno preniesť"
+
+#. translators: %s: list of languages.
+#: includes/competitors.php:268
+#, php-format
+msgid "Banner texts in: %s"
+msgstr "Texty bannera v jazyku: %s"
+
+#. translators: %s: list of category keys.
+#: includes/competitors.php:272
+#, php-format
+msgid "Categories: %s"
+msgstr "Kategórie: %s"
+
+#. translators: %s: address of the cookie or privacy policy.
+#: includes/competitors.php:276
+#, php-format
+msgid "Policy link: %s"
+msgstr "Odkaz na zásady: %s"
+
+#. translators: %s: name of the other consent plugin.
+#: includes/competitors.php:286
+#, php-format
+msgid "Bring over the texts and categories from %s"
+msgstr "Preniesť texty a kategórie z doplnku %s"
+
+#: includes/competitors.php:288
+msgid ""
+"Nothing of the other plugin is changed. After bringing them over, check the "
+"result here, then deactivate the other plugin: our banner takes over from "
+"that moment."
+msgstr ""
+"V druhom doplnku sa nič nezmení. Po prenesení skontrolujte výsledok tu a "
+"potom druhý doplnok deaktivujte: náš banner ho od tej chvíle nahradí."
+
+#: includes/consent-log.php:205
+msgid "Consent logging is disabled."
+msgstr "Zaznamenávanie súhlasov je vypnuté."
+
+#: includes/consent-log.php:209 includes/stats.php:166
+msgid "Invalid security token."
+msgstr "Neplatný bezpečnostný token."
+
+#: includes/consent-log.php:212
+msgid "Too many requests."
+msgstr "Príliš veľa požiadaviek."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:227
+#, php-format
+msgid "Content from %s is blocked"
+msgstr "Obsah z %s je zablokovaný"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:229
+#, php-format
+msgid ""
+"To view this content from %s, you need to accept the relevant cookies. The "
+"provider may set cookies and collect personal data."
+msgstr ""
+"Ak chcete zobraziť tento obsah od %s, musíte prijať príslušné súbory cookie."
+" Poskytovateľ môže ukladať súbory cookie a zhromažďovať osobné údaje."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:231
+#, php-format
+msgid "Load content from %s"
+msgstr "Načítať obsah z %s"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:233
+#, php-format
+msgid "Always allow %s"
+msgstr "Vždy povoliť %s"
+
+#: includes/feedback.php:22
+msgid "Feedback on this plugin"
+msgstr "Spätná väzba k tomuto pluginu"
+
+#: includes/feedback.php:23
+msgid "Idea for a new feature or plugin"
+msgstr "Nápad na novú funkciu alebo plugin"
+
+#: includes/feedback.php:24
+msgid "Report a bug"
+msgstr "Nahlásiť chybu"
+
+#: includes/feedback.php:124
+msgid "Thank you! Your message was sent."
+msgstr "Ďakujeme! Vaša správa bola odoslaná."
+
+#: includes/feedback.php:125
+msgid "Please enter a message before sending."
+msgstr "Pred odoslaním zadajte správu."
+
+#: includes/feedback.php:126
+msgid "Sorry, the message could not be sent. Please try again later."
+msgstr "Prepáčte, správu sa nepodarilo odoslať. Skúste to znova neskôr."
+
+#: includes/i18n-ondemand.php:370
+msgid "Language downloaded and activated."
+msgstr "Jazyk bol stiahnutý a aktivovaný."
+
+#: includes/i18n-ondemand.php:371
+msgid ""
+"Preparing your language… This can take about a minute the first time. It "
+"will be added automatically — you can keep working."
+msgstr ""
+"Pripravuje sa váš jazyk… Pri prvom použití to môže trvať približne minútu. "
+"Bude pridaný automaticky — môžete ďalej pracovať."
+
+#: includes/i18n-ondemand.php:372
+msgid ""
+"Sorry, that language could not be fetched right now. Please try again later."
+msgstr ""
+"Prepáčte, tento jazyk sa teraz nepodarilo načítať. Skúste to znova neskôr."
+
+#: includes/i18n-ondemand.php:373
+msgid "Please choose a valid language code."
+msgstr "Vyberte platný kód jazyka."
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:417
+#, php-format
+msgid "Language ready and activated: %s"
+msgstr "Jazyk je pripravený a aktivovaný: %s"
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:429
+#, php-format
+msgid "Could not prepare: %s. Please try again later."
+msgstr "Nepodarilo sa pripraviť jazyk: %s. Skúste to znova neskôr."
+
+#: includes/import-export.php:102
+msgid "Settings imported successfully."
+msgstr "Nastavenia boli úspešne importované."
+
+#: includes/import-export.php:103
+msgid "No file was uploaded."
+msgstr "Nebol nahratý žiadny súbor."
+
+#: includes/import-export.php:104
+msgid "Please upload a .json settings file."
+msgstr "Nahrajte súbor nastavení vo formáte .json."
+
+#: includes/import-export.php:105
+msgid "The file does not contain valid Lynbro Cookie Consent settings."
+msgstr "Súbor neobsahuje platné nastavenia Lynbro Cookie Consent."
+
+#: includes/languages.php:299
+msgid "Manage-preferences button"
+msgstr "Tlačidlo Spravovať nastavenia"
+
+#: includes/languages.php:302 public/banner.php:699
+msgid "Save preferences"
+msgstr "Uložiť preferencie"
+
+#: includes/languages.php:303
+msgid "Save-preferences button"
+msgstr "Tlačidlo „Uložiť predvoľby“"
+
+#: includes/languages.php:306 public/banner.php:648
+msgid "Read more"
+msgstr "Čítať viac"
+
+#: includes/languages.php:307
+msgid "\"Read more\" link"
+msgstr "Odkaz „Prečítať viac“"
+
+#: includes/languages.php:310 public/banner.php:645
+msgid "Show more"
+msgstr "Zobraziť viac"
+
+#: includes/languages.php:311
+msgid "\"Show more\" toggle under the shortened text on phones"
+msgstr "Prepínač „Zobraziť viac“ pod skráteným textom v telefónoch"
+
+#: includes/languages.php:314
+msgid "Show less"
+msgstr "Zobraziť menej"
+
+#: includes/languages.php:315
+msgid "\"Show less\" toggle on phones"
+msgstr "Prepínač „Zobraziť menej“ v telefónoch"
+
+#: includes/languages.php:319
+msgid "\"Always on\" badge on necessary cookies"
+msgstr "Odznak „Vždy povolené“ pri nevyhnutných cookies"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:328
+#, php-format
+msgid "Category “%s” — name"
+msgstr "Kategória „%s“ — názov"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:333
+#, php-format
+msgid "Category “%s” — description"
+msgstr "Kategória „%s“ — popis"
+
+#: includes/languages.php:585
+msgid "Language settings saved."
+msgstr "Nastavenia jazyka boli uložené."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "Naše pluginy"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "Optimalizácia obrázkov"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Konvertujte do WebP a AVIF, zmenšite príliš veľké obrázky a načítavajte ich "
+"len pri potrebe — všetko na vlastnom serveri."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "AI Studio"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Píšte a ilustrujte príspevky pomocou AI na vlastnom OpenAI kľúči — za "
+"náklady, bez sprostredkovateľských kreditov."
+
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "Analytika"
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Vlastné analytiky bez cookies s funnelmi. Údaje návštevníkov nikdy neopustia"
+" vašu databázu."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "Značky"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel a ďalšie bez kódu — každá značka "
+"čaká na súhlas."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "Formuláre"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Formuláre s neobmedzeným ukladaním odpovedí zdarma, podmienkovou logikou na "
+"serveri a podpísanými webhookmi."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "Overenie"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Zachytí preklepy v e-mailoch a nesprávne telefónne čísla, potvrdí ich "
+"jednorazovým kódom cez e-mail alebo SMS."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "Cache"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Spoľahlivé vymazanie cache pre nginx FastCGI a Redis objektovú cache, každé "
+"vymazanie je overené priamo v cache."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "Rezervácie"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Rezervácia termínov pre jednu firmu na vlastnom serveri: služby, personál, "
+"rozvrhy, pripomienky a jednorazový prechod z Amelia."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "Preklad"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Prevádzkujte web vo viacerých jazykoch s automatickým prekladom cez vlastný "
+"OpenAI kľúč — bez obmedzení a poplatkov za slová."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "Kontaktné tlačidlá"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, telefón a živý chat v jednom rýchlom tlačidle — skripty"
+" chatu sa načítajú až na požiadanie návštevníka."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "Ochrana"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Bezpečnostné hlavičky, HTTPS s HSTS, malý firewall proti útokom a "
+"bezpečnostné prepínače, ktoré potrebuje každý web."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "Anti-Spam"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Kontrola spamu priamo na vašom serveri. Bez účtu, bez predplatného, každý "
+"blok má dôvod — a žiadna zadržaná správa sa nestratí."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "Login Guard"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"Presuňte wp-login.php, obmedzte neúspešné prihlásenia a pridajte dvojfaktor "
+"cez aplikáciu — s tromi spôsobmi návratu."
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"Banner GDPR a ePrivacy s Consent Mode v2, rovnako viditeľným tlačidlom "
+"Odmietnuť a v 35 jazykoch."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "Záznam aktivít"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Kto čo, kedy a odkiaľ — zaznamenané na vašom serveri, vyhľadateľné, "
+"exportovateľné a vymazateľné podľa vášho plánu."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "Uchovávanie údajov"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Nájdite, kde sa osobné údaje skutočne nachádzajú vo vašej databáze, a "
+"naplánujte ich vymazanie — s testovacím náhľadom pred každým vymazaním."
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Skenujte každú stránku podľa WCAG 2.2 AA a opravte, čo je bezpečné opraviť. "
+"Bez prekrytia, bez limitu stránok."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "Kontrola webu"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"Bezplatná kontrola webovej stránky pre vašich návštevníkov: HTTPS, hlavičky,"
+" súbory cookie pred udelením súhlasu, prístupnosť, SPF/DKIM/DMARC — správa "
+"sa zobrazí na obrazovke."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Jednoduché SEO s bezplatným LocalBusiness schémou, sitemapami a sociálnymi "
+"kartami. Žiadne odosielanie údajov."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP Mailer"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"WordPress e-maily cez vlastný SMTP server — s logom e-mailov, opätovným "
+"odoslaním, záložným pripojením a upozorneniami na chyby."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "Newsletter"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"Newslettery na vlastnom serveri s bezpečným odosielaním: záznamy o súhlase, "
+"test po poslednej úprave a schválenie zadaním presného počtu príjemcov."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "Sociálny feed"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr "Instagram feed na vašom webe bez uloženého Meta tokenu vo WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "Cache recenzií"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "Zobrazte svoje Google recenzie bez zadania API kľúča do WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "Odkazy"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Nájdite nefunkčné odkazy a spravujte presmerovania na vlastnom serveri, s "
+"dôvodom každého rozhodnutia."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Danadresse Autofill"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"Dánske automatické dopĺňanie a overenie adries pre WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable a EDD."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Soge Lookup"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Vyhľadávanie dánskych vozidiel (DMR) a firiem (CVR) podľa ŠPZ, VIN alebo "
+"čísla CVR."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR Checkout"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"Dánsky B2B checkout pre WooCommerce: automatické doplnenie údajov firmy "
+"podľa CVR, overenie CVR/EU-VAT (VIES) a pole pre EAN/GLN."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "Danish Shipping"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Výber odberného miesta zdarma pre PostNord a GLS Denmark pri pokladni "
+"WooCommerce, vrátane prehľadných spôsobov doručenia."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "API Auth"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON Web Tokeny pre REST API, ktoré môžete skutočne odvolať, so scope-mi a "
+"záznamom odmietnutí."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "Nedostatočné oprávnenia."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Lynbro pluginy"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Štedré, súkromie rešpektujúce WordPress pluginy — vytvorené v Dánsku. Základ"
+" zdarma, žiadne kredity, vaše údaje zostávajú na vašom webe."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Viac od Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Zvyšok balíka. Čo už je na tomto webe, je označené; nič sa neinštaluje bez "
+"vášho súhlasu."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "Aktívne"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "Nainštalované"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "Na WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "Už čoskoro"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "Aktivovať"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "Inštalovať teraz"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "Zobraziť na WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "Viac informácií"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "O Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro vytvára skutočne bezplatné, súkromie rešpektujúce WordPress pluginy "
+"so štedrým základom zdarma — bez kreditov, bez platených múrov pri "
+"základných funkciách, vaše údaje ostávajú na vašom webe. Vyrobené v Dánsku."
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "Navrhnite funkciu alebo nahláste chybu"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Spätná väzba otvorí našu verejnú roadmapu na plugins.lynbro.dk v novom okne "
+"— nič sa neposiela z vášho webu."
+
+#. translators: 1: version number, 2: plugin folder name, 3: number of
+#. distinct versions found.
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Zdieľané komponenty Lynbro v%1$s, poskytuje %2$s (najnovšia z %3$d verzií na"
+" tomto webe)."
+
+#. translators: %s: plugin name.
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "Plní %s svoju úlohu?"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Používate ho už niekoľko týždňov. Ak vám vyhovuje, krátka recenzia na "
+"WordPress.org pomôže ostatným nájsť ho — aj úprimná, aj kritická."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Používate ho už niekoľko týždňov. Ak vám vyhovuje — alebo niečo chýba — "
+"napíšte nám na našu verejnú roadmapu. Tak rozhodujeme, čo budeme vyvíjať "
+"ďalej."
+
+#: includes/lynbro-core/lynbro-core.php:1361 includes/onboarding.php:114
+msgid "Write a review"
+msgstr "Napísať recenziu"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(otvorí sa v novom okne)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "Odoslať spätnú väzbu"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "Možno neskôr"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "Nezobrazovať znova"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "Niečo nefunguje? Požiadajte o pomoc"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce je aktívny"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "plugin pre formuláre je aktívny"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "web je nastavený pre Dánsko"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "komentáre sú povolené"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "sú aktívne sledovacie tagy"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "návštevníci si môžu vytvárať účty"
+
+#. translators: %l: list of reasons, e.g. "WooCommerce is active and the site
+#. is set up for Denmark".
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "Navrhnuté, pretože %l."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "Odporúčané pre tento web"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "Skryť odporúčania"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Ďalšie Lynbro pluginy, ktoré sa hodia k tomu, čo tento web používa. Nič sa "
+"neinštaluje, pokiaľ nekliknete."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "Všetky Lynbro pluginy"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Vybrané z toho, čo už tento web používa — číta sa len na tomto webe, nič sa "
+"neposiela nikam."
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Exportujte nastavenia tohto pluginu ako JSON zálohu alebo ich obnovte na "
+"predvolené hodnoty. 100% lokálne — nič neopúšťa vašu stránku."
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "Obnoviť všetky nastavenia na predvolené hodnoty?"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "Obnoviť na predvolené"
+
+#: includes/onboarding.php:30 includes/presets.php:66
+msgid "Settings"
+msgstr "Nastavenia"
+
+#: includes/onboarding.php:110
+msgid ""
+"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
+"owners find it. No pressure — only if you have a minute."
+msgstr ""
+"Páči sa vám Lynbro Cookie Consent? Krátka úprimná recenzia pomôže ostatným "
+"vlastníkom webov nájsť ho. Bez nátlaku — iba ak máte chvíľu."
+
+#: includes/onboarding.php:117
+msgid "No thanks, don’t show this again"
+msgstr "Nie, ďakujem, nezobrazovať to znova"
+
+#: includes/options.php:60 includes/presets.php:204
+msgid "Necessary"
+msgstr "Nevyhnutné"
+
+#: includes/options.php:61
+msgid ""
+"Required for the website to function and cannot be switched off. They are "
+"usually set in response to actions you make, such as setting privacy "
+"preferences or logging in."
+msgstr ""
+"Sú nevyhnutné na fungovanie webovej stránky a nemožno ich vypnúť. Zvyčajne "
+"sa nastavujú v reakcii na vaše akcie, napríklad pri nastavení preferencií "
+"ochrany súkromia alebo prihlásení."
+
+#: includes/options.php:66
+msgid "Preferences"
+msgstr "Preferencie"
+
+#: includes/options.php:67
+msgid ""
+"Allow the website to remember choices you make (such as language or region) "
+"to provide enhanced, personalized features."
+msgstr ""
+"Umožniť webovej stránke zapamätať si vaše voľby (napríklad jazyk alebo "
+"región) a poskytovať vylepšené, prispôsobené funkcie."
+
+#: includes/options.php:73
+msgid ""
+"Help us understand how visitors interact with the website by collecting and "
+"reporting information anonymously."
+msgstr ""
+"Pomôžte nám pochopiť, ako návštevníci používajú web, a to anonymným "
+"zhromažďovaním a odosielaním informácií."
+
+#: includes/options.php:78 includes/presets.php:212
+msgid "Marketing"
+msgstr "Marketingové"
+
+#: includes/options.php:79
+msgid ""
+"Used to track visitors across websites to display relevant advertising and "
+"measure campaign effectiveness."
+msgstr ""
+"Používa sa na sledovanie návštevníkov naprieč webmi na zobrazovanie "
+"relevantnej reklamy a meranie účinnosti kampaní."
+
+#: includes/options.php:287
+msgid "We value your privacy"
+msgstr "Na vašom súkromí nám záleží"
+
+#: includes/options.php:302
+msgid ""
+"We use cookies to enhance your browsing experience, serve personalized "
+"content and analyze our traffic. You can accept all cookies, reject non-"
+"essential ones, or manage your preferences."
+msgstr ""
+"Používame súbory cookie na zlepšenie vášho zážitku z prehliadania, "
+"zobrazovanie personalizovaného obsahu a analýzu návštevnosti. Môžete prijať "
+"všetky súbory cookie, odmietnuť nepovinné alebo spravovať svoje predvoľby."
+
+#: includes/options.php:557 includes/presets.php:224 includes/shortcode.php:32
+msgid "Cookie settings"
+msgstr "Nastavenia súborov cookie"
+
+#: includes/presets.php:56
+msgid ""
+"We only use cookies that the site needs to work and to remember your choices"
+" (such as language). Our visitor statistics are cookie-free and store "
+"nothing on your device. We do not use cookies for marketing or to follow you"
+" across other sites."
+msgstr ""
+"Používame iba súbory cookie potrebné na fungovanie webu a zapamätanie vašich"
+" volieb (napríklad jazyka). Štatistiky návštevnosti nevyužívajú súbory "
+"cookie a do vášho zariadenia nič neukladajú. Súbory cookie nepoužívame na "
+"marketing ani na sledovanie vašej aktivity na iných weboch."
+
+#: includes/presets.php:57
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat, the provider sets its own cookies — only if you say yes. Our "
+"statistics are cookie-free."
+msgstr ""
+"Web funguje aj bez súborov cookie okrem nevyhnutných. Ak chcete používať "
+"chat, poskytovateľ si nastaví vlastné súbory cookie — iba ak s tým "
+"súhlasíte. Naše štatistiky nepoužívajú súbory cookie."
+
+#: includes/presets.php:58
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to "
+"watch videos and maps, the provider sets its own cookies — only if you say "
+"yes. Our statistics are cookie-free."
+msgstr ""
+"Web funguje aj bez súborov cookie okrem nevyhnutných. Ak chcete sledovať "
+"videá a používať mapy, ich poskytovatelia si nastavia vlastné súbory cookie "
+"— iba ak s tým súhlasíte. Naše štatistiky nepoužívajú súbory cookie."
+
+#: includes/presets.php:59
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat or watch videos and maps, the provider sets its own cookies — only"
+" if you say yes. Our statistics are cookie-free."
+msgstr ""
+"Web funguje aj bez súborov cookie okrem nevyhnutných. Ak chcete používať "
+"chat alebo sledovať videá a používať mapy, ich poskytovatelia si nastavia "
+"vlastné súbory cookie — iba ak s tým súhlasíte. Naše štatistiky nepoužívajú "
+"súbory cookie."
+
+#: includes/presets.php:62
+msgid "Cookies on this site"
+msgstr "Súbory cookie na tomto webe"
+
+#: includes/presets.php:64
+msgid "Allow"
+msgstr "Povoliť"
+
+#: includes/presets.php:65
+msgid "Decline"
+msgstr "Odmietnuť"
+
+#: includes/presets.php:79 includes/presets.php:210
+msgid "Chat"
+msgstr "Chat"
+
+#: includes/presets.php:80
+msgid ""
+"The chat is run by an outside provider. It loads, and sets the provider's "
+"cookies, only when you allow it."
+msgstr ""
+"Chat prevádzkuje externý poskytovateľ. Načíta sa a nastaví súbory cookie "
+"poskytovateľa iba vtedy, keď ho povolíte."
+
+#: includes/presets.php:83 includes/presets.php:211
+msgid "Content from others (video, maps)"
+msgstr "Obsah od externých poskytovateľov (videá, mapy)"
+
+#: includes/presets.php:84
+msgid ""
+"Videos and maps come from their providers, who set their own cookies. They "
+"load only when you allow them; until then you see a placeholder."
+msgstr ""
+"Videá a mapy pochádzajú od svojich poskytovateľov, ktorí nastavujú vlastné "
+"súbory cookie. Načítajú sa iba vtedy, keď ich povolíte; dovtedy sa zobrazí "
+"zástupný obsah."
+
+#: includes/presets.php:200
+msgid ""
+"This page lists what the site stores on your device and why. Cookies from "
+"outside services are set only after you allow them."
+msgstr ""
+"Táto stránka uvádza, čo web ukladá do vášho zariadenia a prečo. Súbory "
+"cookie externých služieb sa nastavia až po vašom súhlase."
+
+#: includes/presets.php:205
+msgid "remembers your cookie choice; set only when you make one."
+msgstr ""
+"zapamätá si vašu voľbu týkajúcu sa súborov cookie; nastaví sa až po jej "
+"vykonaní."
+
+#: includes/presets.php:206
+msgid "remembers the language you chose; set only when you pick one."
+msgstr "zapamätá si zvolený jazyk; nastaví sa až po jeho výbere."
+
+#: includes/presets.php:221
+msgid "only after you allow it."
+msgstr "až po vašom súhlase."
+
+#: includes/stats.php:156
+msgid "Statistics are disabled."
+msgstr "Štatistiky sú vypnuté."
+
+#: includes/telemetry.php:65
+msgid "Once Weekly"
+msgstr "Raz týždenne"
+
+#: public/banner.php:184
+msgid ""
+"We detected a Global Privacy Control signal and automatically opted you out "
+"of non-essential cookies."
+msgstr ""
+"Zistili sme signál Global Privacy Control a automaticky sme za vás odmietli "
+"nepovinné súbory cookie."
+
+#: public/banner.php:185 public/banner.php:633
+msgid "Choose language"
+msgstr "Vyberte jazyk"
+
+#: public/banner.php:659
+msgid "Do Not Sell or Share My Personal Information"
+msgstr "Nepredávajte ani nezdieľajte moje osobné údaje"
+
+msgid "Box only from screen width (px, 0 = always)"
+msgstr "Box zobraziť iba od šírky obrazovky (px, 0 = vždy)"
+
+msgid ""
+"On narrower screens the box becomes the bottom bar. For example 980: a box "
+"on desktops, the bar on tablets and phones."
+msgstr ""
+"Na užších obrazovkách sa box zmení na spodný panel. Napríklad 980: box na "
+"počítačoch, panel na tabletoch a telefónoch."
+
+msgid "General texts (earlier versions)"
+msgstr "Všeobecné texty (staršie verzie)"
+
+msgid "Chat (%s)"
+msgstr "Chat (%s)"
+
+msgid "Statistics (%s)"
+msgstr "Štatistiky (%s)"
+
+msgid ""
+"Counts visits and how the site is used. The provider loads, and sets its "
+"cookies, only when you allow it."
+msgstr ""
+"Zaznamenáva návštevy a spôsob používania stránky. Poskytovateľ sa načíta a "
+"nastaví svoje súbory cookie až po udelení súhlasu."
+
+msgid "Advertising and content from others (%s)"
+msgstr "Reklama a obsah od iných poskytovateľov (%s)"
+
+msgid ""
+"Advertising services measure and show ads; videos and maps come from their "
+"providers. They load, and set their cookies, only when you allow them."
+msgstr ""
+"Reklamné služby merajú a zobrazujú reklamy; videá a mapy poskytujú ich "
+"poskytovatelia. Načítajú sa a nastavia svoje súbory cookie až po udelení "
+"súhlasu."
+
+msgid "Content from others (video, maps) — %s"
+msgstr "Obsah od iných poskytovateľov (video, mapy) — %s"
+
+msgid "The site works without cookies beyond the necessary ones."
+msgstr "Stránka funguje aj bez súborov cookie okrem nevyhnutných."
+
+msgid ""
+"If you want to use the chat or watch videos and maps, the provider sets its "
+"own cookies — only if you say yes."
+msgstr ""
+"Ak chcete používať chat alebo sledovať videá a mapy, poskytovateľ nastaví "
+"vlastné súbory cookie — iba ak súhlasíte."
+
+msgid ""
+"If you want to use the chat, the provider sets its own cookies — only if you"
+" say yes."
+msgstr ""
+"Ak chcete používať chat, poskytovateľ nastaví vlastné súbory cookie — iba ak"
+" súhlasíte."
+
+msgid ""
+"If you want to watch videos and maps, the provider sets its own cookies — "
+"only if you say yes."
+msgstr ""
+"Ak chcete sledovať videá a mapy, poskytovateľ nastaví vlastné súbory cookie "
+"— iba ak súhlasíte."
+
+msgid "Visitor statistics (%s) set cookies only if you allow them."
+msgstr ""
+"Štatistiky návštevnosti (%s) používajú súbory cookie iba vtedy, ak s tým "
+"súhlasíte."
+
+msgid "Advertising services (%s) set cookies only if you allow them."
+msgstr ""
+"Reklamné služby (%s) používajú súbory cookie iba vtedy, ak s tým súhlasíte."
+
+msgid "Cookie declaration – %s"
+msgstr "Vyhlásenie o súboroch cookie – %s"
+
+msgid ""
+"Which cookies %s uses, why, and how to change your consent. Without your "
+"consent, only necessary cookies are set."
+msgstr ""
+"Aké súbory cookie %s používa, prečo a ako zmeniť svoj súhlas. Bez vášho "
+"súhlasu sa nastavujú iba nevyhnutné súbory cookie."
+
+msgid ""
+"Which cookies %s uses and why: only necessary ones that remember your cookie"
+" choice and language, set when you choose."
+msgstr ""
+"Aké súbory cookie %s používa a prečo: iba nevyhnutné súbory, ktoré "
+"zapamätajú vašu voľbu týkajúcu sa súborov cookie a jazyk a nastavia sa pri "
+"vašom výbere."
+
+#~ msgid "Additional CSS"
+#~ msgstr "Dodatočné CSS"
+
+#~ msgid ""
+#~ "Automatically show the banner in the visitor’s browser language when it is "
+#~ "one of the offered languages."
+#~ msgstr ""
+#~ "Automaticky zobraziť banner v jazyku prehliadača návštevníka, ak je tento "
+#~ "jazyk medzi ponúkanými."
+
+#~ msgid "Button icon"
+#~ msgstr "Ikona tlačidla"
+
+#~ msgid "Custom CSS"
+#~ msgstr "Vlastné CSS"
+
+#~ msgid ""
+#~ "Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
+#~ "selectors."
+#~ msgstr ""
+#~ "Voliteľné CSS pridané na koniec štýlov banneru. Použite selektory .lynbro-"
+#~ "cc."

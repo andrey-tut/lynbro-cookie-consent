@@ -58,6 +58,145 @@ function lynbro_cookie_consent_cookie_scope() {
 }
 
 /**
+ * Whether this post can be the declaration page: a published page. An
+ * attachment or a revision also reports "publish" (it inherits its parent's
+ * status), so the type is checked too.
+ *
+ * @param int $id Post ID.
+ * @return bool
+ */
+function lynbro_cookie_consent_is_declaration_candidate( $id ) {
+	$id = (int) $id;
+	return $id > 0 && 'page' === get_post_type( $id ) && 'publish' === get_post_status( $id );
+}
+
+/**
+ * A published page holding the declaration shortcode, found when the setting
+ * names none (or names something that is not a published page). The page at
+ * /cookies/ is preferred. Cached for an hour; 0 = none.
+ *
+ * @return int
+ */
+function lynbro_cookie_consent_detect_declaration_page() {
+	$cached = get_transient( 'lynbro_cc_decl_auto' );
+	if ( false !== $cached ) {
+		return (int) $cached;
+	}
+	$found = get_posts(
+		array(
+			'post_type'        => 'page',
+			'post_status'      => 'publish',
+			's'                => 'lynbro_cookie_declaration',
+			'posts_per_page'   => 20,
+			'orderby'          => 'ID',
+			'order'            => 'ASC',
+			'no_found_rows'    => true,
+			// phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.SuppressFilters_suppress_filters -- the page is looked up in every language (multilingual plugins filter queries by the current one).
+			'suppress_filters' => true,
+		)
+	);
+	$id = 0;
+	foreach ( $found as $post ) {
+		if ( false === strpos( (string) $post->post_content, '[lynbro_cookie_declaration' ) ) {
+			continue;
+		}
+		if ( ! $id || 'cookies' === $post->post_name ) {
+			$id = (int) $post->ID;
+		}
+		if ( 'cookies' === $post->post_name ) {
+			break;
+		}
+	}
+	set_transient( 'lynbro_cc_decl_auto', $id, HOUR_IN_SECONDS );
+	return $id;
+}
+
+/**
+ * Forget the detected declaration page when a page is saved or removed.
+ *
+ * @param int $post_id Post ID.
+ * @return void
+ */
+function lynbro_cookie_consent_forget_declaration_page( $post_id ) {
+	if ( 'page' === get_post_type( $post_id ) ) {
+		delete_transient( 'lynbro_cc_decl_auto' );
+	}
+}
+add_action( 'save_post', 'lynbro_cookie_consent_forget_declaration_page' );
+add_action( 'deleted_post', 'lynbro_cookie_consent_forget_declaration_page' );
+add_action( 'trashed_post', 'lynbro_cookie_consent_forget_declaration_page' );
+
+/**
+ * The declaration page in the site's default language: the setting when it
+ * names a published page, else the detected one (0 = none).
+ *
+ * @return int
+ */
+function lynbro_cookie_consent_declaration_page_id() {
+	$id = (int) lynbro_cookie_consent_get_option( 'declaration_page', 0 );
+	if ( lynbro_cookie_consent_is_declaration_candidate( $id ) ) {
+		return $id;
+	}
+	return lynbro_cookie_consent_detect_declaration_page();
+}
+
+/**
+ * Address of the cookie declaration page in the page's language ('' = none:
+ * the banner then uses the policy address setting).
+ *
+ * @return string
+ */
+function lynbro_cookie_consent_declaration_url() {
+	$id = lynbro_cookie_consent_declaration_page_id();
+	if ( $id && function_exists( 'lynbro_translate_get_post_translations' ) && function_exists( 'lynbro_translate_current_language' ) ) {
+		$translations = (array) lynbro_translate_get_post_translations( $id );
+		$lang         = (string) lynbro_translate_current_language();
+		if ( isset( $translations[ $lang ] ) && lynbro_cookie_consent_is_declaration_candidate( $translations[ $lang ] ) ) {
+			$id = (int) $translations[ $lang ];
+		}
+	}
+	$url = $id ? (string) get_permalink( $id ) : '';
+	/**
+	 * Address of the cookie declaration page.
+	 *
+	 * @param string $url Address ('' = none).
+	 */
+	return (string) apply_filters( 'lynbro_cookie_consent_declaration_url', $url );
+}
+
+/**
+ * An old address of the site's cookie page (setting declaration_aliases, e.g.
+ * /cookie-policy/ after it was merged into the declaration) forwards to the
+ * declaration in the visitor's language. Only when nothing else answers there.
+ *
+ * @return void
+ */
+function lynbro_cookie_consent_alias_redirect() {
+	if ( ! is_404() ) {
+		return;
+	}
+	$aliases = (array) lynbro_cookie_consent_get_option( 'declaration_aliases', array() );
+	if ( ! $aliases ) {
+		return;
+	}
+	$path = (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? esc_url_raw( wp_unslash( $_SERVER['REQUEST_URI'] ) ) : '', PHP_URL_PATH );
+	$base = rtrim( (string) wp_parse_url( home_url( '/' ), PHP_URL_PATH ), '/' );
+	if ( '' !== $base && 0 === strpos( $path, $base . '/' ) ) {
+		$path = substr( $path, strlen( $base ) );
+	}
+	$path = '/' . strtolower( trim( $path, '/' ) ) . '/';
+	if ( ! in_array( $path, lynbro_cookie_consent_clean_paths( $aliases ), true ) ) {
+		return;
+	}
+	$target = lynbro_cookie_consent_declaration_url();
+	if ( '' !== $target && false === strpos( $target, $path ) ) {
+		wp_safe_redirect( $target, 301, 'Lynbro Cookie Consent' );
+		exit;
+	}
+}
+add_action( 'template_redirect', 'lynbro_cookie_consent_alias_redirect', 1 );
+
+/**
  * Decide whether the banner should be loaded for the current request.
  *
  * @return bool
@@ -137,6 +276,14 @@ function lynbro_cookie_consent_frontend_config() {
 		// WP Consent API bridge.
 		'wpConsentApi'    => ! empty( $options['wp_consent_api'] ),
 		'wpcaMap'         => function_exists( 'lynbro_cookie_consent_wpca_category_map' ) ? lynbro_cookie_consent_wpca_category_map() : array(),
+		// Auto mode with nothing that needs consent: no banner; the cookie links
+		// on the page lead to the declaration instead of opening the settings.
+		'noBanner'        => ! lynbro_cookie_consent_banner_needed(),
+		'declarationUrl'  => lynbro_cookie_consent_declaration_url(),
+		// "Site" look on a theme without our colour presets: sample the page.
+		'sampleLook'      => 'site' === lynbro_cookie_consent_effective_theme( $options ) && ! lynbro_cookie_consent_theme_has_tokens(),
+		// Preview (?lynbro_cc_preview, test sites and admins only): shown always, nothing stored.
+		'preview'         => lynbro_cookie_consent_preview_active(),
 		// Page language (cache-safe: tied to the URL via get_locale / multilingual plugins).
 		'lang'            => function_exists( 'lynbro_cookie_consent_current_locale' ) ? lynbro_cookie_consent_current_locale() : ( function_exists( 'determine_locale' ) ? determine_locale() : get_locale() ),
 		// The page language comes from a multilingual plugin (URL): it wins over the
@@ -314,6 +461,25 @@ function lynbro_cookie_consent_enqueue_assets() {
 add_action( 'wp_enqueue_scripts', 'lynbro_cookie_consent_enqueue_assets' );
 
 /**
+ * Detection found a tracker or an embed while this page was being built (auto mode):
+ * the banner configuration was attached before that, so attach it again, as long as
+ * banner.js (in the footer) has not been printed yet. Without this the page that
+ * first meets a tag shows the old text ("our statistics are cookie-free") under a
+ * blocked statistics tag.
+ *
+ * @return void
+ */
+function lynbro_cookie_consent_refresh_config() {
+	$scripts = wp_scripts();
+	if ( is_admin() || ! wp_script_is( 'lynbro-cookie-consent', 'enqueued' ) || in_array( 'lynbro-cookie-consent', (array) $scripts->done, true ) ) {
+		return;
+	}
+	$scripts->add_data( 'lynbro-cookie-consent', 'data', '' );
+	wp_localize_script( 'lynbro-cookie-consent', 'lynbroCookieConsentConfig', lynbro_cookie_consent_frontend_config() );
+}
+add_action( 'lynbro_cookie_consent_detected_changed', 'lynbro_cookie_consent_refresh_config' );
+
+/**
  * The banner stylesheet, enqueued late so WordPress prints it in the footer
  * (print_late_styles), with the colour variables after it.
  *
@@ -373,6 +539,33 @@ function lynbro_cookie_consent_build_inline_css() {
 	$offset = (int) $options['banner_offset'];
 	$geometry .= sprintf( '--lynbro-cc-offset:%dpx;', $offset );
 
+	// Font and button corners (0.6.0). Later in the same rule than the "site"
+	// scheme's values, so an explicit choice wins over the theme's.
+	$fonts = array(
+		'system'        => 'system-ui,-apple-system,"Segoe UI",Roboto,sans-serif',
+		// Without these presets: the fonts banner.js sampled from the page.
+		'theme-body'    => 'var(--wp--preset--font-family--body,var(--lynbro-cc-s-font,inherit))',
+		'theme-heading' => 'var(--wp--preset--font-family--display,var(--wp--preset--font-family--heading,var(--lynbro-cc-s-font-display,inherit)))',
+	);
+	if ( 'site' === lynbro_cookie_consent_effective_theme( $options ) && ! lynbro_cookie_consent_theme_has_tokens() ) {
+		// The page is sampled (no presets, or a folio site whose presets do not describe every page): "the theme's
+		// font" is the font the page really shows; the presets are only the fallback until banner.js has sampled.
+		$fonts['theme-body']    = 'var(--lynbro-cc-s-font,var(--wp--preset--font-family--body,inherit))';
+		$fonts['theme-heading'] = 'var(--lynbro-cc-s-font-display,var(--wp--preset--font-family--display,var(--wp--preset--font-family--heading,inherit)))';
+	}
+	$font = (string) ( $options['font'] ?? 'inherit' );
+	if ( isset( $fonts[ $font ] ) ) {
+		$geometry .= '--lynbro-cc-font:' . $fonts[ $font ] . ';--lynbro-cc-font-display:' . $fonts[ $font ] . ';';
+	}
+	$font_heading = (string) ( $options['font_heading'] ?? 'inherit' );
+	if ( isset( $fonts[ $font_heading ] ) ) {
+		$geometry .= '--lynbro-cc-font-display:' . $fonts[ $font_heading ] . ';';
+	}
+	$geometry .= sprintf( '--lynbro-cc-edge-width:%dpx;', max( 1, min( 8, (int) ( $options['edge_width'] ?? 2 ) ) ) );
+	if ( (int) ( $options['button_radius'] ?? -1 ) >= 0 ) {
+		$geometry .= sprintf( '--lynbro-cc-btn-radius:%dpx;', (int) $options['button_radius'] );
+	}
+
 	if ( (int) $options['banner_max_width'] > 0 ) {
 		$geometry .= sprintf( '--lynbro-cc-max-width:%dpx;', (int) $options['banner_max_width'] );
 		$geometry .= sprintf( '--lynbro-cc-modal-width:%dpx;', (int) $options['banner_max_width'] );
@@ -391,6 +584,24 @@ function lynbro_cookie_consent_build_inline_css() {
 
 	$theme = lynbro_cookie_consent_effective_theme( $options );
 	$css   = '';
+
+	if ( 'site' === $theme && ! lynbro_cookie_consent_theme_has_tokens() ) {
+		// The theme has no surface/contrast/accent presets (classic themes, Twenty
+		// Twenty-Five, most third-party block themes): banner.js samples the page's
+		// own background, text, fonts and primary button into --lynbro-cc-s-* (and
+		// again when the colour scheme changes). Saved colours until then.
+		$site = sprintf(
+			'--lynbro-cc-bg:var(--lynbro-cc-s-bg,%1$s);--lynbro-cc-text:var(--lynbro-cc-s-text,%2$s);--lynbro-cc-accept:var(--lynbro-cc-s-accent,%3$s);--lynbro-cc-reject:var(--lynbro-cc-s-accent,%3$s);--lynbro-cc-btn-text:var(--lynbro-cc-s-accent-text,%4$s);--lynbro-cc-link:var(--lynbro-cc-s-link,%3$s);--lynbro-cc-focus:var(--lynbro-cc-s-accent,%3$s);--lynbro-cc-border:var(--lynbro-cc-s-border,transparent);--lynbro-cc-muted:var(--lynbro-cc-s-text,%2$s);--lynbro-cc-font:var(--lynbro-cc-s-font,inherit);--lynbro-cc-font-display:var(--lynbro-cc-s-font-display,var(--lynbro-cc-s-font,inherit));--lynbro-cc-btn-radius:var(--lynbro-cc-s-radius,8px);',
+			esc_attr( $options['color_bg'] ),
+			esc_attr( $options['color_text'] ),
+			esc_attr( $options['color_accept'] ),
+			esc_attr( $options['color_btn_text'] )
+		);
+		if ( (int) $options['banner_radius'] <= 0 ) {
+			$site .= '--lynbro-cc-radius:var(--lynbro-cc-s-radius-lg,12px);';
+		}
+		return ':root{' . $site . $geometry . '}';
+	}
 
 	if ( 'site' === $theme ) {
 		// Follow the site's design tokens (theme.json presets: plugins CLAUDE.md
@@ -521,8 +732,8 @@ add_action( 'wp_enqueue_scripts', 'lynbro_cookie_consent_register_cache_exclusio
  * @return void
  */
 function lynbro_cookie_consent_render_banner() {
-	if ( ! lynbro_cookie_consent_should_show() ) {
-		return;
+	if ( ! lynbro_cookie_consent_should_show() || ! lynbro_cookie_consent_banner_needed() ) {
+		return; // Auto mode with nothing that needs consent: no banner at all.
 	}
 
 	$options    = lynbro_cookie_consent_get_options();
@@ -530,7 +741,13 @@ function lynbro_cookie_consent_render_banner() {
 	$enabled    = (array) $options['categories'];
 	$position   = $options['position'];
 	$mode       = lynbro_cookie_consent_resolve_mode();
-	$policy_url = $options['policy_url'];
+	// One cookie page per site: "Read more" goes to the declaration (in the page's
+	// language) when the site has one, like the footer link; the policy address
+	// setting is the fallback.
+	$policy_url = lynbro_cookie_consent_declaration_url();
+	if ( '' === $policy_url ) {
+		$policy_url = $options['policy_url'];
+	}
 
 	$title       = lynbro_cookie_consent_get_title();
 	$description = lynbro_cookie_consent_get_description();
@@ -558,6 +775,8 @@ function lynbro_cookie_consent_render_banner() {
 	);
 
 	$is_modal = ( 'center-modal' === $args['position'] );
+	// Box only from this screen width (px); narrower screens get the bar.
+	$box_from = 'box' === $args['position'] ? min( 2000, absint( $options['box_from'] ?? 0 ) ) : 0;
 
 	$wrapper_class  = 'lynbro-cc lynbro-cc--' . sanitize_html_class( $args['position'] );
 	$wrapper_class .= ' lynbro-cc--mode-' . sanitize_html_class( $args['mode'] );
@@ -568,11 +787,15 @@ function lynbro_cookie_consent_render_banner() {
 	if ( is_rtl() ) {
 		$wrapper_class .= ' lynbro-cc--rtl';
 	}
+	if ( ! empty( $options['mobile_compact'] ) ) {
+		$wrapper_class .= ' lynbro-cc--compact';
+	}
+	$wrapper_class .= ' lynbro-cc--edge-' . sanitize_html_class( (string) ( $options['edge'] ?? 'shadow' ) );
 
 	ob_start();
 	?>
-	<div id="lynbro-cc-root" class="<?php echo esc_attr( $wrapper_class ); ?>" hidden>
-		<div class="lynbro-cc__dialog" role="dialog" aria-modal="<?php echo $is_modal ? 'true' : 'false'; ?>"
+	<div id="lynbro-cc-root" class="<?php echo esc_attr( $wrapper_class ); ?>"<?php echo $box_from ? ' data-lynbro-cc-box-from="' . esc_attr( (string) $box_from ) . '"' : ''; ?> hidden>
+		<div class="lynbro-cc__dialog" role="dialog" tabindex="-1" aria-modal="<?php echo $is_modal ? 'true' : 'false'; ?>"
 			aria-labelledby="lynbro-cc-title" aria-describedby="lynbro-cc-desc">
 
 			<div class="lynbro-cc__body">
@@ -675,7 +898,7 @@ add_action( 'wp_footer', 'lynbro_cookie_consent_render_banner' );
  * @return void
  */
 function lynbro_cookie_consent_render_float_button() {
-	if ( ! lynbro_cookie_consent_should_show() ) {
+	if ( ! lynbro_cookie_consent_should_show() || ! lynbro_cookie_consent_banner_needed() ) {
 		return;
 	}
 	$options = lynbro_cookie_consent_get_options();
@@ -752,6 +975,42 @@ function lynbro_cookie_consent_effective_theme( $options ) {
 	 * @param array  $options Banner options.
 	 */
 	return (string) apply_filters( 'lynbro_cookie_consent_effective_theme', $theme, $options );
+}
+
+/**
+ * Whether the active theme defines the colour presets the "site" look reads
+ * (surface, contrast, accent — Lynbro themes do). Without them banner.js
+ * samples the page's own colours and fonts instead.
+ *
+ * @return bool
+ */
+function lynbro_cookie_consent_theme_has_tokens() {
+	static $has = null;
+	if ( null === $has ) {
+		$slugs = array();
+		if ( function_exists( 'wp_get_global_settings' ) ) {
+			foreach ( (array) wp_get_global_settings( array( 'color', 'palette' ) ) as $origin ) {
+				foreach ( (array) $origin as $color ) {
+					if ( is_array( $color ) && isset( $color['slug'] ) ) {
+						$slugs[] = (string) $color['slug'];
+					}
+				}
+			}
+		}
+		$has = ! array_diff( array( 'surface', 'contrast', 'accent' ), $slugs );
+		// A folio site on Lynbro Direction (a person's own site, first andrii.dk): its pages carry their own look
+		// (dark app pages next to light text pages), which one set of presets cannot describe. Sample each page.
+		if ( $has && function_exists( 'lynbro_direction_is_folio' ) && lynbro_direction_is_folio() ) {
+			$has = false;
+		}
+		/**
+		 * Whether the "site" look can use the theme's colour presets.
+		 *
+		 * @param bool $has True when surface, contrast and accent exist.
+		 */
+		$has = (bool) apply_filters( 'lynbro_cookie_consent_theme_has_tokens', $has );
+	}
+	return $has;
 }
 
 /**

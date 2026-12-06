@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Lynbro Cookie Consent 0.4.0\n"
-"Report-Msgid-Bugs-To: https://plugins-wp.lynbro.dk/lynbro-cookie-consent\n"
-"POT-Creation-Date: 2026-06-03T00:00:00+00:00\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lynbro-cookie-consent\n"
+"POT-Creation-Date: 2026-12-01T07:35:39+00:00\n"
 "PO-Revision-Date: 2026-06-03 00:00+0000\n"
 "Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
 "Language-Team: Lynbro <support@lynbro.dk>\n"
@@ -17,522 +17,41 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Domain: lynbro-cookie-consent\n"
 
-#. translators: %s: number of seconds, e.g. 4.2.
-msgid "%s seconds (from banner shown to the visitor’s choice)."
-msgstr ""
-"%s saniye (bannerın ziyaretçiye gösterilmesinden ziyaretçinin seçimini "
-"yapmasına kadar)."
+#. Plugin Name of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro Cookie Consent"
+msgstr "Lynbro Çerez Onayı"
 
+#. Plugin URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
+msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
+
+#. Description of the plugin
+#: lynbro-cookie-consent.php
 msgid ""
-"A small icon-only button that lets visitors reopen the cookie settings after"
-" they have made a choice. It is automatically hidden while the banner or "
-"preferences dialog is open."
+"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
+" and Google Consent Mode v2 ready, with no pageview limits."
 msgstr ""
-"Ziyaretçilerin seçim yaptıktan sonra çerez ayarlarını yeniden açmasını "
-"sağlayan, yalnızca simgeden oluşan küçük bir düğme. Banner veya tercihler "
-"iletişim kutusu açıkken otomatik olarak gizlenir."
+"Ücretsiz, çok dilli, tamamen özelleştirilebilir çerez onay banner'ı — "
+"GDPR/ePrivacy ve Google Consent Mode v2 uyumlu, sayfa görüntüleme sınırı "
+"yok."
 
-msgid "About"
-msgstr "Hakkında"
+#. Author of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro"
+msgstr "Lynbro"
 
+#. Author URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/about-tab.php:28
 msgid "About Lynbro Cookie Consent"
 msgstr "Lynbro Cookie Consent hakkında"
 
-msgid "Accept all"
-msgstr "Tümünü kabul et"
-
-msgid "Accept button"
-msgstr "Kabul et düğmesi"
-
-msgid "Accept rate"
-msgstr "Kabul oranı"
-
-msgid "Accessible label"
-msgstr "Erişilebilirlik etiketi"
-
-msgid "Add a custom language"
-msgstr "Özel bir dil ekle"
-
-msgid ""
-"Add a small language dropdown to the banner so visitors can switch language "
-"manually (their choice is remembered)."
-msgstr ""
-"Banner'a küçük bir dil açılır menüsü ekleyin; böylece ziyaretçiler dili elle"
-" değiştirebilir (seçimleri hatırlanır)."
-
-msgid "Add your privacy policy link"
-msgstr "Gizlilik politikası bağlantınızı ekleyin"
-
-msgid "Additional CSS"
-msgstr "Ek CSS"
-
-msgid ""
-"Allow the website to remember choices you make (such as language or region) "
-"to provide enhanced, personalized features."
-msgstr ""
-"Web sitesinin, gelişmiş ve kişiselleştirilmiş özellikler sunmak için "
-"yaptığınız tercihleri (dil veya bölge gibi) hatırlamasına izin verin."
-
-msgid "Already downloaded on demand:"
-msgstr "İstek üzerine zaten indirildi:"
-
-msgid "Always allow %s"
-msgstr "Her zaman %s için izin ver"
-
-msgid "Always on"
-msgstr "Her zaman açık"
-
-msgid "Android"
-msgstr "Android"
-
-msgid "Anonymous statistics"
-msgstr "Anonim istatistikler"
-
-msgid "Auto (follow visitor’s system)"
-msgstr "Otomatik (ziyaretçinin sistemine göre)"
-
-msgid "Auto by region"
-msgstr "Bölgeye göre otomatik"
-
-msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
-msgstr ""
-"Bölgeye göre otomatik (AB'de açık rıza, ABD'de vazgeçme, diğerlerinde seçime"
-" göre)"
-
-msgid ""
-"Auto uses the light colors by default and the dark colors when the visitor’s"
-" device prefers a dark color scheme."
-msgstr ""
-"Otomatik, varsayılan olarak açık renkleri kullanır; ziyaretçinin cihazı koyu"
-" renk düzenini tercih ederse koyu renkleri kullanır."
-
-msgid "Auto-block trackers"
-msgstr "İzleyicileri otomatik engelle"
-
-msgid "Auto-detect visitor language"
-msgstr "Ziyaretçi dilini otomatik algıla"
-
-msgid "Automatic tracker blocking"
-msgstr "Otomatik izleyici engelleme"
-
-msgid ""
-"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
-"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
-msgstr ""
-"İlgili kategoriye izin verilene kadar bilinen üçüncü taraf izleyicileri "
-"(Google Analytics, GTM, Meta Pixel, Hotjar, Clarity ve daha fazlası) "
-"otomatik olarak engelleyin."
-
-msgid ""
-"Automatically show the banner in the visitor’s browser language when it is "
-"one of the offered languages."
-msgstr ""
-"Sunulan dillerden biri olduğunda banner'ı ziyaretçinin tarayıcı dilinde "
-"otomatik olarak gösterin."
-
-msgid "Average time to decision"
-msgstr "Karar vermeye kadar geçen ortalama süre"
-
-msgid "Background color"
-msgstr "Arka plan rengi"
-
-msgid "Banner background"
-msgstr "Banner arka planı"
-
-msgid "Banner description"
-msgstr "Banner açıklaması"
-
-msgid "Banner max width (px)"
-msgstr "Banner maksimum genişliği (px)"
-
-msgid "Banner shown"
-msgstr "Banner gösterildi"
-
-msgid "Banner text on background"
-msgstr "Arka plan üzerindeki banner metni"
-
-msgid "Banner title"
-msgstr "Banner başlığı"
-
-msgid ""
-"Base z-index for the banner, overlay, modal and floating button. Increase it"
-" if another element covers the banner; lower it if the banner covers "
-"something it should not."
-msgstr ""
-"Banner, kaplama, modal pencere ve kayan düğme için temel z-index değeri. "
-"Başka bir öğe banner'ı kaplıyorsa artırın; banner kaplamaması gereken bir "
-"şeyi kaplıyorsa azaltın."
-
-msgid ""
-"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
-"translated default."
-msgstr ""
-"Temel HTML'ye izin verilir: bağlantılar, kalın, italik, satır sonları. "
-"Çevrilmiş varsayılan metin için boş bırakın."
-
-msgid "Benchmark sharing"
-msgstr "Karşılaştırma paylaşımı"
-
-msgid ""
-"Benchmark sharing is on. Your first comparison will appear here after the "
-"weekly report has run."
-msgstr ""
-"Karşılaştırma paylaşımı açık. Haftalık rapor çalıştırıldıktan sonra ilk "
-"karşılaştırmanız burada görünecek."
-
-msgid ""
-"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
-"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
-"\"allow\" button."
-msgstr ""
-"Gömülü içeriği (YouTube, Vimeo, Google Haritalar, sosyal medya "
-"yerleştirmeleri, reCAPTCHA ve daha fazlası) rıza verilene kadar engelleyin "
-"ve \"izin ver\" düğmeli düzenli bir yer tutucu gösterin."
-
-msgid "Blocking & Embeds"
-msgstr "Engelleme ve gömülü içerikler"
-
-msgid "Bottom bar"
-msgstr "Alt çubuk"
-
-msgid "Bottom left"
-msgstr "Sol alt"
-
-msgid "Bottom right"
-msgstr "Sağ alt"
-
-msgid "Box corner"
-msgstr "Köşe kutusu"
-
-msgid "Browser languages"
-msgstr "Tarayıcı dilleri"
-
-msgid "Button icon"
-msgstr "Düğme simgesi"
-
-msgid "Button text"
-msgstr "Düğme metni"
-
-msgid "Button text on Accept button"
-msgstr "Kabul düğmesindeki metin"
-
-msgid "Button text on Reject button"
-msgstr "Reddet düğmesindeki metin"
-
-msgid "CCPA / CPRA opt-out link"
-msgstr "CCPA / CPRA vazgeçme bağlantısı"
-
-msgid "Categories"
-msgstr "Kategoriler"
-
-msgid "Category"
-msgstr "Kategori"
-
-msgid "Category “%s” — description"
-msgstr "Kategori “%s” — açıklama"
-
-msgid "Category “%s” — name"
-msgstr "Kategori “%s” — ad"
-
-msgid "Center modal (with overlay)"
-msgstr "Ortalanmış modal (kaplama ile)"
-
-msgid "Choose language"
-msgstr "Dil seçin"
-
-msgid ""
-"Collect anonymous statistics (how many visitors accept, reject or open "
-"preferences). Fully aggregated and cookieless — no IP address or personal "
-"data is stored. Shown in the Statistics tab."
-msgstr ""
-"Anonim istatistikleri toplayın (kaç ziyaretçinin kabul ettiğini, "
-"reddettiğini veya tercihleri açtığını). Tamamen toplulaştırılmış ve "
-"çerezsizdir — IP adresi veya kişisel veri saklanmaz. İstatistikler "
-"sekmesinde gösterilir."
-
-msgid ""
-"Comma-separated page/post IDs where the banner should not be shown (e.g. "
-"landing pages)."
-msgstr ""
-"Banner'ın gösterilmemesi gereken sayfa/yazı ID'lerini virgülle ayırarak "
-"girin (örn. açılış sayfaları)."
-
-msgid ""
-"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
-"plugin helps with compliance but does not constitute legal advice."
-msgstr ""
-"GDPR/ePrivacy ve Google Consent Mode v2 çerez banner'ınızı yapılandırın. Bu "
-"eklenti uyumluluğa yardımcı olur ancak hukuki tavsiye niteliği taşımaz."
-
-msgid "Consent Log"
-msgstr "Onay kaydı"
-
-msgid "Consent Mode"
-msgstr "Consent Mode"
-
-msgid "Consent Mode v2"
-msgstr "Consent Mode v2"
-
-msgid "Consent logging is disabled."
-msgstr "Onay kaydı devre dışı."
-
-msgid "Consent mode"
-msgstr "Onay modu"
-
-msgid "Content from %s is blocked"
-msgstr "%s kaynağından gelen içerik engellendi"
-
-msgid "Cookie Consent"
-msgstr "Çerez onayı"
-
-msgid "Cookie settings"
-msgstr "Çerez ayarları"
-
-msgid "Corner radius (px)"
-msgstr "Köşe yarıçapı (px)"
-
-msgid "Custom CSS"
-msgstr "Özel CSS"
-
-msgid "Dark"
-msgstr "Koyu"
-
-msgid "Dark colors"
-msgstr "Koyu renkler"
-
-msgid "Date (UTC)"
-msgstr "Tarih (UTC)"
-
-msgid "Design"
-msgstr "Tasarım"
-
-msgid "Desktop"
-msgstr "Masaüstü"
-
-msgid "Devices"
-msgstr "Cihazlar"
-
-msgid "Do Not Sell or Share My Personal Information"
-msgstr "Kişisel bilgilerimi satmayın veya paylaşmayın"
-
-msgid "Download all settings as a JSON file to reuse on another site."
-msgstr ""
-"Tüm ayarları başka bir sitede yeniden kullanmak için bir JSON dosyası olarak"
-" indirin."
-
-msgid "Edge offset (px)"
-msgstr "Kenardan uzaklık (px)"
-
-msgid "Edit texts per language"
-msgstr "Metinleri dile göre düzenleyin"
-
-msgid "Embed consent category"
-msgstr "Gömülü içerik onay kategorisi"
-
-msgid "Embed placeholders"
-msgstr "Gömülü içerik yer tutucuları"
-
-msgid ""
-"Embeds are unblocked when the visitor grants this category (or clicks "
-"\"allow\" on the placeholder)."
-msgstr ""
-"Gömülü içeriklerin engeli, ziyaretçi bu kategoriye onay verdiğinde (veya yer"
-" tutucudaki \"izin ver\" seçeneğine tıkladığında) kaldırılır."
-
-msgid "Enable Google Consent Mode v2 signals"
-msgstr "Google Consent Mode v2 sinyallerini etkinleştir"
-
-msgid "Enable this category"
-msgstr "Bu kategoriyi etkinleştir"
-
-msgid "Engagement (last 30 days)"
-msgstr "Etkileşim (son 30 gün)"
-
-msgid ""
-"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
-"owners find it. No pressure — only if you have a minute."
-msgstr ""
-"Lynbro Cookie Consent hoşunuza gidiyor mu? Kısa ve dürüst bir değerlendirme,"
-" diğer site sahiplerinin eklentiyi bulmasına yardımcı olur. Elbette zorunlu "
-"değil — yalnızca bir dakikanız varsa."
-
-msgid ""
-"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
-"that is not bundled. After saving, fill in its texts below."
-msgstr ""
-"Pakete dahil olmayan bir dil sunmak için bir WordPress yerel ayar kodu girin"
-" (örneğin pt_PT veya ca). Kaydettikten sonra metinlerini aşağıda doldurun."
-
-msgid "Exclude pages/posts"
-msgstr "Sayfaları/yazıları hariç tut"
-
-msgid "Export CSV"
-msgstr "CSV olarak dışa aktar"
-
-msgid "Export settings"
-msgstr "Ayarları dışa aktar"
-
-msgid "Export settings (JSON)"
-msgstr "Ayarları dışa aktar (JSON)"
-
-msgid "Feedback"
-msgstr "Geri bildirim"
-
-msgid "Feedback on this plugin"
-msgstr "Bu eklenti hakkında geri bildirim"
-
-msgid "Floating box (corner)"
-msgstr "Kayan kutu (köşe)"
-
-msgid "Floating settings button"
-msgstr "Kayan ayarlar düğmesi"
-
-msgid "Gap from the screen edges for the floating box layout."
-msgstr "Kayan kutu yerleşimi için ekran kenarlarından bırakılacak boşluk."
-
-msgid "General"
-msgstr "Genel"
-
-msgid "Get support"
-msgstr "Destek alın"
-
-msgid "Global Privacy Control (GPC)"
-msgstr "Global Privacy Control (GPC)"
-
-msgid "Good contrast (%s:1) — meets WCAG AA."
-msgstr "İyi kontrast (%s:1) — WCAG AA'yı karşılar."
-
-msgid "Google Consent Mode v2"
-msgstr "Google Consent Mode v2"
-
-msgid ""
-"Have an idea, a problem or a request? Send it straight to the developers. "
-"This is entirely optional and only sent when you click Send."
-msgstr ""
-"Bir fikriniz, sorununuz ya da isteğiniz mi var? Doğrudan geliştiricilere "
-"gönderin. Bu tamamen isteğe bağlıdır ve yalnızca Gönder'e tıkladığınızda "
-"iletilir."
-
-msgid ""
-"Help us understand how visitors interact with the website by collecting and "
-"reporting information anonymously."
-msgstr ""
-"Bilgileri anonim olarak toplayıp raporlayarak ziyaretçilerin web sitesiyle "
-"nasıl etkileşim kurduğunu anlamamıza yardımcı olun."
-
-msgid ""
-"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
-"visitors with GPC are automatically opted out and shown a visible "
-"confirmation (required by California from 2026)."
-msgstr ""
-"Tarayıcının Global Privacy Control sinyaline uyun. Vazgeçme (US/CCPA) "
-"modunda, GPC sinyaline sahip ziyaretçiler otomatik olarak vazgeçmiş sayılır "
-"ve görünür bir onay gösterilir (2026'dan itibaren Kaliforniya'da zorunlu)."
-
-msgid "Horizontal"
-msgstr "Yatay"
-
-msgid "How you compare"
-msgstr "Karşılaştırma durumunuz"
-
-msgid "Icon"
-msgstr "Simge"
-
-msgid "Icon color"
-msgstr "Simge rengi"
-
-msgid "Idea for a new feature or plugin"
-msgstr "Yeni bir özellik veya eklenti için fikir"
-
-msgid "Import settings"
-msgstr "Ayarları içe aktar"
-
-msgid "Importing overwrites your current settings."
-msgstr "İçe aktarma, mevcut ayarlarınızın üzerine yazar."
-
-msgid ""
-"Increase this number whenever your cookie policy changes. Visitors will be "
-"asked to consent again."
-msgstr ""
-"Çerez politikanız değiştiğinde bu sayıyı artırın. Ziyaretçilerden yeniden "
-"rıza göstermeleri istenir."
-
-msgid "Installed version"
-msgstr "Yüklü sürüm"
-
-msgid "Invalid security token."
-msgstr "Geçersiz güvenlik belirteci."
-
-msgid ""
-"It works out of the box with GDPR-ready defaults — an equal Reject button "
-"and non-essential cookies blocked until consent."
-msgstr ""
-"Ek bir ayar gerektirmeden GDPR'ye hazır varsayılanlarla çalışır — eşit "
-"ağırlıkta bir Reddet düğmesi ve rıza verilene kadar engellenen zorunlu "
-"olmayan çerezler."
-
-msgid "Language"
-msgstr "Dil"
-
-msgid "Language downloaded and activated."
-msgstr "Dil indirildi ve etkinleştirildi."
-
-msgid "Language settings saved."
-msgstr "Dil ayarları kaydedildi."
-
-msgid "Language switches"
-msgstr "Dil değişimleri"
-
-msgid "Languages"
-msgstr "Diller"
-
-msgid "Last 30 days"
-msgstr "Son 30 gün"
-
-msgid "Last 365 days"
-msgstr "Son 365 gün"
-
-msgid "Last 7 days"
-msgstr "Son 7 gün"
-
-msgid "Leave a review"
-msgstr "Bir inceleme bırakın"
-
-msgid "Leave empty to use the Accept button color."
-msgstr "Kabul düğmesi rengini kullanmak için boş bırakın."
-
-msgid "Leave empty to use the Button text color."
-msgstr "Düğme metni rengini kullanmak için boş bırakın."
-
-msgid "Leave empty to use the translated default."
-msgstr "Çevrilmiş varsayılanı kullanmak için boş bırakın."
-
-msgid "Legal mode"
-msgstr "Yasal mod"
-
-msgid "Light"
-msgstr "Açık"
-
-msgid "Light colors"
-msgstr "Açık renkler"
-
-msgid "Linux"
-msgstr "Linux"
-
-msgid "Live preview (updates as you change Design and General settings):"
-msgstr ""
-"Canlı önizleme (Tasarım ve Genel ayarlarını değiştirdikçe güncellenir):"
-
-msgid "Load content from %s"
-msgstr "İçeriği %s üzerinden yükle"
-
-msgid "Local consent log"
-msgstr "Yerel rıza günlüğü"
-
-msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
-msgstr ""
-"Düşük kontrast (%s:1). WCAG AA'yı karşılamak için en az 4.5:1 hedefleyin."
-
+#: admin/about-tab.php:30
 msgid ""
 "Lynbro Cookie Consent is a free, privacy-first cookie banner built by "
 "Lynbro. Our goal is a beautiful, genuinely multilingual, GDPR/ePrivacy-ready"
@@ -545,384 +64,107 @@ msgstr ""
 "banner sunmak — sayfa görüntüleme sınırı olmadan, temel özelliklerde ödeme "
 "duvarı olmadan ve ön yüzde izleme olmadan."
 
-msgid "Manage opened"
-msgstr "Tercih yönetimi açıldı"
+#: admin/about-tab.php:35 includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Lynbro'yu ziyaret edin"
 
-msgid "Manage preferences"
-msgstr "Tercihleri yönet"
-
-msgid "Manage-preferences button"
-msgstr "Tercihleri yönet düğmesi"
-
-msgid "Marketing"
-msgstr "Pazarlama"
-
-msgid ""
-"Maximum width of the floating box and center modal. Set 0 to use the "
-"default."
-msgstr ""
-"Kayan kutunun ve ortalanmış modalın maksimum genişliği. Varsayılanı "
-"kullanmak için 0 olarak ayarlayın."
-
-msgid "Message"
-msgstr "Mesaj"
-
-msgid "Method"
-msgstr "Yöntem"
-
-msgid "Mobile"
-msgstr "Mobil"
-
-msgid "Necessary"
-msgstr "Zorunlu"
-
-msgid ""
-"Necessary cookies are always active and cannot be disabled. Choose which "
-"optional categories visitors can control."
-msgstr ""
-"Zorunlu çerezler her zaman etkindir ve devre dışı bırakılamaz. "
-"Ziyaretçilerin hangi isteğe bağlı kategorileri kontrol edebileceğini seçin."
-
-msgid ""
-"Need a language that is not bundled? Request it and we will generate it for "
-"your site. The translation file is stored in your uploads folder (never "
-"overwritten on update) and activated automatically."
-msgstr ""
-"Paketle birlikte gelmeyen bir dile mi ihtiyacınız var? İsteyin, siteniz için"
-" oluşturalım. Çeviri dosyası uploads klasörünüzde saklanır (güncelleme "
-"sırasında asla üzerine yazılmaz) ve otomatik olarak etkinleştirilir."
-
-msgid "No consent records yet."
-msgstr "Henüz rıza kaydı yok."
-
-msgid "No data yet."
-msgstr "Henüz veri yok."
-
-msgid "No file was uploaded."
-msgstr "Hiçbir dosya yüklenmedi."
-
-msgid "No thanks, don’t show this again"
-msgstr "Hayır, teşekkürler, bunu bir daha göstermeyin"
-
-msgid "Notice only"
-msgstr "Yalnızca bildirim"
-
-msgid "Off"
-msgstr "Kapalı"
-
-msgid "Offered languages"
-msgstr "Sunulan diller"
-
-msgid "Offset from corner (px)"
-msgstr "Köşeden uzaklık (px)"
-
-msgid "On"
-msgstr "Açık"
-
-msgid "Once Weekly"
-msgstr "Haftada bir kez"
-
-msgid "Only if you would like a reply. Leave empty to send anonymously."
-msgstr ""
-"Yalnızca yanıt almak istiyorsanız doldurun. Anonim göndermek için boş "
-"bırakın."
-
-msgid "Opacity"
-msgstr "Opaklık"
-
-msgid "Operating systems"
-msgstr "İşletim sistemleri"
-
-msgid "Opt-in everywhere"
-msgstr "Her yerde açık rıza"
-
-msgid "Opt-in everywhere (GDPR — safest)"
-msgstr "Her yerde açık rıza (GDPR — en güvenli)"
-
-msgid "Opt-out everywhere"
-msgstr "Her yerde vazgeçme"
-
-msgid "Opt-out everywhere (CCPA style)"
-msgstr "Her yerde vazgeçme (CCPA tarzı)"
-
-msgid ""
-"Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
-"selectors."
-msgstr ""
-"Banner stil sayfasına eklenecek isteğe bağlı CSS. .lynbro-cc seçicilerini "
-"hedefleyin."
-
-msgid "Other"
-msgstr "Diğer"
-
-msgid ""
-"Override any banner text for a specific language. Leave a field empty to use"
-" the bundled translation (or the English default). Priority: your override →"
-" bundled translation → default."
-msgstr ""
-"Belirli bir dil için banner metinlerini geçersiz kılın. Yerleşik çeviriyi "
-"(veya varsayılan İngilizce metni) kullanmak için alanı boş bırakın. Öncelik:"
-" özel metniniz → yerleşik çeviri → varsayılan."
-
-msgid "Overview"
-msgstr "Genel bakış"
-
-msgid "Period"
-msgstr "Dönem"
-
-msgid "Please choose a valid language code."
-msgstr "Lütfen geçerli bir dil kodu seçin."
-
-msgid "Please enter a message before sending."
-msgstr "Lütfen göndermeden önce bir mesaj girin."
-
-msgid "Please upload a .json settings file."
-msgstr "Lütfen bir .json ayar dosyası yükleyin."
-
+#: admin/about-tab.php:38
 msgid "Plugin home page"
 msgstr "Eklenti ana sayfası"
 
-msgid "Policy URL"
-msgstr "Politika URL’si"
+#: admin/about-tab.php:41
+msgid "Get support"
+msgstr "Destek alın"
 
-msgid "Policy version"
-msgstr "Politika sürümü"
+#: admin/about-tab.php:44
+msgid "Leave a review"
+msgstr "Bir inceleme bırakın"
 
-msgid "Position"
-msgstr "Konum"
+#: admin/about-tab.php:48
+msgid "Version & updates"
+msgstr "Sürüm ve güncellemeler"
 
-msgid "Preferences"
-msgstr "Tercihler"
+#: admin/about-tab.php:51
+msgid "Installed version"
+msgstr "Yüklü sürüm"
 
-msgid "Privacy Policy & Terms"
-msgstr "Gizlilik politikası ve şartlar"
+#: admin/about-tab.php:57
+msgid "Updates"
+msgstr "Güncellemeler"
 
-msgid "Privacy/Cookie policy URL"
-msgstr "Gizlilik/çerez politikası URL’si"
-
+#: admin/about-tab.php:60
 msgid ""
-"Private, cookieless statistics stored only in your own database. They are "
-"fully aggregated — no IP address, no visitor identifier and no personal data"
-" is ever recorded. Because of that, these statistics do not by themselves "
-"require consent."
+"Updates are delivered automatically through WordPress.org — there is no "
+"custom updater and the free version never phones home."
 msgstr ""
-"Gizliliği koruyan, çerezsiz istatistikler yalnızca kendi veritabanınızda "
-"saklanır. Bunlar tamamen toplulaştırılmıştır — IP adresi, ziyaretçi "
-"tanımlayıcısı veya herhangi bir kişisel veri asla kaydedilmez. Bu nedenle bu"
-" istatistikler tek başına açık rıza gerektirmez."
+"Güncellemeler WordPress.org üzerinden otomatik olarak teslim edilir — özel "
+"bir güncelleme sistemi yoktur ve ücretsiz sürüm asla ana sunucuya bağlanmaz."
 
-msgid "Read more"
-msgstr "Devamını oku"
+#: admin/about-tab.php:62
+msgid "View changelog"
+msgstr "Değişiklik günlüğünü görüntüleyin"
 
-msgid "Recent consent records"
-msgstr "Son açık rıza kayıtları"
-
+#: admin/about-tab.php:70
 msgid ""
-"Records older than this are deleted automatically. Set to 0 to keep records "
-"indefinitely."
+"This plugin helps with cookie compliance but does not constitute legal "
+"advice."
 msgstr ""
-"Bundan daha eski kayıtlar otomatik olarak silinir. Kayıtları süresiz "
-"saklamak için 0 olarak ayarlayın."
+"Bu eklenti çerez uyumluluğuna yardımcı olur ancak hukuki tavsiye niteliği "
+"taşımaz."
 
-msgid "Region"
-msgstr "Bölge"
-
-msgid ""
-"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
-"the safest opt-in model is used. No external geolocation API is called."
-msgstr ""
-"Bölge, CDN/edge üst bilgilerinden (örn. Cloudflare) algılanır. "
-"Bilinmediğinde en güvenli açık rıza modeli kullanılır. Harici bir coğrafi "
-"konum API’si çağrılmaz."
-
-msgid ""
-"Register as the consent provider for the WP Consent API plugin and notify "
-"other plugins of the visitor’s choice (functional, preferences, statistics, "
-"marketing)."
-msgstr ""
-"WP Consent API eklentisi için rıza sağlayıcısı olarak kaydolun ve diğer "
-"eklentilere ziyaretçinin seçimini bildirin (işlevsel, tercihler, "
-"istatistikler, pazarlama)."
-
-msgid "Reject all"
-msgstr "Tümünü reddet"
-
-msgid "Reject button"
-msgstr "Reddet düğmesi"
-
-msgid "Report a bug"
-msgstr "Hata bildirin"
-
-msgid "Request a language"
-msgstr "Dil talep edin"
-
-msgid "Request this language"
-msgstr "Bu dili talep edin"
-
-msgid ""
-"Required for the website to function and cannot be switched off. They are "
-"usually set in response to actions you make, such as setting privacy "
-"preferences or logging in."
-msgstr ""
-"Web sitesinin çalışması için gereklidir ve kapatılamaz. Genellikle gizlilik "
-"tercihlerinizi ayarlama veya oturum açma gibi yaptığınız işlemlere yanıt "
-"olarak ayarlanırlar."
-
-msgid ""
-"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
-"focus. Default is 0.55."
-msgstr ""
-"Bekleme durumunda saydamlık (0.2–1.0). Düğme, üzerine gelindiğinde veya "
-"odaklandığında tamamen opak olur. Varsayılan 0.55’tir."
-
-msgid "Retention (days)"
-msgstr "Saklama süresi (gün)"
-
-msgid "Round"
-msgstr "Yuvarlak"
-
-msgid "Rounded"
-msgstr "Yuvarlatılmış"
-
-msgid ""
-"Rounding of the banner, box and modal corners. Set 0 to use the default."
-msgstr ""
-"Banner, kutu ve modal köşelerinin yuvarlatılması. Varsayılanı kullanmak için"
-" 0 olarak ayarlayın."
-
-msgid "Save language settings"
-msgstr "Dil ayarlarını kaydet"
-
-msgid "Save preferences"
-msgstr "Tercihleri kaydet"
-
-msgid "Save-preferences button"
-msgstr "Tercihleri kaydet düğmesi"
-
+#: admin/feedback-tab.php:26 admin/feedback-tab.php:74
 msgid "Send feedback"
 msgstr "Geri bildirim gönder"
 
-#. translators: %s: link to the portal privacy/terms page.
+#: admin/feedback-tab.php:28
 msgid ""
-"Sends only the plugin name, version and language code to the Lynbro portal. "
-"See our %s."
+"Have an idea, a problem or a request? Send it straight to the developers. "
+"This is entirely optional and only sent when you click Send."
 msgstr ""
-"Yalnızca eklenti adını, sürümünü ve dil kodunu Lynbro portalına gönderir. %s"
-" sayfamıza bakın."
+"Bir fikriniz, sorununuz ya da isteğiniz mi var? Doğrudan geliştiricilere "
+"gönderin. Bu tamamen isteğe bağlıdır ve yalnızca Gönder'e tıkladığınızda "
+"iletilir."
 
-msgid "Set"
-msgstr "Ayarla"
+#: admin/feedback-tab.php:37
+msgid "Category"
+msgstr "Kategori"
 
-msgid ""
-"Sets all consent signals to \"denied\" by default before consent, then "
-"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
-"ad_user_data, ad_personalization, functionality_storage, "
-"personalization_storage, security_storage)."
-msgstr ""
-"Tüm onay sinyallerini varsayılan olarak onaydan önce \"denied\" olarak "
-"ayarlar, ardından ziyaretçinin seçimine göre günceller (ad_storage, "
-"analytics_storage, ad_user_data, ad_personalization, functionality_storage, "
-"personalization_storage, security_storage)."
+#: admin/feedback-tab.php:47
+msgid "Message"
+msgstr "Mesaj"
 
-msgid "Settings"
-msgstr "Ayarlar"
-
-msgid "Settings imported successfully."
-msgstr "Ayarlar başarıyla içe aktarıldı."
-
-msgid "Shape"
-msgstr "Şekil"
-
-msgid ""
-"Share anonymous statistics to help improve the plugin — and see how your "
-"accept rate compares to the average. Off by default. Sends only aggregated "
-"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
-"a week."
-msgstr ""
-"Eklentiyi geliştirmeye yardımcı olmak ve kabul oranınızın ortalamaya göre "
-"nasıl olduğunu görmek için anonim istatistikleri paylaşın. Varsayılan olarak"
-" kapalıdır. Yalnızca toplu veriler ve site alan adınız (ziyaretçi IP’leri "
-"asla) haftada bir kez Lynbro portalına gönderilir."
-
-msgid ""
-"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
-"mode."
-msgstr ""
-"Vazgeçme modunda \"Kişisel Bilgilerimi Satma veya Paylaşma\" bağlantısını "
-"gösterin."
-
-msgid "Show floating settings button on the site"
-msgstr "Sitede kayan ayarlar düğmesini göster"
-
-msgid "Show language switcher"
-msgstr "Dil değiştiriciyi göster"
-
-msgid ""
-"Show the cookie icon (recommended). When off, the accessible label is shown "
-"as a small text button instead."
-msgstr ""
-"Çerez simgesini göster (önerilir). Kapalıyken bunun yerine erişilebilir "
-"etiket küçük bir metin düğmesi olarak gösterilir."
-
-msgid "Size (px)"
-msgstr "Boyut (px)"
-
-msgid ""
-"Sorry, that language could not be fetched right now. Please try again later."
-msgstr "Üzgünüz, bu dil şu anda alınamadı. Lütfen daha sonra tekrar deneyin."
-
-msgid "Sorry, the message could not be sent. Please try again later."
-msgstr "Üzgünüz, mesaj gönderilemedi. Lütfen daha sonra tekrar deneyin."
-
-msgid "Square"
-msgstr "Kare"
-
-msgid "Stacking (z-index base)"
-msgstr "Katmanlama (z-index tabanı)"
-
-msgid "Statistics"
-msgstr "İstatistikler"
-
-msgid ""
-"Statistics are currently turned off. Enable “Collect anonymous statistics” "
-"in the General tab to start collecting aggregated numbers."
-msgstr ""
-"İstatistikler şu anda kapalı. Toplu istatistikleri toplamaya başlamak için "
-"Genel sekmesinde “Anonim istatistikleri topla” seçeneğini etkinleştirin."
-
-msgid "Statistics are disabled."
-msgstr "İstatistikler devre dışı."
-
-msgid ""
-"Store a privacy-respecting proof of consent in your own database. No raw IP "
-"address is stored — only a salted, anonymised hash for de-duplication."
-msgstr ""
-"Kendi veritabanınızda gizliliğe saygılı bir onay kanıtı saklayın. Ham IP "
-"adresi saklanmaz — yalnızca tekilleştirme için tuzlanmış, anonimleştirilmiş "
-"bir özet değer saklanır."
-
-msgid "Tablet"
-msgstr "Tablet"
-
+#: admin/feedback-tab.php:51
 msgid "Tell us what you think, what is missing, or what went wrong…"
 msgstr ""
 "Ne düşündüğünüzü, nelerin eksik olduğunu veya neyin yanlış gittiğini bize "
 "söyleyin…"
 
-msgid "Text color"
-msgstr "Metin rengi"
+#: admin/feedback-tab.php:55
+msgid "Your email (optional)"
+msgstr "E-posta adresiniz (isteğe bağlı)"
 
-msgid "Thank you! Your message was sent."
-msgstr "Teşekkürler! Mesajınız gönderildi."
-
-#. translators: %s: the average accept rate across opted-in sites.
-msgid ""
-"The average accept rate across opted-in sites is %s%%. Yours will show here "
-"once visitors start choosing."
+#: admin/feedback-tab.php:59
+msgid "Only if you would like a reply. Leave empty to send anonymously."
 msgstr ""
-"Katılımı etkinleştirmiş siteler genelindeki ortalama kabul oranı %s%%. "
-"Ziyaretçiler seçim yapmaya başladığında sizin oranınız burada görünecek."
+"Yalnızca yanıt almak istiyorsanız doldurun. Anonim göndermek için boş "
+"bırakın."
 
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/feedback-tab.php:68
+#, php-format
+msgid ""
+"Your message, the plugin version and your site domain are sent to the Lynbro"
+" portal. See our %s."
+msgstr ""
+"Mesajınız, eklenti sürümü ve sitenizin alan adı Lynbro portalına gönderilir."
+" Lütfen %s bölümüne bakın."
+
+#: admin/feedback-tab.php:69 admin/languages-tab.php:224
+#: admin/settings.php:433
+msgid "Privacy Policy & Terms"
+msgstr "Gizlilik politikası ve şartlar"
+
+#: admin/languages-tab.php:31
 msgid ""
 "The banner language follows a cache-safe cascade: the current page language "
 "(Polylang/WPML/TranslatePress), then your site language, then English. "
@@ -935,12 +177,40 @@ msgstr ""
 "ziyaretçinin tarayıcısında gerçekleşir; böylece sayfa önbelleğiniz hiç "
 "etkilenmez."
 
-msgid "The file does not contain valid Lynbro Cookie Consent settings."
-msgstr "Dosya geçerli Lynbro Cookie Consent ayarlarını içermiyor."
+#: admin/languages-tab.php:40
+msgid "Auto-detect visitor language"
+msgstr "Ziyaretçi dilini otomatik algıla"
 
-msgid "Theme"
-msgstr "Tema"
+#: admin/languages-tab.php:44
+msgid ""
+"The banner speaks the language of the page. When the page language is not "
+"one of the offered languages, show the banner in the visitor’s browser "
+"language instead."
+msgstr ""
+"Banner, sayfanın dilini kullanır. Sayfa dili sunulan dillerden biri değilse,"
+" banner'ı bunun yerine ziyaretçinin tarayıcı dilinde gösterin."
 
+#: admin/languages-tab.php:49
+msgid "Show language switcher"
+msgstr "Dil değiştiriciyi göster"
+
+#: admin/languages-tab.php:53
+msgid ""
+"Add a small language dropdown to the banner so visitors can switch language "
+"manually (their choice is remembered)."
+msgstr ""
+"Banner'a küçük bir dil açılır menüsü ekleyin; böylece ziyaretçiler dili elle"
+" değiştirebilir (seçimleri hatırlanır)."
+
+#: admin/languages-tab.php:58 admin/languages-tab.php:61
+msgid "Offered languages"
+msgstr "Sunulan diller"
+
+#: admin/languages-tab.php:71
+msgid "site language"
+msgstr "site dili"
+
+#: admin/languages-tab.php:78
 msgid ""
 "These are the languages prepared for browser auto-detection and the "
 "switcher. Languages with a bundled translation appear here automatically. "
@@ -950,20 +220,33 @@ msgstr ""
 "dillerdir. Yerleşik çevirisi olan diller burada otomatik olarak görünür. "
 "Site diliniz her zaman dahildir."
 
-msgid ""
-"This complements manual script marking. All detection is local; no external "
-"request is made."
-msgstr ""
-"Bu, betiklerin elle işaretlenmesini tamamlar. Tüm algılama yereldir; harici "
-"bir istek yapılmaz."
+#: admin/languages-tab.php:83
+msgid "Add a custom language"
+msgstr "Özel bir dil ekle"
 
+#: admin/languages-tab.php:88
 msgid ""
-"This plugin helps with cookie compliance but does not constitute legal "
-"advice."
+"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
+"that is not bundled. After saving, fill in its texts below."
 msgstr ""
-"Bu eklenti çerez uyumluluğuna yardımcı olur ancak hukuki tavsiye niteliği "
-"taşımaz."
+"Pakete dahil olmayan bir dil sunmak için bir WordPress yerel ayar kodu girin"
+" (örneğin pt_PT veya ca). Kaydettikten sonra metinlerini aşağıda doldurun."
 
+#: admin/languages-tab.php:94
+msgid "Edit texts per language"
+msgstr "Metinleri dile göre düzenleyin"
+
+#: admin/languages-tab.php:96
+msgid ""
+"Override any banner text for a specific language. Leave a field empty to use"
+" the bundled translation (or the English default). Priority: your override →"
+" bundled translation → default."
+msgstr ""
+"Belirli bir dil için banner metinlerini geçersiz kılın. Yerleşik çeviriyi "
+"(veya varsayılan İngilizce metni) kullanmak için alanı boş bırakın. Öncelik:"
+" özel metniniz → yerleşik çeviri → varsayılan."
+
+#: admin/languages-tab.php:147
 msgid ""
 "Tip: cookie/consent wording can have legal implications. Have the legal "
 "parts of any translation reviewed by a person familiar with your "
@@ -972,35 +255,816 @@ msgstr ""
 "İpucu: çerez/onay ifadelerinin hukuki sonuçları olabilir. Çevirilerin hukuki"
 " kısımlarını, bulunduğunuz hukuk düzenine aşina bir kişiye gözden geçirtin."
 
+#: admin/languages-tab.php:150
+msgid "Save language settings"
+msgstr "Dil ayarlarını kaydet"
+
+#: admin/languages-tab.php:189
+msgid "Request a language"
+msgstr "Dil talep edin"
+
+#: admin/languages-tab.php:191
 msgid ""
-"To view this content from %s, you need to accept the relevant cookies. The "
-"provider may set cookies and collect personal data."
+"Need a language that is not bundled? Request it and we will generate it for "
+"your site. The translation file is stored in your uploads folder (never "
+"overwritten on update) and activated automatically."
 msgstr ""
-"%s kaynağındaki bu içeriği görüntülemek için ilgili çerezleri kabul etmeniz "
-"gerekir. Sağlayıcı çerezler yerleştirebilir ve kişisel veri toplayabilir."
+"Paketle birlikte gelmeyen bir dile mi ihtiyacınız var? İsteyin, siteniz için"
+" oluşturalım. Çeviri dosyası uploads klasörünüzde saklanır (güncelleme "
+"sırasında asla üzerine yazılmaz) ve otomatik olarak etkinleştirilir."
 
-msgid "Today"
-msgstr "Bugün"
+#: admin/languages-tab.php:196
+msgid "Already downloaded on demand:"
+msgstr "İstek üzerine zaten indirildi:"
 
-msgid "Too many requests."
-msgstr "Çok fazla istek."
+#: admin/languages-tab.php:212 admin/settings.php:1119
+msgid "Language"
+msgstr "Dil"
 
-msgid "Tools"
-msgstr "Araçlar"
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/languages-tab.php:223
+#, php-format
+msgid ""
+"Sends only the plugin name, version and language code to the Lynbro portal. "
+"See our %s."
+msgstr ""
+"Yalnızca eklenti adını, sürümünü ve dil kodunu Lynbro portalına gönderir. %s"
+" sayfamıza bakın."
 
+#: admin/languages-tab.php:231
+msgid "Request this language"
+msgstr "Bu dili talep edin"
+
+#: admin/network-page.php:20 admin/network-page.php:282 admin/settings.php:251
+#: admin/settings.php:1118
+msgid "Categories"
+msgstr "Kategoriler"
+
+#: admin/network-page.php:20
+msgid "The ones set on the site"
+msgstr "Sitede ayarlananlar"
+
+#: admin/network-page.php:20 admin/settings.php:757
+msgid "Only what the site really uses (no banner when nothing needs consent)"
+msgstr ""
+"Yalnızca sitenin gerçekten kullandıkları (izin gerektiren bir şey yoksa "
+"banner gösterilmez)"
+
+#: admin/network-page.php:21 admin/settings.php:769
+msgid "Texts"
+msgstr "Metinler"
+
+#: admin/network-page.php:21
+msgid "Plugin default or the site's own"
+msgstr "Eklenti varsayılanı veya sitenin kendi metinleri"
+
+#: admin/network-page.php:21 admin/settings.php:773
+msgid "Short texts that name only what the site uses"
+msgstr "Yalnızca sitenin kullandıklarını belirten kısa metinler"
+
+#: admin/network-page.php:22 admin/settings.php:344
+msgid "Consent mode"
+msgstr "Onay modu"
+
+#: admin/network-page.php:23 admin/settings.php:455 admin/settings.php:639
+msgid "Position"
+msgstr "Konum"
+
+#: admin/network-page.php:23 admin/settings.php:460
+msgid "Bottom bar"
+msgstr "Alt çubuk"
+
+#: admin/network-page.php:23
+msgid "Box in a corner"
+msgstr "Köşede kutu"
+
+#: admin/network-page.php:23
+msgid "Centered dialog"
+msgstr "Ortalanmış iletişim kutusu"
+
+#: admin/network-page.php:23 admin/settings.php:461
 msgid "Top bar"
 msgstr "Üst çubuk"
 
-msgid "Top left"
-msgstr "Sol üst"
+#: admin/network-page.php:24
+msgid "Colour scheme"
+msgstr "Renk şeması"
 
+#: admin/network-page.php:24
+msgid "Like the site (theme colours)"
+msgstr "Site gibi (tema renkleri)"
+
+#: admin/network-page.php:24 admin/settings.php:497
+msgid "Light"
+msgstr "Açık"
+
+#: admin/network-page.php:24 admin/settings.php:498
+msgid "Dark"
+msgstr "Koyu"
+
+#: admin/network-page.php:24
+msgid "Light or dark, as the visitor's device"
+msgstr "Ziyaretçinin cihazına göre açık veya koyu"
+
+#: admin/network-page.php:25 admin/settings.php:538
+msgid "Font"
+msgstr "Yazı tipi"
+
+#: admin/network-page.php:25 admin/settings.php:541
+msgid "As the page"
+msgstr "Sayfadakiyle aynı"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme body font"
+msgstr "Tema gövde yazı tipi"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme heading font"
+msgstr "Tema başlık yazı tipi"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "System font"
+msgstr "Sistem yazı tipi"
+
+#: admin/network-page.php:26
+msgid "Title font"
+msgstr "Başlık yazı tipi"
+
+#: admin/network-page.php:26
+msgid "As the text"
+msgstr "Metin gibi"
+
+#: admin/network-page.php:27
+msgid "Edge"
+msgstr "Kenar"
+
+#: admin/network-page.php:27
+msgid "Shadow"
+msgstr "Gölge"
+
+#: admin/network-page.php:27
+msgid "Line in the button colour"
+msgstr "Düğme renginde çizgi"
+
+#: admin/network-page.php:27
+msgid "None"
+msgstr "Yok"
+
+#: admin/network-page.php:28
+msgid "Line width (px)"
+msgstr "Çizgi kalınlığı (px)"
+
+#: admin/network-page.php:29
+msgid "Background"
+msgstr "Arka plan"
+
+#: admin/network-page.php:30
+msgid "Text"
+msgstr "Metin"
+
+#: admin/network-page.php:31
+msgid "Allow button"
+msgstr "İzin ver düğmesi"
+
+#: admin/network-page.php:32
+msgid "Decline button (keep it like Allow)"
+msgstr "Reddet düğmesi (İzin ver düğmesiyle aynı tut)"
+
+#: admin/network-page.php:33 admin/settings.php:583 admin/settings.php:608
+msgid "Button text"
+msgstr "Düğme metni"
+
+#: admin/network-page.php:34
+msgid "Background (dark)"
+msgstr "Arka plan (koyu)"
+
+#: admin/network-page.php:35
+msgid "Text (dark)"
+msgstr "Metin (koyu)"
+
+#: admin/network-page.php:36
+msgid "Allow button (dark)"
+msgstr "İzin ver düğmesi (koyu)"
+
+#: admin/network-page.php:37
+msgid "Decline button (dark)"
+msgstr "Reddet düğmesi (koyu)"
+
+#: admin/network-page.php:38
+msgid "Button text (dark)"
+msgstr "Düğme metni (koyu)"
+
+#: admin/network-page.php:39
+msgid "Banner corner radius (px, 0 = default)"
+msgstr "Banner köşe yarıçapı (px, 0 = varsayılan)"
+
+#: admin/network-page.php:40
+msgid "Button corner radius (px, -1 = as the banner/theme)"
+msgstr "Düğme köşe yarıçapı (px, -1 = banner/tema ile aynı)"
+
+#: admin/network-page.php:41
+msgid "Box/dialog width (px, 0 = default)"
+msgstr "Kutu/iletişim kutusu genişliği (px, 0 = varsayılan)"
+
+#: admin/network-page.php:42
+msgid "Compact on phones (about a fifth of the screen)"
+msgstr "Telefonlarda kompakt göster (ekranın yaklaşık beşte biri)"
+
+#: admin/network-page.php:43
+msgid "Floating cookie button"
+msgstr "Yüzen çerez düğmesi"
+
+#: admin/network-page.php:55 admin/network-page.php:56 admin/settings.php:59
+#: admin/settings.php:60 admin/settings.php:263
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Çerez onayı"
+
+#: admin/network-page.php:93
+msgid "Sorry, you are not allowed to do that."
+msgstr "Üzgünüz, bunu yapma izniniz yok."
+
+#: admin/network-page.php:185 admin/network-page.php:282
+msgid "Set for this site"
+msgstr "Bu site için ayarla"
+
+#: admin/network-page.php:222
+msgid "Cookie Consent — network"
+msgstr "Çerez İzni — ağ"
+
+#. translators: %d: number of sites
+#: admin/network-page.php:225
+#, php-format
+msgid "Saved. %d site changed."
+msgid_plural "Saved. %d sites changed."
+msgstr[0] "Kaydedildi. %d site değiştirildi."
+
+#: admin/network-page.php:227
+msgid "Every site was checked again."
+msgstr "Tüm siteler yeniden kontrol edildi."
+
+#: admin/network-page.php:230
+msgid "Defaults for every site"
+msgstr "Tüm siteler için varsayılanlar"
+
+#: admin/network-page.php:230
+msgid "Sites"
+msgstr "Siteler"
+
+#: admin/network-page.php:254
+msgid ""
+"Every site uses these values unless it has its own. Saving shows what "
+"changes on each site first."
+msgstr ""
+"Kendi değerleri olmayan tüm siteler bu değerleri kullanır. Kaydetmeden önce "
+"her sitede nelerin değişeceği gösterilir."
+
+#: admin/network-page.php:263
+msgid ""
+"Also make every site use these values (drops what sites set for them on "
+"their own screen)"
+msgstr ""
+"Tüm sitelerin de bu değerleri kullanmasını sağla (sitelerin kendi "
+"ekranlarında belirlediği değerleri siler)"
+
+#: admin/network-page.php:264 admin/network-page.php:327
+msgid "Show what changes"
+msgstr "Nelerin değişeceğini göster"
+
+#: admin/network-page.php:279
+msgid "Check every site again (chat, video and maps, tags)"
+msgstr ""
+"Tüm siteleri yeniden kontrol et (sohbet, video ve haritalar, etiketler)"
+
+#: admin/network-page.php:282 admin/network-page.php:347
+msgid "Site"
+msgstr "Site"
+
+#: admin/network-page.php:282
+msgid "Banner"
+msgstr "Banner"
+
+#: admin/network-page.php:282
+msgid "Found"
+msgstr "Bulundu"
+
+#: admin/network-page.php:297
+msgid "yes"
+msgstr "evet"
+
+#: admin/network-page.php:297
+msgid "no"
+msgstr "hayır"
+
+#: admin/network-page.php:301
+msgid "Edit"
+msgstr "Düzenle"
+
+#. translators: %s: site address
+#: admin/network-page.php:317
+#, php-format
+msgid "Set for %s"
+msgstr "%s için ayarla"
+
+#: admin/network-page.php:318
+msgid "Tick what this site sets itself; the rest follows the network."
+msgstr ""
+"Bu sitenin kendi belirlediği seçenekleri işaretleyin; diğerleri ağ "
+"ayarlarını izler."
+
+#: admin/network-page.php:339
+msgid "Nothing to apply."
+msgstr "Uygulanacak bir şey yok."
+
+#: admin/network-page.php:343
+msgid "No site would change."
+msgstr "Hiçbir site değişmeyecek."
+
+#. translators: %d: number of sites
+#: admin/network-page.php:346
+#, php-format
+msgid "%d site changes:"
+msgid_plural "%d sites change:"
+msgstr[0] "%d sitede değişiklik:"
+
+#: admin/network-page.php:347
+msgid "Setting"
+msgstr "Ayar"
+
+#: admin/network-page.php:347
+msgid "Before"
+msgstr "Önce"
+
+#: admin/network-page.php:347
+msgid "After"
+msgstr "Sonra"
+
+#: admin/network-page.php:360
+msgid "Apply"
+msgstr "Uygula"
+
+#: admin/network-page.php:361
+msgid "Cancel"
+msgstr "İptal"
+
+#: admin/settings.php:104 admin/statistics-tab.php:119
+#: includes/languages.php:290 public/banner.php:702
+msgid "Accept all"
+msgstr "Tümünü kabul et"
+
+#: admin/settings.php:105 admin/statistics-tab.php:120
+#: includes/languages.php:294 public/banner.php:693
+msgid "Reject all"
+msgstr "Tümünü reddet"
+
+#: admin/settings.php:106 includes/languages.php:298 public/banner.php:696
+msgid "Manage preferences"
+msgstr "Tercihleri yönet"
+
+#. translators: %s: WCAG contrast ratio, e.g. 3.1.
+#: admin/settings.php:108
+#, php-format
+msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
+msgstr ""
+"Düşük kontrast (%s:1). WCAG AA'yı karşılamak için en az 4.5:1 hedefleyin."
+
+#. translators: %s: WCAG contrast ratio, e.g. 7.4.
+#: admin/settings.php:110
+#, php-format
+msgid "Good contrast (%s:1) — meets WCAG AA."
+msgstr "İyi kontrast (%s:1) — WCAG AA'yı karşılar."
+
+#: admin/settings.php:111
+msgid "Banner text on background"
+msgstr "Arka plan üzerindeki banner metni"
+
+#: admin/settings.php:112
+msgid "Button text on Accept button"
+msgstr "Kabul düğmesindeki metin"
+
+#: admin/settings.php:113
+msgid "Button text on Reject button"
+msgstr "Reddet düğmesindeki metin"
+
+#: admin/settings.php:114
+msgid "Colours meet WCAG AA accessibility"
+msgstr "Renkler WCAG AA erişilebilirlik ölçütlerini karşılar"
+
+#. translators: %s: number of colour pairs that fail the contrast check.
+#: admin/settings.php:116
+#, php-format
+msgid "Some colours have low contrast (%s) — see details."
+msgstr "Bazı renklerin kontrastı düşük (%s) — ayrıntılara bakın."
+
+#: admin/settings.php:117
+msgid "Details"
+msgstr "Ayrıntılar"
+
+#: admin/settings.php:118
+msgid "Hide details"
+msgstr "Ayrıntıları gizleyin"
+
+#: admin/settings.php:119
+msgid ""
+"Apply this design preset? It will overwrite your current Design settings "
+"(you can still review before saving)."
+msgstr ""
+"Bu tasarım ön ayarını uygulamak istiyor musunuz? Mevcut Tasarım "
+"ayarlarınızın üzerine yazacaktır (kaydetmeden önce yine de "
+"inceleyebilirsiniz)."
+
+#: admin/settings.php:120
+msgid "Preset applied. Review the preview, then Save Changes to keep it."
+msgstr ""
+"Ön ayar uygulandı. Önizlemeyi inceleyin, ardından korumak için "
+"Değişiklikleri kaydet düğmesine tıklayın."
+
+#: admin/settings.php:146
+msgid "Full-width bar at the bottom, light and neutral."
+msgstr "Alt kısımda tam genişlikte, açık ve nötr çubuk."
+
+#: admin/settings.php:162
+msgid "Soft floating card in the bottom-right corner."
+msgstr "Sağ alt köşede, yumuşak görünümlü yüzen kart."
+
+#: admin/settings.php:179
+msgid "Centered dialog with a dimmed overlay, dark theme."
+msgstr "Koyu temalı, karartılmış bir kaplamayla ortalanmış iletişim kutusu."
+
+#: admin/settings.php:195
+msgid "Slim, square bar pinned to the top of the page."
+msgstr "Sayfanın üst kısmına sabitlenmiş ince, köşeli çubuk."
+
+#: admin/settings.php:211
+msgid "Calm, low-contrast palette in a rounded corner box."
+msgstr "Yuvarlatılmış köşeli bir kutuda sakin, düşük kontrastlı renk paleti."
+
+#: admin/settings.php:242 includes/competitors.php:203
+#: includes/consent-log.php:406 includes/feedback.php:35
+#: includes/i18n-ondemand.php:90 includes/import-export.php:22
+#: includes/import-export.php:50 includes/languages.php:529
+msgid "You do not have sufficient permissions to access this page."
+msgstr "Bu sayfaya erişmek için yeterli izniniz yok."
+
+#: admin/settings.php:249
+msgid "General"
+msgstr "Genel"
+
+#: admin/settings.php:250
+msgid "Design"
+msgstr "Tasarım"
+
+#: admin/settings.php:252
+msgid "Blocking & Embeds"
+msgstr "Engelleme ve gömülü içerikler"
+
+#: admin/settings.php:253
+msgid "Languages"
+msgstr "Diller"
+
+#: admin/settings.php:254
+msgid "Consent Mode"
+msgstr "Consent Mode"
+
+#: admin/settings.php:255 admin/settings.php:411 includes/options.php:72
+#: includes/presets.php:213
+msgid "Statistics"
+msgstr "İstatistikler"
+
+#: admin/settings.php:256
+msgid "Consent Log"
+msgstr "Onay kaydı"
+
+#: admin/settings.php:257
+msgid "Feedback"
+msgstr "Geri bildirim"
+
+#: admin/settings.php:258 includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "Araçlar"
+
+#: admin/settings.php:259
+msgid "About"
+msgstr "Hakkında"
+
+#: admin/settings.php:275
+msgid ""
+"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
+"plugin helps with compliance but does not constitute legal advice."
+msgstr ""
+"GDPR/ePrivacy ve Google Consent Mode v2 çerez banner'ınızı yapılandırın. Bu "
+"eklenti uyumluluğa yardımcı olur ancak hukuki tavsiye niteliği taşımaz."
+
+#: admin/settings.php:293
+msgid "Live preview (updates as you change Design and General settings):"
+msgstr ""
+"Canlı önizleme (Tasarım ve Genel ayarlarını değiştirdikçe güncellenir):"
+
+#: admin/settings.php:295
+msgid "Preview device width"
+msgstr "Önizleme cihazı genişliği"
+
+#: admin/settings.php:296 admin/settings.php:298 admin/statistics-tab.php:67
+msgid "Desktop"
+msgstr "Masaüstü"
+
+#: admin/settings.php:300 admin/settings.php:302 admin/statistics-tab.php:68
+msgid "Tablet"
+msgstr "Tablet"
+
+#: admin/settings.php:304 admin/settings.php:306 admin/statistics-tab.php:69
+msgid "Mobile"
+msgstr "Mobil"
+
+#: admin/settings.php:330 includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "Erişilebilirlik"
+
+#: admin/settings.php:349
+msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
+msgstr ""
+"Bölgeye göre otomatik (AB'de açık rıza, ABD'de vazgeçme, diğerlerinde seçime"
+" göre)"
+
+#: admin/settings.php:350
+msgid "Opt-in everywhere (GDPR — safest)"
+msgstr "Her yerde açık rıza (GDPR — en güvenli)"
+
+#: admin/settings.php:351
+msgid "Opt-out everywhere (CCPA style)"
+msgstr "Her yerde vazgeçme (CCPA tarzı)"
+
+#: admin/settings.php:352 admin/settings.php:1046
+msgid "Notice only"
+msgstr "Yalnızca bildirim"
+
+#: admin/settings.php:359
+msgid ""
+"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
+"the safest opt-in model is used. No external geolocation API is called."
+msgstr ""
+"Bölge, CDN/edge üst bilgilerinden (örn. Cloudflare) algılanır. "
+"Bilinmediğinde en güvenli açık rıza modeli kullanılır. Harici bir coğrafi "
+"konum API’si çağrılmaz."
+
+#: admin/settings.php:363
+msgid "Privacy/Cookie policy URL"
+msgstr "Gizlilik/çerez politikası URL’si"
+
+#: admin/settings.php:372 includes/languages.php:283
+msgid "Banner title"
+msgstr "Banner başlığı"
+
+#: admin/settings.php:378
+msgid "Leave empty to use the translated default."
+msgstr "Çevrilmiş varsayılanı kullanmak için boş bırakın."
+
+#: admin/settings.php:382 includes/languages.php:287
+msgid "Banner description"
+msgstr "Banner açıklaması"
+
+#: admin/settings.php:387
+msgid ""
+"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
+"translated default."
+msgstr ""
+"Temel HTML'ye izin verilir: bağlantılar, kalın, italik, satır sonları. "
+"Çevrilmiş varsayılan metin için boş bırakın."
+
+#: admin/settings.php:391 admin/settings.php:1117
+msgid "Policy version"
+msgstr "Politika sürümü"
+
+#: admin/settings.php:396
+msgid ""
+"Increase this number whenever your cookie policy changes. Visitors will be "
+"asked to consent again."
+msgstr ""
+"Çerez politikanız değiştiğinde bu sayıyı artırın. Ziyaretçilerden yeniden "
+"rıza göstermeleri istenir."
+
+#: admin/settings.php:400
+msgid "Exclude pages/posts"
+msgstr "Sayfaları/yazıları hariç tut"
+
+#: admin/settings.php:406
+msgid ""
+"Comma-separated page/post IDs where the banner should not be shown (e.g. "
+"landing pages)."
+msgstr ""
+"Banner'ın gösterilmemesi gereken sayfa/yazı ID'lerini virgülle ayırarak "
+"girin (örn. açılış sayfaları)."
+
+#: admin/settings.php:414
+msgid "Anonymous statistics"
+msgstr "Anonim istatistikler"
+
+#: admin/settings.php:420
+msgid ""
+"Collect anonymous statistics (how many visitors accept, reject or open "
+"preferences). Fully aggregated and cookieless — no IP address or personal "
+"data is stored. Shown in the Statistics tab."
+msgstr ""
+"Anonim istatistikleri toplayın (kaç ziyaretçinin kabul ettiğini, "
+"reddettiğini veya tercihleri açtığını). Tamamen toplulaştırılmış ve "
+"çerezsizdir — IP adresi veya kişisel veri saklanmaz. İstatistikler "
+"sekmesinde gösterilir."
+
+#: admin/settings.php:425
+msgid "Benchmark sharing"
+msgstr "Karşılaştırma paylaşımı"
+
+#: admin/settings.php:430
+msgid ""
+"Share anonymous statistics to help improve the plugin — and see how your "
+"accept rate compares to the average. Off by default. Sends only aggregated "
+"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
+"a week."
+msgstr ""
+"Eklentiyi geliştirmeye yardımcı olmak ve kabul oranınızın ortalamaya göre "
+"nasıl olduğunu görmek için anonim istatistikleri paylaşın. Varsayılan olarak"
+" kapalıdır. Yalnızca toplu veriler ve site alan adınız (ziyaretçi IP’leri "
+"asla) haftada bir kez Lynbro portalına gönderilir."
+
+#: admin/settings.php:442
+msgid "Design presets"
+msgstr "Tasarım ön ayarları"
+
+#: admin/settings.php:443
+msgid ""
+"One-click starting points. Applying a preset fills the Design fields below "
+"and updates the live preview — review it, then Save Changes to keep it."
+msgstr ""
+"Tek tıklamayla başlangıç noktaları. Bir ön ayar uygulandığında aşağıdaki "
+"Tasarım alanları doldurulur ve canlı önizleme güncellenir — inceleyin, "
+"ardından korumak için Değişiklikleri kaydet düğmesine tıklayın."
+
+#: admin/settings.php:462
+msgid "Floating box (corner)"
+msgstr "Kayan kutu (köşe)"
+
+#: admin/settings.php:463
+msgid "Center modal (with overlay)"
+msgstr "Ortalanmış modal (kaplama ile)"
+
+#: admin/settings.php:473
+msgid "Box corner"
+msgstr "Köşe kutusu"
+
+#: admin/settings.php:478 admin/settings.php:644
+msgid "Bottom right"
+msgstr "Sağ alt"
+
+#: admin/settings.php:479 admin/settings.php:645
+msgid "Bottom left"
+msgstr "Sol alt"
+
+#: admin/settings.php:480 admin/settings.php:646
 msgid "Top right"
 msgstr "Sağ üst"
 
-#. translators: %d: total number of consent records.
-msgid "Total records: %d (showing the 50 most recent)."
-msgstr "Toplam kayıt: %d (en son 50 kayıt gösteriliyor)."
+#: admin/settings.php:481 admin/settings.php:647
+msgid "Top left"
+msgstr "Sol üst"
 
+#: admin/settings.php:488
+msgid "Used only when Position is \"Floating box\"."
+msgstr "Yalnızca Konum \"Kayan kutu\" olduğunda kullanılır."
+
+#: admin/settings.php:492
+msgid "Theme"
+msgstr "Tema"
+
+#: admin/settings.php:499
+msgid "Auto (follow visitor’s system)"
+msgstr "Otomatik (ziyaretçinin sistemine göre)"
+
+#: admin/settings.php:500
+msgid ""
+"Like the site (theme colours, font and corners; light and dark from the "
+"theme)"
+msgstr "Site gibi (tema renkleri, yazı tipi ve köşeler; temadan açık ve koyu)"
+
+#: admin/settings.php:507
+msgid ""
+"Auto uses the light colors by default and the dark colors when the visitor’s"
+" device prefers a dark color scheme."
+msgstr ""
+"Otomatik, varsayılan olarak açık renkleri kullanır; ziyaretçinin cihazı koyu"
+" renk düzenini tercih ederse koyu renkleri kullanır."
+
+#: admin/settings.php:511
+msgid "Banner max width (px)"
+msgstr "Banner maksimum genişliği (px)"
+
+#: admin/settings.php:516
+msgid ""
+"Maximum width of the floating box and center modal. Set 0 to use the "
+"default."
+msgstr ""
+"Kayan kutunun ve ortalanmış modalın maksimum genişliği. Varsayılanı "
+"kullanmak için 0 olarak ayarlayın."
+
+#: admin/settings.php:520
+msgid "Corner radius (px)"
+msgstr "Köşe yarıçapı (px)"
+
+#: admin/settings.php:525
+msgid ""
+"Rounding of the banner, box and modal corners. Set 0 to use the default."
+msgstr ""
+"Banner, kutu ve modal köşelerinin yuvarlatılması. Varsayılanı kullanmak için"
+" 0 olarak ayarlayın."
+
+#: admin/settings.php:529
+msgid "Button corner radius (px)"
+msgstr "Düğme köşe yarıçapı (px)"
+
+#: admin/settings.php:534
+msgid ""
+"-1 follows the banner (or the theme's buttons with the \"Like the site\" "
+"scheme)."
+msgstr ""
+"-1, banner'ın (veya \"Siteyle aynı\" şemasında temanın düğmelerinin) ayarını"
+" izler."
+
+#: admin/settings.php:548
+msgid "Phones"
+msgstr "Telefonlar"
+
+#: admin/settings.php:552
+msgid "Compact: about a fifth of the screen, Decline and Allow side by side"
+msgstr "Kompakt: ekranın yaklaşık beşte biri; Reddet ve İzin ver yan yana"
+
+#: admin/settings.php:556
+msgid "Edge offset (px)"
+msgstr "Kenardan uzaklık (px)"
+
+#: admin/settings.php:561
+msgid "Gap from the screen edges for the floating box layout."
+msgstr "Kayan kutu yerleşimi için ekran kenarlarından bırakılacak boşluk."
+
+#: admin/settings.php:565
+msgid "Stacking (z-index base)"
+msgstr "Katmanlama (z-index tabanı)"
+
+#: admin/settings.php:570
+msgid ""
+"Base z-index for the banner, overlay, modal and floating button. Increase it"
+" if another element covers the banner; lower it if the banner covers "
+"something it should not."
+msgstr ""
+"Banner, kaplama, modal pencere ve kayan düğme için temel z-index değeri. "
+"Başka bir öğe banner'ı kaplıyorsa artırın; banner kaplamaması gereken bir "
+"şeyi kaplıyorsa azaltın."
+
+#: admin/settings.php:575
+msgid "Light colors"
+msgstr "Açık renkler"
+
+#: admin/settings.php:579 admin/settings.php:604
+msgid "Banner background"
+msgstr "Banner arka planı"
+
+#: admin/settings.php:580 admin/settings.php:605
+msgid "Text color"
+msgstr "Metin rengi"
+
+#: admin/settings.php:581 admin/settings.php:606 includes/languages.php:291
+msgid "Accept button"
+msgstr "Kabul et düğmesi"
+
+#: admin/settings.php:582 admin/settings.php:607 includes/languages.php:295
+msgid "Reject button"
+msgstr "Reddet düğmesi"
+
+#: admin/settings.php:600
+msgid "Dark colors"
+msgstr "Koyu renkler"
+
+#: admin/settings.php:625
+msgid "Floating settings button"
+msgstr "Kayan ayarlar düğmesi"
+
+#: admin/settings.php:626
+msgid ""
+"A small icon-only button that lets visitors reopen the cookie settings after"
+" they have made a choice. It is automatically hidden while the banner or "
+"preferences dialog is open."
+msgstr ""
+"Ziyaretçilerin seçim yaptıktan sonra çerez ayarlarını yeniden açmasını "
+"sağlayan, yalnızca simgeden oluşan küçük bir düğme. Banner veya tercihler "
+"iletişim kutusu açıkken otomatik olarak gizlenir."
+
+#: admin/settings.php:629
+msgid "Visibility"
+msgstr "Görünürlük"
+
+#: admin/settings.php:633
+msgid "Show floating settings button on the site"
+msgstr "Sitede kayan ayarlar düğmesini göster"
+
+#: admin/settings.php:635
 msgid ""
 "Unchecking this hides the floating button completely — visitors will not see"
 " a way to reopen their cookie settings (unless you add the "
@@ -1010,16 +1074,75 @@ msgstr ""
 "ziyaretçiler çerez ayarlarını yeniden açmanın bir yolunu görmez (bir yere "
 "[lynbro_cookie_settings] kısa kodunu eklemediğiniz sürece)."
 
-msgid "Updates"
-msgstr "Güncellemeler"
+#: admin/settings.php:657
+msgid "Shape"
+msgstr "Şekil"
 
+#: admin/settings.php:662
+msgid "Round"
+msgstr "Yuvarlak"
+
+#: admin/settings.php:663
+msgid "Rounded"
+msgstr "Yuvarlatılmış"
+
+#: admin/settings.php:664
+msgid "Square"
+msgstr "Kare"
+
+#: admin/settings.php:674
+msgid "Size (px)"
+msgstr "Boyut (px)"
+
+#: admin/settings.php:679
+msgid "Width and height of the button (24–96). Default is 40."
+msgstr "Düğmenin genişliği ve yüksekliği (24–96). Varsayılan 40'tır."
+
+#: admin/settings.php:683
+msgid "Offset from corner (px)"
+msgstr "Köşeden uzaklık (px)"
+
+#: admin/settings.php:685
+msgid "Horizontal"
+msgstr "Yatay"
+
+#: admin/settings.php:689
+msgid "Vertical"
+msgstr "Dikey"
+
+#: admin/settings.php:696
+msgid "Background color"
+msgstr "Arka plan rengi"
+
+#: admin/settings.php:703
+msgid "Leave empty to use the Accept button color."
+msgstr "Kabul düğmesi rengini kullanmak için boş bırakın."
+
+#: admin/settings.php:707
+msgid "Icon color"
+msgstr "Simge rengi"
+
+#: admin/settings.php:714
+msgid "Leave empty to use the Button text color."
+msgstr "Düğme metni rengini kullanmak için boş bırakın."
+
+#: admin/settings.php:718
+msgid "Opacity"
+msgstr "Opaklık"
+
+#: admin/settings.php:723
 msgid ""
-"Updates are delivered automatically through WordPress.org — there is no "
-"custom updater and the free version never phones home."
+"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
+"focus. Default is 0.55."
 msgstr ""
-"Güncellemeler WordPress.org üzerinden otomatik olarak teslim edilir — özel "
-"bir güncelleme sistemi yoktur ve ücretsiz sürüm asla ana sunucuya bağlanmaz."
+"Bekleme durumunda saydamlık (0.2–1.0). Düğme, üzerine gelindiğinde veya "
+"odaklandığında tamamen opak olur. Varsayılan 0.55’tir."
 
+#: admin/settings.php:727
+msgid "Accessible label"
+msgstr "Erişilebilirlik etiketi"
+
+#: admin/settings.php:733
 msgid ""
 "Used as the tooltip and screen-reader label. Leave empty for the translated "
 "default."
@@ -1027,708 +1150,80 @@ msgstr ""
 "Araç ipucu ve ekran okuyucu etiketi olarak kullanılır. Çevrilmiş varsayılan "
 "için boş bırakın."
 
-msgid "Used only when Position is \"Floating box\"."
-msgstr "Yalnızca Konum \"Kayan kutu\" olduğunda kullanılır."
+#: admin/settings.php:737
+msgid "Icon"
+msgstr "Simge"
 
+#: admin/settings.php:741
 msgid ""
-"Used to track visitors across websites to display relevant advertising and "
-"measure campaign effectiveness."
+"Show the cookie icon (recommended). When off, the accessible label is shown "
+"as a small text button instead."
 msgstr ""
-"İlgili reklamlar göstermek ve kampanya etkinliğini ölçmek için ziyaretçileri"
-" web siteleri arasında izlemek üzere kullanılır."
+"Çerez simgesini göster (önerilir). Kapalıyken bunun yerine erişilebilir "
+"etiket küçük bir metin düğmesi olarak gösterilir."
 
-msgid "Version & updates"
-msgstr "Sürüm ve güncellemeler"
-
-msgid "Vertical"
-msgstr "Dikey"
-
-msgid "View changelog"
-msgstr "Değişiklik günlüğünü görüntüleyin"
-
-msgid "Visibility"
-msgstr "Görünürlük"
-
-msgid "Visit Lynbro"
-msgstr "Lynbro'yu ziyaret edin"
-
-msgid "WP Consent API"
-msgstr "WP Consent API"
-
+#: admin/settings.php:750
 msgid ""
-"We detected a Global Privacy Control signal and automatically opted you out "
-"of non-essential cookies."
+"Necessary cookies are always active and cannot be disabled. Choose which "
+"optional categories visitors can control."
 msgstr ""
-"Global Privacy Control sinyali algıladık ve zorunlu olmayan çerezleri sizin "
-"için otomatik olarak devre dışı bıraktık."
+"Zorunlu çerezler her zaman etkindir ve devre dışı bırakılamaz. "
+"Ziyaretçilerin hangi isteğe bağlı kategorileri kontrol edebileceğini seçin."
 
+#: admin/settings.php:753
+msgid "Which categories"
+msgstr "Hangi kategoriler"
+
+#: admin/settings.php:756
+msgid "The ones ticked below"
+msgstr "Aşağıda işaretlenenler"
+
+#: admin/settings.php:765
+msgid "Found on this site:"
+msgstr "Bu sitede bulunanlar:"
+
+#: admin/settings.php:765
+msgid "nothing that needs consent"
+msgstr "onay gerektiren bir şey yok"
+
+#: admin/settings.php:772
+msgid "Plugin default or your own"
+msgstr "Eklentinin varsayılanı veya kendi metniniz"
+
+#: admin/settings.php:784 includes/languages.php:318 public/banner.php:682
+msgid "Always on"
+msgstr "Her zaman açık"
+
+#: admin/settings.php:792
+msgid "Enable this category"
+msgstr "Bu kategoriyi etkinleştir"
+
+#: admin/settings.php:806
+msgid "Automatic tracker blocking"
+msgstr "Otomatik izleyici engelleme"
+
+#: admin/settings.php:810
 msgid ""
-"We use cookies to enhance your browsing experience, serve personalized "
-"content and analyze our traffic. You can accept all cookies, reject non-"
-"essential ones, or manage your preferences."
+"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
+"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
 msgstr ""
-"Tarama deneyiminizi iyileştirmek, size kişiselleştirilmiş içerik sunmak ve "
-"trafiğimizi analiz etmek için çerezler kullanıyoruz. Tüm çerezleri kabul "
-"edebilir, zorunlu olmayanları reddedebilir veya tercihlerinizi "
-"yönetebilirsiniz."
+"İlgili kategoriye izin verilene kadar bilinen üçüncü taraf izleyicileri "
+"(Google Analytics, GTM, Meta Pixel, Hotjar, Clarity ve daha fazlası) "
+"otomatik olarak engelleyin."
 
-msgid "We value your privacy"
-msgstr "Gizliliğinize değer veriyoruz"
-
-msgid "Width and height of the button (24–96). Default is 40."
-msgstr "Düğmenin genişliği ve yüksekliği (24–96). Varsayılan 40'tır."
-
-msgid "Windows"
-msgstr "Windows"
-
-msgid "Write a review"
-msgstr "Bir değerlendirme yazın"
-
-msgid "Yesterday"
-msgstr "Dün"
-
-msgid "You can still block your own scripts manually:"
-msgstr "Kendi betiklerinizi yine de el ile engelleyebilirsiniz:"
-
-msgid "You do not have sufficient permissions to access this page."
-msgstr "Bu sayfaya erişmek için yeterli izniniz yok."
-
-#. translators: 1: this site's accept rate, 2: the average accept rate across
-#. opted-in sites.
+#: admin/settings.php:812
 msgid ""
-"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
-" sites is %2$s%%."
+"This complements manual script marking. All detection is local; no external "
+"request is made."
 msgstr ""
-"Son 7 gündeki kabul oranınız %1$s%%. Katılım sağlayan siteler genelindeki "
-"ortalama %2$s%%."
+"Bu, betiklerin elle işaretlenmesini tamamlar. Tüm algılama yereldir; harici "
+"bir istek yapılmaz."
 
-msgid "Your consent banner is live"
-msgstr "Çerez onayı bannerınız yayında"
-
-msgid "Your email (optional)"
-msgstr "E-posta adresiniz (isteğe bağlı)"
-
-#. translators: %s: link to the portal privacy/terms page.
-msgid ""
-"Your message, the plugin version and your site domain are sent to the Lynbro"
-" portal. See our %s."
-msgstr ""
-"Mesajınız, eklenti sürümü ve sitenizin alan adı Lynbro portalına gönderilir."
-" Lütfen %s bölümüne bakın."
-
-msgid "\"Read more\" link"
-msgstr "\"Daha fazla oku\" bağlantısı"
-
-msgid "iOS"
-msgstr "iOS"
-
-msgid "macOS"
-msgstr "macOS"
-
-msgid "site language"
-msgstr "site dili"
-
-msgid ""
-"Preparing your language… This can take about a minute the first time. It "
-"will be added automatically — you can keep working."
-msgstr ""
-"Diliniz hazırlanıyor… Bu işlem ilk seferinde yaklaşık bir dakika sürebilir. "
-"Otomatik olarak eklenecek — çalışmaya devam edebilirsiniz."
-
-#. %s: comma-separated list of language names.
-msgid "Language ready and activated: %s"
-msgstr "Dil hazır ve etkinleştirildi: %s"
-
-#. %s: comma-separated list of language names.
-msgid "Could not prepare: %s. Please try again later."
-msgstr "Hazırlanamadı: %s. Lütfen daha sonra tekrar deneyin."
-
-msgid "Accessibility"
-msgstr "Erişilebilirlik"
-
-msgid ""
-"Apply this design preset? It will overwrite your current Design settings "
-"(you can still review before saving)."
-msgstr ""
-"Bu tasarım ön ayarını uygulamak istiyor musunuz? Mevcut Tasarım "
-"ayarlarınızın üzerine yazacaktır (kaydetmeden önce yine de "
-"inceleyebilirsiniz)."
-
-msgid "Calm, low-contrast palette in a rounded corner box."
-msgstr "Yuvarlatılmış köşeli bir kutuda sakin, düşük kontrastlı renk paleti."
-
-msgid "Centered dialog with a dimmed overlay, dark theme."
-msgstr "Koyu temalı, karartılmış bir kaplamayla ortalanmış iletişim kutusu."
-
-msgid "Colours meet WCAG AA accessibility"
-msgstr "Renkler WCAG AA erişilebilirlik ölçütlerini karşılar"
-
-msgid "Design presets"
-msgstr "Tasarım ön ayarları"
-
-msgid "Details"
-msgstr "Ayrıntılar"
-
-msgid "Full-width bar at the bottom, light and neutral."
-msgstr "Alt kısımda tam genişlikte, açık ve nötr çubuk."
-
-msgid "Hide details"
-msgstr "Ayrıntıları gizleyin"
-
-msgid ""
-"One-click starting points. Applying a preset fills the Design fields below "
-"and updates the live preview — review it, then Save Changes to keep it."
-msgstr ""
-"Tek tıklamayla başlangıç noktaları. Bir ön ayar uygulandığında aşağıdaki "
-"Tasarım alanları doldurulur ve canlı önizleme güncellenir — inceleyin, "
-"ardından korumak için Değişiklikleri kaydet düğmesine tıklayın."
-
-msgid "Preset applied. Review the preview, then Save Changes to keep it."
-msgstr ""
-"Ön ayar uygulandı. Önizlemeyi inceleyin, ardından korumak için "
-"Değişiklikleri kaydet düğmesine tıklayın."
-
-msgid "Preview device width"
-msgstr "Önizleme cihazı genişliği"
-
-msgid "Slim, square bar pinned to the top of the page."
-msgstr "Sayfanın üst kısmına sabitlenmiş ince, köşeli çubuk."
-
-msgid "Soft floating card in the bottom-right corner."
-msgstr "Sağ alt köşede, yumuşak görünümlü yüzen kart."
-
-msgid "Some colours have low contrast (%s) — see details."
-msgstr "Bazı renklerin kontrastı düşük (%s) — ayrıntılara bakın."
-
-msgid "\"Always on\" badge on necessary cookies"
-msgstr "\"Her zaman açık\" rozeti gerekli çerezlerde"
-
-msgid "Our plugins"
-msgstr "Eklentilerimiz"
-
-msgid "Insufficient permissions."
-msgstr "Yetersiz yetki."
-
-msgid "Lynbro plugins"
-msgstr "Lynbro eklentileri"
-
-msgid ""
-"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
-" credits, your data stays on your site."
-msgstr ""
-"Cömert, gizlilik odaklı WordPress eklentileri — Danimarka'da geliştirildi. "
-"Ücretsiz çekirdekler, kredi yok, verileriniz sitenizde kalır."
-
-msgid "More from Lynbro"
-msgstr "Lynbro'dan daha fazlası"
-
-msgid ""
-"The rest of the suite. What is already on this site is marked; nothing "
-"installs without you asking for it."
-msgstr ""
-"Paketteki diğerleri. Bu sitede zaten olanlar işaretli; siz istemeden hiçbir "
-"şey yüklenmez."
-
-msgid "Active"
-msgstr "Aktif"
-
-msgid "Installed"
-msgstr "Yüklü"
-
-msgid "On WordPress.org"
-msgstr "WordPress.org'da"
-
-msgid "Coming soon"
-msgstr "Çok yakında"
-
-msgid "Activate"
-msgstr "Etkinleştir"
-
-msgid "Install now"
-msgstr "Şimdi yükle"
-
-msgid "View on WordPress.org"
-msgstr "WordPress.org'da görüntüle"
-
-msgid "Learn more"
-msgstr "Daha fazla bilgi"
-
-msgid "About Lynbro"
-msgstr "Lynbro hakkında"
-
-msgid ""
-"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
-"free cores — no credits, no paywalls on the essentials, your data on your "
-"own site. Made in Denmark."
-msgstr ""
-"Lynbro, gerçekten ücretsiz, gizlilik odaklı WordPress eklentileri geliştirir"
-" — cömert ücretsiz çekirdekler, kredi yok, temel özelliklerde ödeme duvarı "
-"yok, verileriniz kendi sitenizde kalır. Danimarka'da üretilmiştir."
-
-msgid "Suggest a feature or report a bug"
-msgstr "Özellik önerin veya hata bildirin"
-
-msgid ""
-"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
-"nothing is sent from your site."
-msgstr ""
-"Geri bildirim, plugins.lynbro.dk adresindeki herkese açık yol haritamızı "
-"yeni bir sekmede açar — sitenizden hiçbir şey gönderilmez."
-
-msgid ""
-"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
-" this site)."
-msgstr ""
-"Paylaşılan Lynbro bileşenleri v%1$s, %2$s tarafından sağlanıyor (bu sitedeki"
-" %3$d sürümün en yenisi)."
-
-msgid "Is %s doing its job?"
-msgstr "%s işini yapıyor mu?"
-
-msgid ""
-"You have used it for a couple of weeks now. If it works for you, a short "
-"review on WordPress.org helps other site owners find it — honest ones, "
-"critical ones included."
-msgstr ""
-"Bir süredir kullanıyorsunuz. İşinize yarıyorsa, WordPress.org'da kısa bir "
-"değerlendirme diğer site sahiplerinin bulmasına yardımcı olur — dürüst ve "
-"eleştirel olanlar dahil."
-
-msgid ""
-"You have used it for a couple of weeks now. If it works for you — or if "
-"something is missing — tell us on our public roadmap. That is how we decide "
-"what to build next."
-msgstr ""
-"Bir süredir kullanıyorsunuz. İşinize yarıyorsa — ya da bir eksik varsa — "
-"herkese açık yol haritamızdan bize iletebilirsiniz. Sonraki geliştirmeleri "
-"buna göre belirliyoruz."
-
-msgid "(opens in a new tab)"
-msgstr "(yeni bir sekmede açılır)"
-
-msgid "Share feedback"
-msgstr "Geri bildirim paylaş"
-
-msgid "Maybe later"
-msgstr "Belki sonra"
-
-msgid "Don't ask again"
-msgstr "Bir daha sorma"
-
-msgid "Something not working? Ask for help"
-msgstr "Bir sorun mu var? Yardım isteyin"
-
-msgid "WooCommerce is active"
-msgstr "WooCommerce aktif"
-
-msgid "a form plugin is active"
-msgstr "bir form eklentisi aktif"
-
-msgid "the site is set up for Denmark"
-msgstr "site Danimarka için ayarlandı"
-
-msgid "comments are open"
-msgstr "yorumlar açık"
-
-msgid "tracking tags are active"
-msgstr "izleme etiketleri aktif"
-
-msgid "visitors can create accounts"
-msgstr "ziyaretçiler hesap oluşturabiliyor"
-
-msgid "Suggested because %l."
-msgstr "%l nedeniyle önerildi."
-
-msgid "Suggested for this site"
-msgstr "Bu site için önerildi"
-
-msgid "Hide suggestions"
-msgstr "Önerileri gizle"
-
-msgid ""
-"Other Lynbro plugins that fit what this site uses. Nothing is installed "
-"unless you click."
-msgstr ""
-"Bu sitenin kullandıklarına uygun diğer Lynbro eklentileri. Siz tıklamadan "
-"hiçbir şey yüklenmez."
-
-msgid "All Lynbro plugins"
-msgstr "Tüm Lynbro eklentileri"
-
-msgid ""
-"Picked from what this site already uses — read on this site, nothing is sent"
-" anywhere."
-msgstr ""
-"Bu sitenin zaten kullandıklarından seçildi — bu siteden okunur, hiçbir veri "
-"başka yere gönderilmez."
-
-msgid ""
-"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
-"defaults. 100% local — nothing leaves your site."
-msgstr ""
-"Bu eklentinin ayarlarını JSON yedeği olarak dışa aktarın veya varsayılanlara"
-" sıfırlayın. %100 yerel — hiçbir veri sitenizden çıkmaz."
-
-msgid "Reset all settings to defaults?"
-msgstr "Tüm ayarları varsayılanlara sıfırlansın mı?"
-
-msgid "Reset to defaults"
-msgstr "Varsayılanlara sıfırla"
-
-msgid "Lynbro Cookie Consent"
-msgstr "Lynbro Çerez Onayı"
-
-msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
-msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
-
-msgid ""
-"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
-" and Google Consent Mode v2 ready, with no pageview limits."
-msgstr ""
-"Ücretsiz, çok dilli, tamamen özelleştirilebilir çerez onay banner'ı — "
-"GDPR/ePrivacy ve Google Consent Mode v2 uyumlu, sayfa görüntüleme sınırı "
-"yok."
-
-msgid "Lynbro"
-msgstr "Lynbro"
-
-msgid "https://lynbro.dk"
-msgstr "https://lynbro.dk"
-
-msgid "Image Optimizer"
-msgstr "Görsel Optimizasyonu"
-
-msgid ""
-"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
-"all on your own server."
-msgstr ""
-"WebP ve AVIF'e dönüştürün, büyük görselleri yeniden boyutlandırın ve tembel "
-"yükleme yapın — hepsi kendi sunucunuzda."
-
-msgid "AI Studio"
-msgstr "Yapay Zeka Stüdyosu"
-
-msgid ""
-"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
-" credits in between."
-msgstr ""
-"Kendi OpenAI anahtarınızla, doğrudan maliyetine, arada kredi olmadan yazı ve"
-" görsel oluşturun."
-
-msgid "Analytics"
-msgstr "Analitik"
-
-msgid ""
-"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
-"your database."
-msgstr ""
-"Kendi sunucunuzda, çerezsiz analiz ve huniler. Ziyaretçi verileri "
-"veritabanınızdan çıkmaz."
-
-msgid "Tags"
-msgstr "Etiketler"
-
-msgid ""
-"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
-"waits for consent."
-msgstr ""
-"GA4, Tag Manager, Google Ads, Meta Pixel ve daha fazlası kodsuz — her etiket"
-" için onay beklenir."
-
-msgid "Forms"
-msgstr "Formlar"
-
-msgid ""
-"Forms with entries saved for free and no cap, conditional logic checked "
-"server-side, and signed webhooks."
-msgstr ""
-"Kayıtlar ücretsiz ve sınırsız saklanır, koşullu mantık sunucu tarafında "
-"kontrol edilir, imzalı webhook'lar ile."
-
-msgid "Verify"
-msgstr "Doğrulama"
-
-msgid ""
-"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
-" one-time code by e-mail or SMS."
-msgstr ""
-"Yanlış yazılmış e-posta alanlarını ve hatalı telefon numaralarını yakalayın,"
-" e-posta veya SMS ile tek kullanımlık kodla doğrulayın."
-
-msgid "Cache"
-msgstr "Önbellek"
-
-msgid ""
-"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
-"every purge verified against the cache itself."
-msgstr ""
-"nginx FastCGI ve Redis nesne önbelleği için güvenilir temizleme, her "
-"temizlik önbelleğe karşı doğrulanır."
-
-msgid "Translate"
-msgstr "Çeviri"
-
-msgid ""
-"Run your site in several languages, with machine translation on your own "
-"OpenAI key — nothing metered, nothing sold by the word."
-msgstr ""
-"Sitenizi birden fazla dilde çalıştırın, kendi OpenAI anahtarınızla makine "
-"çevirisi — kota yok, kelime başı ücret yok."
-
-msgid "Shield"
-msgstr "Kalkan"
-
-msgid ""
-"Security headers, HTTPS with HSTS, a small firewall against injection probes"
-" and the hardening switches every site needs."
-msgstr ""
-"Güvenlik başlıkları, HSTS ile HTTPS, enjeksiyon denemelerine karşı küçük bir"
-" güvenlik duvarı ve her site için gerekli güçlendirme ayarları."
-
-msgid "Anti-Spam"
-msgstr "Anti-Spam"
-
-msgid ""
-"Spam checks that run on your own server. No account, no subscription, every "
-"block says why — and a held message is never lost."
-msgstr ""
-"Spam kontrolleri kendi sunucunuzda çalışır. Hesap yok, abonelik yok, her "
-"engelleme sebebiyle açıklanır — bekletilen mesaj asla kaybolmaz."
-
-msgid "Login Guard"
-msgstr "Giriş Koruması"
-
-msgid ""
-"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
-" three ways back in."
-msgstr ""
-"wp-login.php'yi taşıyın, başarısız girişleri sınırlayın ve uygulama tabanlı "
-"iki faktör ekleyin — üç farklı geri dönüş yolu ile."
-
-msgid ""
-"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
-" button and 35 languages."
-msgstr ""
-"GDPR ve ePrivacy banner'ı, Consent Mode v2, eşit derecede belirgin Reddet "
-"butonu ve 35 dil."
-
-msgid "Activity Log"
-msgstr "Etkinlik Günlüğü"
-
-msgid ""
-"Who did what, when and from where — written down on your own server, "
-"searchable, exportable, and deleted on your schedule."
-msgstr ""
-"Kim, ne yaptı, ne zaman ve nereden — kendi sunucunuzda kaydedilir, "
-"aranabilir, dışa aktarılabilir ve kendi takviminize göre silinir."
-
-msgid "Data Retention"
-msgstr "Veri Saklama"
-
-msgid ""
-"Find where personal data actually sits in your database, then delete it on a"
-" schedule — with a dry run before every deletion."
-msgstr ""
-"Kişisel verinin veritabanınızda tam olarak nerede olduğunu bulun, ardından "
-"planlı olarak silin — her silmeden önce deneme yapılır."
-
-msgid ""
-"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
-"overlay, no page limit."
-msgstr ""
-"Her sayfayı WCAG 2.2 AA'ya göre tarayın ve güvenli şekilde "
-"düzeltilebilenleri düzeltin. Katman yok, sayfa sınırı yok."
-
-msgid "SEO"
-msgstr "SEO"
-
-msgid ""
-"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
-"phones home."
-msgstr ""
-"Hafif SEO, ücretsiz LocalBusiness şeması, site haritaları ve sosyal kartlar."
-" Hiçbir veri dışarıya gönderilmez."
-
-msgid "SMTP Mailer"
-msgstr "SMTP Mailer"
-
-msgid ""
-"WordPress email through your own SMTP server — with an email log, resend, a "
-"backup connection and failure alerts."
-msgstr ""
-"WordPress e-postaları kendi SMTP sunucunuzdan gönderilir — e-posta günlüğü, "
-"tekrar gönderme, yedek bağlantı ve hata uyarıları ile."
-
-msgid "Social Feed"
-msgstr "Sosyal Akış"
-
-msgid ""
-"An Instagram feed on your site without a Meta token stored in WordPress."
-msgstr "WordPress'te Meta anahtarı saklanmadan sitenizde Instagram akışı."
-
-msgid "Reviews Cache"
-msgstr "Yorumlar Önbelleği"
-
-msgid "Show your Google reviews without putting an API key in WordPress."
-msgstr "WordPress'e API anahtarı eklemeden Google yorumlarınızı gösterin."
-
-msgid "Links"
-msgstr "Bağlantılar"
-
-msgid ""
-"Find broken links and manage redirects on your own server, with the reason "
-"for every verdict."
-msgstr ""
-"Kırık bağlantıları bulun ve yönlendirmeleri kendi sunucunuzda yönetin, her "
-"kararın sebebiyle birlikte."
-
-msgid "Danadresse Autofill"
-msgstr "Danadresse Otomatik Doldurma"
-
-msgid ""
-"Danish address autocomplete and validation for WooCommerce, WPForms, "
-"Gravity, Fluent, Formidable and EDD."
-msgstr ""
-"WooCommerce, WPForms, Gravity, Fluent, Formidable ve EDD için Danimarka "
-"adres otomatik tamamlama ve doğrulama."
-
-msgid "Soge Lookup"
-msgstr "Soge Sorgulama"
-
-msgid ""
-"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
-"number."
-msgstr ""
-"Danimarka araçlarını (DMR) ve şirketlerini (CVR) plaka, şasi numarası veya "
-"CVR numarası ile sorgulayın."
-
-msgid "CVR Checkout"
-msgstr "CVR Ödeme"
-
-msgid ""
-"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
-" validation and an EAN/GLN field."
-msgstr ""
-"WooCommerce için Danimarka B2B ödeme: CVR şirket otomatik doldurma, CVR/AB-"
-"KDV (VIES) doğrulama ve EAN/GLN alanı."
-
-msgid "Danish Shipping"
-msgstr "Danimarka Kargo"
-
-msgid ""
-"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
-"checkout, plus clean shipping methods."
-msgstr ""
-"WooCommerce ödeme sayfasında PostNord ve GLS Danimarka için ücretsiz "
-"teslimat noktası seçimi ve sade kargo yöntemleri."
-
-msgid "API Auth"
-msgstr "API Kimlik Doğrulama"
-
-msgid ""
-"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
-"and a journal of refusals."
-msgstr ""
-"Gerçekten iptal edilebilen, kapsamlı ve reddedilenlerin günlüğü olan REST "
-"API için JSON Web Token'lar."
-
-msgid ""
-"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
-"categories can be brought over. The banner texts here start from Lynbro's "
-"own, translated defaults."
-msgstr ""
-"Cookiebot, banner metinlerini Cookiebot hesabınızda saklar; bu nedenle "
-"yalnızca kategorileri aktarılabilir. Buradaki banner metinleri, Lynbro'nun "
-"kendi çevrilmiş varsayılan metinleriyle başlar."
-
-msgid ""
-"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
-"categories map to Preferences, Statistics and Marketing; set your texts on "
-"the Languages tab."
-msgstr ""
-"Borlabs Cookie, ayarlarını kendi biçiminde saklar ve bu biçim okunamaz. "
-"Kategorileri Tercihler, İstatistikler ve Pazarlama ile eşleştirilir; "
-"metinlerinizi Diller sekmesinde ayarlayın."
-
-msgid "%s is active, so Lynbro Cookie Consent stays silent."
-msgstr "%s etkin olduğundan Lynbro Cookie Consent sessiz kalır."
-
-msgid ""
-"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
-"keeps no consent records while the other plugin is active."
-msgstr ""
-"Ziyaretçiler iki banner değil, tek bir banner görür: diğer eklenti etkin "
-"olduğu sürece bizim banner'ımız gösterilmez, hiçbir betiği engellemez ve "
-"onay kaydı tutmaz."
-
-msgid "See what can be brought over"
-msgstr "Nelerin aktarılabileceğini görün"
-
-msgid "Banner texts in: %s"
-msgstr "Banner metinlerinin bulunduğu yer: %s"
-
-msgid "Categories: %s"
-msgstr "Kategoriler: %s"
-
-msgid "Policy link: %s"
-msgstr "Politika bağlantısı: %s"
-
-msgid "Bring over the texts and categories from %s"
-msgstr "%s eklentisindeki metinleri ve kategorileri aktar"
-
-msgid ""
-"Nothing of the other plugin is changed. After bringing them over, check the "
-"result here, then deactivate the other plugin: our banner takes over from "
-"that moment."
-msgstr ""
-"Diğer eklentide hiçbir şey değiştirilmez. Aktardıktan sonra sonucu buradan "
-"kontrol edin, ardından diğer eklentiyi devre dışı bırakın: o andan itibaren "
-"banner'ımız devreye girer."
-
-msgid "Booking"
-msgstr "Rezervasyon"
-
-msgid ""
-"Appointment booking for one business on your own server: services, staff, "
-"schedules, reminders and a one-click move from Amelia."
-msgstr ""
-"Kendi sunucunuzda tek bir işletme için randevu rezervasyonu: hizmetler, "
-"personel, programlar, hatırlatmalar ve Amelia'dan tek tıkla geçiş."
-
-msgid "Contact Buttons"
-msgstr "İletişim Düğmeleri"
-
-msgid ""
-"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
-"load only when a visitor asks."
-msgstr ""
-"WhatsApp, Messenger, telefon ve canlı sohbet tek bir hızlı düğmede — sohbet "
-"betikleri yalnızca ziyaretçi isteğinde yüklenir."
-
-msgid "Site Check"
-msgstr "Site Kontrolü"
-
-msgid ""
-"A free website check for your visitors: HTTPS, headers, cookies before "
-"consent, accessibility, SPF/DKIM/DMARC — report on screen."
-msgstr ""
-"Ziyaretçileriniz için ücretsiz web sitesi kontrolü: HTTPS, başlıklar, onay "
-"öncesi çerezler, erişilebilirlik, SPF/DKIM/DMARC — rapor ekranda."
-
-msgid "Newsletter"
-msgstr "Bülten"
-
-msgid ""
-"Self-hosted newsletters with safe sending: consent records, a test after the"
-" last edit and approval by typing the exact recipient count."
-msgstr ""
-"Güvenli gönderim sağlayan, kendi sunucunuzda barındırılan bültenler: onay "
-"kayıtları, son düzenlemeden sonra test ve alıcı sayısını tam olarak yazarak "
-"onaylama."
-
+#: admin/settings.php:816
 msgid "Emoji images from WordPress.org"
 msgstr "WordPress.org'dan emoji görselleri"
 
+#: admin/settings.php:820
 msgid ""
 "Do not load emoji images from WordPress.org; visitors see emoji in their own"
 " device font."
@@ -1736,6 +1231,7 @@ msgstr ""
 "Emoji görsellerini WordPress.org'dan yükleme; ziyaretçiler emojileri kendi "
 "cihazlarının yazı tipinde görür."
 
+#: admin/settings.php:822
 msgid ""
 "WordPress swaps emoji for images hosted on WordPress.org in browsers without"
 " an emoji font, which sends the visitor's IP address to WordPress.org before"
@@ -1746,44 +1242,61 @@ msgstr ""
 " alınmadan önce ziyaretçinin IP adresini WordPress.org'a gönderir. "
 "Varsayılan olarak açıktır; yöneticiyi ve düzenleyiciyi etkilemez."
 
-msgid "Remember the choice for (days)"
-msgstr "Seçimi şu süre boyunca hatırla (gün)"
+#: admin/settings.php:826
+msgid "Embed placeholders"
+msgstr "Gömülü içerik yer tutucuları"
 
+#: admin/settings.php:830
 msgid ""
-"Accepting and rejecting are both remembered this long; after that the banner"
-" asks again. 1 to 365 days, 365 by default."
+"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
+"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
+"\"allow\" button."
 msgstr ""
-"Kabul ve ret tercihleri bu süre boyunca hatırlanır; süre dolduktan sonra "
-"banner yeniden sorar. 1 ila 365 gün, varsayılan 365 gün."
+"Gömülü içeriği (YouTube, Vimeo, Google Haritalar, sosyal medya "
+"yerleştirmeleri, reCAPTCHA ve daha fazlası) rıza verilene kadar engelleyin "
+"ve \"izin ver\" düğmeli düzenli bir yer tutucu gösterin."
 
+#: admin/settings.php:835
+msgid "Embed consent category"
+msgstr "Gömülü içerik onay kategorisi"
+
+#: admin/settings.php:847
 msgid ""
-"The banner speaks the language of the page. When the page language is not "
-"one of the offered languages, show the banner in the visitor’s browser "
-"language instead."
+"Embeds are unblocked when the visitor grants this category (or clicks "
+"\"allow\" on the placeholder)."
 msgstr ""
-"Banner, sayfanın dilini kullanır. Sayfa dili sunulan dillerden biri değilse,"
-" banner'ı bunun yerine ziyaretçinin tarayıcı dilinde gösterin."
+"Gömülü içeriklerin engeli, ziyaretçi bu kategoriye onay verdiğinde (veya yer"
+" tutucudaki \"izin ver\" seçeneğine tıkladığında) kaldırılır."
 
-msgid "Show more"
-msgstr "Daha fazla göster"
+#: admin/settings.php:852
+msgid "You can still block your own scripts manually:"
+msgstr "Kendi betiklerinizi yine de el ile engelleyebilirsiniz:"
 
-msgid "\"Show more\" toggle under the shortened text on phones"
-msgstr "Telefonlarda kısaltılmış metnin altında \"Daha fazla göster\" aç/kapatı"
+#: admin/settings.php:861
+msgid "Google Consent Mode v2"
+msgstr "Google Consent Mode v2"
 
-msgid "Show less"
-msgstr "Daha az göster"
+#: admin/settings.php:865
+msgid "Enable Google Consent Mode v2 signals"
+msgstr "Google Consent Mode v2 sinyallerini etkinleştir"
 
-msgid "\"Show less\" toggle on phones"
-msgstr "Telefonlarda \"Daha az göster\" aç/kapatı"
-
+#: admin/settings.php:868
 msgid ""
-"Like the site (theme colours, font and corners; light and dark from the "
-"theme)"
-msgstr "Site gibi (tema renkleri, yazı tipi ve köşeler; temadan açık ve koyu)"
+"Sets all consent signals to \"denied\" by default before consent, then "
+"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
+"ad_user_data, ad_personalization, functionality_storage, "
+"personalization_storage, security_storage)."
+msgstr ""
+"Tüm onay sinyallerini varsayılan olarak onaydan önce \"denied\" olarak "
+"ayarlar, ardından ziyaretçinin seçimine göre günceller (ad_storage, "
+"analytics_storage, ad_user_data, ad_personalization, functionality_storage, "
+"personalization_storage, security_storage)."
 
+#: admin/settings.php:873
 msgid "Google tags before consent"
 msgstr "Rıza öncesinde Google etiketleri"
 
+#: admin/settings.php:878
 msgid ""
 "Basic: Google Analytics, Tag Manager and Google Ads wait until the visitor "
 "consents (recommended)"
@@ -1791,6 +1304,7 @@ msgstr ""
 "Temel: Google Analytics, Tag Manager ve Google Ads, ziyaretçi rıza verene "
 "kadar bekler (önerilir)"
 
+#: admin/settings.php:882
 msgid ""
 "Advanced: Google tags load at once with every signal \"denied\" and send "
 "cookieless pings, which Google uses for conversion modelling"
@@ -1798,6 +1312,7 @@ msgstr ""
 "Gelişmiş: Google etiketleri tüm sinyaller \"denied\" olarak hemen yüklenir "
 "ve Google'ın dönüşüm modellemesi için kullandığı çerezsiz ping'ler gönderir"
 
+#: admin/settings.php:885
 msgid ""
 "Advanced mode sets no Google cookies before consent, but the visitor’s "
 "browser does contact Google. Other trackers wait for consent in both modes."
@@ -1806,9 +1321,11 @@ msgstr ""
 "tarayıcısı yine de Google ile iletişim kurar. Her iki modda da diğer "
 "izleyiciler rıza verilene kadar bekler."
 
+#: admin/settings.php:889
 msgid "Microsoft consent signals"
 msgstr "Microsoft rıza sinyalleri"
 
+#: admin/settings.php:893
 msgid ""
 "Send the choice to Microsoft Advertising (UET Consent Mode) and Microsoft "
 "Clarity"
@@ -1816,6 +1333,7 @@ msgstr ""
 "Tercihi Microsoft Advertising'e (UET Consent Mode) ve Microsoft Clarity'ye "
 "gönder"
 
+#: admin/settings.php:895
 msgid ""
 "Microsoft requires these signals for visitors from the EEA, the UK and "
 "Switzerland. Both start as \"denied\" and follow the Marketing and "
@@ -1824,3 +1342,1478 @@ msgstr ""
 "Microsoft, AEA, Birleşik Krallık ve İsviçre'den gelen ziyaretçiler için bu "
 "sinyalleri zorunlu tutar. Her ikisi de başlangıçta \"denied\" olarak "
 "ayarlanır ve Pazarlama ile İstatistik kategorilerini izler."
+
+#: admin/settings.php:899
+msgid "Remember the choice for (days)"
+msgstr "Seçimi şu süre boyunca hatırla (gün)"
+
+#: admin/settings.php:904
+msgid ""
+"Accepting and rejecting are both remembered this long; after that the banner"
+" asks again. 1 to 365 days, 365 by default."
+msgstr ""
+"Kabul ve ret tercihleri bu süre boyunca hatırlanır; süre dolduktan sonra "
+"banner yeniden sorar. 1 ila 365 gün, varsayılan 365 gün."
+
+#: admin/settings.php:908
+msgid "Global Privacy Control (GPC)"
+msgstr "Global Privacy Control (GPC)"
+
+#: admin/settings.php:912
+msgid ""
+"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
+"visitors with GPC are automatically opted out and shown a visible "
+"confirmation (required by California from 2026)."
+msgstr ""
+"Tarayıcının Global Privacy Control sinyaline uyun. Vazgeçme (US/CCPA) "
+"modunda, GPC sinyaline sahip ziyaretçiler otomatik olarak vazgeçmiş sayılır "
+"ve görünür bir onay gösterilir (2026'dan itibaren Kaliforniya'da zorunlu)."
+
+#: admin/settings.php:917
+msgid "CCPA / CPRA opt-out link"
+msgstr "CCPA / CPRA vazgeçme bağlantısı"
+
+#: admin/settings.php:921
+msgid ""
+"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
+"mode."
+msgstr ""
+"Vazgeçme modunda \"Kişisel Bilgilerimi Satma veya Paylaşma\" bağlantısını "
+"gösterin."
+
+#: admin/settings.php:926
+msgid "WP Consent API"
+msgstr "WP Consent API"
+
+#: admin/settings.php:930
+msgid ""
+"Register as the consent provider for the WP Consent API plugin and notify "
+"other plugins of the visitor’s choice (functional, preferences, statistics, "
+"marketing)."
+msgstr ""
+"WP Consent API eklentisi için rıza sağlayıcısı olarak kaydolun ve diğer "
+"eklentilere ziyaretçinin seçimini bildirin (işlevsel, tercihler, "
+"istatistikler, pazarlama)."
+
+#: admin/settings.php:947
+msgid "Local consent log"
+msgstr "Yerel rıza günlüğü"
+
+#: admin/settings.php:951
+msgid ""
+"Store a privacy-respecting proof of consent in your own database. No raw IP "
+"address is stored — only a salted, anonymised hash for de-duplication."
+msgstr ""
+"Kendi veritabanınızda gizliliğe saygılı bir onay kanıtı saklayın. Ham IP "
+"adresi saklanmaz — yalnızca tekilleştirme için tuzlanmış, anonimleştirilmiş "
+"bir özet değer saklanır."
+
+#: admin/settings.php:956
+msgid "Retention (days)"
+msgstr "Saklama süresi (gün)"
+
+#: admin/settings.php:961
+msgid ""
+"Records older than this are deleted automatically. Set to 0 to keep records "
+"indefinitely."
+msgstr ""
+"Bundan daha eski kayıtlar otomatik olarak silinir. Kayıtları süresiz "
+"saklamak için 0 olarak ayarlayın."
+
+#: admin/settings.php:977
+msgid "Export settings"
+msgstr "Ayarları dışa aktar"
+
+#: admin/settings.php:978
+msgid "Download all settings as a JSON file to reuse on another site."
+msgstr ""
+"Tüm ayarları başka bir sitede yeniden kullanmak için bir JSON dosyası olarak"
+" indirin."
+
+#: admin/settings.php:981 includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "Ayarları dışa aktar (JSON)"
+
+#: admin/settings.php:1005 admin/settings.php:1013
+msgid "Import settings"
+msgstr "Ayarları içe aktar"
+
+#: admin/settings.php:1012
+msgid "Importing overwrites your current settings."
+msgstr "İçe aktarma, mevcut ayarlarınızın üzerine yazar."
+
+#: admin/settings.php:1043
+msgid "Auto by region"
+msgstr "Bölgeye göre otomatik"
+
+#: admin/settings.php:1044
+msgid "Opt-in everywhere"
+msgstr "Her yerde açık rıza"
+
+#: admin/settings.php:1045
+msgid "Opt-out everywhere"
+msgstr "Her yerde vazgeçme"
+
+#: admin/settings.php:1058
+msgid "Your consent banner is live"
+msgstr "Çerez onayı bannerınız yayında"
+
+#: admin/settings.php:1059
+msgid ""
+"It works out of the box with GDPR-ready defaults — an equal Reject button "
+"and non-essential cookies blocked until consent."
+msgstr ""
+"Ek bir ayar gerektirmeden GDPR'ye hazır varsayılanlarla çalışır — eşit "
+"ağırlıkta bir Reddet düğmesi ve rıza verilene kadar engellenen zorunlu "
+"olmayan çerezler."
+
+#: admin/settings.php:1063
+msgid "Legal mode"
+msgstr "Yasal mod"
+
+#: admin/settings.php:1067
+msgid "Consent Mode v2"
+msgstr "Consent Mode v2"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "On"
+msgstr "Açık"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "Off"
+msgstr "Kapalı"
+
+#: admin/settings.php:1071
+msgid "Auto-block trackers"
+msgstr "İzleyicileri otomatik engelle"
+
+#: admin/settings.php:1075
+msgid "Policy URL"
+msgstr "Politika URL’si"
+
+#: admin/settings.php:1077
+msgid "Set"
+msgstr "Ayarla"
+
+#: admin/settings.php:1079
+msgid "Add your privacy policy link"
+msgstr "Gizlilik politikası bağlantınızı ekleyin"
+
+#: admin/settings.php:1099
+msgid "Recent consent records"
+msgstr "Son açık rıza kayıtları"
+
+#. translators: %d: total number of consent records.
+#: admin/settings.php:1104
+#, php-format
+msgid "Total records: %d (showing the 50 most recent)."
+msgstr "Toplam kayıt: %d (en son 50 kayıt gösteriliyor)."
+
+#: admin/settings.php:1109
+msgid "Export CSV"
+msgstr "CSV olarak dışa aktar"
+
+#: admin/settings.php:1115
+msgid "Date (UTC)"
+msgstr "Tarih (UTC)"
+
+#: admin/settings.php:1116
+msgid "Method"
+msgstr "Yöntem"
+
+#: admin/settings.php:1120
+msgid "Region"
+msgstr "Bölge"
+
+#: admin/settings.php:1125
+msgid "No consent records yet."
+msgstr "Henüz rıza kaydı yok."
+
+#: admin/statistics-tab.php:27 admin/statistics-tab.php:174
+msgid "No data yet."
+msgstr "Henüz veri yok."
+
+#: admin/statistics-tab.php:59
+msgid "Today"
+msgstr "Bugün"
+
+#: admin/statistics-tab.php:60
+msgid "Yesterday"
+msgstr "Dün"
+
+#: admin/statistics-tab.php:61
+msgid "Last 7 days"
+msgstr "Son 7 gün"
+
+#: admin/statistics-tab.php:62
+msgid "Last 30 days"
+msgstr "Son 30 gün"
+
+#: admin/statistics-tab.php:63
+msgid "Last 365 days"
+msgstr "Son 365 gün"
+
+#: admin/statistics-tab.php:72
+msgid "Windows"
+msgstr "Windows"
+
+#: admin/statistics-tab.php:73
+msgid "macOS"
+msgstr "macOS"
+
+#: admin/statistics-tab.php:74
+msgid "Linux"
+msgstr "Linux"
+
+#: admin/statistics-tab.php:75
+msgid "Android"
+msgstr "Android"
+
+#: admin/statistics-tab.php:76
+msgid "iOS"
+msgstr "iOS"
+
+#: admin/statistics-tab.php:77 admin/statistics-tab.php:197
+msgid "Other"
+msgstr "Diğer"
+
+#: admin/statistics-tab.php:83
+msgid ""
+"Private, cookieless statistics stored only in your own database. They are "
+"fully aggregated — no IP address, no visitor identifier and no personal data"
+" is ever recorded. Because of that, these statistics do not by themselves "
+"require consent."
+msgstr ""
+"Gizliliği koruyan, çerezsiz istatistikler yalnızca kendi veritabanınızda "
+"saklanır. Bunlar tamamen toplulaştırılmıştır — IP adresi, ziyaretçi "
+"tanımlayıcısı veya herhangi bir kişisel veri asla kaydedilmez. Bu nedenle bu"
+" istatistikler tek başına açık rıza gerektirmez."
+
+#: admin/statistics-tab.php:88
+msgid ""
+"Statistics are currently turned off. Enable “Collect anonymous statistics” "
+"in the General tab to start collecting aggregated numbers."
+msgstr ""
+"İstatistikler şu anda kapalı. Toplu istatistikleri toplamaya başlamak için "
+"Genel sekmesinde “Anonim istatistikleri topla” seçeneğini etkinleştirin."
+
+#: admin/statistics-tab.php:113
+msgid "Overview"
+msgstr "Genel bakış"
+
+#: admin/statistics-tab.php:117
+msgid "Period"
+msgstr "Dönem"
+
+#: admin/statistics-tab.php:118
+msgid "Banner shown"
+msgstr "Banner gösterildi"
+
+#: admin/statistics-tab.php:121
+msgid "Manage opened"
+msgstr "Tercih yönetimi açıldı"
+
+#: admin/statistics-tab.php:122
+msgid "Accept rate"
+msgstr "Kabul oranı"
+
+#: admin/statistics-tab.php:160
+msgid "Engagement (last 30 days)"
+msgstr "Etkileşim (son 30 gün)"
+
+#: admin/statistics-tab.php:163
+msgid "Average time to decision"
+msgstr "Karar vermeye kadar geçen ortalama süre"
+
+#. translators: %s: number of seconds, e.g. 4.2.
+#: admin/statistics-tab.php:169
+#, php-format
+msgid "%s seconds (from banner shown to the visitor’s choice)."
+msgstr ""
+"%s saniye (bannerın ziyaretçiye gösterilmesinden ziyaretçinin seçimini "
+"yapmasına kadar)."
+
+#: admin/statistics-tab.php:179
+msgid "Language switches"
+msgstr "Dil değişimleri"
+
+#: admin/statistics-tab.php:186
+msgid "Devices"
+msgstr "Cihazlar"
+
+#: admin/statistics-tab.php:190
+msgid "Operating systems"
+msgstr "İşletim sistemleri"
+
+#: admin/statistics-tab.php:194
+msgid "Browser languages"
+msgstr "Tarayıcı dilleri"
+
+#: admin/statistics-tab.php:226
+msgid ""
+"Benchmark sharing is on. Your first comparison will appear here after the "
+"weekly report has run."
+msgstr ""
+"Karşılaştırma paylaşımı açık. Haftalık rapor çalıştırıldıktan sonra ilk "
+"karşılaştırmanız burada görünecek."
+
+#: admin/statistics-tab.php:238
+msgid "How you compare"
+msgstr "Karşılaştırma durumunuz"
+
+#. translators: 1: this site's accept rate, 2: the average accept rate across
+#. opted-in sites.
+#: admin/statistics-tab.php:244
+#, php-format
+msgid ""
+"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
+" sites is %2$s%%."
+msgstr ""
+"Son 7 gündeki kabul oranınız %1$s%%. Katılım sağlayan siteler genelindeki "
+"ortalama %2$s%%."
+
+#. translators: %s: the average accept rate across opted-in sites.
+#: admin/statistics-tab.php:253
+#, php-format
+msgid ""
+"The average accept rate across opted-in sites is %s%%. Yours will show here "
+"once visitors start choosing."
+msgstr ""
+"Katılımı etkinleştirmiş siteler genelindeki ortalama kabul oranı %s%%. "
+"Ziyaretçiler seçim yapmaya başladığında sizin oranınız burada görünecek."
+
+#: includes/competitors.php:166
+msgid ""
+"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
+"categories can be brought over. The banner texts here start from Lynbro's "
+"own, translated defaults."
+msgstr ""
+"Cookiebot, banner metinlerini Cookiebot hesabınızda saklar; bu nedenle "
+"yalnızca kategorileri aktarılabilir. Buradaki banner metinleri, Lynbro'nun "
+"kendi çevrilmiş varsayılan metinleriyle başlar."
+
+#: includes/competitors.php:168
+msgid ""
+"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
+"categories map to Preferences, Statistics and Marketing; set your texts on "
+"the Languages tab."
+msgstr ""
+"Borlabs Cookie, ayarlarını kendi biçiminde saklar ve bu biçim okunamaz. "
+"Kategorileri Tercihler, İstatistikler ve Pazarlama ile eşleştirilir; "
+"metinlerinizi Diller sekmesinde ayarlayın."
+
+#. translators: %s: name of the other consent plugin, e.g. Complianz.
+#: includes/competitors.php:249
+#, php-format
+msgid "%s is active, so Lynbro Cookie Consent stays silent."
+msgstr "%s etkin olduğundan Lynbro Cookie Consent sessiz kalır."
+
+#: includes/competitors.php:251
+msgid ""
+"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
+"keeps no consent records while the other plugin is active."
+msgstr ""
+"Ziyaretçiler iki banner değil, tek bir banner görür: diğer eklenti etkin "
+"olduğu sürece bizim banner'ımız gösterilmez, hiçbir betiği engellemez ve "
+"onay kaydı tutmaz."
+
+#: includes/competitors.php:254
+msgid "See what can be brought over"
+msgstr "Nelerin aktarılabileceğini görün"
+
+#. translators: %s: list of languages.
+#: includes/competitors.php:268
+#, php-format
+msgid "Banner texts in: %s"
+msgstr "Banner metinlerinin bulunduğu yer: %s"
+
+#. translators: %s: list of category keys.
+#: includes/competitors.php:272
+#, php-format
+msgid "Categories: %s"
+msgstr "Kategoriler: %s"
+
+#. translators: %s: address of the cookie or privacy policy.
+#: includes/competitors.php:276
+#, php-format
+msgid "Policy link: %s"
+msgstr "Politika bağlantısı: %s"
+
+#. translators: %s: name of the other consent plugin.
+#: includes/competitors.php:286
+#, php-format
+msgid "Bring over the texts and categories from %s"
+msgstr "%s eklentisindeki metinleri ve kategorileri aktar"
+
+#: includes/competitors.php:288
+msgid ""
+"Nothing of the other plugin is changed. After bringing them over, check the "
+"result here, then deactivate the other plugin: our banner takes over from "
+"that moment."
+msgstr ""
+"Diğer eklentide hiçbir şey değiştirilmez. Aktardıktan sonra sonucu buradan "
+"kontrol edin, ardından diğer eklentiyi devre dışı bırakın: o andan itibaren "
+"banner'ımız devreye girer."
+
+#: includes/consent-log.php:205
+msgid "Consent logging is disabled."
+msgstr "Onay kaydı devre dışı."
+
+#: includes/consent-log.php:209 includes/stats.php:166
+msgid "Invalid security token."
+msgstr "Geçersiz güvenlik belirteci."
+
+#: includes/consent-log.php:212
+msgid "Too many requests."
+msgstr "Çok fazla istek."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:227
+#, php-format
+msgid "Content from %s is blocked"
+msgstr "%s kaynağından gelen içerik engellendi"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:229
+#, php-format
+msgid ""
+"To view this content from %s, you need to accept the relevant cookies. The "
+"provider may set cookies and collect personal data."
+msgstr ""
+"%s kaynağındaki bu içeriği görüntülemek için ilgili çerezleri kabul etmeniz "
+"gerekir. Sağlayıcı çerezler yerleştirebilir ve kişisel veri toplayabilir."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:231
+#, php-format
+msgid "Load content from %s"
+msgstr "İçeriği %s üzerinden yükle"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:233
+#, php-format
+msgid "Always allow %s"
+msgstr "Her zaman %s için izin ver"
+
+#: includes/feedback.php:22
+msgid "Feedback on this plugin"
+msgstr "Bu eklenti hakkında geri bildirim"
+
+#: includes/feedback.php:23
+msgid "Idea for a new feature or plugin"
+msgstr "Yeni bir özellik veya eklenti için fikir"
+
+#: includes/feedback.php:24
+msgid "Report a bug"
+msgstr "Hata bildirin"
+
+#: includes/feedback.php:124
+msgid "Thank you! Your message was sent."
+msgstr "Teşekkürler! Mesajınız gönderildi."
+
+#: includes/feedback.php:125
+msgid "Please enter a message before sending."
+msgstr "Lütfen göndermeden önce bir mesaj girin."
+
+#: includes/feedback.php:126
+msgid "Sorry, the message could not be sent. Please try again later."
+msgstr "Üzgünüz, mesaj gönderilemedi. Lütfen daha sonra tekrar deneyin."
+
+#: includes/i18n-ondemand.php:370
+msgid "Language downloaded and activated."
+msgstr "Dil indirildi ve etkinleştirildi."
+
+#: includes/i18n-ondemand.php:371
+msgid ""
+"Preparing your language… This can take about a minute the first time. It "
+"will be added automatically — you can keep working."
+msgstr ""
+"Diliniz hazırlanıyor… Bu işlem ilk seferinde yaklaşık bir dakika sürebilir. "
+"Otomatik olarak eklenecek — çalışmaya devam edebilirsiniz."
+
+#: includes/i18n-ondemand.php:372
+msgid ""
+"Sorry, that language could not be fetched right now. Please try again later."
+msgstr "Üzgünüz, bu dil şu anda alınamadı. Lütfen daha sonra tekrar deneyin."
+
+#: includes/i18n-ondemand.php:373
+msgid "Please choose a valid language code."
+msgstr "Lütfen geçerli bir dil kodu seçin."
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:417
+#, php-format
+msgid "Language ready and activated: %s"
+msgstr "Dil hazır ve etkinleştirildi: %s"
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:429
+#, php-format
+msgid "Could not prepare: %s. Please try again later."
+msgstr "Hazırlanamadı: %s. Lütfen daha sonra tekrar deneyin."
+
+#: includes/import-export.php:102
+msgid "Settings imported successfully."
+msgstr "Ayarlar başarıyla içe aktarıldı."
+
+#: includes/import-export.php:103
+msgid "No file was uploaded."
+msgstr "Hiçbir dosya yüklenmedi."
+
+#: includes/import-export.php:104
+msgid "Please upload a .json settings file."
+msgstr "Lütfen bir .json ayar dosyası yükleyin."
+
+#: includes/import-export.php:105
+msgid "The file does not contain valid Lynbro Cookie Consent settings."
+msgstr "Dosya geçerli Lynbro Cookie Consent ayarlarını içermiyor."
+
+#: includes/languages.php:299
+msgid "Manage-preferences button"
+msgstr "Tercihleri yönet düğmesi"
+
+#: includes/languages.php:302 public/banner.php:699
+msgid "Save preferences"
+msgstr "Tercihleri kaydet"
+
+#: includes/languages.php:303
+msgid "Save-preferences button"
+msgstr "Tercihleri kaydet düğmesi"
+
+#: includes/languages.php:306 public/banner.php:648
+msgid "Read more"
+msgstr "Devamını oku"
+
+#: includes/languages.php:307
+msgid "\"Read more\" link"
+msgstr "\"Daha fazla oku\" bağlantısı"
+
+#: includes/languages.php:310 public/banner.php:645
+msgid "Show more"
+msgstr "Daha fazla göster"
+
+#: includes/languages.php:311
+msgid "\"Show more\" toggle under the shortened text on phones"
+msgstr "Telefonlarda kısaltılmış metnin altında \"Daha fazla göster\" aç/kapatı"
+
+#: includes/languages.php:314
+msgid "Show less"
+msgstr "Daha az göster"
+
+#: includes/languages.php:315
+msgid "\"Show less\" toggle on phones"
+msgstr "Telefonlarda \"Daha az göster\" aç/kapatı"
+
+#: includes/languages.php:319
+msgid "\"Always on\" badge on necessary cookies"
+msgstr "\"Her zaman açık\" rozeti gerekli çerezlerde"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:328
+#, php-format
+msgid "Category “%s” — name"
+msgstr "Kategori “%s” — ad"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:333
+#, php-format
+msgid "Category “%s” — description"
+msgstr "Kategori “%s” — açıklama"
+
+#: includes/languages.php:585
+msgid "Language settings saved."
+msgstr "Dil ayarları kaydedildi."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "Eklentilerimiz"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "Görsel Optimizasyonu"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"WebP ve AVIF'e dönüştürün, büyük görselleri yeniden boyutlandırın ve tembel "
+"yükleme yapın — hepsi kendi sunucunuzda."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "Yapay Zeka Stüdyosu"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Kendi OpenAI anahtarınızla, doğrudan maliyetine, arada kredi olmadan yazı ve"
+" görsel oluşturun."
+
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "Analitik"
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Kendi sunucunuzda, çerezsiz analiz ve huniler. Ziyaretçi verileri "
+"veritabanınızdan çıkmaz."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "Etiketler"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel ve daha fazlası kodsuz — her etiket"
+" için onay beklenir."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "Formlar"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Kayıtlar ücretsiz ve sınırsız saklanır, koşullu mantık sunucu tarafında "
+"kontrol edilir, imzalı webhook'lar ile."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "Doğrulama"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Yanlış yazılmış e-posta alanlarını ve hatalı telefon numaralarını yakalayın,"
+" e-posta veya SMS ile tek kullanımlık kodla doğrulayın."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "Önbellek"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"nginx FastCGI ve Redis nesne önbelleği için güvenilir temizleme, her "
+"temizlik önbelleğe karşı doğrulanır."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "Rezervasyon"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Kendi sunucunuzda tek bir işletme için randevu rezervasyonu: hizmetler, "
+"personel, programlar, hatırlatmalar ve Amelia'dan tek tıkla geçiş."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "Çeviri"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Sitenizi birden fazla dilde çalıştırın, kendi OpenAI anahtarınızla makine "
+"çevirisi — kota yok, kelime başı ücret yok."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "İletişim Düğmeleri"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, telefon ve canlı sohbet tek bir hızlı düğmede — sohbet "
+"betikleri yalnızca ziyaretçi isteğinde yüklenir."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "Kalkan"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Güvenlik başlıkları, HSTS ile HTTPS, enjeksiyon denemelerine karşı küçük bir"
+" güvenlik duvarı ve her site için gerekli güçlendirme ayarları."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "Anti-Spam"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Spam kontrolleri kendi sunucunuzda çalışır. Hesap yok, abonelik yok, her "
+"engelleme sebebiyle açıklanır — bekletilen mesaj asla kaybolmaz."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "Giriş Koruması"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"wp-login.php'yi taşıyın, başarısız girişleri sınırlayın ve uygulama tabanlı "
+"iki faktör ekleyin — üç farklı geri dönüş yolu ile."
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"GDPR ve ePrivacy banner'ı, Consent Mode v2, eşit derecede belirgin Reddet "
+"butonu ve 35 dil."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "Etkinlik Günlüğü"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Kim, ne yaptı, ne zaman ve nereden — kendi sunucunuzda kaydedilir, "
+"aranabilir, dışa aktarılabilir ve kendi takviminize göre silinir."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "Veri Saklama"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Kişisel verinin veritabanınızda tam olarak nerede olduğunu bulun, ardından "
+"planlı olarak silin — her silmeden önce deneme yapılır."
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Her sayfayı WCAG 2.2 AA'ya göre tarayın ve güvenli şekilde "
+"düzeltilebilenleri düzeltin. Katman yok, sayfa sınırı yok."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "Site Kontrolü"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"Ziyaretçileriniz için ücretsiz web sitesi kontrolü: HTTPS, başlıklar, onay "
+"öncesi çerezler, erişilebilirlik, SPF/DKIM/DMARC — rapor ekranda."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Hafif SEO, ücretsiz LocalBusiness şeması, site haritaları ve sosyal kartlar."
+" Hiçbir veri dışarıya gönderilmez."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP Mailer"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"WordPress e-postaları kendi SMTP sunucunuzdan gönderilir — e-posta günlüğü, "
+"tekrar gönderme, yedek bağlantı ve hata uyarıları ile."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "Bülten"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"Güvenli gönderim sağlayan, kendi sunucunuzda barındırılan bültenler: onay "
+"kayıtları, son düzenlemeden sonra test ve alıcı sayısını tam olarak yazarak "
+"onaylama."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "Sosyal Akış"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr "WordPress'te Meta anahtarı saklanmadan sitenizde Instagram akışı."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "Yorumlar Önbelleği"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "WordPress'e API anahtarı eklemeden Google yorumlarınızı gösterin."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "Bağlantılar"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Kırık bağlantıları bulun ve yönlendirmeleri kendi sunucunuzda yönetin, her "
+"kararın sebebiyle birlikte."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Danadresse Otomatik Doldurma"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"WooCommerce, WPForms, Gravity, Fluent, Formidable ve EDD için Danimarka "
+"adres otomatik tamamlama ve doğrulama."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Soge Sorgulama"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Danimarka araçlarını (DMR) ve şirketlerini (CVR) plaka, şasi numarası veya "
+"CVR numarası ile sorgulayın."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR Ödeme"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"WooCommerce için Danimarka B2B ödeme: CVR şirket otomatik doldurma, CVR/AB-"
+"KDV (VIES) doğrulama ve EAN/GLN alanı."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "Danimarka Kargo"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"WooCommerce ödeme sayfasında PostNord ve GLS Danimarka için ücretsiz "
+"teslimat noktası seçimi ve sade kargo yöntemleri."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "API Kimlik Doğrulama"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"Gerçekten iptal edilebilen, kapsamlı ve reddedilenlerin günlüğü olan REST "
+"API için JSON Web Token'lar."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "Yetersiz yetki."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Lynbro eklentileri"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Cömert, gizlilik odaklı WordPress eklentileri — Danimarka'da geliştirildi. "
+"Ücretsiz çekirdekler, kredi yok, verileriniz sitenizde kalır."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Lynbro'dan daha fazlası"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Paketteki diğerleri. Bu sitede zaten olanlar işaretli; siz istemeden hiçbir "
+"şey yüklenmez."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "Aktif"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "Yüklü"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "WordPress.org'da"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "Çok yakında"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "Etkinleştir"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "Şimdi yükle"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "WordPress.org'da görüntüle"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "Daha fazla bilgi"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "Lynbro hakkında"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro, gerçekten ücretsiz, gizlilik odaklı WordPress eklentileri geliştirir"
+" — cömert ücretsiz çekirdekler, kredi yok, temel özelliklerde ödeme duvarı "
+"yok, verileriniz kendi sitenizde kalır. Danimarka'da üretilmiştir."
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "Özellik önerin veya hata bildirin"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Geri bildirim, plugins.lynbro.dk adresindeki herkese açık yol haritamızı "
+"yeni bir sekmede açar — sitenizden hiçbir şey gönderilmez."
+
+#. translators: 1: version number, 2: plugin folder name, 3: number of
+#. distinct versions found.
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Paylaşılan Lynbro bileşenleri v%1$s, %2$s tarafından sağlanıyor (bu sitedeki"
+" %3$d sürümün en yenisi)."
+
+#. translators: %s: plugin name.
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "%s işini yapıyor mu?"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Bir süredir kullanıyorsunuz. İşinize yarıyorsa, WordPress.org'da kısa bir "
+"değerlendirme diğer site sahiplerinin bulmasına yardımcı olur — dürüst ve "
+"eleştirel olanlar dahil."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Bir süredir kullanıyorsunuz. İşinize yarıyorsa — ya da bir eksik varsa — "
+"herkese açık yol haritamızdan bize iletebilirsiniz. Sonraki geliştirmeleri "
+"buna göre belirliyoruz."
+
+#: includes/lynbro-core/lynbro-core.php:1361 includes/onboarding.php:114
+msgid "Write a review"
+msgstr "Bir değerlendirme yazın"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(yeni bir sekmede açılır)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "Geri bildirim paylaş"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "Belki sonra"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "Bir daha sorma"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "Bir sorun mu var? Yardım isteyin"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce aktif"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "bir form eklentisi aktif"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "site Danimarka için ayarlandı"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "yorumlar açık"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "izleme etiketleri aktif"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "ziyaretçiler hesap oluşturabiliyor"
+
+#. translators: %l: list of reasons, e.g. "WooCommerce is active and the site
+#. is set up for Denmark".
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "%l nedeniyle önerildi."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "Bu site için önerildi"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "Önerileri gizle"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Bu sitenin kullandıklarına uygun diğer Lynbro eklentileri. Siz tıklamadan "
+"hiçbir şey yüklenmez."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "Tüm Lynbro eklentileri"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Bu sitenin zaten kullandıklarından seçildi — bu siteden okunur, hiçbir veri "
+"başka yere gönderilmez."
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Bu eklentinin ayarlarını JSON yedeği olarak dışa aktarın veya varsayılanlara"
+" sıfırlayın. %100 yerel — hiçbir veri sitenizden çıkmaz."
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "Tüm ayarları varsayılanlara sıfırlansın mı?"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "Varsayılanlara sıfırla"
+
+#: includes/onboarding.php:30 includes/presets.php:66
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: includes/onboarding.php:110
+msgid ""
+"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
+"owners find it. No pressure — only if you have a minute."
+msgstr ""
+"Lynbro Cookie Consent hoşunuza gidiyor mu? Kısa ve dürüst bir değerlendirme,"
+" diğer site sahiplerinin eklentiyi bulmasına yardımcı olur. Elbette zorunlu "
+"değil — yalnızca bir dakikanız varsa."
+
+#: includes/onboarding.php:117
+msgid "No thanks, don’t show this again"
+msgstr "Hayır, teşekkürler, bunu bir daha göstermeyin"
+
+#: includes/options.php:60 includes/presets.php:204
+msgid "Necessary"
+msgstr "Zorunlu"
+
+#: includes/options.php:61
+msgid ""
+"Required for the website to function and cannot be switched off. They are "
+"usually set in response to actions you make, such as setting privacy "
+"preferences or logging in."
+msgstr ""
+"Web sitesinin çalışması için gereklidir ve kapatılamaz. Genellikle gizlilik "
+"tercihlerinizi ayarlama veya oturum açma gibi yaptığınız işlemlere yanıt "
+"olarak ayarlanırlar."
+
+#: includes/options.php:66
+msgid "Preferences"
+msgstr "Tercihler"
+
+#: includes/options.php:67
+msgid ""
+"Allow the website to remember choices you make (such as language or region) "
+"to provide enhanced, personalized features."
+msgstr ""
+"Web sitesinin, gelişmiş ve kişiselleştirilmiş özellikler sunmak için "
+"yaptığınız tercihleri (dil veya bölge gibi) hatırlamasına izin verin."
+
+#: includes/options.php:73
+msgid ""
+"Help us understand how visitors interact with the website by collecting and "
+"reporting information anonymously."
+msgstr ""
+"Bilgileri anonim olarak toplayıp raporlayarak ziyaretçilerin web sitesiyle "
+"nasıl etkileşim kurduğunu anlamamıza yardımcı olun."
+
+#: includes/options.php:78 includes/presets.php:212
+msgid "Marketing"
+msgstr "Pazarlama"
+
+#: includes/options.php:79
+msgid ""
+"Used to track visitors across websites to display relevant advertising and "
+"measure campaign effectiveness."
+msgstr ""
+"İlgili reklamlar göstermek ve kampanya etkinliğini ölçmek için ziyaretçileri"
+" web siteleri arasında izlemek üzere kullanılır."
+
+#: includes/options.php:287
+msgid "We value your privacy"
+msgstr "Gizliliğinize değer veriyoruz"
+
+#: includes/options.php:302
+msgid ""
+"We use cookies to enhance your browsing experience, serve personalized "
+"content and analyze our traffic. You can accept all cookies, reject non-"
+"essential ones, or manage your preferences."
+msgstr ""
+"Tarama deneyiminizi iyileştirmek, size kişiselleştirilmiş içerik sunmak ve "
+"trafiğimizi analiz etmek için çerezler kullanıyoruz. Tüm çerezleri kabul "
+"edebilir, zorunlu olmayanları reddedebilir veya tercihlerinizi "
+"yönetebilirsiniz."
+
+#: includes/options.php:557 includes/presets.php:224 includes/shortcode.php:32
+msgid "Cookie settings"
+msgstr "Çerez ayarları"
+
+#: includes/presets.php:56
+msgid ""
+"We only use cookies that the site needs to work and to remember your choices"
+" (such as language). Our visitor statistics are cookie-free and store "
+"nothing on your device. We do not use cookies for marketing or to follow you"
+" across other sites."
+msgstr ""
+"Yalnızca sitenin çalışması ve tercihlerinizi (dil gibi) hatırlaması için "
+"gereken çerezleri kullanıyoruz. Ziyaretçi istatistiklerimiz çerez kullanmaz "
+"ve cihazınızda hiçbir şey saklamaz. Pazarlama amacıyla çerez kullanmıyor "
+"veya sizi diğer sitelerde takip etmiyoruz."
+
+#: includes/presets.php:57
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat, the provider sets its own cookies — only if you say yes. Our "
+"statistics are cookie-free."
+msgstr ""
+"Site, gerekli olanların dışında çerez kullanmadan çalışır. Sohbeti kullanmak"
+" isterseniz sağlayıcı kendi çerezlerini yalnızca izin vermeniz hâlinde "
+"ayarlar. İstatistiklerimiz çerez kullanmaz."
+
+#: includes/presets.php:58
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to "
+"watch videos and maps, the provider sets its own cookies — only if you say "
+"yes. Our statistics are cookie-free."
+msgstr ""
+"Site, gerekli olanların dışında çerez kullanmadan çalışır. Video ve "
+"haritaları izlemek/görüntülemek isterseniz sağlayıcı kendi çerezlerini "
+"yalnızca izin vermeniz hâlinde ayarlar. İstatistiklerimiz çerez kullanmaz."
+
+#: includes/presets.php:59
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat or watch videos and maps, the provider sets its own cookies — only"
+" if you say yes. Our statistics are cookie-free."
+msgstr ""
+"Site, gerekli olanların dışında çerez kullanmadan çalışır. Sohbeti kullanmak"
+" veya video ve haritaları görüntülemek isterseniz sağlayıcı kendi "
+"çerezlerini yalnızca izin vermeniz hâlinde ayarlar. İstatistiklerimiz çerez "
+"kullanmaz."
+
+#: includes/presets.php:62
+msgid "Cookies on this site"
+msgstr "Bu sitedeki çerezler"
+
+#: includes/presets.php:64
+msgid "Allow"
+msgstr "İzin ver"
+
+#: includes/presets.php:65
+msgid "Decline"
+msgstr "Reddet"
+
+#: includes/presets.php:79 includes/presets.php:210
+msgid "Chat"
+msgstr "Sohbet"
+
+#: includes/presets.php:80
+msgid ""
+"The chat is run by an outside provider. It loads, and sets the provider's "
+"cookies, only when you allow it."
+msgstr ""
+"Sohbet hizmeti harici bir sağlayıcı tarafından sunulur. Yalnızca izin "
+"verdiğinizde yüklenir ve sağlayıcının çerezlerini ayarlar."
+
+#: includes/presets.php:83 includes/presets.php:211
+msgid "Content from others (video, maps)"
+msgstr "Diğer kaynaklardan içerik (video, haritalar)"
+
+#: includes/presets.php:84
+msgid ""
+"Videos and maps come from their providers, who set their own cookies. They "
+"load only when you allow them; until then you see a placeholder."
+msgstr ""
+"Videolar ve haritalar, kendi çerezlerini ayarlayan sağlayıcılarından gelir. "
+"Yalnızca izin verdiğinizde yüklenir; o zamana kadar yer tutucu görürsünüz."
+
+#: includes/presets.php:200
+msgid ""
+"This page lists what the site stores on your device and why. Cookies from "
+"outside services are set only after you allow them."
+msgstr ""
+"Bu sayfada sitenin cihazınızda neleri ve neden sakladığı listelenir. Harici "
+"hizmetlerin çerezleri yalnızca izin verdikten sonra ayarlanır."
+
+#: includes/presets.php:205
+msgid "remembers your cookie choice; set only when you make one."
+msgstr ""
+"çerez tercihinizi hatırlar; yalnızca tercih belirlediğinizde ayarlanır."
+
+#: includes/presets.php:206
+msgid "remembers the language you chose; set only when you pick one."
+msgstr "seçtiğiniz dili hatırlar; yalnızca bir dil seçtiğinizde ayarlanır."
+
+#: includes/presets.php:221
+msgid "only after you allow it."
+msgstr "yalnızca izin verdikten sonra."
+
+#: includes/stats.php:156
+msgid "Statistics are disabled."
+msgstr "İstatistikler devre dışı."
+
+#: includes/telemetry.php:65
+msgid "Once Weekly"
+msgstr "Haftada bir kez"
+
+#: public/banner.php:184
+msgid ""
+"We detected a Global Privacy Control signal and automatically opted you out "
+"of non-essential cookies."
+msgstr ""
+"Global Privacy Control sinyali algıladık ve zorunlu olmayan çerezleri sizin "
+"için otomatik olarak devre dışı bıraktık."
+
+#: public/banner.php:185 public/banner.php:633
+msgid "Choose language"
+msgstr "Dil seçin"
+
+#: public/banner.php:659
+msgid "Do Not Sell or Share My Personal Information"
+msgstr "Kişisel bilgilerimi satmayın veya paylaşmayın"
+
+msgid "Box only from screen width (px, 0 = always)"
+msgstr ""
+"Yalnızca ekran genişliği (px) şu değerden itibaren kutu olarak göster (0 = "
+"her zaman)"
+
+msgid ""
+"On narrower screens the box becomes the bottom bar. For example 980: a box "
+"on desktops, the bar on tablets and phones."
+msgstr ""
+"Daha dar ekranlarda kutu, alt çubuğa dönüşür. Örneğin 980: masaüstü "
+"bilgisayarlarda kutu, tablet ve telefonlarda çubuk."
+
+msgid "General texts (earlier versions)"
+msgstr "Genel metinler (önceki sürümler)"
+
+msgid "Chat (%s)"
+msgstr "Sohbet (%s)"
+
+msgid "Statistics (%s)"
+msgstr "İstatistikler (%s)"
+
+msgid ""
+"Counts visits and how the site is used. The provider loads, and sets its "
+"cookies, only when you allow it."
+msgstr ""
+"Ziyaretleri ve sitenin nasıl kullanıldığını sayar. Sağlayıcı yalnızca izin "
+"verdiğinizde yüklenir ve çerezlerini ayarlar."
+
+msgid "Advertising and content from others (%s)"
+msgstr "Reklam ve üçüncü taraf içerikleri (%s)"
+
+msgid ""
+"Advertising services measure and show ads; videos and maps come from their "
+"providers. They load, and set their cookies, only when you allow them."
+msgstr ""
+"Reklam hizmetleri reklamları ölçer ve gösterir; videolar ve haritalar "
+"sağlayıcılarından gelir. Yalnızca izin verdiğinizde yüklenir ve çerezlerini "
+"ayarlarlar."
+
+msgid "Content from others (video, maps) — %s"
+msgstr "Üçüncü taraf içerikleri (video, harita) — %s"
+
+msgid "The site works without cookies beyond the necessary ones."
+msgstr "Site, gerekli olanlar dışındaki çerezler olmadan çalışır."
+
+msgid ""
+"If you want to use the chat or watch videos and maps, the provider sets its "
+"own cookies — only if you say yes."
+msgstr ""
+"Sohbeti kullanmak veya video ve haritaları izlemek istiyorsanız sağlayıcı, "
+"yalnızca onay vermeniz hâlinde kendi çerezlerini ayarlar."
+
+msgid ""
+"If you want to use the chat, the provider sets its own cookies — only if you"
+" say yes."
+msgstr ""
+"Sohbeti kullanmak istiyorsanız sağlayıcı, yalnızca onay vermeniz hâlinde "
+"kendi çerezlerini ayarlar."
+
+msgid ""
+"If you want to watch videos and maps, the provider sets its own cookies — "
+"only if you say yes."
+msgstr ""
+"Video ve haritaları izlemek istiyorsanız sağlayıcı, yalnızca onay vermeniz "
+"hâlinde kendi çerezlerini ayarlar."
+
+msgid "Visitor statistics (%s) set cookies only if you allow them."
+msgstr ""
+"Ziyaretçi istatistikleri (%s), çerezleri yalnızca izin vermeniz hâlinde "
+"ayarlar."
+
+msgid "Advertising services (%s) set cookies only if you allow them."
+msgstr ""
+"Reklam hizmetleri (%s), çerezleri yalnızca izin vermeniz hâlinde ayarlar."
+
+msgid "Cookie declaration – %s"
+msgstr "Çerez bildirimi – %s"
+
+msgid ""
+"Which cookies %s uses, why, and how to change your consent. Without your "
+"consent, only necessary cookies are set."
+msgstr ""
+"%s tarafından hangi çerezlerin ne amaçla kullanıldığını ve izninizi nasıl "
+"değiştirebileceğinizi öğrenin. İzniniz olmadan yalnızca gerekli çerezler "
+"kullanılır."
+
+msgid ""
+"Which cookies %s uses and why: only necessary ones that remember your cookie"
+" choice and language, set when you choose."
+msgstr ""
+"%s tarafından hangi çerezlerin ne amaçla kullanıldığını öğrenin: yalnızca "
+"çerez tercihinizi ve dilinizi hatırlayan gerekli çerezler, siz seçim "
+"yaptığınızda kullanılır."
+
+#~ msgid "Additional CSS"
+#~ msgstr "Ek CSS"
+
+#~ msgid ""
+#~ "Automatically show the banner in the visitor’s browser language when it is "
+#~ "one of the offered languages."
+#~ msgstr ""
+#~ "Ziyaretçinin tarayıcı dili sunulan dillerden biriyse banner'ı otomatik "
+#~ "olarak bu dilde gösterin."
+
+#~ msgid "Button icon"
+#~ msgstr "Düğme simgesi"
+
+#~ msgid "Custom CSS"
+#~ msgstr "Özel CSS"
+
+#~ msgid ""
+#~ "Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
+#~ "selectors."
+#~ msgstr ""
+#~ "Banner stil sayfasına eklenen isteğe bağlı CSS. .lynbro-cc seçicilerini "
+#~ "hedefleyin."

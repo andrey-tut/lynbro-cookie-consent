@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Lynbro Cookie Consent 0.4.0\n"
-"Report-Msgid-Bugs-To: https://plugins-wp.lynbro.dk/lynbro-cookie-consent\n"
-"POT-Creation-Date: 2026-06-03T00:00:00+00:00\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lynbro-cookie-consent\n"
+"POT-Creation-Date: 2026-12-01T07:35:39+00:00\n"
 "PO-Revision-Date: 2026-06-03 00:00+0000\n"
 "Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
 "Language-Team: Lynbro <support@lynbro.dk>\n"
@@ -17,523 +17,41 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
 "X-Domain: lynbro-cookie-consent\n"
 
-#. translators: %s: number of seconds, e.g. 4.2.
-msgid "%s seconds (from banner shown to the visitor’s choice)."
-msgstr "%s sekundes (no banera parādīšanas līdz apmeklētāja izvēlei)."
+#. Plugin Name of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro Cookie Consent"
+msgstr "Lynbro Sīkdatņu Piekrišana"
 
+#. Plugin URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
+msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
+
+#. Description of the plugin
+#: lynbro-cookie-consent.php
 msgid ""
-"A small icon-only button that lets visitors reopen the cookie settings after"
-" they have made a choice. It is automatically hidden while the banner or "
-"preferences dialog is open."
+"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
+" and Google Consent Mode v2 ready, with no pageview limits."
 msgstr ""
-"Neliela tikai ikonas poga, kas ļauj apmeklētājiem pēc izvēles izdarīšanas "
-"atkārtoti atvērt sīkdatņu iestatījumus. Tā tiek automātiski paslēpta, kamēr "
-"ir atvērts baneris vai preferenču dialoglodziņš."
+"Bezmaksas, daudzvalodu, pilnībā pielāgojama sīkdatņu piekrišanas josla — "
+"gatava GDPR/ePrivacy un Google Consent Mode v2, bez lapas skatījumu "
+"ierobežojumiem."
 
-msgid "About"
-msgstr "Par"
+#. Author of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro"
+msgstr "Lynbro"
 
+#. Author URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/about-tab.php:28
 msgid "About Lynbro Cookie Consent"
 msgstr "Par Lynbro Cookie Consent"
 
-msgid "Accept all"
-msgstr "Pieņemt visu"
-
-msgid "Accept button"
-msgstr "Poga “Pieņemt”"
-
-msgid "Accept rate"
-msgstr "Pieņemšanas rādītājs"
-
-msgid "Accessible label"
-msgstr "Pieejamības etiķete"
-
-msgid "Add a custom language"
-msgstr "Pievienot pielāgotu valodu"
-
-msgid ""
-"Add a small language dropdown to the banner so visitors can switch language "
-"manually (their choice is remembered)."
-msgstr ""
-"Pievienot banerim nelielu valodas nolaižamo izvēlni, lai apmeklētāji varētu "
-"manuāli pārslēgt valodu (viņu izvēle tiek saglabāta)."
-
-msgid "Add your privacy policy link"
-msgstr "Pievienot savas privātuma politikas saiti"
-
-msgid "Additional CSS"
-msgstr "Papildu CSS"
-
-msgid ""
-"Allow the website to remember choices you make (such as language or region) "
-"to provide enhanced, personalized features."
-msgstr ""
-"Atļaut vietnei atcerēties jūsu izvēles (piemēram, valodu vai reģionu), lai "
-"nodrošinātu uzlabotas, personalizētas funkcijas."
-
-msgid "Already downloaded on demand:"
-msgstr "Jau lejupielādēts pēc pieprasījuma:"
-
-msgid "Always allow %s"
-msgstr "Vienmēr atļaut %s"
-
-msgid "Always on"
-msgstr "Vienmēr ieslēgts"
-
-msgid "Android"
-msgstr "Android"
-
-msgid "Anonymous statistics"
-msgstr "Anonīma statistika"
-
-msgid "Auto (follow visitor’s system)"
-msgstr "Automātiski (atbilstoši apmeklētāja sistēmai)"
-
-msgid "Auto by region"
-msgstr "Automātiski atbilstoši reģionam"
-
-msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
-msgstr ""
-"Automātiski atbilstoši reģionam (ES — aktīva piekrišana, ASV — atteikšanās "
-"iespēja, pārējie — pēc izvēles)"
-
-msgid ""
-"Auto uses the light colors by default and the dark colors when the visitor’s"
-" device prefers a dark color scheme."
-msgstr ""
-"Automātiskajā režīmā pēc noklusējuma tiek izmantotas gaišās krāsas, bet "
-"tumšās — tad, kad apmeklētāja ierīce dod priekšroku tumšai krāsu shēmai."
-
-msgid "Auto-block trackers"
-msgstr "Automātiski bloķēt izsekotājus"
-
-msgid "Auto-detect visitor language"
-msgstr "Automātiski noteikt apmeklētāja valodu"
-
-msgid "Automatic tracker blocking"
-msgstr "Automātiska izsekotāju bloķēšana"
-
-msgid ""
-"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
-"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
-msgstr ""
-"Automātiski bloķēt zināmos trešo pušu izsekotājus (Google Analytics, GTM, "
-"Meta Pixel, Hotjar, Clarity un citus), līdz ir sniegta piekrišana "
-"attiecīgajai kategorijai."
-
-msgid ""
-"Automatically show the banner in the visitor’s browser language when it is "
-"one of the offered languages."
-msgstr ""
-"Automātiski rādīt baneri apmeklētāja pārlūkprogrammas valodā, ja tā ir viena"
-" no piedāvātajām valodām."
-
-msgid "Average time to decision"
-msgstr "Vidējais laiks līdz lēmumam"
-
-msgid "Background color"
-msgstr "Fona krāsa"
-
-msgid "Banner background"
-msgstr "Banera fons"
-
-msgid "Banner description"
-msgstr "Banera apraksts"
-
-msgid "Banner max width (px)"
-msgstr "Banera maksimālais platums (px)"
-
-msgid "Banner shown"
-msgstr "Baneris parādīts"
-
-msgid "Banner text on background"
-msgstr "Banera teksts uz fona"
-
-msgid "Banner title"
-msgstr "Banera virsraksts"
-
-msgid ""
-"Base z-index for the banner, overlay, modal and floating button. Increase it"
-" if another element covers the banner; lower it if the banner covers "
-"something it should not."
-msgstr ""
-"Bāzes z-index banerim, pārklājumam, modālajam logam un peldošajai pogai. "
-"Palieliniet to, ja cits elements pārklāj baneri; samaziniet to, ja baneris "
-"pārklāj kaut ko, ko tam nevajadzētu."
-
-msgid ""
-"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
-"translated default."
-msgstr ""
-"Atļauts vienkāršs HTML: saites, treknraksts, slīpraksts, rindu pārtraukumi. "
-"Atstājiet tukšu, lai izmantotu tulkoto noklusējumu."
-
-msgid "Benchmark sharing"
-msgstr "Salīdzinošo rādītāju kopīgošana"
-
-msgid ""
-"Benchmark sharing is on. Your first comparison will appear here after the "
-"weekly report has run."
-msgstr ""
-"Salīdzinošo rādītāju kopīgošana ir ieslēgta. Jūsu pirmais salīdzinājums šeit"
-" parādīsies pēc nedēļas pārskata ģenerēšanas."
-
-msgid ""
-"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
-"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
-"\"allow\" button."
-msgstr ""
-"Bloķēt iegulto saturu (YouTube, Vimeo, Google Maps, sociālo tīklu iegultnes,"
-" reCAPTCHA un citus) līdz piekrišanas saņemšanai, rādot glītu vietturi ar "
-"pogu “Atļaut”."
-
-msgid "Blocking & Embeds"
-msgstr "Bloķēšana un iegultais saturs"
-
-msgid "Bottom bar"
-msgstr "Apakšējā josla"
-
-msgid "Bottom left"
-msgstr "Apakšā pa kreisi"
-
-msgid "Bottom right"
-msgstr "Apakšā pa labi"
-
-msgid "Box corner"
-msgstr "Lodziņš stūrī"
-
-msgid "Browser languages"
-msgstr "Pārlūkprogrammas valodas"
-
-msgid "Button icon"
-msgstr "Pogas ikona"
-
-msgid "Button text"
-msgstr "Pogas teksts"
-
-msgid "Button text on Accept button"
-msgstr "Teksts uz pogas “Pieņemt”"
-
-msgid "Button text on Reject button"
-msgstr "Teksts uz pogas “Noraidīt”"
-
-msgid "CCPA / CPRA opt-out link"
-msgstr "CCPA / CPRA atteikšanās saite"
-
-msgid "Categories"
-msgstr "Kategorijas"
-
-msgid "Category"
-msgstr "Kategorija"
-
-msgid "Category “%s” — description"
-msgstr "Kategorija “%s” — apraksts"
-
-msgid "Category “%s” — name"
-msgstr "Kategorija “%s” — nosaukums"
-
-msgid "Center modal (with overlay)"
-msgstr "Centrēts modālais logs (ar pārklājumu)"
-
-msgid "Choose language"
-msgstr "Izvēlēties valodu"
-
-msgid ""
-"Collect anonymous statistics (how many visitors accept, reject or open "
-"preferences). Fully aggregated and cookieless — no IP address or personal "
-"data is stored. Shown in the Statistics tab."
-msgstr ""
-"Vākt anonīmu statistiku (cik apmeklētāju pieņem, noraida vai atver "
-"preferences). Pilnībā apkopota un bez sīkfailiem — netiek saglabāta IP "
-"adrese vai personas dati. Tiek rādīta cilnē Statistika."
-
-msgid ""
-"Comma-separated page/post IDs where the banner should not be shown (e.g. "
-"landing pages)."
-msgstr ""
-"Ar komatiem atdalīti lapu/ziņu ID, kurās baneris nav jārāda (piem., "
-"piezemēšanās lapas)."
-
-msgid ""
-"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
-"plugin helps with compliance but does not constitute legal advice."
-msgstr ""
-"Konfigurējiet GDPR/ePrivacy un Google Consent Mode v2 sīkfailu baneri. Šis "
-"spraudnis palīdz nodrošināt atbilstību, bet nav juridiska konsultācija."
-
-msgid "Consent Log"
-msgstr "Piekrišanas žurnāls"
-
-msgid "Consent Mode"
-msgstr "Piekrišanas režīms"
-
-msgid "Consent Mode v2"
-msgstr "Piekrišanas režīms v2"
-
-msgid "Consent logging is disabled."
-msgstr "Piekrišanas reģistrēšana ir atspējota."
-
-msgid "Consent mode"
-msgstr "Piekrišanas režīms"
-
-msgid "Content from %s is blocked"
-msgstr "Saturs no %s ir bloķēts"
-
-msgid "Cookie Consent"
-msgstr "Sīkfailu piekrišana"
-
-msgid "Cookie settings"
-msgstr "Sīkfailu iestatījumi"
-
-msgid "Corner radius (px)"
-msgstr "Stūru rādiuss (px)"
-
-msgid "Custom CSS"
-msgstr "Pielāgots CSS"
-
-msgid "Dark"
-msgstr "Tumšs"
-
-msgid "Dark colors"
-msgstr "Tumšās krāsas"
-
-msgid "Date (UTC)"
-msgstr "Datums (UTC)"
-
-msgid "Design"
-msgstr "Dizains"
-
-msgid "Desktop"
-msgstr "Dators"
-
-msgid "Devices"
-msgstr "Ierīces"
-
-msgid "Do Not Sell or Share My Personal Information"
-msgstr "Nepārdodiet un nekopīgojiet manu personas informāciju"
-
-msgid "Download all settings as a JSON file to reuse on another site."
-msgstr ""
-"Lejupielādējiet visus iestatījumus kā JSON failu, lai tos atkārtoti "
-"izmantotu citā vietnē."
-
-msgid "Edge offset (px)"
-msgstr "Nobīde no malas (px)"
-
-msgid "Edit texts per language"
-msgstr "Rediģēt tekstus katrai valodai"
-
-msgid "Embed consent category"
-msgstr "Iegultā satura piekrišanas kategorija"
-
-msgid "Embed placeholders"
-msgstr "Iegultā satura vietturi"
-
-msgid ""
-"Embeds are unblocked when the visitor grants this category (or clicks "
-"\"allow\" on the placeholder)."
-msgstr ""
-"Iegultais saturs tiek atbloķēts, kad apmeklētājs piekrīt šai kategorijai "
-"(vai vietturī noklikšķina uz \"atļaut\")."
-
-msgid "Enable Google Consent Mode v2 signals"
-msgstr "Iespējot Google Consent Mode v2 signālus"
-
-msgid "Enable this category"
-msgstr "Iespējot šo kategoriju"
-
-msgid "Engagement (last 30 days)"
-msgstr "Iesaiste (pēdējās 30 dienās)"
-
-msgid ""
-"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
-"owners find it. No pressure — only if you have a minute."
-msgstr ""
-"Vai jums patīk Lynbro Cookie Consent? Īsa, godīga atsauksme palīdzēs citiem "
-"vietņu īpašniekiem to atrast. Nekāda spiediena — tikai tad, ja jums ir "
-"minūte."
-
-msgid ""
-"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
-"that is not bundled. After saving, fill in its texts below."
-msgstr ""
-"Ievadiet WordPress lokāles kodu (piemēram, pt_PT vai ca), lai piedāvātu "
-"valodu, kas nav iekļauta komplektā. Pēc saglabāšanas zemāk aizpildiet šīs "
-"valodas tekstus."
-
-msgid "Exclude pages/posts"
-msgstr "Izslēgt lapas/ziņas"
-
-msgid "Export CSV"
-msgstr "Eksportēt CSV"
-
-msgid "Export settings"
-msgstr "Eksportēt iestatījumus"
-
-msgid "Export settings (JSON)"
-msgstr "Eksportēt iestatījumus (JSON)"
-
-msgid "Feedback"
-msgstr "Atsauksmes"
-
-msgid "Feedback on this plugin"
-msgstr "Atsauksmes par šo spraudni"
-
-msgid "Floating box (corner)"
-msgstr "Peldošs lodziņš (stūrī)"
-
-msgid "Floating settings button"
-msgstr "Peldoša iestatījumu poga"
-
-msgid "Gap from the screen edges for the floating box layout."
-msgstr "Atstarpe no ekrāna malām peldošā lodziņa izkārtojumam."
-
-msgid "General"
-msgstr "Vispārīgi"
-
-msgid "Get support"
-msgstr "Saņemt atbalstu"
-
-msgid "Global Privacy Control (GPC)"
-msgstr "Global Privacy Control (GPC)"
-
-msgid "Good contrast (%s:1) — meets WCAG AA."
-msgstr "Labs kontrasts (%s:1) — atbilst WCAG AA."
-
-msgid "Google Consent Mode v2"
-msgstr "Google Consent Mode v2"
-
-msgid ""
-"Have an idea, a problem or a request? Send it straight to the developers. "
-"This is entirely optional and only sent when you click Send."
-msgstr ""
-"Vai jums ir ideja, problēma vai lūgums? Nosūtiet to tieši izstrādātājiem. "
-"Tas ir pilnīgi brīvprātīgi un tiek nosūtīts tikai tad, kad noklikšķināt uz "
-"“Sūtīt”."
-
-msgid ""
-"Help us understand how visitors interact with the website by collecting and "
-"reporting information anonymously."
-msgstr ""
-"Palīdziet mums saprast, kā apmeklētāji mijiedarbojas ar vietni, anonīmi "
-"apkopojot un sniedzot informāciju."
-
-msgid ""
-"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
-"visitors with GPC are automatically opted out and shown a visible "
-"confirmation (required by California from 2026)."
-msgstr ""
-"Ievērojiet pārlūkprogrammas Global Privacy Control signālu. Atteikšanās "
-"(ASV/CCPA) režīmā apmeklētājiem ar GPC automātiski tiek piemērota "
-"atteikšanās un parādīts redzams apstiprinājums (Kalifornijā tas būs obligāts"
-" no 2026. gada)."
-
-msgid "Horizontal"
-msgstr "Horizontāli"
-
-msgid "How you compare"
-msgstr "Jūsu salīdzinājums"
-
-msgid "Icon"
-msgstr "Ikona"
-
-msgid "Icon color"
-msgstr "Ikonas krāsa"
-
-msgid "Idea for a new feature or plugin"
-msgstr "Ideja jaunai funkcijai vai spraudnim"
-
-msgid "Import settings"
-msgstr "Importēt iestatījumus"
-
-msgid "Importing overwrites your current settings."
-msgstr "Importēšana pārrakstīs jūsu pašreizējos iestatījumus."
-
-msgid ""
-"Increase this number whenever your cookie policy changes. Visitors will be "
-"asked to consent again."
-msgstr ""
-"Palieliniet šo skaitli ikreiz, kad mainās jūsu sīkdatņu politika. "
-"Apmeklētājiem tiks lūgts sniegt piekrišanu no jauna."
-
-msgid "Installed version"
-msgstr "Instalētā versija"
-
-msgid "Invalid security token."
-msgstr "Nederīgs drošības marķieris."
-
-msgid ""
-"It works out of the box with GDPR-ready defaults — an equal Reject button "
-"and non-essential cookies blocked until consent."
-msgstr ""
-"Tas darbojas uzreiz ar GDPR prasībām gataviem noklusējuma iestatījumiem — "
-"vienlīdzīgu pogu “Noraidīt” un nebūtiskām sīkdatnēm, kas tiek bloķētas līdz "
-"piekrišanas saņemšanai."
-
-msgid "Language"
-msgstr "Valoda"
-
-msgid "Language downloaded and activated."
-msgstr "Valoda lejupielādēta un aktivizēta."
-
-msgid "Language settings saved."
-msgstr "Valodas iestatījumi saglabāti."
-
-msgid "Language switches"
-msgstr "Valodu pārslēdzēji"
-
-msgid "Languages"
-msgstr "Valodas"
-
-msgid "Last 30 days"
-msgstr "Pēdējās 30 dienas"
-
-msgid "Last 365 days"
-msgstr "Pēdējās 365 dienas"
-
-msgid "Last 7 days"
-msgstr "Pēdējās 7 dienas"
-
-msgid "Leave a review"
-msgstr "Atstāt atsauksmi"
-
-msgid "Leave empty to use the Accept button color."
-msgstr "Atstājiet tukšu, lai izmantotu pogas “Pieņemt” krāsu."
-
-msgid "Leave empty to use the Button text color."
-msgstr "Atstājiet tukšu, lai izmantotu pogas teksta krāsu."
-
-msgid "Leave empty to use the translated default."
-msgstr "Atstājiet tukšu, lai izmantotu tulkoto noklusējuma vērtību."
-
-msgid "Legal mode"
-msgstr "Tiesiskais režīms"
-
-msgid "Light"
-msgstr "Gaišs"
-
-msgid "Light colors"
-msgstr "Gaišas krāsas"
-
-msgid "Linux"
-msgstr "Linux"
-
-msgid "Live preview (updates as you change Design and General settings):"
-msgstr ""
-"Tiešais priekšskatījums (atjauninās, mainot Dizaina un Vispārīgos "
-"iestatījumus):"
-
-msgid "Load content from %s"
-msgstr "Ielādēt saturu no %s"
-
-msgid "Local consent log"
-msgstr "Lokālais piekrišanas žurnāls"
-
-msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
-msgstr ""
-"Zems kontrasts (%s:1). Lai atbilstu WCAG AA, centieties sasniegt vismaz "
-"4.5:1."
-
+#: admin/about-tab.php:30
 msgid ""
 "Lynbro Cookie Consent is a free, privacy-first cookie banner built by "
 "Lynbro. Our goal is a beautiful, genuinely multilingual, GDPR/ePrivacy-ready"
@@ -547,385 +65,105 @@ msgstr ""
 " pamatfunkciju slēpšanas aiz maksas sienas un bez izsekošanas vietnes "
 "publiskajā daļā."
 
-msgid "Manage opened"
-msgstr "Pārvaldības logs atvērts"
+#: admin/about-tab.php:35 includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Apmeklēt Lynbro"
 
-msgid "Manage preferences"
-msgstr "Pārvaldīt izvēles"
+#: admin/about-tab.php:38
+msgid "Plugin home page"
+msgstr "Spraudņa mājaslapa"
 
-msgid "Manage-preferences button"
-msgstr "Poga “Pārvaldīt izvēles”"
+#: admin/about-tab.php:41
+msgid "Get support"
+msgstr "Saņemt atbalstu"
 
-msgid "Marketing"
-msgstr "Mārketings"
+#: admin/about-tab.php:44
+msgid "Leave a review"
+msgstr "Atstāt atsauksmi"
 
+#: admin/about-tab.php:48
+msgid "Version & updates"
+msgstr "Versija un atjauninājumi"
+
+#: admin/about-tab.php:51
+msgid "Installed version"
+msgstr "Instalētā versija"
+
+#: admin/about-tab.php:57
+msgid "Updates"
+msgstr "Atjauninājumi"
+
+#: admin/about-tab.php:60
 msgid ""
-"Maximum width of the floating box and center modal. Set 0 to use the "
-"default."
+"Updates are delivered automatically through WordPress.org — there is no "
+"custom updater and the free version never phones home."
 msgstr ""
-"Peldošā lodziņa un centrālā modālā loga maksimālais platums. Iestatiet 0, "
-"lai izmantotu noklusējuma vērtību."
+"Atjauninājumi tiek piegādāti automātiski, izmantojot WordPress.org — nav "
+"pielāgota atjauninātāja, un bezmaksas versija nekad nesazinās ar "
+"izstrādātāja serveriem."
 
+#: admin/about-tab.php:62
+msgid "View changelog"
+msgstr "Skatīt izmaiņu žurnālu"
+
+#: admin/about-tab.php:70
+msgid ""
+"This plugin helps with cookie compliance but does not constitute legal "
+"advice."
+msgstr ""
+"Šis spraudnis palīdz ievērot sīkdatņu prasības, taču nav uzskatāms par "
+"juridisku konsultāciju."
+
+#: admin/feedback-tab.php:26 admin/feedback-tab.php:74
+msgid "Send feedback"
+msgstr "Nosūtīt atsauksmi"
+
+#: admin/feedback-tab.php:28
+msgid ""
+"Have an idea, a problem or a request? Send it straight to the developers. "
+"This is entirely optional and only sent when you click Send."
+msgstr ""
+"Vai jums ir ideja, problēma vai lūgums? Nosūtiet to tieši izstrādātājiem. "
+"Tas ir pilnīgi brīvprātīgi un tiek nosūtīts tikai tad, kad noklikšķināt uz "
+"“Sūtīt”."
+
+#: admin/feedback-tab.php:37
+msgid "Category"
+msgstr "Kategorija"
+
+#: admin/feedback-tab.php:47
 msgid "Message"
 msgstr "Ziņojums"
 
-msgid "Method"
-msgstr "Metode"
+#: admin/feedback-tab.php:51
+msgid "Tell us what you think, what is missing, or what went wrong…"
+msgstr "Pastāstiet mums, ko domājat, kas pietrūkst vai kas nogāja greizi…"
 
-msgid "Mobile"
-msgstr "Mobilais"
+#: admin/feedback-tab.php:55
+msgid "Your email (optional)"
+msgstr "Jūsu e-pasta adrese (neobligāti)"
 
-msgid "Necessary"
-msgstr "Nepieciešamās"
-
-msgid ""
-"Necessary cookies are always active and cannot be disabled. Choose which "
-"optional categories visitors can control."
-msgstr ""
-"Nepieciešamās sīkdatnes vienmēr ir aktīvas, un tās nevar atspējot. "
-"Izvēlieties, kuras papildu kategorijas apmeklētāji var kontrolēt."
-
-msgid ""
-"Need a language that is not bundled? Request it and we will generate it for "
-"your site. The translation file is stored in your uploads folder (never "
-"overwritten on update) and activated automatically."
-msgstr ""
-"Nepieciešama valoda, kas nav iekļauta komplektā? Pieprasiet to, un mēs to "
-"izveidosim jūsu vietnei. Tulkošanas fails tiek glabāts jūsu uploads mapē "
-"(atjauninot tas nekad netiek pārrakstīts) un aktivizēts automātiski."
-
-msgid "No consent records yet."
-msgstr "Vēl nav piekrišanas ierakstu."
-
-msgid "No data yet."
-msgstr "Datu vēl nav."
-
-msgid "No file was uploaded."
-msgstr "Fails netika augšupielādēts."
-
-msgid "No thanks, don’t show this again"
-msgstr "Nē, paldies, vairs nerādīt"
-
-msgid "Notice only"
-msgstr "Tikai paziņojums"
-
-msgid "Off"
-msgstr "Izslēgts"
-
-msgid "Offered languages"
-msgstr "Piedāvātās valodas"
-
-msgid "Offset from corner (px)"
-msgstr "Nobīde no stūra (px)"
-
-msgid "On"
-msgstr "Ieslēgts"
-
-msgid "Once Weekly"
-msgstr "Reizi nedēļā"
-
+#: admin/feedback-tab.php:59
 msgid "Only if you would like a reply. Leave empty to send anonymously."
 msgstr ""
 "Tikai, ja vēlaties saņemt atbildi. Atstājiet tukšu, lai sūtītu anonīmi."
 
-msgid "Opacity"
-msgstr "Necaurspīdīgums"
-
-msgid "Operating systems"
-msgstr "Operētājsistēmas"
-
-msgid "Opt-in everywhere"
-msgstr "Piekrišana visur"
-
-msgid "Opt-in everywhere (GDPR — safest)"
-msgstr "Piekrišana visur (GDPR — drošākais)"
-
-msgid "Opt-out everywhere"
-msgstr "Atteikšanās visur"
-
-msgid "Opt-out everywhere (CCPA style)"
-msgstr "Atteikšanās visur (CCPA stilā)"
-
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/feedback-tab.php:68
+#, php-format
 msgid ""
-"Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
-"selectors."
+"Your message, the plugin version and your site domain are sent to the Lynbro"
+" portal. See our %s."
 msgstr ""
-"Papildu CSS, kas pievienots banera stila lapai. Izmantojiet .lynbro-cc "
-"selektorus."
+"Jūsu ziņojums, spraudņa versija un jūsu vietnes domēns tiek nosūtīti uz "
+"Lynbro portālu. Skatiet mūsu %s."
 
-msgid "Other"
-msgstr "Cits"
-
-msgid ""
-"Override any banner text for a specific language. Leave a field empty to use"
-" the bundled translation (or the English default). Priority: your override →"
-" bundled translation → default."
-msgstr ""
-"Aizstājiet jebkuru banera tekstu konkrētai valodai. Atstājiet lauku tukšu, "
-"lai izmantotu iekļauto tulkojumu (vai noklusējuma tekstu angļu valodā). "
-"Prioritāte: jūsu aizstājējteksts → iekļautais tulkojums → noklusējums."
-
-msgid "Overview"
-msgstr "Pārskats"
-
-msgid "Period"
-msgstr "Periods"
-
-msgid "Please choose a valid language code."
-msgstr "Lūdzu, izvēlieties derīgu valodas kodu."
-
-msgid "Please enter a message before sending."
-msgstr "Lūdzu, ievadiet ziņojumu pirms sūtīšanas."
-
-msgid "Please upload a .json settings file."
-msgstr "Lūdzu, augšupielādējiet .json iestatījumu failu."
-
-msgid "Plugin home page"
-msgstr "Spraudņa mājaslapa"
-
-msgid "Policy URL"
-msgstr "Politikas URL"
-
-msgid "Policy version"
-msgstr "Politikas versija"
-
-msgid "Position"
-msgstr "Novietojums"
-
-msgid "Preferences"
-msgstr "Preferences"
-
+#: admin/feedback-tab.php:69 admin/languages-tab.php:224
+#: admin/settings.php:433
 msgid "Privacy Policy & Terms"
 msgstr "Privātuma politika un lietošanas noteikumi"
 
-msgid "Privacy/Cookie policy URL"
-msgstr "Privātuma/sīkdatņu politikas URL"
-
-msgid ""
-"Private, cookieless statistics stored only in your own database. They are "
-"fully aggregated — no IP address, no visitor identifier and no personal data"
-" is ever recorded. Because of that, these statistics do not by themselves "
-"require consent."
-msgstr ""
-"Privāta statistika bez sīkdatnēm, kas tiek glabāta tikai jūsu pašu datubāzē."
-" Tā ir pilnībā apkopota — nekad netiek reģistrēta ne IP adrese, ne "
-"apmeklētāja identifikators, ne personas dati. Tāpēc šādai statistikai pašai "
-"par sevi nav nepieciešama piekrišana."
-
-msgid "Read more"
-msgstr "Lasīt vairāk"
-
-msgid "Recent consent records"
-msgstr "Jaunākie piekrišanas ieraksti"
-
-msgid ""
-"Records older than this are deleted automatically. Set to 0 to keep records "
-"indefinitely."
-msgstr ""
-"Ieraksti, kas ir vecāki par šo periodu, tiek automātiski dzēsti. Iestatiet "
-"0, lai ierakstus glabātu neierobežotu laiku."
-
-msgid "Region"
-msgstr "Reģions"
-
-msgid ""
-"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
-"the safest opt-in model is used. No external geolocation API is called."
-msgstr ""
-"Reģions tiek noteikts no CDN/edge galvenēm (piem., Cloudflare). Ja tas nav "
-"zināms, tiek izmantots drošākais piekrišanas modelis. Netiek izsaukta "
-"neviena ārēja ģeolokācijas API."
-
-msgid ""
-"Register as the consent provider for the WP Consent API plugin and notify "
-"other plugins of the visitor’s choice (functional, preferences, statistics, "
-"marketing)."
-msgstr ""
-"Reģistrēties kā WP Consent API spraudņa piekrišanas nodrošinātājs un paziņot"
-" citiem spraudņiem par apmeklētāja izvēli (funkcionālās, preferences, "
-"statistika, mārketings)."
-
-msgid "Reject all"
-msgstr "Noraidīt visu"
-
-msgid "Reject button"
-msgstr "Noraidīšanas poga"
-
-msgid "Report a bug"
-msgstr "Ziņot par kļūdu"
-
-msgid "Request a language"
-msgstr "Pieprasīt valodu"
-
-msgid "Request this language"
-msgstr "Pieprasīt šo valodu"
-
-msgid ""
-"Required for the website to function and cannot be switched off. They are "
-"usually set in response to actions you make, such as setting privacy "
-"preferences or logging in."
-msgstr ""
-"Nepieciešamas, lai vietne darbotos, un tās nevar izslēgt. Tās parasti tiek "
-"iestatītas, reaģējot uz jūsu veiktajām darbībām, piemēram, privātuma "
-"preferenču iestatīšanu vai pieteikšanos."
-
-msgid ""
-"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
-"focus. Default is 0.55."
-msgstr ""
-"Caurspīdīgums miera stāvoklī (0.2–1.0). Poga kļūst pilnībā necaurspīdīga, "
-"kad uz tās novieto kursoru vai tā iegūst fokusu. Noklusējuma vērtība ir "
-"0.55."
-
-msgid "Retention (days)"
-msgstr "Saglabāšanas periods (dienās)"
-
-msgid "Round"
-msgstr "Apaļš"
-
-msgid "Rounded"
-msgstr "Noapaļots"
-
-msgid ""
-"Rounding of the banner, box and modal corners. Set 0 to use the default."
-msgstr ""
-"Banera, lodziņa un modālā loga stūru noapaļojums. Iestatiet 0, lai izmantotu"
-" noklusējuma vērtību."
-
-msgid "Save language settings"
-msgstr "Saglabāt valodas iestatījumus"
-
-msgid "Save preferences"
-msgstr "Saglabāt preferences"
-
-msgid "Save-preferences button"
-msgstr "Poga “Saglabāt preferences”"
-
-msgid "Send feedback"
-msgstr "Nosūtīt atsauksmi"
-
-#. translators: %s: link to the portal privacy/terms page.
-msgid ""
-"Sends only the plugin name, version and language code to the Lynbro portal. "
-"See our %s."
-msgstr ""
-"Uz Lynbro portālu nosūta tikai spraudņa nosaukumu, versiju un valodas kodu. "
-"Skatiet mūsu %s."
-
-msgid "Set"
-msgstr "Iestatīt"
-
-msgid ""
-"Sets all consent signals to \"denied\" by default before consent, then "
-"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
-"ad_user_data, ad_personalization, functionality_storage, "
-"personalization_storage, security_storage)."
-msgstr ""
-"Pēc noklusējuma pirms piekrišanas visus piekrišanas signālus iestata uz "
-"\"denied\", pēc tam tos atjaunina, pamatojoties uz apmeklētāja izvēli "
-"(ad_storage, analytics_storage, ad_user_data, ad_personalization, "
-"functionality_storage, personalization_storage, security_storage)."
-
-msgid "Settings"
-msgstr "Iestatījumi"
-
-msgid "Settings imported successfully."
-msgstr "Iestatījumi importēti veiksmīgi."
-
-msgid "Shape"
-msgstr "Forma"
-
-msgid ""
-"Share anonymous statistics to help improve the plugin — and see how your "
-"accept rate compares to the average. Off by default. Sends only aggregated "
-"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
-"a week."
-msgstr ""
-"Kopīgot anonīmu statistiku, lai palīdzētu uzlabot spraudni — un redzētu, kā "
-"jūsu piekrišanas rādītājs salīdzināms ar vidējo. Pēc noklusējuma izslēgts. "
-"Reizi nedēļā uz Lynbro portālu tiek nosūtīti tikai apkopoti skaitļi un jūsu "
-"vietnes domēns (nekad apmeklētāju IP adreses)."
-
-msgid ""
-"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
-"mode."
-msgstr ""
-"Rādīt saiti “Nepārdodiet un nekopīgojiet manu personas informāciju” "
-"atteikšanās režīmā."
-
-msgid "Show floating settings button on the site"
-msgstr "Rādīt vietnē peldošo iestatījumu pogu"
-
-msgid "Show language switcher"
-msgstr "Rādīt valodas pārslēdzēju"
-
-msgid ""
-"Show the cookie icon (recommended). When off, the accessible label is shown "
-"as a small text button instead."
-msgstr ""
-"Rādīt sīkdatņu ikonu (ieteicams). Kad tā ir izslēgta, tās vietā tiek rādīts "
-"pieejamības marķējums kā maza teksta poga."
-
-msgid "Size (px)"
-msgstr "Izmērs (px)"
-
-msgid ""
-"Sorry, that language could not be fetched right now. Please try again later."
-msgstr ""
-"Atvainojiet, šo valodu pašlaik neizdevās ielādēt. Lūdzu, mēģiniet vēlreiz "
-"vēlāk."
-
-msgid "Sorry, the message could not be sent. Please try again later."
-msgstr ""
-"Atvainojiet, ziņojumu neizdevās nosūtīt. Lūdzu, mēģiniet vēlreiz vēlāk."
-
-msgid "Square"
-msgstr "Kvadrāts"
-
-msgid "Stacking (z-index base)"
-msgstr "Slāņošana (z-index pamatvērtība)"
-
-msgid "Statistics"
-msgstr "Statistika"
-
-msgid ""
-"Statistics are currently turned off. Enable “Collect anonymous statistics” "
-"in the General tab to start collecting aggregated numbers."
-msgstr ""
-"Statistika pašlaik ir izslēgta. Cilnē “Vispārīgi” ieslēdziet “Apkopot "
-"anonīmu statistiku”, lai sāktu vākt apkopotus skaitļus."
-
-msgid "Statistics are disabled."
-msgstr "Statistika ir atspējota."
-
-msgid ""
-"Store a privacy-respecting proof of consent in your own database. No raw IP "
-"address is stored — only a salted, anonymised hash for de-duplication."
-msgstr ""
-"Saglabāt savā datubāzē privātumu saudzējošu piekrišanas apliecinājumu. "
-"Neapstrādāta IP adrese netiek saglabāta — dublikātu noteikšanai tiek glabāta"
-" tikai sālīta, anonimizēta jaucējvērtība."
-
-msgid "Tablet"
-msgstr "Planšete"
-
-msgid "Tell us what you think, what is missing, or what went wrong…"
-msgstr "Pastāstiet mums, ko domājat, kas pietrūkst vai kas nogāja greizi…"
-
-msgid "Text color"
-msgstr "Teksta krāsa"
-
-msgid "Thank you! Your message was sent."
-msgstr "Paldies! Jūsu ziņojums ir nosūtīts."
-
-#. translators: %s: the average accept rate across opted-in sites.
-msgid ""
-"The average accept rate across opted-in sites is %s%%. Yours will show here "
-"once visitors start choosing."
-msgstr ""
-"Vidējais piekrišanas rādītājs vietnēs, kas izvēlējušās piedalīties, ir %s%%."
-" Jūsu rādītājs tiks parādīts šeit, tiklīdz apmeklētāji sāks izvēlēties."
-
+#: admin/languages-tab.php:31
 msgid ""
 "The banner language follows a cache-safe cascade: the current page language "
 "(Polylang/WPML/TranslatePress), then your site language, then English. "
@@ -938,12 +176,40 @@ msgstr ""
 "valodas pārslēdzējs banerī pilnībā darbojas apmeklētāja pārlūkprogrammā, "
 "tāpēc jūsu lapas kešatmiņa nekad netiek ietekmēta."
 
-msgid "The file does not contain valid Lynbro Cookie Consent settings."
-msgstr "Failā nav derīgu Lynbro Cookie Consent iestatījumu."
+#: admin/languages-tab.php:40
+msgid "Auto-detect visitor language"
+msgstr "Automātiski noteikt apmeklētāja valodu"
 
-msgid "Theme"
-msgstr "Tēma"
+#: admin/languages-tab.php:44
+msgid ""
+"The banner speaks the language of the page. When the page language is not "
+"one of the offered languages, show the banner in the visitor’s browser "
+"language instead."
+msgstr ""
+"Reklāmkarogs izmanto lapas valodu. Ja lapas valoda nav viena no piedāvātajām"
+" valodām, reklāmkarogs tiek rādīts apmeklētāja pārlūkprogrammas valodā."
 
+#: admin/languages-tab.php:49
+msgid "Show language switcher"
+msgstr "Rādīt valodas pārslēdzēju"
+
+#: admin/languages-tab.php:53
+msgid ""
+"Add a small language dropdown to the banner so visitors can switch language "
+"manually (their choice is remembered)."
+msgstr ""
+"Pievienot banerim nelielu valodas nolaižamo izvēlni, lai apmeklētāji varētu "
+"manuāli pārslēgt valodu (viņu izvēle tiek saglabāta)."
+
+#: admin/languages-tab.php:58 admin/languages-tab.php:61
+msgid "Offered languages"
+msgstr "Piedāvātās valodas"
+
+#: admin/languages-tab.php:71
+msgid "site language"
+msgstr "vietnes valoda"
+
+#: admin/languages-tab.php:78
 msgid ""
 "These are the languages prepared for browser auto-detection and the "
 "switcher. Languages with a bundled translation appear here automatically. "
@@ -953,20 +219,34 @@ msgstr ""
 "un pārslēdzējam. Valodas ar komplektā iekļautu tulkojumu šeit tiek parādītas"
 " automātiski. Jūsu vietnes valoda vienmēr ir iekļauta."
 
-msgid ""
-"This complements manual script marking. All detection is local; no external "
-"request is made."
-msgstr ""
-"Tas papildina manuālu skriptu marķēšanu. Visa noteikšana notiek lokāli; "
-"netiek veikts neviens ārējs pieprasījums."
+#: admin/languages-tab.php:83
+msgid "Add a custom language"
+msgstr "Pievienot pielāgotu valodu"
 
+#: admin/languages-tab.php:88
 msgid ""
-"This plugin helps with cookie compliance but does not constitute legal "
-"advice."
+"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
+"that is not bundled. After saving, fill in its texts below."
 msgstr ""
-"Šis spraudnis palīdz ievērot sīkdatņu prasības, taču nav uzskatāms par "
-"juridisku konsultāciju."
+"Ievadiet WordPress lokāles kodu (piemēram, pt_PT vai ca), lai piedāvātu "
+"valodu, kas nav iekļauta komplektā. Pēc saglabāšanas zemāk aizpildiet šīs "
+"valodas tekstus."
 
+#: admin/languages-tab.php:94
+msgid "Edit texts per language"
+msgstr "Rediģēt tekstus katrai valodai"
+
+#: admin/languages-tab.php:96
+msgid ""
+"Override any banner text for a specific language. Leave a field empty to use"
+" the bundled translation (or the English default). Priority: your override →"
+" bundled translation → default."
+msgstr ""
+"Aizstājiet jebkuru banera tekstu konkrētai valodai. Atstājiet lauku tukšu, "
+"lai izmantotu iekļauto tulkojumu (vai noklusējuma tekstu angļu valodā). "
+"Prioritāte: jūsu aizstājējteksts → iekļautais tulkojums → noklusējums."
+
+#: admin/languages-tab.php:147
 msgid ""
 "Tip: cookie/consent wording can have legal implications. Have the legal "
 "parts of any translation reviewed by a person familiar with your "
@@ -976,180 +256,419 @@ msgstr ""
 " lai jebkura tulkojuma juridiskās daļas pārskata persona, kas pārzina jūsu "
 "jurisdikciju."
 
+#: admin/languages-tab.php:150
+msgid "Save language settings"
+msgstr "Saglabāt valodas iestatījumus"
+
+#: admin/languages-tab.php:189
+msgid "Request a language"
+msgstr "Pieprasīt valodu"
+
+#: admin/languages-tab.php:191
 msgid ""
-"To view this content from %s, you need to accept the relevant cookies. The "
-"provider may set cookies and collect personal data."
+"Need a language that is not bundled? Request it and we will generate it for "
+"your site. The translation file is stored in your uploads folder (never "
+"overwritten on update) and activated automatically."
 msgstr ""
-"Lai skatītu šo saturu no %s, jums jāpiekrīt attiecīgajām sīkdatnēm. "
-"Pakalpojumu sniedzējs var iestatīt sīkdatnes un vākt personas datus."
+"Nepieciešama valoda, kas nav iekļauta komplektā? Pieprasiet to, un mēs to "
+"izveidosim jūsu vietnei. Tulkošanas fails tiek glabāts jūsu uploads mapē "
+"(atjauninot tas nekad netiek pārrakstīts) un aktivizēts automātiski."
 
-msgid "Today"
-msgstr "Šodien"
+#: admin/languages-tab.php:196
+msgid "Already downloaded on demand:"
+msgstr "Jau lejupielādēts pēc pieprasījuma:"
 
-msgid "Too many requests."
-msgstr "Pārāk daudz pieprasījumu."
+#: admin/languages-tab.php:212 admin/settings.php:1119
+msgid "Language"
+msgstr "Valoda"
 
-msgid "Tools"
-msgstr "Rīki"
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/languages-tab.php:223
+#, php-format
+msgid ""
+"Sends only the plugin name, version and language code to the Lynbro portal. "
+"See our %s."
+msgstr ""
+"Uz Lynbro portālu nosūta tikai spraudņa nosaukumu, versiju un valodas kodu. "
+"Skatiet mūsu %s."
 
+#: admin/languages-tab.php:231
+msgid "Request this language"
+msgstr "Pieprasīt šo valodu"
+
+#: admin/network-page.php:20 admin/network-page.php:282 admin/settings.php:251
+#: admin/settings.php:1118
+msgid "Categories"
+msgstr "Kategorijas"
+
+#: admin/network-page.php:20
+msgid "The ones set on the site"
+msgstr "Vietnē iestatītie"
+
+#: admin/network-page.php:20 admin/settings.php:757
+msgid "Only what the site really uses (no banner when nothing needs consent)"
+msgstr ""
+"Tikai tas, ko vietne patiešām izmanto (reklāmkarogs netiek rādīts, ja "
+"piekrišana nav nepieciešama)"
+
+#: admin/network-page.php:21 admin/settings.php:769
+msgid "Texts"
+msgstr "Teksti"
+
+#: admin/network-page.php:21
+msgid "Plugin default or the site's own"
+msgstr "Spraudņa noklusējuma vērtības vai pašas vietnes vērtības"
+
+#: admin/network-page.php:21 admin/settings.php:773
+msgid "Short texts that name only what the site uses"
+msgstr "Īsi teksti, kuros nosaukts tikai tas, ko vietne izmanto"
+
+#: admin/network-page.php:22 admin/settings.php:344
+msgid "Consent mode"
+msgstr "Piekrišanas režīms"
+
+#: admin/network-page.php:23 admin/settings.php:455 admin/settings.php:639
+msgid "Position"
+msgstr "Novietojums"
+
+#: admin/network-page.php:23 admin/settings.php:460
+msgid "Bottom bar"
+msgstr "Apakšējā josla"
+
+#: admin/network-page.php:23
+msgid "Box in a corner"
+msgstr "Lodziņš stūrī"
+
+#: admin/network-page.php:23
+msgid "Centered dialog"
+msgstr "Centrēts dialoglodziņš"
+
+#: admin/network-page.php:23 admin/settings.php:461
 msgid "Top bar"
 msgstr "Augšējā josla"
 
-msgid "Top left"
-msgstr "Augšā pa kreisi"
+#: admin/network-page.php:24
+msgid "Colour scheme"
+msgstr "Krāsu shēma"
 
-msgid "Top right"
-msgstr "Augšā pa labi"
+#: admin/network-page.php:24
+msgid "Like the site (theme colours)"
+msgstr "Tāda pati kā vietnei (motīva krāsas)"
 
-#. translators: %d: total number of consent records.
-msgid "Total records: %d (showing the 50 most recent)."
-msgstr "Kopējais ierakstu skaits: %d (tiek rādīti 50 jaunākie)."
+#: admin/network-page.php:24 admin/settings.php:497
+msgid "Light"
+msgstr "Gaišs"
 
+#: admin/network-page.php:24 admin/settings.php:498
+msgid "Dark"
+msgstr "Tumšs"
+
+#: admin/network-page.php:24
+msgid "Light or dark, as the visitor's device"
+msgstr "Gaiša vai tumša atbilstoši apmeklētāja ierīcei"
+
+#: admin/network-page.php:25 admin/settings.php:538
+msgid "Font"
+msgstr "Fonts"
+
+#: admin/network-page.php:25 admin/settings.php:541
+msgid "As the page"
+msgstr "Tāds pats kā lapai"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme body font"
+msgstr "Motīva pamatteksta fonts"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme heading font"
+msgstr "Motīva virsrakstu fonts"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "System font"
+msgstr "Sistēmas fonts"
+
+#: admin/network-page.php:26
+msgid "Title font"
+msgstr "Virsraksta fonts"
+
+#: admin/network-page.php:26
+msgid "As the text"
+msgstr "Tāpat kā tekstam"
+
+#: admin/network-page.php:27
+msgid "Edge"
+msgstr "Mala"
+
+#: admin/network-page.php:27
+msgid "Shadow"
+msgstr "Ēna"
+
+#: admin/network-page.php:27
+msgid "Line in the button colour"
+msgstr "Līnija pogas krāsā"
+
+#: admin/network-page.php:27
+msgid "None"
+msgstr "Nav"
+
+#: admin/network-page.php:28
+msgid "Line width (px)"
+msgstr "Līnijas platums (px)"
+
+#: admin/network-page.php:29
+msgid "Background"
+msgstr "Fons"
+
+#: admin/network-page.php:30
+msgid "Text"
+msgstr "Teksts"
+
+#: admin/network-page.php:31
+msgid "Allow button"
+msgstr "Poga “Atļaut”"
+
+#: admin/network-page.php:32
+msgid "Decline button (keep it like Allow)"
+msgstr "Poga “Noraidīt” (tāda pati kā “Atļaut”)"
+
+#: admin/network-page.php:33 admin/settings.php:583 admin/settings.php:608
+msgid "Button text"
+msgstr "Pogas teksts"
+
+#: admin/network-page.php:34
+msgid "Background (dark)"
+msgstr "Fons (tumšais režīms)"
+
+#: admin/network-page.php:35
+msgid "Text (dark)"
+msgstr "Teksts (tumšais režīms)"
+
+#: admin/network-page.php:36
+msgid "Allow button (dark)"
+msgstr "Poga “Atļaut” (tumšais režīms)"
+
+#: admin/network-page.php:37
+msgid "Decline button (dark)"
+msgstr "Poga “Noraidīt” (tumšais režīms)"
+
+#: admin/network-page.php:38
+msgid "Button text (dark)"
+msgstr "Pogas teksts (tumšais režīms)"
+
+#: admin/network-page.php:39
+msgid "Banner corner radius (px, 0 = default)"
+msgstr "Reklāmkaroga stūru noapaļojums (px, 0 = noklusējums)"
+
+#: admin/network-page.php:40
+msgid "Button corner radius (px, -1 = as the banner/theme)"
+msgstr "Pogas stūru noapaļojums (px, -1 = tāds pats kā reklāmkarogam/motīvam)"
+
+#: admin/network-page.php:41
+msgid "Box/dialog width (px, 0 = default)"
+msgstr "Lodziņa/dialoglodziņa platums (px, 0 = noklusējums)"
+
+#: admin/network-page.php:42
+msgid "Compact on phones (about a fifth of the screen)"
+msgstr "Kompakts attēlojums tālruņos (apmēram piektdaļa no ekrāna)"
+
+#: admin/network-page.php:43
+msgid "Floating cookie button"
+msgstr "Peldoša sīkdatņu poga"
+
+#: admin/network-page.php:55 admin/network-page.php:56 admin/settings.php:59
+#: admin/settings.php:60 admin/settings.php:263
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Sīkfailu piekrišana"
+
+#: admin/network-page.php:93
+msgid "Sorry, you are not allowed to do that."
+msgstr "Atvainojiet, jums nav atļauts to darīt."
+
+#: admin/network-page.php:185 admin/network-page.php:282
+msgid "Set for this site"
+msgstr "Iestatīts šai vietnei"
+
+#: admin/network-page.php:222
+msgid "Cookie Consent — network"
+msgstr "Sīkdatņu piekrišana — tīkls"
+
+#. translators: %d: number of sites
+#: admin/network-page.php:225
+#, php-format
+msgid "Saved. %d site changed."
+msgid_plural "Saved. %d sites changed."
+msgstr[0] "Saglabāts. Mainīta %d vietne."
+msgstr[1] "Saglabāts. Mainītas %d vietnes."
+msgstr[2] "Saglabāts. Mainītas %d vietnes."
+
+#: admin/network-page.php:227
+msgid "Every site was checked again."
+msgstr "Visas vietnes tika pārbaudītas vēlreiz."
+
+#: admin/network-page.php:230
+msgid "Defaults for every site"
+msgstr "Noklusējuma iestatījumi visām vietnēm"
+
+#: admin/network-page.php:230
+msgid "Sites"
+msgstr "Vietnes"
+
+#: admin/network-page.php:254
 msgid ""
-"Unchecking this hides the floating button completely — visitors will not see"
-" a way to reopen their cookie settings (unless you add the "
-"[lynbro_cookie_settings] shortcode somewhere)."
+"Every site uses these values unless it has its own. Saving shows what "
+"changes on each site first."
 msgstr ""
-"Noņemot atzīmi, peldošā poga tiks pilnībā paslēpta — apmeklētājiem nebūs "
-"iespējas atkārtoti atvērt sīkdatņu iestatījumus (ja vien kaut kur "
-"nepievienosiet [lynbro_cookie_settings] īskodu)."
+"Katra vietne izmanto šīs vērtības, ja vien tai nav savu iestatījumu. Pirms "
+"saglabāšanas vispirms tiks parādīts, kas mainīsies katrā vietnē."
 
-msgid "Updates"
-msgstr "Atjauninājumi"
-
+#: admin/network-page.php:263
 msgid ""
-"Updates are delivered automatically through WordPress.org — there is no "
-"custom updater and the free version never phones home."
+"Also make every site use these values (drops what sites set for them on "
+"their own screen)"
 msgstr ""
-"Atjauninājumi tiek piegādāti automātiski, izmantojot WordPress.org — nav "
-"pielāgota atjauninātāja, un bezmaksas versija nekad nesazinās ar "
-"izstrādātāja serveriem."
+"Lietot šīs vērtības arī visās vietnēs (tiks dzēsti iestatījumi, ko vietnes "
+"norādījušas savā iestatījumu lapā)"
 
-msgid ""
-"Used as the tooltip and screen-reader label. Leave empty for the translated "
-"default."
+#: admin/network-page.php:264 admin/network-page.php:327
+msgid "Show what changes"
+msgstr "Rādīt izmaiņas"
+
+#: admin/network-page.php:279
+msgid "Check every site again (chat, video and maps, tags)"
+msgstr "Vēlreiz pārbaudīt visas vietnes (tērzēšanu, video un kartes, tagus)"
+
+#: admin/network-page.php:282 admin/network-page.php:347
+msgid "Site"
+msgstr "Vietne"
+
+#: admin/network-page.php:282
+msgid "Banner"
+msgstr "Reklāmkarogs"
+
+#: admin/network-page.php:282
+msgid "Found"
+msgstr "Atrasts"
+
+#: admin/network-page.php:297
+msgid "yes"
+msgstr "jā"
+
+#: admin/network-page.php:297
+msgid "no"
+msgstr "nē"
+
+#: admin/network-page.php:301
+msgid "Edit"
+msgstr "Rediģēt"
+
+#. translators: %s: site address
+#: admin/network-page.php:317
+#, php-format
+msgid "Set for %s"
+msgstr "Iestatīt vietnei %s"
+
+#: admin/network-page.php:318
+msgid "Tick what this site sets itself; the rest follows the network."
 msgstr ""
-"Tiek izmantots kā paskaidre un ekrāna lasītāja marķējums. Atstājiet tukšu, "
-"lai lietotu tulkoto noklusējuma tekstu."
+"Atzīmējiet, ko šī vietne iestata pati; pārējais tiek pārņemts no tīkla."
 
-msgid "Used only when Position is \"Floating box\"."
-msgstr "Tiek izmantots tikai tad, ja novietojums ir “Peldošais lodziņš”."
+#: admin/network-page.php:339
+msgid "Nothing to apply."
+msgstr "Nav nekā, ko piemērot."
 
-msgid ""
-"Used to track visitors across websites to display relevant advertising and "
-"measure campaign effectiveness."
+#: admin/network-page.php:343
+msgid "No site would change."
+msgstr "Nevienā vietnē nekas nemainīsies."
+
+#. translators: %d: number of sites
+#: admin/network-page.php:346
+#, php-format
+msgid "%d site changes:"
+msgid_plural "%d sites change:"
+msgstr[0] "Mainīsies %d vietne:"
+msgstr[1] "Mainīsies %d vietnes:"
+msgstr[2] "Mainīsies %d vietnes:"
+
+#: admin/network-page.php:347
+msgid "Setting"
+msgstr "Iestatījums"
+
+#: admin/network-page.php:347
+msgid "Before"
+msgstr "Pirms"
+
+#: admin/network-page.php:347
+msgid "After"
+msgstr "Pēc"
+
+#: admin/network-page.php:360
+msgid "Apply"
+msgstr "Piemērot"
+
+#: admin/network-page.php:361
+msgid "Cancel"
+msgstr "Atcelt"
+
+#: admin/settings.php:104 admin/statistics-tab.php:119
+#: includes/languages.php:290 public/banner.php:702
+msgid "Accept all"
+msgstr "Pieņemt visu"
+
+#: admin/settings.php:105 admin/statistics-tab.php:120
+#: includes/languages.php:294 public/banner.php:693
+msgid "Reject all"
+msgstr "Noraidīt visu"
+
+#: admin/settings.php:106 includes/languages.php:298 public/banner.php:696
+msgid "Manage preferences"
+msgstr "Pārvaldīt izvēles"
+
+#. translators: %s: WCAG contrast ratio, e.g. 3.1.
+#: admin/settings.php:108
+#, php-format
+msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
 msgstr ""
-"Tiek izmantots, lai izsekotu apmeklētājus dažādās vietnēs, rādītu "
-"atbilstošas reklāmas un mērītu kampaņu efektivitāti."
+"Zems kontrasts (%s:1). Lai atbilstu WCAG AA, centieties sasniegt vismaz "
+"4.5:1."
 
-msgid "Version & updates"
-msgstr "Versija un atjauninājumi"
+#. translators: %s: WCAG contrast ratio, e.g. 7.4.
+#: admin/settings.php:110
+#, php-format
+msgid "Good contrast (%s:1) — meets WCAG AA."
+msgstr "Labs kontrasts (%s:1) — atbilst WCAG AA."
 
-msgid "Vertical"
-msgstr "Vertikāls"
+#: admin/settings.php:111
+msgid "Banner text on background"
+msgstr "Banera teksts uz fona"
 
-msgid "View changelog"
-msgstr "Skatīt izmaiņu žurnālu"
+#: admin/settings.php:112
+msgid "Button text on Accept button"
+msgstr "Teksts uz pogas “Pieņemt”"
 
-msgid "Visibility"
-msgstr "Redzamība"
+#: admin/settings.php:113
+msgid "Button text on Reject button"
+msgstr "Teksts uz pogas “Noraidīt”"
 
-msgid "Visit Lynbro"
-msgstr "Apmeklēt Lynbro"
+#: admin/settings.php:114
+msgid "Colours meet WCAG AA accessibility"
+msgstr "Krāsas atbilst WCAG AA piekļūstamības prasībām"
 
-msgid "WP Consent API"
-msgstr "WP Consent API"
+#. translators: %s: number of colour pairs that fail the contrast check.
+#: admin/settings.php:116
+#, php-format
+msgid "Some colours have low contrast (%s) — see details."
+msgstr "Dažām krāsām ir zems kontrasts (%s) — skatiet detalizētu informāciju."
 
-msgid ""
-"We detected a Global Privacy Control signal and automatically opted you out "
-"of non-essential cookies."
-msgstr ""
-"Mēs konstatējām Global Privacy Control signālu un automātiski atteicāmies no"
-" nebūtiskajām sīkdatnēm jūsu vārdā."
+#: admin/settings.php:117
+msgid "Details"
+msgstr "Detalizēta informācija"
 
-msgid ""
-"We use cookies to enhance your browsing experience, serve personalized "
-"content and analyze our traffic. You can accept all cookies, reject non-"
-"essential ones, or manage your preferences."
-msgstr ""
-"Mēs izmantojam sīkdatnes, lai uzlabotu jūsu pārlūkošanas pieredzi, rādītu "
-"personalizētu saturu un analizētu mūsu datplūsmu. Jūs varat pieņemt visas "
-"sīkdatnes, noraidīt nebūtiskās vai pārvaldīt savas izvēles."
+#: admin/settings.php:118
+msgid "Hide details"
+msgstr "Slēpt detalizētu informāciju"
 
-msgid "We value your privacy"
-msgstr "Mums rūp jūsu privātums"
-
-msgid "Width and height of the button (24–96). Default is 40."
-msgstr "Pogas platums un augstums (24–96). Noklusējums ir 40."
-
-msgid "Windows"
-msgstr "Windows"
-
-msgid "Write a review"
-msgstr "Rakstīt atsauksmi"
-
-msgid "Yesterday"
-msgstr "Vakar"
-
-msgid "You can still block your own scripts manually:"
-msgstr "Jūs joprojām varat manuāli bloķēt savus skriptus:"
-
-msgid "You do not have sufficient permissions to access this page."
-msgstr "Jums nav pietiekamu atļauju, lai piekļūtu šai lapai."
-
-#. translators: 1: this site's accept rate, 2: the average accept rate across
-#. opted-in sites.
-msgid ""
-"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
-" sites is %2$s%%."
-msgstr ""
-"Jūsu pieņemšanas rādītājs pēdējo 7 dienu laikā ir %1$s%%. Vidējais rādītājs "
-"vietnēs, kas izvēlējušās piedalīties, ir %2$s%%."
-
-msgid "Your consent banner is live"
-msgstr "Jūsu piekrišanas baneris ir aktīvs"
-
-msgid "Your email (optional)"
-msgstr "Jūsu e-pasta adrese (neobligāti)"
-
-#. translators: %s: link to the portal privacy/terms page.
-msgid ""
-"Your message, the plugin version and your site domain are sent to the Lynbro"
-" portal. See our %s."
-msgstr ""
-"Jūsu ziņojums, spraudņa versija un jūsu vietnes domēns tiek nosūtīti uz "
-"Lynbro portālu. Skatiet mūsu %s."
-
-msgid "\"Read more\" link"
-msgstr "\"Lasīt vairāk\" saite"
-
-msgid "iOS"
-msgstr "iOS"
-
-msgid "macOS"
-msgstr "macOS"
-
-msgid "site language"
-msgstr "vietnes valoda"
-
-msgid ""
-"Preparing your language… This can take about a minute the first time. It "
-"will be added automatically — you can keep working."
-msgstr ""
-"Notiek valodas sagatavošana… Pirmajā reizē tas var aizņemt aptuveni minūti. "
-"Tā tiks pievienota automātiski — jūs varat turpināt darbu."
-
-#. %s: comma-separated list of language names.
-msgid "Language ready and activated: %s"
-msgstr "Valoda ir gatava un aktivizēta: %s"
-
-#. %s: comma-separated list of language names.
-msgid "Could not prepare: %s. Please try again later."
-msgstr "Neizdevās sagatavot: %s. Lūdzu, mēģiniet vēlreiz vēlāk."
-
-msgid "Accessibility"
-msgstr "Piekļūstamība"
-
+#: admin/settings.php:119
 msgid ""
 "Apply this design preset? It will overwrite your current Design settings "
 "(you can still review before saving)."
@@ -1157,27 +676,224 @@ msgstr ""
 "Vai lietot šo dizaina priekšiestatījumu? Tas pārrakstīs jūsu pašreizējos "
 "dizaina iestatījumus (pirms saglabāšanas tos vēl varēsiet pārskatīt)."
 
-msgid "Calm, low-contrast palette in a rounded corner box."
-msgstr "Mierīga, zema kontrasta palete lodziņā ar noapaļotiem stūriem."
+#: admin/settings.php:120
+msgid "Preset applied. Review the preview, then Save Changes to keep it."
+msgstr ""
+"Priekšiestatījums lietots. Pārskatiet priekšskatījumu, pēc tam noklikšķiniet"
+" uz “Saglabāt izmaiņas”, lai to paturētu."
 
-msgid "Centered dialog with a dimmed overlay, dark theme."
-msgstr "Centrēts dialoglodziņš ar aptumšotu pārklājumu, tumšā tēma."
-
-msgid "Colours meet WCAG AA accessibility"
-msgstr "Krāsas atbilst WCAG AA piekļūstamības prasībām"
-
-msgid "Design presets"
-msgstr "Dizaina priekšiestatījumi"
-
-msgid "Details"
-msgstr "Detalizēta informācija"
-
+#: admin/settings.php:146
 msgid "Full-width bar at the bottom, light and neutral."
 msgstr "Pilna platuma josla apakšā — gaiša un neitrāla."
 
-msgid "Hide details"
-msgstr "Slēpt detalizētu informāciju"
+#: admin/settings.php:162
+msgid "Soft floating card in the bottom-right corner."
+msgstr "Neuzkrītoša peldoša kartīte apakšējā labajā stūrī."
 
+#: admin/settings.php:179
+msgid "Centered dialog with a dimmed overlay, dark theme."
+msgstr "Centrēts dialoglodziņš ar aptumšotu pārklājumu, tumšā tēma."
+
+#: admin/settings.php:195
+msgid "Slim, square bar pinned to the top of the page."
+msgstr "Šaura josla ar taisniem stūriem, piesprausta lapas augšdaļai."
+
+#: admin/settings.php:211
+msgid "Calm, low-contrast palette in a rounded corner box."
+msgstr "Mierīga, zema kontrasta palete lodziņā ar noapaļotiem stūriem."
+
+#: admin/settings.php:242 includes/competitors.php:203
+#: includes/consent-log.php:406 includes/feedback.php:35
+#: includes/i18n-ondemand.php:90 includes/import-export.php:22
+#: includes/import-export.php:50 includes/languages.php:529
+msgid "You do not have sufficient permissions to access this page."
+msgstr "Jums nav pietiekamu atļauju, lai piekļūtu šai lapai."
+
+#: admin/settings.php:249
+msgid "General"
+msgstr "Vispārīgi"
+
+#: admin/settings.php:250
+msgid "Design"
+msgstr "Dizains"
+
+#: admin/settings.php:252
+msgid "Blocking & Embeds"
+msgstr "Bloķēšana un iegultais saturs"
+
+#: admin/settings.php:253
+msgid "Languages"
+msgstr "Valodas"
+
+#: admin/settings.php:254
+msgid "Consent Mode"
+msgstr "Piekrišanas režīms"
+
+#: admin/settings.php:255 admin/settings.php:411 includes/options.php:72
+#: includes/presets.php:213
+msgid "Statistics"
+msgstr "Statistika"
+
+#: admin/settings.php:256
+msgid "Consent Log"
+msgstr "Piekrišanas žurnāls"
+
+#: admin/settings.php:257
+msgid "Feedback"
+msgstr "Atsauksmes"
+
+#: admin/settings.php:258 includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "Rīki"
+
+#: admin/settings.php:259
+msgid "About"
+msgstr "Par"
+
+#: admin/settings.php:275
+msgid ""
+"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
+"plugin helps with compliance but does not constitute legal advice."
+msgstr ""
+"Konfigurējiet GDPR/ePrivacy un Google Consent Mode v2 sīkfailu baneri. Šis "
+"spraudnis palīdz nodrošināt atbilstību, bet nav juridiska konsultācija."
+
+#: admin/settings.php:293
+msgid "Live preview (updates as you change Design and General settings):"
+msgstr ""
+"Tiešais priekšskatījums (atjauninās, mainot Dizaina un Vispārīgos "
+"iestatījumus):"
+
+#: admin/settings.php:295
+msgid "Preview device width"
+msgstr "Ierīces platums priekšskatījumā"
+
+#: admin/settings.php:296 admin/settings.php:298 admin/statistics-tab.php:67
+msgid "Desktop"
+msgstr "Dators"
+
+#: admin/settings.php:300 admin/settings.php:302 admin/statistics-tab.php:68
+msgid "Tablet"
+msgstr "Planšete"
+
+#: admin/settings.php:304 admin/settings.php:306 admin/statistics-tab.php:69
+msgid "Mobile"
+msgstr "Mobilais"
+
+#: admin/settings.php:330 includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "Piekļūstamība"
+
+#: admin/settings.php:349
+msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
+msgstr ""
+"Automātiski atbilstoši reģionam (ES — aktīva piekrišana, ASV — atteikšanās "
+"iespēja, pārējie — pēc izvēles)"
+
+#: admin/settings.php:350
+msgid "Opt-in everywhere (GDPR — safest)"
+msgstr "Piekrišana visur (GDPR — drošākais)"
+
+#: admin/settings.php:351
+msgid "Opt-out everywhere (CCPA style)"
+msgstr "Atteikšanās visur (CCPA stilā)"
+
+#: admin/settings.php:352 admin/settings.php:1046
+msgid "Notice only"
+msgstr "Tikai paziņojums"
+
+#: admin/settings.php:359
+msgid ""
+"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
+"the safest opt-in model is used. No external geolocation API is called."
+msgstr ""
+"Reģions tiek noteikts no CDN/edge galvenēm (piem., Cloudflare). Ja tas nav "
+"zināms, tiek izmantots drošākais piekrišanas modelis. Netiek izsaukta "
+"neviena ārēja ģeolokācijas API."
+
+#: admin/settings.php:363
+msgid "Privacy/Cookie policy URL"
+msgstr "Privātuma/sīkdatņu politikas URL"
+
+#: admin/settings.php:372 includes/languages.php:283
+msgid "Banner title"
+msgstr "Banera virsraksts"
+
+#: admin/settings.php:378
+msgid "Leave empty to use the translated default."
+msgstr "Atstājiet tukšu, lai izmantotu tulkoto noklusējuma vērtību."
+
+#: admin/settings.php:382 includes/languages.php:287
+msgid "Banner description"
+msgstr "Banera apraksts"
+
+#: admin/settings.php:387
+msgid ""
+"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
+"translated default."
+msgstr ""
+"Atļauts vienkāršs HTML: saites, treknraksts, slīpraksts, rindu pārtraukumi. "
+"Atstājiet tukšu, lai izmantotu tulkoto noklusējumu."
+
+#: admin/settings.php:391 admin/settings.php:1117
+msgid "Policy version"
+msgstr "Politikas versija"
+
+#: admin/settings.php:396
+msgid ""
+"Increase this number whenever your cookie policy changes. Visitors will be "
+"asked to consent again."
+msgstr ""
+"Palieliniet šo skaitli ikreiz, kad mainās jūsu sīkdatņu politika. "
+"Apmeklētājiem tiks lūgts sniegt piekrišanu no jauna."
+
+#: admin/settings.php:400
+msgid "Exclude pages/posts"
+msgstr "Izslēgt lapas/ziņas"
+
+#: admin/settings.php:406
+msgid ""
+"Comma-separated page/post IDs where the banner should not be shown (e.g. "
+"landing pages)."
+msgstr ""
+"Ar komatiem atdalīti lapu/ziņu ID, kurās baneris nav jārāda (piem., "
+"piezemēšanās lapas)."
+
+#: admin/settings.php:414
+msgid "Anonymous statistics"
+msgstr "Anonīma statistika"
+
+#: admin/settings.php:420
+msgid ""
+"Collect anonymous statistics (how many visitors accept, reject or open "
+"preferences). Fully aggregated and cookieless — no IP address or personal "
+"data is stored. Shown in the Statistics tab."
+msgstr ""
+"Vākt anonīmu statistiku (cik apmeklētāju pieņem, noraida vai atver "
+"preferences). Pilnībā apkopota un bez sīkfailiem — netiek saglabāta IP "
+"adrese vai personas dati. Tiek rādīta cilnē Statistika."
+
+#: admin/settings.php:425
+msgid "Benchmark sharing"
+msgstr "Salīdzinošo rādītāju kopīgošana"
+
+#: admin/settings.php:430
+msgid ""
+"Share anonymous statistics to help improve the plugin — and see how your "
+"accept rate compares to the average. Off by default. Sends only aggregated "
+"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
+"a week."
+msgstr ""
+"Kopīgot anonīmu statistiku, lai palīdzētu uzlabot spraudni — un redzētu, kā "
+"jūsu piekrišanas rādītājs salīdzināms ar vidējo. Pēc noklusējuma izslēgts. "
+"Reizi nedēļā uz Lynbro portālu tiek nosūtīti tikai apkopoti skaitļi un jūsu "
+"vietnes domēns (nekad apmeklētāju IP adreses)."
+
+#: admin/settings.php:442
+msgid "Design presets"
+msgstr "Dizaina priekšiestatījumi"
+
+#: admin/settings.php:443
 msgid ""
 "One-click starting points. Applying a preset fills the Design fields below "
 "and updates the live preview — review it, then Save Changes to keep it."
@@ -1187,555 +903,334 @@ msgstr ""
 "priekšskatījums — pārskatiet to, pēc tam noklikšķiniet uz “Saglabāt "
 "izmaiņas”, lai to paturētu."
 
-msgid "Preset applied. Review the preview, then Save Changes to keep it."
-msgstr ""
-"Priekšiestatījums lietots. Pārskatiet priekšskatījumu, pēc tam noklikšķiniet"
-" uz “Saglabāt izmaiņas”, lai to paturētu."
+#: admin/settings.php:462
+msgid "Floating box (corner)"
+msgstr "Peldošs lodziņš (stūrī)"
 
-msgid "Preview device width"
-msgstr "Ierīces platums priekšskatījumā"
+#: admin/settings.php:463
+msgid "Center modal (with overlay)"
+msgstr "Centrēts modālais logs (ar pārklājumu)"
 
-msgid "Slim, square bar pinned to the top of the page."
-msgstr "Šaura josla ar taisniem stūriem, piesprausta lapas augšdaļai."
+#: admin/settings.php:473
+msgid "Box corner"
+msgstr "Lodziņš stūrī"
 
-msgid "Soft floating card in the bottom-right corner."
-msgstr "Neuzkrītoša peldoša kartīte apakšējā labajā stūrī."
+#: admin/settings.php:478 admin/settings.php:644
+msgid "Bottom right"
+msgstr "Apakšā pa labi"
 
-msgid "Some colours have low contrast (%s) — see details."
-msgstr "Dažām krāsām ir zems kontrasts (%s) — skatiet detalizētu informāciju."
+#: admin/settings.php:479 admin/settings.php:645
+msgid "Bottom left"
+msgstr "Apakšā pa kreisi"
 
-msgid "\"Always on\" badge on necessary cookies"
-msgstr "\"Vienmēr ieslēgts\" nozīme pie nepieciešamajām sīkdatnēm"
+#: admin/settings.php:480 admin/settings.php:646
+msgid "Top right"
+msgstr "Augšā pa labi"
 
-msgid "Our plugins"
-msgstr "Mūsu spraudņi"
+#: admin/settings.php:481 admin/settings.php:647
+msgid "Top left"
+msgstr "Augšā pa kreisi"
 
-msgid "Insufficient permissions."
-msgstr "Nepietiekamas atļaujas."
+#: admin/settings.php:488
+msgid "Used only when Position is \"Floating box\"."
+msgstr "Tiek izmantots tikai tad, ja novietojums ir “Peldošais lodziņš”."
 
-msgid "Lynbro plugins"
-msgstr "Lynbro spraudņi"
+#: admin/settings.php:492
+msgid "Theme"
+msgstr "Tēma"
 
+#: admin/settings.php:499
+msgid "Auto (follow visitor’s system)"
+msgstr "Automātiski (atbilstoši apmeklētāja sistēmai)"
+
+#: admin/settings.php:500
 msgid ""
-"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
-" credits, your data stays on your site."
+"Like the site (theme colours, font and corners; light and dark from the "
+"theme)"
 msgstr ""
-"Dāsni, privātumu prioritizējoši WordPress spraudņi — izstrādāti Dānijā. "
-"Bezmaksas pamata funkcijas, nav kredītu, jūsu dati paliek jūsu vietnē."
+"Kā vietnē (motīva krāsas, fonts un stūru noapaļojums; gaišais un tumšais "
+"režīms atbilstoši motīvam)"
 
-msgid "More from Lynbro"
-msgstr "Vairāk no Lynbro"
-
+#: admin/settings.php:507
 msgid ""
-"The rest of the suite. What is already on this site is marked; nothing "
-"installs without you asking for it."
+"Auto uses the light colors by default and the dark colors when the visitor’s"
+" device prefers a dark color scheme."
 msgstr ""
-"Pārējais komplekts. Kas jau ir šajā vietnē, ir atzīmēts; nekas netiek "
-"instalēts bez jūsu piekrišanas."
+"Automātiskajā režīmā pēc noklusējuma tiek izmantotas gaišās krāsas, bet "
+"tumšās — tad, kad apmeklētāja ierīce dod priekšroku tumšai krāsu shēmai."
 
-msgid "Active"
-msgstr "Aktīvs"
+#: admin/settings.php:511
+msgid "Banner max width (px)"
+msgstr "Banera maksimālais platums (px)"
 
-msgid "Installed"
-msgstr "Instalēts"
-
-msgid "On WordPress.org"
-msgstr "WordPress.org"
-
-msgid "Coming soon"
-msgstr "Drīzumā"
-
-msgid "Activate"
-msgstr "Aktivizēt"
-
-msgid "Install now"
-msgstr "Instalēt tagad"
-
-msgid "View on WordPress.org"
-msgstr "Skatīt WordPress.org"
-
-msgid "Learn more"
-msgstr "Uzzināt vairāk"
-
-msgid "About Lynbro"
-msgstr "Par Lynbro"
-
+#: admin/settings.php:516
 msgid ""
-"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
-"free cores — no credits, no paywalls on the essentials, your data on your "
-"own site. Made in Denmark."
+"Maximum width of the floating box and center modal. Set 0 to use the "
+"default."
 msgstr ""
-"Lynbro izstrādā patiesi bezmaksas, privātumu prioritizējošus WordPress "
-"spraudņus ar dāsnām bezmaksas pamatfunkcijām — nav kredītu, nav maksas par "
-"būtisko, jūsu dati paliek jūsu vietnē. Izstrādāts Dānijā."
+"Peldošā lodziņa un centrālā modālā loga maksimālais platums. Iestatiet 0, "
+"lai izmantotu noklusējuma vērtību."
 
-msgid "Suggest a feature or report a bug"
-msgstr "Ieteikt funkciju vai ziņot par kļūdu"
+#: admin/settings.php:520
+msgid "Corner radius (px)"
+msgstr "Stūru rādiuss (px)"
 
+#: admin/settings.php:525
 msgid ""
-"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
-"nothing is sent from your site."
+"Rounding of the banner, box and modal corners. Set 0 to use the default."
 msgstr ""
-"Atsauksmes atver mūsu publisko ceļvedi plugins.lynbro.dk jaunā cilnē — no "
-"jūsu vietnes nekas netiek nosūtīts."
+"Banera, lodziņa un modālā loga stūru noapaļojums. Iestatiet 0, lai izmantotu"
+" noklusējuma vērtību."
 
+#: admin/settings.php:529
+msgid "Button corner radius (px)"
+msgstr "Pogas stūru noapaļojums (px)"
+
+#: admin/settings.php:534
 msgid ""
-"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
-" this site)."
+"-1 follows the banner (or the theme's buttons with the \"Like the site\" "
+"scheme)."
 msgstr ""
-"Koplietotās Lynbro komponentes v%1$s, nodrošina %2$s (jaunākā no %3$d "
-"versijām šajā vietnē)."
+"-1 izmanto reklāmkaroga stūru noapaļojumu (vai motīva pogu stilu, ja "
+"izvēlēta shēma “Tāpat kā vietnē”)."
 
-msgid "Is %s doing its job?"
-msgstr "Vai %s darbojas kā vajag?"
+#: admin/settings.php:548
+msgid "Phones"
+msgstr "Tālruņi"
 
+#: admin/settings.php:552
+msgid "Compact: about a fifth of the screen, Decline and Allow side by side"
+msgstr "Kompakts: aptuveni piektdaļa ekrāna, “Noraidīt” un “Atļaut” blakus"
+
+#: admin/settings.php:556
+msgid "Edge offset (px)"
+msgstr "Nobīde no malas (px)"
+
+#: admin/settings.php:561
+msgid "Gap from the screen edges for the floating box layout."
+msgstr "Atstarpe no ekrāna malām peldošā lodziņa izkārtojumam."
+
+#: admin/settings.php:565
+msgid "Stacking (z-index base)"
+msgstr "Slāņošana (z-index pamatvērtība)"
+
+#: admin/settings.php:570
 msgid ""
-"You have used it for a couple of weeks now. If it works for you, a short "
-"review on WordPress.org helps other site owners find it — honest ones, "
-"critical ones included."
+"Base z-index for the banner, overlay, modal and floating button. Increase it"
+" if another element covers the banner; lower it if the banner covers "
+"something it should not."
 msgstr ""
-"Jūs to izmantojat jau pāris nedēļas. Ja tas darbojas, īsa atsauksme "
-"WordPress.org palīdzēs citiem vietņu īpašniekiem to atrast — arī kritiskas "
-"atsauksmes ir noderīgas."
+"Bāzes z-index banerim, pārklājumam, modālajam logam un peldošajai pogai. "
+"Palieliniet to, ja cits elements pārklāj baneri; samaziniet to, ja baneris "
+"pārklāj kaut ko, ko tam nevajadzētu."
 
+#: admin/settings.php:575
+msgid "Light colors"
+msgstr "Gaišas krāsas"
+
+#: admin/settings.php:579 admin/settings.php:604
+msgid "Banner background"
+msgstr "Banera fons"
+
+#: admin/settings.php:580 admin/settings.php:605
+msgid "Text color"
+msgstr "Teksta krāsa"
+
+#: admin/settings.php:581 admin/settings.php:606 includes/languages.php:291
+msgid "Accept button"
+msgstr "Poga “Pieņemt”"
+
+#: admin/settings.php:582 admin/settings.php:607 includes/languages.php:295
+msgid "Reject button"
+msgstr "Noraidīšanas poga"
+
+#: admin/settings.php:600
+msgid "Dark colors"
+msgstr "Tumšās krāsas"
+
+#: admin/settings.php:625
+msgid "Floating settings button"
+msgstr "Peldoša iestatījumu poga"
+
+#: admin/settings.php:626
 msgid ""
-"You have used it for a couple of weeks now. If it works for you — or if "
-"something is missing — tell us on our public roadmap. That is how we decide "
-"what to build next."
+"A small icon-only button that lets visitors reopen the cookie settings after"
+" they have made a choice. It is automatically hidden while the banner or "
+"preferences dialog is open."
 msgstr ""
-"Jūs to izmantojat jau pāris nedēļas. Ja tas darbojas — vai kaut kas "
-"pietrūkst — pastāstiet mums mūsu publiskajā ceļvedī. Tā mēs izlemjam, ko "
-"veidot tālāk."
+"Neliela tikai ikonas poga, kas ļauj apmeklētājiem pēc izvēles izdarīšanas "
+"atkārtoti atvērt sīkdatņu iestatījumus. Tā tiek automātiski paslēpta, kamēr "
+"ir atvērts baneris vai preferenču dialoglodziņš."
 
-msgid "(opens in a new tab)"
-msgstr "(atveras jaunā cilnē)"
+#: admin/settings.php:629
+msgid "Visibility"
+msgstr "Redzamība"
 
-msgid "Share feedback"
-msgstr "Sniegt atsauksmi"
+#: admin/settings.php:633
+msgid "Show floating settings button on the site"
+msgstr "Rādīt vietnē peldošo iestatījumu pogu"
 
-msgid "Maybe later"
-msgstr "Varbūt vēlāk"
-
-msgid "Don't ask again"
-msgstr "Vairs nejautāt"
-
-msgid "Something not working? Ask for help"
-msgstr "Kaut kas nedarbojas? Lūdziet palīdzību"
-
-msgid "WooCommerce is active"
-msgstr "WooCommerce ir aktīvs"
-
-msgid "a form plugin is active"
-msgstr "Aktīvs formas spraudnis"
-
-msgid "the site is set up for Denmark"
-msgstr "Vietne iestatīta Dānijai"
-
-msgid "comments are open"
-msgstr "Komentāri ir atvērti"
-
-msgid "tracking tags are active"
-msgstr "Aktīvas izsekošanas birkas"
-
-msgid "visitors can create accounts"
-msgstr "Apmeklētāji var izveidot kontus"
-
-msgid "Suggested because %l."
-msgstr "Ieteikts, jo %l."
-
-msgid "Suggested for this site"
-msgstr "Ieteikts šai vietnei"
-
-msgid "Hide suggestions"
-msgstr "Slēpt ieteikumus"
-
+#: admin/settings.php:635
 msgid ""
-"Other Lynbro plugins that fit what this site uses. Nothing is installed "
-"unless you click."
+"Unchecking this hides the floating button completely — visitors will not see"
+" a way to reopen their cookie settings (unless you add the "
+"[lynbro_cookie_settings] shortcode somewhere)."
 msgstr ""
-"Citi Lynbro spraudņi, kas atbilst šīs vietnes vajadzībām. Nekas netiek "
-"instalēts, ja vien jūs to neapstiprināt."
+"Noņemot atzīmi, peldošā poga tiks pilnībā paslēpta — apmeklētājiem nebūs "
+"iespējas atkārtoti atvērt sīkdatņu iestatījumus (ja vien kaut kur "
+"nepievienosiet [lynbro_cookie_settings] īskodu)."
 
-msgid "All Lynbro plugins"
-msgstr "Visi Lynbro spraudņi"
+#: admin/settings.php:657
+msgid "Shape"
+msgstr "Forma"
 
+#: admin/settings.php:662
+msgid "Round"
+msgstr "Apaļš"
+
+#: admin/settings.php:663
+msgid "Rounded"
+msgstr "Noapaļots"
+
+#: admin/settings.php:664
+msgid "Square"
+msgstr "Kvadrāts"
+
+#: admin/settings.php:674
+msgid "Size (px)"
+msgstr "Izmērs (px)"
+
+#: admin/settings.php:679
+msgid "Width and height of the button (24–96). Default is 40."
+msgstr "Pogas platums un augstums (24–96). Noklusējums ir 40."
+
+#: admin/settings.php:683
+msgid "Offset from corner (px)"
+msgstr "Nobīde no stūra (px)"
+
+#: admin/settings.php:685
+msgid "Horizontal"
+msgstr "Horizontāli"
+
+#: admin/settings.php:689
+msgid "Vertical"
+msgstr "Vertikāls"
+
+#: admin/settings.php:696
+msgid "Background color"
+msgstr "Fona krāsa"
+
+#: admin/settings.php:703
+msgid "Leave empty to use the Accept button color."
+msgstr "Atstājiet tukšu, lai izmantotu pogas “Pieņemt” krāsu."
+
+#: admin/settings.php:707
+msgid "Icon color"
+msgstr "Ikonas krāsa"
+
+#: admin/settings.php:714
+msgid "Leave empty to use the Button text color."
+msgstr "Atstājiet tukšu, lai izmantotu pogas teksta krāsu."
+
+#: admin/settings.php:718
+msgid "Opacity"
+msgstr "Necaurspīdīgums"
+
+#: admin/settings.php:723
 msgid ""
-"Picked from what this site already uses — read on this site, nothing is sent"
-" anywhere."
+"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
+"focus. Default is 0.55."
 msgstr ""
-"Izvēlēts no tā, ko šī vietne jau izmanto — lasāms šajā vietnē, nekas netiek "
-"sūtīts ārpusē."
+"Caurspīdīgums miera stāvoklī (0.2–1.0). Poga kļūst pilnībā necaurspīdīga, "
+"kad uz tās novieto kursoru vai tā iegūst fokusu. Noklusējuma vērtība ir "
+"0.55."
 
+#: admin/settings.php:727
+msgid "Accessible label"
+msgstr "Pieejamības etiķete"
+
+#: admin/settings.php:733
 msgid ""
-"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
-"defaults. 100% local — nothing leaves your site."
+"Used as the tooltip and screen-reader label. Leave empty for the translated "
+"default."
 msgstr ""
-"Eksportējiet šī spraudņa iestatījumus kā JSON rezerves kopiju vai "
-"atjaunojiet tos pēc noklusējuma. 100% lokāli — nekas netiek nosūtīts ārpus "
-"jūsu vietnes."
+"Tiek izmantots kā paskaidre un ekrāna lasītāja marķējums. Atstājiet tukšu, "
+"lai lietotu tulkoto noklusējuma tekstu."
 
-msgid "Reset all settings to defaults?"
-msgstr "Atjaunot visus iestatījumus pēc noklusējuma?"
+#: admin/settings.php:737
+msgid "Icon"
+msgstr "Ikona"
 
-msgid "Reset to defaults"
-msgstr "Atjaunot pēc noklusējuma"
-
-msgid "Lynbro Cookie Consent"
-msgstr "Lynbro Sīkdatņu Piekrišana"
-
-msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
-msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
-
+#: admin/settings.php:741
 msgid ""
-"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
-" and Google Consent Mode v2 ready, with no pageview limits."
+"Show the cookie icon (recommended). When off, the accessible label is shown "
+"as a small text button instead."
 msgstr ""
-"Bezmaksas, daudzvalodu, pilnībā pielāgojama sīkdatņu piekrišanas josla — "
-"gatava GDPR/ePrivacy un Google Consent Mode v2, bez lapas skatījumu "
-"ierobežojumiem."
+"Rādīt sīkdatņu ikonu (ieteicams). Kad tā ir izslēgta, tās vietā tiek rādīts "
+"pieejamības marķējums kā maza teksta poga."
 
-msgid "Lynbro"
-msgstr "Lynbro"
-
-msgid "https://lynbro.dk"
-msgstr "https://lynbro.dk"
-
-msgid "Image Optimizer"
-msgstr "Attēlu optimizētājs"
-
+#: admin/settings.php:750
 msgid ""
-"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
-"all on your own server."
+"Necessary cookies are always active and cannot be disabled. Choose which "
+"optional categories visitors can control."
 msgstr ""
-"Pārvērtiet attēlus WebP un AVIF formātos, pielāgojiet izmērus un ielādējiet "
-"tos slinki — viss uz jūsu servera."
+"Nepieciešamās sīkdatnes vienmēr ir aktīvas, un tās nevar atspējot. "
+"Izvēlieties, kuras papildu kategorijas apmeklētāji var kontrolēt."
 
-msgid "AI Studio"
-msgstr "AI Studija"
+#: admin/settings.php:753
+msgid "Which categories"
+msgstr "Kuras kategorijas"
 
+#: admin/settings.php:756
+msgid "The ones ticked below"
+msgstr "Tālāk atzīmētās"
+
+#: admin/settings.php:765
+msgid "Found on this site:"
+msgstr "Šajā vietnē atrasts:"
+
+#: admin/settings.php:765
+msgid "nothing that needs consent"
+msgstr "nekas, kam būtu nepieciešama piekrišana"
+
+#: admin/settings.php:772
+msgid "Plugin default or your own"
+msgstr "Spraudņa noklusējuma iestatījums vai jūsu izvēle"
+
+#: admin/settings.php:784 includes/languages.php:318 public/banner.php:682
+msgid "Always on"
+msgstr "Vienmēr ieslēgts"
+
+#: admin/settings.php:792
+msgid "Enable this category"
+msgstr "Iespējot šo kategoriju"
+
+#: admin/settings.php:806
+msgid "Automatic tracker blocking"
+msgstr "Automātiska izsekotāju bloķēšana"
+
+#: admin/settings.php:810
 msgid ""
-"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
-" credits in between."
+"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
+"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
 msgstr ""
-"Rakstiet un ilustrējiet ierakstus ar AI, izmantojot savu OpenAI atslēgu — "
-"tikai pašizmaksā, bez starpniekiem."
+"Automātiski bloķēt zināmos trešo pušu izsekotājus (Google Analytics, GTM, "
+"Meta Pixel, Hotjar, Clarity un citus), līdz ir sniegta piekrišana "
+"attiecīgajai kategorijai."
 
-msgid "Analytics"
-msgstr "Analītika"
-
+#: admin/settings.php:812
 msgid ""
-"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
-"your database."
+"This complements manual script marking. All detection is local; no external "
+"request is made."
 msgstr ""
-"Pašmitināta, bezsīkdatņu analītika ar piltuvēm. Apmeklētāju dati nepamet "
-"jūsu datubāzi."
+"Tas papildina manuālu skriptu marķēšanu. Visa noteikšana notiek lokāli; "
+"netiek veikts neviens ārējs pieprasījums."
 
-msgid "Tags"
-msgstr "Tagi"
-
-msgid ""
-"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
-"waits for consent."
-msgstr ""
-"GA4, Tag Manager, Google Ads, Meta Pixel un citi bez koda — katrs tags gaida"
-" piekrišanu."
-
-msgid "Forms"
-msgstr "Formas"
-
-msgid ""
-"Forms with entries saved for free and no cap, conditional logic checked "
-"server-side, and signed webhooks."
-msgstr ""
-"Formas ar bezmaksas ierakstu saglabāšanu bez ierobežojuma, nosacījumu loģiku"
-" servera pusē un parakstītiem webhookiem."
-
-msgid "Verify"
-msgstr "Verificēt"
-
-msgid ""
-"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
-" one-time code by e-mail or SMS."
-msgstr ""
-"Pārbaudiet kļūdaini ievadītus e-pastus un nepareizus tālruņa numurus, "
-"apstipriniet tos ar vienreizēju kodu pa e-pastu vai SMS."
-
-msgid "Cache"
-msgstr "Kešatmiņa"
-
-msgid ""
-"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
-"every purge verified against the cache itself."
-msgstr ""
-"Uzticama tīrīšana nginx FastCGI un Redis objektu kešatmiņai, katru reizi "
-"pārbaudot pret pašu kešatmiņu."
-
-msgid "Translate"
-msgstr "Tulkot"
-
-msgid ""
-"Run your site in several languages, with machine translation on your own "
-"OpenAI key — nothing metered, nothing sold by the word."
-msgstr ""
-"Pārvaldiet vietni vairākās valodās ar mašīntulkojumu, izmantojot savu OpenAI"
-" atslēgu — bez ierobežojumiem, bez maksas par vārdiem."
-
-msgid "Shield"
-msgstr "Aizsargs"
-
-msgid ""
-"Security headers, HTTPS with HSTS, a small firewall against injection probes"
-" and the hardening switches every site needs."
-msgstr ""
-"Drošības galvenes, HTTPS ar HSTS, neliels ugunsmūris pret injekciju "
-"uzbrukumiem un nepieciešamie aizsardzības slēdži katrai vietnei."
-
-msgid "Anti-Spam"
-msgstr "Pretspams"
-
-msgid ""
-"Spam checks that run on your own server. No account, no subscription, every "
-"block says why — and a held message is never lost."
-msgstr ""
-"Spama pārbaudes darbojas uz jūsu servera. Nav konta, nav abonementa, katrs "
-"bloķējums norāda iemeslu — un aizturēta ziņa nekad nepazūd."
-
-msgid "Login Guard"
-msgstr "Pieteikšanās aizsardzība"
-
-msgid ""
-"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
-" three ways back in."
-msgstr ""
-"Pārvietojiet wp-login.php, ierobežojiet neveiksmīgus pieteikumus un "
-"pievienojiet divfaktoru autentifikāciju — ar trim atjaunošanas iespējām."
-
-msgid ""
-"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
-" button and 35 languages."
-msgstr ""
-"GDPR un e-privātuma paziņojums ar Consent Mode v2, vienlīdz redzamu Noraidīt"
-" pogu un 35 valodām."
-
-msgid "Activity Log"
-msgstr "Aktivitātes žurnāls"
-
-msgid ""
-"Who did what, when and from where — written down on your own server, "
-"searchable, exportable, and deleted on your schedule."
-msgstr ""
-"Kas, ko, kad un no kurienes — pierakstīts uz jūsu servera, meklējams, "
-"eksportējams un dzēšams pēc jūsu grafika."
-
-msgid "Data Retention"
-msgstr "Datu saglabāšana"
-
-msgid ""
-"Find where personal data actually sits in your database, then delete it on a"
-" schedule — with a dry run before every deletion."
-msgstr ""
-"Atrodiet, kur personas dati patiesībā glabājas datubāzē, pēc tam dzēsiet tos"
-" pēc grafika — ar izmēģinājuma dzēšanu pirms katras dzēšanas."
-
-msgid ""
-"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
-"overlay, no page limit."
-msgstr ""
-"Skenējiet katru lapu pēc WCAG 2.2 AA un labojiet, ko var droši izlabot. Nav "
-"pārklājuma, nav lapu ierobežojuma."
-
-msgid "SEO"
-msgstr "SEO"
-
-msgid ""
-"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
-"phones home."
-msgstr ""
-"Vienkāršs SEO ar bezmaksas LocalBusiness shēmu, vietnes kartēm un "
-"sociālajiem attēliem. Nekas netiek sūtīts ārpusē."
-
-msgid "SMTP Mailer"
-msgstr "SMTP pasta sūtītājs"
-
-msgid ""
-"WordPress email through your own SMTP server — with an email log, resend, a "
-"backup connection and failure alerts."
-msgstr ""
-"WordPress e-pasts caur jūsu SMTP serveri — ar e-pasta žurnālu, pārsūtīšanu, "
-"rezerves savienojumu un kļūdu brīdinājumiem."
-
-msgid "Social Feed"
-msgstr "Sociālo tīklu plūsma"
-
-msgid ""
-"An Instagram feed on your site without a Meta token stored in WordPress."
-msgstr ""
-"Instagram plūsma jūsu vietnē bez Meta piekļuves atslēgas glabāšanas "
-"WordPress."
-
-msgid "Reviews Cache"
-msgstr "Atsauksmju kešatmiņa"
-
-msgid "Show your Google reviews without putting an API key in WordPress."
-msgstr "Rādiet savas Google atsauksmes, neievietojot API atslēgu WordPress."
-
-msgid "Links"
-msgstr "Saites"
-
-msgid ""
-"Find broken links and manage redirects on your own server, with the reason "
-"for every verdict."
-msgstr ""
-"Atrodiet bojātas saites un pārvaldiet pāradresācijas uz sava servera, ar "
-"iemeslu katram lēmumam."
-
-msgid "Danadresse Autofill"
-msgstr "Danadresse automātiskā aizpilde"
-
-msgid ""
-"Danish address autocomplete and validation for WooCommerce, WPForms, "
-"Gravity, Fluent, Formidable and EDD."
-msgstr ""
-"Dāņu adrešu automātiska aizpilde un pārbaude WooCommerce, WPForms, Gravity, "
-"Fluent, Formidable un EDD."
-
-msgid "Soge Lookup"
-msgstr "Soge meklēšana"
-
-msgid ""
-"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
-"number."
-msgstr ""
-"Meklēt Dānijas transportlīdzekļus (DMR) un uzņēmumus (CVR) pēc numura zīmes,"
-" VIN vai CVR numura."
-
-msgid "CVR Checkout"
-msgstr "CVR izrakstīšanās"
-
-msgid ""
-"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
-" validation and an EAN/GLN field."
-msgstr ""
-"Dānijas B2B izrakstīšanās WooCommerce: CVR uzņēmuma automātiska "
-"aizpildīšana, CVR/EU-PVN (VIES) pārbaude un EAN/GLN lauks."
-
-msgid "Danish Shipping"
-msgstr "Dānijas piegāde"
-
-msgid ""
-"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
-"checkout, plus clean shipping methods."
-msgstr ""
-"Bezmaksas saņemšanas punktu izvēle PostNord un GLS Denmark WooCommerce "
-"izrakstīšanās laikā, kā arī vienkāršotas piegādes metodes."
-
-msgid "API Auth"
-msgstr "API autentifikācija"
-
-msgid ""
-"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
-"and a journal of refusals."
-msgstr ""
-"JSON Web Tokens REST API ar iespēju anulēt, ar piekļuves līmeņiem un "
-"atteikumu žurnālu."
-
-msgid ""
-"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
-"categories can be brought over. The banner texts here start from Lynbro's "
-"own, translated defaults."
-msgstr ""
-"Cookiebot glabā reklāmkaroga tekstus jūsu Cookiebot kontā, tāpēc var pārnest"
-" tikai kategorijas. Šeit reklāmkaroga tekstu pamatā ir Lynbro sākotnējie "
-"tulkotie teksti."
-
-msgid ""
-"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
-"categories map to Preferences, Statistics and Marketing; set your texts on "
-"the Languages tab."
-msgstr ""
-"Borlabs Cookie iestatījumus glabā savā formātā, kas netiek nolasīts. Tā "
-"kategorijas atbilst kategorijām “Preferences”, “Statistics” un “Marketing”; "
-"savus tekstus iestatiet cilnē “Languages”."
-
-msgid "%s is active, so Lynbro Cookie Consent stays silent."
-msgstr "Ir aktīvs %s, tāpēc Lynbro Cookie Consent nedarbojas."
-
-msgid ""
-"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
-"keeps no consent records while the other plugin is active."
-msgstr ""
-"Apmeklētāji redz vienu, nevis divus reklāmkarogus: mūsējais netiek rādīts, "
-"nebloķē skriptus un nesaglabā piekrišanas ierakstus, kamēr ir aktīvs otrs "
-"spraudnis."
-
-msgid "See what can be brought over"
-msgstr "Skatiet, ko var pārnest"
-
-msgid "Banner texts in: %s"
-msgstr "Reklāmkaroga teksti: %s"
-
-msgid "Categories: %s"
-msgstr "Kategorijas: %s"
-
-msgid "Policy link: %s"
-msgstr "Politikas saite: %s"
-
-msgid "Bring over the texts and categories from %s"
-msgstr "Pārnest tekstus un kategorijas no %s"
-
-msgid ""
-"Nothing of the other plugin is changed. After bringing them over, check the "
-"result here, then deactivate the other plugin: our banner takes over from "
-"that moment."
-msgstr ""
-"Otrā spraudņa iestatījumi netiek mainīti. Pēc pārnešanas pārbaudiet "
-"rezultātu šeit un pēc tam deaktivizējiet otru spraudni: no tā brīža pārņem "
-"darbību mūsu reklāmkarogs."
-
-msgid "Booking"
-msgstr "Rezervēšana"
-
-msgid ""
-"Appointment booking for one business on your own server: services, staff, "
-"schedules, reminders and a one-click move from Amelia."
-msgstr ""
-"Tikšanās rezervēšana vienam uzņēmumam savā serverī: pakalpojumi, darbinieki,"
-" grafiki, atgādinājumi un pāreja no Amelia ar vienu klikšķi."
-
-msgid "Contact Buttons"
-msgstr "Saziņas pogas"
-
-msgid ""
-"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
-"load only when a visitor asks."
-msgstr ""
-"WhatsApp, Messenger, tālrunis un tiešsaistes tērzēšana vienā ātrā pogā — "
-"tērzēšanas skripti tiek ielādēti tikai tad, kad apmeklētājs tos pieprasa."
-
-msgid "Site Check"
-msgstr "Vietnes pārbaude"
-
-msgid ""
-"A free website check for your visitors: HTTPS, headers, cookies before "
-"consent, accessibility, SPF/DKIM/DMARC — report on screen."
-msgstr ""
-"Bezmaksas vietnes pārbaude apmeklētājiem: HTTPS, galvenes, sīkdatnes pirms "
-"piekrišanas, piekļūstamība, SPF/DKIM/DMARC — pārskats ekrānā."
-
-msgid "Newsletter"
-msgstr "Jaunumu vēstule"
-
-msgid ""
-"Self-hosted newsletters with safe sending: consent records, a test after the"
-" last edit and approval by typing the exact recipient count."
-msgstr ""
-"Pašmitinātas jaunumu vēstules ar drošu sūtīšanu: piekrišanas ieraksti, "
-"pārbaude pēc pēdējiem labojumiem un apstiprināšana, ievadot precīzu adresātu"
-" skaitu."
-
+#: admin/settings.php:816
 msgid "Emoji images from WordPress.org"
 msgstr "Emocijzīmes no WordPress.org"
 
+#: admin/settings.php:820
 msgid ""
 "Do not load emoji images from WordPress.org; visitors see emoji in their own"
 " device font."
@@ -1743,6 +1238,7 @@ msgstr ""
 "Neielādēt emocijzīmju attēlus no WordPress.org; apmeklētāji redzēs "
 "emocijzīmes savas ierīces fontā."
 
+#: admin/settings.php:822
 msgid ""
 "WordPress swaps emoji for images hosted on WordPress.org in browsers without"
 " an emoji font, which sends the visitor's IP address to WordPress.org before"
@@ -1753,46 +1249,61 @@ msgstr ""
 "WordPress.org vēl pirms piekrišanas saņemšanas. Pēc noklusējuma ieslēgts; "
 "administratoru un redaktoru tas neietekmē."
 
-msgid "Remember the choice for (days)"
-msgstr "Atcerēties izvēli (dienas)"
+#: admin/settings.php:826
+msgid "Embed placeholders"
+msgstr "Iegultā satura vietturi"
 
+#: admin/settings.php:830
 msgid ""
-"Accepting and rejecting are both remembered this long; after that the banner"
-" asks again. 1 to 365 days, 365 by default."
+"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
+"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
+"\"allow\" button."
 msgstr ""
-"Gan piekrišana, gan noraidīšana tiek saglabāta tik ilgi; pēc tam baneris "
-"jautās vēlreiz. No 1 līdz 365 dienām, pēc noklusējuma — 365."
+"Bloķēt iegulto saturu (YouTube, Vimeo, Google Maps, sociālo tīklu iegultnes,"
+" reCAPTCHA un citus) līdz piekrišanas saņemšanai, rādot glītu vietturi ar "
+"pogu “Atļaut”."
 
+#: admin/settings.php:835
+msgid "Embed consent category"
+msgstr "Iegultā satura piekrišanas kategorija"
+
+#: admin/settings.php:847
 msgid ""
-"The banner speaks the language of the page. When the page language is not "
-"one of the offered languages, show the banner in the visitor’s browser "
-"language instead."
+"Embeds are unblocked when the visitor grants this category (or clicks "
+"\"allow\" on the placeholder)."
 msgstr ""
-"Reklāmkarogs izmanto lapas valodu. Ja lapas valoda nav viena no piedāvātajām"
-" valodām, reklāmkarogs tiek rādīts apmeklētāja pārlūkprogrammas valodā."
+"Iegultais saturs tiek atbloķēts, kad apmeklētājs piekrīt šai kategorijai "
+"(vai vietturī noklikšķina uz \"atļaut\")."
 
-msgid "Show more"
-msgstr "Rādīt vairāk"
+#: admin/settings.php:852
+msgid "You can still block your own scripts manually:"
+msgstr "Jūs joprojām varat manuāli bloķēt savus skriptus:"
 
-msgid "\"Show more\" toggle under the shortened text on phones"
-msgstr "“Rādīt vairāk” pārslēgs zem saīsinātā teksta tālruņos"
+#: admin/settings.php:861
+msgid "Google Consent Mode v2"
+msgstr "Google Consent Mode v2"
 
-msgid "Show less"
-msgstr "Rādīt mazāk"
+#: admin/settings.php:865
+msgid "Enable Google Consent Mode v2 signals"
+msgstr "Iespējot Google Consent Mode v2 signālus"
 
-msgid "\"Show less\" toggle on phones"
-msgstr "“Rādīt mazāk” pārslēgs tālruņos"
-
+#: admin/settings.php:868
 msgid ""
-"Like the site (theme colours, font and corners; light and dark from the "
-"theme)"
+"Sets all consent signals to \"denied\" by default before consent, then "
+"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
+"ad_user_data, ad_personalization, functionality_storage, "
+"personalization_storage, security_storage)."
 msgstr ""
-"Kā vietnē (motīva krāsas, fonts un stūru noapaļojums; gaišais un tumšais "
-"režīms atbilstoši motīvam)"
+"Pēc noklusējuma pirms piekrišanas visus piekrišanas signālus iestata uz "
+"\"denied\", pēc tam tos atjaunina, pamatojoties uz apmeklētāja izvēli "
+"(ad_storage, analytics_storage, ad_user_data, ad_personalization, "
+"functionality_storage, personalization_storage, security_storage)."
 
+#: admin/settings.php:873
 msgid "Google tags before consent"
 msgstr "Google tagi pirms piekrišanas"
 
+#: admin/settings.php:878
 msgid ""
 "Basic: Google Analytics, Tag Manager and Google Ads wait until the visitor "
 "consents (recommended)"
@@ -1800,6 +1311,7 @@ msgstr ""
 "Pamata režīms: Google Analytics, Tag Manager un Google Ads gaida, līdz "
 "apmeklētājs sniedz piekrišanu (ieteicams)"
 
+#: admin/settings.php:882
 msgid ""
 "Advanced: Google tags load at once with every signal \"denied\" and send "
 "cookieless pings, which Google uses for conversion modelling"
@@ -1808,6 +1320,7 @@ msgstr ""
 "esot iestatītiem kā \"denied\", un nosūta sīkdatnes neizmantojošus signālus,"
 " ko Google izmanto reklāmguvumu modelēšanai"
 
+#: admin/settings.php:885
 msgid ""
 "Advanced mode sets no Google cookies before consent, but the visitor’s "
 "browser does contact Google. Other trackers wait for consent in both modes."
@@ -1816,15 +1329,18 @@ msgstr ""
 "apmeklētāja pārlūkprogramma sazinās ar Google. Abos režīmos citi izsekošanas"
 " rīki gaida piekrišanu."
 
+#: admin/settings.php:889
 msgid "Microsoft consent signals"
 msgstr "Microsoft piekrišanas signāli"
 
+#: admin/settings.php:893
 msgid ""
 "Send the choice to Microsoft Advertising (UET Consent Mode) and Microsoft "
 "Clarity"
 msgstr ""
 "Nosūtīt izvēli Microsoft Advertising (UET Consent Mode) un Microsoft Clarity"
 
+#: admin/settings.php:895
 msgid ""
 "Microsoft requires these signals for visitors from the EEA, the UK and "
 "Switzerland. Both start as \"denied\" and follow the Marketing and "
@@ -1833,3 +1349,1484 @@ msgstr ""
 "Microsoft pieprasa šos signālus apmeklētājiem no EEZ, Apvienotās Karalistes "
 "un Šveices. Sākotnēji abi ir iestatīti kā \"denied\" un atbilst kategorijām "
 "“Mārketings” un “Statistika”."
+
+#: admin/settings.php:899
+msgid "Remember the choice for (days)"
+msgstr "Atcerēties izvēli (dienas)"
+
+#: admin/settings.php:904
+msgid ""
+"Accepting and rejecting are both remembered this long; after that the banner"
+" asks again. 1 to 365 days, 365 by default."
+msgstr ""
+"Gan piekrišana, gan noraidīšana tiek saglabāta tik ilgi; pēc tam baneris "
+"jautās vēlreiz. No 1 līdz 365 dienām, pēc noklusējuma — 365."
+
+#: admin/settings.php:908
+msgid "Global Privacy Control (GPC)"
+msgstr "Global Privacy Control (GPC)"
+
+#: admin/settings.php:912
+msgid ""
+"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
+"visitors with GPC are automatically opted out and shown a visible "
+"confirmation (required by California from 2026)."
+msgstr ""
+"Ievērojiet pārlūkprogrammas Global Privacy Control signālu. Atteikšanās "
+"(ASV/CCPA) režīmā apmeklētājiem ar GPC automātiski tiek piemērota "
+"atteikšanās un parādīts redzams apstiprinājums (Kalifornijā tas būs obligāts"
+" no 2026. gada)."
+
+#: admin/settings.php:917
+msgid "CCPA / CPRA opt-out link"
+msgstr "CCPA / CPRA atteikšanās saite"
+
+#: admin/settings.php:921
+msgid ""
+"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
+"mode."
+msgstr ""
+"Rādīt saiti “Nepārdodiet un nekopīgojiet manu personas informāciju” "
+"atteikšanās režīmā."
+
+#: admin/settings.php:926
+msgid "WP Consent API"
+msgstr "WP Consent API"
+
+#: admin/settings.php:930
+msgid ""
+"Register as the consent provider for the WP Consent API plugin and notify "
+"other plugins of the visitor’s choice (functional, preferences, statistics, "
+"marketing)."
+msgstr ""
+"Reģistrēties kā WP Consent API spraudņa piekrišanas nodrošinātājs un paziņot"
+" citiem spraudņiem par apmeklētāja izvēli (funkcionālās, preferences, "
+"statistika, mārketings)."
+
+#: admin/settings.php:947
+msgid "Local consent log"
+msgstr "Lokālais piekrišanas žurnāls"
+
+#: admin/settings.php:951
+msgid ""
+"Store a privacy-respecting proof of consent in your own database. No raw IP "
+"address is stored — only a salted, anonymised hash for de-duplication."
+msgstr ""
+"Saglabāt savā datubāzē privātumu saudzējošu piekrišanas apliecinājumu. "
+"Neapstrādāta IP adrese netiek saglabāta — dublikātu noteikšanai tiek glabāta"
+" tikai sālīta, anonimizēta jaucējvērtība."
+
+#: admin/settings.php:956
+msgid "Retention (days)"
+msgstr "Saglabāšanas periods (dienās)"
+
+#: admin/settings.php:961
+msgid ""
+"Records older than this are deleted automatically. Set to 0 to keep records "
+"indefinitely."
+msgstr ""
+"Ieraksti, kas ir vecāki par šo periodu, tiek automātiski dzēsti. Iestatiet "
+"0, lai ierakstus glabātu neierobežotu laiku."
+
+#: admin/settings.php:977
+msgid "Export settings"
+msgstr "Eksportēt iestatījumus"
+
+#: admin/settings.php:978
+msgid "Download all settings as a JSON file to reuse on another site."
+msgstr ""
+"Lejupielādējiet visus iestatījumus kā JSON failu, lai tos atkārtoti "
+"izmantotu citā vietnē."
+
+#: admin/settings.php:981 includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "Eksportēt iestatījumus (JSON)"
+
+#: admin/settings.php:1005 admin/settings.php:1013
+msgid "Import settings"
+msgstr "Importēt iestatījumus"
+
+#: admin/settings.php:1012
+msgid "Importing overwrites your current settings."
+msgstr "Importēšana pārrakstīs jūsu pašreizējos iestatījumus."
+
+#: admin/settings.php:1043
+msgid "Auto by region"
+msgstr "Automātiski atbilstoši reģionam"
+
+#: admin/settings.php:1044
+msgid "Opt-in everywhere"
+msgstr "Piekrišana visur"
+
+#: admin/settings.php:1045
+msgid "Opt-out everywhere"
+msgstr "Atteikšanās visur"
+
+#: admin/settings.php:1058
+msgid "Your consent banner is live"
+msgstr "Jūsu piekrišanas baneris ir aktīvs"
+
+#: admin/settings.php:1059
+msgid ""
+"It works out of the box with GDPR-ready defaults — an equal Reject button "
+"and non-essential cookies blocked until consent."
+msgstr ""
+"Tas darbojas uzreiz ar GDPR prasībām gataviem noklusējuma iestatījumiem — "
+"vienlīdzīgu pogu “Noraidīt” un nebūtiskām sīkdatnēm, kas tiek bloķētas līdz "
+"piekrišanas saņemšanai."
+
+#: admin/settings.php:1063
+msgid "Legal mode"
+msgstr "Tiesiskais režīms"
+
+#: admin/settings.php:1067
+msgid "Consent Mode v2"
+msgstr "Piekrišanas režīms v2"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "On"
+msgstr "Ieslēgts"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "Off"
+msgstr "Izslēgts"
+
+#: admin/settings.php:1071
+msgid "Auto-block trackers"
+msgstr "Automātiski bloķēt izsekotājus"
+
+#: admin/settings.php:1075
+msgid "Policy URL"
+msgstr "Politikas URL"
+
+#: admin/settings.php:1077
+msgid "Set"
+msgstr "Iestatīt"
+
+#: admin/settings.php:1079
+msgid "Add your privacy policy link"
+msgstr "Pievienot savas privātuma politikas saiti"
+
+#: admin/settings.php:1099
+msgid "Recent consent records"
+msgstr "Jaunākie piekrišanas ieraksti"
+
+#. translators: %d: total number of consent records.
+#: admin/settings.php:1104
+#, php-format
+msgid "Total records: %d (showing the 50 most recent)."
+msgstr "Kopējais ierakstu skaits: %d (tiek rādīti 50 jaunākie)."
+
+#: admin/settings.php:1109
+msgid "Export CSV"
+msgstr "Eksportēt CSV"
+
+#: admin/settings.php:1115
+msgid "Date (UTC)"
+msgstr "Datums (UTC)"
+
+#: admin/settings.php:1116
+msgid "Method"
+msgstr "Metode"
+
+#: admin/settings.php:1120
+msgid "Region"
+msgstr "Reģions"
+
+#: admin/settings.php:1125
+msgid "No consent records yet."
+msgstr "Vēl nav piekrišanas ierakstu."
+
+#: admin/statistics-tab.php:27 admin/statistics-tab.php:174
+msgid "No data yet."
+msgstr "Datu vēl nav."
+
+#: admin/statistics-tab.php:59
+msgid "Today"
+msgstr "Šodien"
+
+#: admin/statistics-tab.php:60
+msgid "Yesterday"
+msgstr "Vakar"
+
+#: admin/statistics-tab.php:61
+msgid "Last 7 days"
+msgstr "Pēdējās 7 dienas"
+
+#: admin/statistics-tab.php:62
+msgid "Last 30 days"
+msgstr "Pēdējās 30 dienas"
+
+#: admin/statistics-tab.php:63
+msgid "Last 365 days"
+msgstr "Pēdējās 365 dienas"
+
+#: admin/statistics-tab.php:72
+msgid "Windows"
+msgstr "Windows"
+
+#: admin/statistics-tab.php:73
+msgid "macOS"
+msgstr "macOS"
+
+#: admin/statistics-tab.php:74
+msgid "Linux"
+msgstr "Linux"
+
+#: admin/statistics-tab.php:75
+msgid "Android"
+msgstr "Android"
+
+#: admin/statistics-tab.php:76
+msgid "iOS"
+msgstr "iOS"
+
+#: admin/statistics-tab.php:77 admin/statistics-tab.php:197
+msgid "Other"
+msgstr "Cits"
+
+#: admin/statistics-tab.php:83
+msgid ""
+"Private, cookieless statistics stored only in your own database. They are "
+"fully aggregated — no IP address, no visitor identifier and no personal data"
+" is ever recorded. Because of that, these statistics do not by themselves "
+"require consent."
+msgstr ""
+"Privāta statistika bez sīkdatnēm, kas tiek glabāta tikai jūsu pašu datubāzē."
+" Tā ir pilnībā apkopota — nekad netiek reģistrēta ne IP adrese, ne "
+"apmeklētāja identifikators, ne personas dati. Tāpēc šādai statistikai pašai "
+"par sevi nav nepieciešama piekrišana."
+
+#: admin/statistics-tab.php:88
+msgid ""
+"Statistics are currently turned off. Enable “Collect anonymous statistics” "
+"in the General tab to start collecting aggregated numbers."
+msgstr ""
+"Statistika pašlaik ir izslēgta. Cilnē “Vispārīgi” ieslēdziet “Apkopot "
+"anonīmu statistiku”, lai sāktu vākt apkopotus skaitļus."
+
+#: admin/statistics-tab.php:113
+msgid "Overview"
+msgstr "Pārskats"
+
+#: admin/statistics-tab.php:117
+msgid "Period"
+msgstr "Periods"
+
+#: admin/statistics-tab.php:118
+msgid "Banner shown"
+msgstr "Baneris parādīts"
+
+#: admin/statistics-tab.php:121
+msgid "Manage opened"
+msgstr "Pārvaldības logs atvērts"
+
+#: admin/statistics-tab.php:122
+msgid "Accept rate"
+msgstr "Pieņemšanas rādītājs"
+
+#: admin/statistics-tab.php:160
+msgid "Engagement (last 30 days)"
+msgstr "Iesaiste (pēdējās 30 dienās)"
+
+#: admin/statistics-tab.php:163
+msgid "Average time to decision"
+msgstr "Vidējais laiks līdz lēmumam"
+
+#. translators: %s: number of seconds, e.g. 4.2.
+#: admin/statistics-tab.php:169
+#, php-format
+msgid "%s seconds (from banner shown to the visitor’s choice)."
+msgstr "%s sekundes (no banera parādīšanas līdz apmeklētāja izvēlei)."
+
+#: admin/statistics-tab.php:179
+msgid "Language switches"
+msgstr "Valodu pārslēdzēji"
+
+#: admin/statistics-tab.php:186
+msgid "Devices"
+msgstr "Ierīces"
+
+#: admin/statistics-tab.php:190
+msgid "Operating systems"
+msgstr "Operētājsistēmas"
+
+#: admin/statistics-tab.php:194
+msgid "Browser languages"
+msgstr "Pārlūkprogrammas valodas"
+
+#: admin/statistics-tab.php:226
+msgid ""
+"Benchmark sharing is on. Your first comparison will appear here after the "
+"weekly report has run."
+msgstr ""
+"Salīdzinošo rādītāju kopīgošana ir ieslēgta. Jūsu pirmais salīdzinājums šeit"
+" parādīsies pēc nedēļas pārskata ģenerēšanas."
+
+#: admin/statistics-tab.php:238
+msgid "How you compare"
+msgstr "Jūsu salīdzinājums"
+
+#. translators: 1: this site's accept rate, 2: the average accept rate across
+#. opted-in sites.
+#: admin/statistics-tab.php:244
+#, php-format
+msgid ""
+"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
+" sites is %2$s%%."
+msgstr ""
+"Jūsu pieņemšanas rādītājs pēdējo 7 dienu laikā ir %1$s%%. Vidējais rādītājs "
+"vietnēs, kas izvēlējušās piedalīties, ir %2$s%%."
+
+#. translators: %s: the average accept rate across opted-in sites.
+#: admin/statistics-tab.php:253
+#, php-format
+msgid ""
+"The average accept rate across opted-in sites is %s%%. Yours will show here "
+"once visitors start choosing."
+msgstr ""
+"Vidējais piekrišanas rādītājs vietnēs, kas izvēlējušās piedalīties, ir %s%%."
+" Jūsu rādītājs tiks parādīts šeit, tiklīdz apmeklētāji sāks izvēlēties."
+
+#: includes/competitors.php:166
+msgid ""
+"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
+"categories can be brought over. The banner texts here start from Lynbro's "
+"own, translated defaults."
+msgstr ""
+"Cookiebot glabā reklāmkaroga tekstus jūsu Cookiebot kontā, tāpēc var pārnest"
+" tikai kategorijas. Šeit reklāmkaroga tekstu pamatā ir Lynbro sākotnējie "
+"tulkotie teksti."
+
+#: includes/competitors.php:168
+msgid ""
+"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
+"categories map to Preferences, Statistics and Marketing; set your texts on "
+"the Languages tab."
+msgstr ""
+"Borlabs Cookie iestatījumus glabā savā formātā, kas netiek nolasīts. Tā "
+"kategorijas atbilst kategorijām “Preferences”, “Statistics” un “Marketing”; "
+"savus tekstus iestatiet cilnē “Languages”."
+
+#. translators: %s: name of the other consent plugin, e.g. Complianz.
+#: includes/competitors.php:249
+#, php-format
+msgid "%s is active, so Lynbro Cookie Consent stays silent."
+msgstr "Ir aktīvs %s, tāpēc Lynbro Cookie Consent nedarbojas."
+
+#: includes/competitors.php:251
+msgid ""
+"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
+"keeps no consent records while the other plugin is active."
+msgstr ""
+"Apmeklētāji redz vienu, nevis divus reklāmkarogus: mūsējais netiek rādīts, "
+"nebloķē skriptus un nesaglabā piekrišanas ierakstus, kamēr ir aktīvs otrs "
+"spraudnis."
+
+#: includes/competitors.php:254
+msgid "See what can be brought over"
+msgstr "Skatiet, ko var pārnest"
+
+#. translators: %s: list of languages.
+#: includes/competitors.php:268
+#, php-format
+msgid "Banner texts in: %s"
+msgstr "Reklāmkaroga teksti: %s"
+
+#. translators: %s: list of category keys.
+#: includes/competitors.php:272
+#, php-format
+msgid "Categories: %s"
+msgstr "Kategorijas: %s"
+
+#. translators: %s: address of the cookie or privacy policy.
+#: includes/competitors.php:276
+#, php-format
+msgid "Policy link: %s"
+msgstr "Politikas saite: %s"
+
+#. translators: %s: name of the other consent plugin.
+#: includes/competitors.php:286
+#, php-format
+msgid "Bring over the texts and categories from %s"
+msgstr "Pārnest tekstus un kategorijas no %s"
+
+#: includes/competitors.php:288
+msgid ""
+"Nothing of the other plugin is changed. After bringing them over, check the "
+"result here, then deactivate the other plugin: our banner takes over from "
+"that moment."
+msgstr ""
+"Otrā spraudņa iestatījumi netiek mainīti. Pēc pārnešanas pārbaudiet "
+"rezultātu šeit un pēc tam deaktivizējiet otru spraudni: no tā brīža pārņem "
+"darbību mūsu reklāmkarogs."
+
+#: includes/consent-log.php:205
+msgid "Consent logging is disabled."
+msgstr "Piekrišanas reģistrēšana ir atspējota."
+
+#: includes/consent-log.php:209 includes/stats.php:166
+msgid "Invalid security token."
+msgstr "Nederīgs drošības marķieris."
+
+#: includes/consent-log.php:212
+msgid "Too many requests."
+msgstr "Pārāk daudz pieprasījumu."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:227
+#, php-format
+msgid "Content from %s is blocked"
+msgstr "Saturs no %s ir bloķēts"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:229
+#, php-format
+msgid ""
+"To view this content from %s, you need to accept the relevant cookies. The "
+"provider may set cookies and collect personal data."
+msgstr ""
+"Lai skatītu šo saturu no %s, jums jāpiekrīt attiecīgajām sīkdatnēm. "
+"Pakalpojumu sniedzējs var iestatīt sīkdatnes un vākt personas datus."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:231
+#, php-format
+msgid "Load content from %s"
+msgstr "Ielādēt saturu no %s"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:233
+#, php-format
+msgid "Always allow %s"
+msgstr "Vienmēr atļaut %s"
+
+#: includes/feedback.php:22
+msgid "Feedback on this plugin"
+msgstr "Atsauksmes par šo spraudni"
+
+#: includes/feedback.php:23
+msgid "Idea for a new feature or plugin"
+msgstr "Ideja jaunai funkcijai vai spraudnim"
+
+#: includes/feedback.php:24
+msgid "Report a bug"
+msgstr "Ziņot par kļūdu"
+
+#: includes/feedback.php:124
+msgid "Thank you! Your message was sent."
+msgstr "Paldies! Jūsu ziņojums ir nosūtīts."
+
+#: includes/feedback.php:125
+msgid "Please enter a message before sending."
+msgstr "Lūdzu, ievadiet ziņojumu pirms sūtīšanas."
+
+#: includes/feedback.php:126
+msgid "Sorry, the message could not be sent. Please try again later."
+msgstr ""
+"Atvainojiet, ziņojumu neizdevās nosūtīt. Lūdzu, mēģiniet vēlreiz vēlāk."
+
+#: includes/i18n-ondemand.php:370
+msgid "Language downloaded and activated."
+msgstr "Valoda lejupielādēta un aktivizēta."
+
+#: includes/i18n-ondemand.php:371
+msgid ""
+"Preparing your language… This can take about a minute the first time. It "
+"will be added automatically — you can keep working."
+msgstr ""
+"Notiek valodas sagatavošana… Pirmajā reizē tas var aizņemt aptuveni minūti. "
+"Tā tiks pievienota automātiski — jūs varat turpināt darbu."
+
+#: includes/i18n-ondemand.php:372
+msgid ""
+"Sorry, that language could not be fetched right now. Please try again later."
+msgstr ""
+"Atvainojiet, šo valodu pašlaik neizdevās ielādēt. Lūdzu, mēģiniet vēlreiz "
+"vēlāk."
+
+#: includes/i18n-ondemand.php:373
+msgid "Please choose a valid language code."
+msgstr "Lūdzu, izvēlieties derīgu valodas kodu."
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:417
+#, php-format
+msgid "Language ready and activated: %s"
+msgstr "Valoda ir gatava un aktivizēta: %s"
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:429
+#, php-format
+msgid "Could not prepare: %s. Please try again later."
+msgstr "Neizdevās sagatavot: %s. Lūdzu, mēģiniet vēlreiz vēlāk."
+
+#: includes/import-export.php:102
+msgid "Settings imported successfully."
+msgstr "Iestatījumi importēti veiksmīgi."
+
+#: includes/import-export.php:103
+msgid "No file was uploaded."
+msgstr "Fails netika augšupielādēts."
+
+#: includes/import-export.php:104
+msgid "Please upload a .json settings file."
+msgstr "Lūdzu, augšupielādējiet .json iestatījumu failu."
+
+#: includes/import-export.php:105
+msgid "The file does not contain valid Lynbro Cookie Consent settings."
+msgstr "Failā nav derīgu Lynbro Cookie Consent iestatījumu."
+
+#: includes/languages.php:299
+msgid "Manage-preferences button"
+msgstr "Poga “Pārvaldīt izvēles”"
+
+#: includes/languages.php:302 public/banner.php:699
+msgid "Save preferences"
+msgstr "Saglabāt preferences"
+
+#: includes/languages.php:303
+msgid "Save-preferences button"
+msgstr "Poga “Saglabāt preferences”"
+
+#: includes/languages.php:306 public/banner.php:648
+msgid "Read more"
+msgstr "Lasīt vairāk"
+
+#: includes/languages.php:307
+msgid "\"Read more\" link"
+msgstr "\"Lasīt vairāk\" saite"
+
+#: includes/languages.php:310 public/banner.php:645
+msgid "Show more"
+msgstr "Rādīt vairāk"
+
+#: includes/languages.php:311
+msgid "\"Show more\" toggle under the shortened text on phones"
+msgstr "“Rādīt vairāk” pārslēgs zem saīsinātā teksta tālruņos"
+
+#: includes/languages.php:314
+msgid "Show less"
+msgstr "Rādīt mazāk"
+
+#: includes/languages.php:315
+msgid "\"Show less\" toggle on phones"
+msgstr "“Rādīt mazāk” pārslēgs tālruņos"
+
+#: includes/languages.php:319
+msgid "\"Always on\" badge on necessary cookies"
+msgstr "\"Vienmēr ieslēgts\" nozīme pie nepieciešamajām sīkdatnēm"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:328
+#, php-format
+msgid "Category “%s” — name"
+msgstr "Kategorija “%s” — nosaukums"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:333
+#, php-format
+msgid "Category “%s” — description"
+msgstr "Kategorija “%s” — apraksts"
+
+#: includes/languages.php:585
+msgid "Language settings saved."
+msgstr "Valodas iestatījumi saglabāti."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "Mūsu spraudņi"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "Attēlu optimizētājs"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Pārvērtiet attēlus WebP un AVIF formātos, pielāgojiet izmērus un ielādējiet "
+"tos slinki — viss uz jūsu servera."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "AI Studija"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Rakstiet un ilustrējiet ierakstus ar AI, izmantojot savu OpenAI atslēgu — "
+"tikai pašizmaksā, bez starpniekiem."
+
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "Analītika"
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Pašmitināta, bezsīkdatņu analītika ar piltuvēm. Apmeklētāju dati nepamet "
+"jūsu datubāzi."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "Tagi"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel un citi bez koda — katrs tags gaida"
+" piekrišanu."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "Formas"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Formas ar bezmaksas ierakstu saglabāšanu bez ierobežojuma, nosacījumu loģiku"
+" servera pusē un parakstītiem webhookiem."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "Verificēt"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Pārbaudiet kļūdaini ievadītus e-pastus un nepareizus tālruņa numurus, "
+"apstipriniet tos ar vienreizēju kodu pa e-pastu vai SMS."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "Kešatmiņa"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Uzticama tīrīšana nginx FastCGI un Redis objektu kešatmiņai, katru reizi "
+"pārbaudot pret pašu kešatmiņu."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "Rezervēšana"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Tikšanās rezervēšana vienam uzņēmumam savā serverī: pakalpojumi, darbinieki,"
+" grafiki, atgādinājumi un pāreja no Amelia ar vienu klikšķi."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "Tulkot"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Pārvaldiet vietni vairākās valodās ar mašīntulkojumu, izmantojot savu OpenAI"
+" atslēgu — bez ierobežojumiem, bez maksas par vārdiem."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "Saziņas pogas"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, tālrunis un tiešsaistes tērzēšana vienā ātrā pogā — "
+"tērzēšanas skripti tiek ielādēti tikai tad, kad apmeklētājs tos pieprasa."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "Aizsargs"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Drošības galvenes, HTTPS ar HSTS, neliels ugunsmūris pret injekciju "
+"uzbrukumiem un nepieciešamie aizsardzības slēdži katrai vietnei."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "Pretspams"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Spama pārbaudes darbojas uz jūsu servera. Nav konta, nav abonementa, katrs "
+"bloķējums norāda iemeslu — un aizturēta ziņa nekad nepazūd."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "Pieteikšanās aizsardzība"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"Pārvietojiet wp-login.php, ierobežojiet neveiksmīgus pieteikumus un "
+"pievienojiet divfaktoru autentifikāciju — ar trim atjaunošanas iespējām."
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"GDPR un e-privātuma paziņojums ar Consent Mode v2, vienlīdz redzamu Noraidīt"
+" pogu un 35 valodām."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "Aktivitātes žurnāls"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Kas, ko, kad un no kurienes — pierakstīts uz jūsu servera, meklējams, "
+"eksportējams un dzēšams pēc jūsu grafika."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "Datu saglabāšana"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Atrodiet, kur personas dati patiesībā glabājas datubāzē, pēc tam dzēsiet tos"
+" pēc grafika — ar izmēģinājuma dzēšanu pirms katras dzēšanas."
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Skenējiet katru lapu pēc WCAG 2.2 AA un labojiet, ko var droši izlabot. Nav "
+"pārklājuma, nav lapu ierobežojuma."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "Vietnes pārbaude"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"Bezmaksas vietnes pārbaude apmeklētājiem: HTTPS, galvenes, sīkdatnes pirms "
+"piekrišanas, piekļūstamība, SPF/DKIM/DMARC — pārskats ekrānā."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Vienkāršs SEO ar bezmaksas LocalBusiness shēmu, vietnes kartēm un "
+"sociālajiem attēliem. Nekas netiek sūtīts ārpusē."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP pasta sūtītājs"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"WordPress e-pasts caur jūsu SMTP serveri — ar e-pasta žurnālu, pārsūtīšanu, "
+"rezerves savienojumu un kļūdu brīdinājumiem."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "Jaunumu vēstule"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"Pašmitinātas jaunumu vēstules ar drošu sūtīšanu: piekrišanas ieraksti, "
+"pārbaude pēc pēdējiem labojumiem un apstiprināšana, ievadot precīzu adresātu"
+" skaitu."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "Sociālo tīklu plūsma"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr ""
+"Instagram plūsma jūsu vietnē bez Meta piekļuves atslēgas glabāšanas "
+"WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "Atsauksmju kešatmiņa"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "Rādiet savas Google atsauksmes, neievietojot API atslēgu WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "Saites"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Atrodiet bojātas saites un pārvaldiet pāradresācijas uz sava servera, ar "
+"iemeslu katram lēmumam."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Danadresse automātiskā aizpilde"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"Dāņu adrešu automātiska aizpilde un pārbaude WooCommerce, WPForms, Gravity, "
+"Fluent, Formidable un EDD."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Soge meklēšana"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Meklēt Dānijas transportlīdzekļus (DMR) un uzņēmumus (CVR) pēc numura zīmes,"
+" VIN vai CVR numura."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR izrakstīšanās"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"Dānijas B2B izrakstīšanās WooCommerce: CVR uzņēmuma automātiska "
+"aizpildīšana, CVR/EU-PVN (VIES) pārbaude un EAN/GLN lauks."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "Dānijas piegāde"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Bezmaksas saņemšanas punktu izvēle PostNord un GLS Denmark WooCommerce "
+"izrakstīšanās laikā, kā arī vienkāršotas piegādes metodes."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "API autentifikācija"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON Web Tokens REST API ar iespēju anulēt, ar piekļuves līmeņiem un "
+"atteikumu žurnālu."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "Nepietiekamas atļaujas."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Lynbro spraudņi"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Dāsni, privātumu prioritizējoši WordPress spraudņi — izstrādāti Dānijā. "
+"Bezmaksas pamata funkcijas, nav kredītu, jūsu dati paliek jūsu vietnē."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Vairāk no Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Pārējais komplekts. Kas jau ir šajā vietnē, ir atzīmēts; nekas netiek "
+"instalēts bez jūsu piekrišanas."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "Aktīvs"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "Instalēts"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "Drīzumā"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "Aktivizēt"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "Instalēt tagad"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "Skatīt WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "Uzzināt vairāk"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "Par Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro izstrādā patiesi bezmaksas, privātumu prioritizējošus WordPress "
+"spraudņus ar dāsnām bezmaksas pamatfunkcijām — nav kredītu, nav maksas par "
+"būtisko, jūsu dati paliek jūsu vietnē. Izstrādāts Dānijā."
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "Ieteikt funkciju vai ziņot par kļūdu"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Atsauksmes atver mūsu publisko ceļvedi plugins.lynbro.dk jaunā cilnē — no "
+"jūsu vietnes nekas netiek nosūtīts."
+
+#. translators: 1: version number, 2: plugin folder name, 3: number of
+#. distinct versions found.
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Koplietotās Lynbro komponentes v%1$s, nodrošina %2$s (jaunākā no %3$d "
+"versijām šajā vietnē)."
+
+#. translators: %s: plugin name.
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "Vai %s darbojas kā vajag?"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Jūs to izmantojat jau pāris nedēļas. Ja tas darbojas, īsa atsauksme "
+"WordPress.org palīdzēs citiem vietņu īpašniekiem to atrast — arī kritiskas "
+"atsauksmes ir noderīgas."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Jūs to izmantojat jau pāris nedēļas. Ja tas darbojas — vai kaut kas "
+"pietrūkst — pastāstiet mums mūsu publiskajā ceļvedī. Tā mēs izlemjam, ko "
+"veidot tālāk."
+
+#: includes/lynbro-core/lynbro-core.php:1361 includes/onboarding.php:114
+msgid "Write a review"
+msgstr "Rakstīt atsauksmi"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(atveras jaunā cilnē)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "Sniegt atsauksmi"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "Varbūt vēlāk"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "Vairs nejautāt"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "Kaut kas nedarbojas? Lūdziet palīdzību"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce ir aktīvs"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "Aktīvs formas spraudnis"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "Vietne iestatīta Dānijai"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "Komentāri ir atvērti"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "Aktīvas izsekošanas birkas"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "Apmeklētāji var izveidot kontus"
+
+#. translators: %l: list of reasons, e.g. "WooCommerce is active and the site
+#. is set up for Denmark".
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "Ieteikts, jo %l."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "Ieteikts šai vietnei"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "Slēpt ieteikumus"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Citi Lynbro spraudņi, kas atbilst šīs vietnes vajadzībām. Nekas netiek "
+"instalēts, ja vien jūs to neapstiprināt."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "Visi Lynbro spraudņi"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Izvēlēts no tā, ko šī vietne jau izmanto — lasāms šajā vietnē, nekas netiek "
+"sūtīts ārpusē."
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Eksportējiet šī spraudņa iestatījumus kā JSON rezerves kopiju vai "
+"atjaunojiet tos pēc noklusējuma. 100% lokāli — nekas netiek nosūtīts ārpus "
+"jūsu vietnes."
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "Atjaunot visus iestatījumus pēc noklusējuma?"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "Atjaunot pēc noklusējuma"
+
+#: includes/onboarding.php:30 includes/presets.php:66
+msgid "Settings"
+msgstr "Iestatījumi"
+
+#: includes/onboarding.php:110
+msgid ""
+"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
+"owners find it. No pressure — only if you have a minute."
+msgstr ""
+"Vai jums patīk Lynbro Cookie Consent? Īsa, godīga atsauksme palīdzēs citiem "
+"vietņu īpašniekiem to atrast. Nekāda spiediena — tikai tad, ja jums ir "
+"minūte."
+
+#: includes/onboarding.php:117
+msgid "No thanks, don’t show this again"
+msgstr "Nē, paldies, vairs nerādīt"
+
+#: includes/options.php:60 includes/presets.php:204
+msgid "Necessary"
+msgstr "Nepieciešamās"
+
+#: includes/options.php:61
+msgid ""
+"Required for the website to function and cannot be switched off. They are "
+"usually set in response to actions you make, such as setting privacy "
+"preferences or logging in."
+msgstr ""
+"Nepieciešamas, lai vietne darbotos, un tās nevar izslēgt. Tās parasti tiek "
+"iestatītas, reaģējot uz jūsu veiktajām darbībām, piemēram, privātuma "
+"preferenču iestatīšanu vai pieteikšanos."
+
+#: includes/options.php:66
+msgid "Preferences"
+msgstr "Preferences"
+
+#: includes/options.php:67
+msgid ""
+"Allow the website to remember choices you make (such as language or region) "
+"to provide enhanced, personalized features."
+msgstr ""
+"Atļaut vietnei atcerēties jūsu izvēles (piemēram, valodu vai reģionu), lai "
+"nodrošinātu uzlabotas, personalizētas funkcijas."
+
+#: includes/options.php:73
+msgid ""
+"Help us understand how visitors interact with the website by collecting and "
+"reporting information anonymously."
+msgstr ""
+"Palīdziet mums saprast, kā apmeklētāji mijiedarbojas ar vietni, anonīmi "
+"apkopojot un sniedzot informāciju."
+
+#: includes/options.php:78 includes/presets.php:212
+msgid "Marketing"
+msgstr "Mārketings"
+
+#: includes/options.php:79
+msgid ""
+"Used to track visitors across websites to display relevant advertising and "
+"measure campaign effectiveness."
+msgstr ""
+"Tiek izmantots, lai izsekotu apmeklētājus dažādās vietnēs, rādītu "
+"atbilstošas reklāmas un mērītu kampaņu efektivitāti."
+
+#: includes/options.php:287
+msgid "We value your privacy"
+msgstr "Mums rūp jūsu privātums"
+
+#: includes/options.php:302
+msgid ""
+"We use cookies to enhance your browsing experience, serve personalized "
+"content and analyze our traffic. You can accept all cookies, reject non-"
+"essential ones, or manage your preferences."
+msgstr ""
+"Mēs izmantojam sīkdatnes, lai uzlabotu jūsu pārlūkošanas pieredzi, rādītu "
+"personalizētu saturu un analizētu mūsu datplūsmu. Jūs varat pieņemt visas "
+"sīkdatnes, noraidīt nebūtiskās vai pārvaldīt savas izvēles."
+
+#: includes/options.php:557 includes/presets.php:224 includes/shortcode.php:32
+msgid "Cookie settings"
+msgstr "Sīkfailu iestatījumi"
+
+#: includes/presets.php:56
+msgid ""
+"We only use cookies that the site needs to work and to remember your choices"
+" (such as language). Our visitor statistics are cookie-free and store "
+"nothing on your device. We do not use cookies for marketing or to follow you"
+" across other sites."
+msgstr ""
+"Mēs izmantojam tikai sīkdatnes, kas nepieciešamas vietnes darbībai un jūsu "
+"izvēļu (piemēram, valodas) saglabāšanai. Apmeklētāju statistika tiek "
+"apkopota bez sīkdatnēm un nesaglabā neko jūsu ierīcē. Mēs neizmantojam "
+"sīkdatnes mārketingam vai jūsu izsekošanai citās vietnēs."
+
+#: includes/presets.php:57
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat, the provider sets its own cookies — only if you say yes. Our "
+"statistics are cookie-free."
+msgstr ""
+"Vietne darbojas bez sīkdatnēm, izņemot nepieciešamās. Ja vēlaties izmantot "
+"tērzēšanu, pakalpojuma sniedzējs iestata savas sīkdatnes — tikai tad, ja "
+"piekrītat. Mūsu statistika tiek apkopota bez sīkdatnēm."
+
+#: includes/presets.php:58
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to "
+"watch videos and maps, the provider sets its own cookies — only if you say "
+"yes. Our statistics are cookie-free."
+msgstr ""
+"Vietne darbojas bez sīkdatnēm, izņemot nepieciešamās. Ja vēlaties skatīties "
+"videoklipus un kartes, pakalpojumu sniedzējs iestata savas sīkdatnes — tikai"
+" tad, ja piekrītat. Mūsu statistika tiek apkopota bez sīkdatnēm."
+
+#: includes/presets.php:59
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat or watch videos and maps, the provider sets its own cookies — only"
+" if you say yes. Our statistics are cookie-free."
+msgstr ""
+"Vietne darbojas bez sīkdatnēm, izņemot nepieciešamās. Ja vēlaties izmantot "
+"tērzēšanu vai skatīties videoklipus un kartes, pakalpojumu sniedzējs iestata"
+" savas sīkdatnes — tikai tad, ja piekrītat. Mūsu statistika tiek apkopota "
+"bez sīkdatnēm."
+
+#: includes/presets.php:62
+msgid "Cookies on this site"
+msgstr "Sīkdatnes šajā vietnē"
+
+#: includes/presets.php:64
+msgid "Allow"
+msgstr "Atļaut"
+
+#: includes/presets.php:65
+msgid "Decline"
+msgstr "Noraidīt"
+
+#: includes/presets.php:79 includes/presets.php:210
+msgid "Chat"
+msgstr "Tērzēšana"
+
+#: includes/presets.php:80
+msgid ""
+"The chat is run by an outside provider. It loads, and sets the provider's "
+"cookies, only when you allow it."
+msgstr ""
+"Tērzēšanu nodrošina ārējs pakalpojumu sniedzējs. Tā tiek ielādēta un iestata"
+" pakalpojuma sniedzēja sīkdatnes tikai tad, kad jūs to atļaujat."
+
+#: includes/presets.php:83 includes/presets.php:211
+msgid "Content from others (video, maps)"
+msgstr "Ārējs saturs (video, kartes)"
+
+#: includes/presets.php:84
+msgid ""
+"Videos and maps come from their providers, who set their own cookies. They "
+"load only when you allow them; until then you see a placeholder."
+msgstr ""
+"Videoklipus un kartes nodrošina to pakalpojumu sniedzēji, kas iestata savas "
+"sīkdatnes. Tie tiek ielādēti tikai tad, kad jūs tos atļaujat; līdz tam "
+"redzams vietturis."
+
+#: includes/presets.php:200
+msgid ""
+"This page lists what the site stores on your device and why. Cookies from "
+"outside services are set only after you allow them."
+msgstr ""
+"Šajā lapā ir uzskaitīts, ko vietne saglabā jūsu ierīcē un kāpēc. Ārējo "
+"pakalpojumu sīkdatnes tiek iestatītas tikai pēc jūsu atļaujas."
+
+#: includes/presets.php:205
+msgid "remembers your cookie choice; set only when you make one."
+msgstr ""
+"atceras jūsu sīkdatņu izvēli; tiek iestatīta tikai pēc izvēles veikšanas."
+
+#: includes/presets.php:206
+msgid "remembers the language you chose; set only when you pick one."
+msgstr ""
+"atceras jūsu izvēlēto valodu; tiek iestatīta tikai pēc valodas izvēles."
+
+#: includes/presets.php:221
+msgid "only after you allow it."
+msgstr "tikai pēc jūsu atļaujas."
+
+#: includes/stats.php:156
+msgid "Statistics are disabled."
+msgstr "Statistika ir atspējota."
+
+#: includes/telemetry.php:65
+msgid "Once Weekly"
+msgstr "Reizi nedēļā"
+
+#: public/banner.php:184
+msgid ""
+"We detected a Global Privacy Control signal and automatically opted you out "
+"of non-essential cookies."
+msgstr ""
+"Mēs konstatējām Global Privacy Control signālu un automātiski atteicāmies no"
+" nebūtiskajām sīkdatnēm jūsu vārdā."
+
+#: public/banner.php:185 public/banner.php:633
+msgid "Choose language"
+msgstr "Izvēlēties valodu"
+
+#: public/banner.php:659
+msgid "Do Not Sell or Share My Personal Information"
+msgstr "Nepārdodiet un nekopīgojiet manu personas informāciju"
+
+msgid "Box only from screen width (px, 0 = always)"
+msgstr "Rādīt lodziņu tikai, sākot no ekrāna platuma (px, 0 = vienmēr)"
+
+msgid ""
+"On narrower screens the box becomes the bottom bar. For example 980: a box "
+"on desktops, the bar on tablets and phones."
+msgstr ""
+"Šaurākos ekrānos lodziņš tiek aizstāts ar apakšējo joslu. Piemēram, 980: "
+"lodziņš galddatoros, josla planšetēs un tālruņos."
+
+msgid "General texts (earlier versions)"
+msgstr "Vispārīgie teksti (iepriekšējās versijas)"
+
+msgid "Chat (%s)"
+msgstr "Tērzēšana (%s)"
+
+msgid "Statistics (%s)"
+msgstr "Statistika (%s)"
+
+msgid ""
+"Counts visits and how the site is used. The provider loads, and sets its "
+"cookies, only when you allow it."
+msgstr ""
+"Uzskaita apmeklējumus un to, kā tiek izmantota vietne. Pakalpojuma sniedzējs"
+" tiek ielādēts un iestata sīkdatnes tikai tad, ja jūs tam piekrītat."
+
+msgid "Advertising and content from others (%s)"
+msgstr "Reklāma un citu pakalpojumu sniedzēju saturs (%s)"
+
+msgid ""
+"Advertising services measure and show ads; videos and maps come from their "
+"providers. They load, and set their cookies, only when you allow them."
+msgstr ""
+"Reklāmas pakalpojumi mēra reklāmu efektivitāti un rāda reklāmas; videoklipus"
+" un kartes nodrošina to pakalpojumu sniedzēji. Tie tiek ielādēti un iestata "
+"sīkdatnes tikai tad, ja jūs tam piekrītat."
+
+msgid "Content from others (video, maps) — %s"
+msgstr "Citu pakalpojumu sniedzēju saturs (videoklipi, kartes) — %s"
+
+msgid "The site works without cookies beyond the necessary ones."
+msgstr "Vietne darbojas bez sīkdatnēm, izņemot obligāti nepieciešamās."
+
+msgid ""
+"If you want to use the chat or watch videos and maps, the provider sets its "
+"own cookies — only if you say yes."
+msgstr ""
+"Ja vēlaties izmantot tērzēšanu vai skatīties videoklipus un kartes, "
+"pakalpojuma sniedzējs iestata savas sīkdatnes — tikai tad, ja jūs tam "
+"piekrītat."
+
+msgid ""
+"If you want to use the chat, the provider sets its own cookies — only if you"
+" say yes."
+msgstr ""
+"Ja vēlaties izmantot tērzēšanu, pakalpojuma sniedzējs iestata savas "
+"sīkdatnes — tikai tad, ja jūs tam piekrītat."
+
+msgid ""
+"If you want to watch videos and maps, the provider sets its own cookies — "
+"only if you say yes."
+msgstr ""
+"Ja vēlaties skatīties videoklipus un kartes, pakalpojuma sniedzējs iestata "
+"savas sīkdatnes — tikai tad, ja jūs tam piekrītat."
+
+msgid "Visitor statistics (%s) set cookies only if you allow them."
+msgstr ""
+"Apmeklētāju statistika (%s) iestata sīkdatnes tikai tad, ja jūs tam "
+"piekrītat."
+
+msgid "Advertising services (%s) set cookies only if you allow them."
+msgstr ""
+"Reklāmas pakalpojumi (%s) iestata sīkdatnes tikai tad, ja jūs tiem "
+"piekrītat."
+
+msgid "Cookie declaration – %s"
+msgstr "Sīkdatņu deklarācija – %s"
+
+msgid ""
+"Which cookies %s uses, why, and how to change your consent. Without your "
+"consent, only necessary cookies are set."
+msgstr ""
+"Kādas sīkdatnes izmanto %s, kāpēc tās tiek izmantotas un kā mainīt savu "
+"piekrišanu. Bez jūsu piekrišanas tiek izmantotas tikai nepieciešamās "
+"sīkdatnes."
+
+msgid ""
+"Which cookies %s uses and why: only necessary ones that remember your cookie"
+" choice and language, set when you choose."
+msgstr ""
+"Kādas sīkdatnes izmanto %s un kāpēc: tikai nepieciešamās sīkdatnes, kas "
+"saglabā jūsu sīkdatņu izvēli un valodu; tās tiek iestatītas, kad veicat "
+"izvēli."
+
+#~ msgid "Additional CSS"
+#~ msgstr "Papildu CSS"
+
+#~ msgid ""
+#~ "Automatically show the banner in the visitor’s browser language when it is "
+#~ "one of the offered languages."
+#~ msgstr ""
+#~ "Automātiski rādīt paziņojumu apmeklētāja pārlūkprogrammas valodā, ja tā ir "
+#~ "starp piedāvātajām valodām."
+
+#~ msgid "Button icon"
+#~ msgstr "Pogas ikona"
+
+#~ msgid "Custom CSS"
+#~ msgstr "Pielāgots CSS"
+
+#~ msgid ""
+#~ "Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
+#~ "selectors."
+#~ msgstr ""
+#~ "Neobligāts CSS, kas pievienots paziņojuma stila lapai. Izmantojiet .lynbro-"
+#~ "cc selektorus."

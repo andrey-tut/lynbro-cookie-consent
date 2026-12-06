@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Lynbro Cookie Consent 0.4.0\n"
-"Report-Msgid-Bugs-To: https://plugins-wp.lynbro.dk/lynbro-cookie-consent\n"
-"POT-Creation-Date: 2026-06-03T00:00:00+00:00\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lynbro-cookie-consent\n"
+"POT-Creation-Date: 2026-12-01T07:35:39+00:00\n"
 "PO-Revision-Date: 2026-06-03 00:00+0000\n"
 "Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
 "Language-Team: Lynbro <support@lynbro.dk>\n"
@@ -17,482 +17,40 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Domain: lynbro-cookie-consent\n"
 
-#. translators: %s: number of seconds, e.g. 4.2.
-msgid "%s seconds (from banner shown to the visitor’s choice)."
-msgstr "%s초(배너가 표시된 시점부터 방문자가 선택할 때까지)."
+#. Plugin Name of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro Cookie Consent"
+msgstr "Lynbro 쿠키 동의"
 
+#. Plugin URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
+msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
+
+#. Description of the plugin
+#: lynbro-cookie-consent.php
 msgid ""
-"A small icon-only button that lets visitors reopen the cookie settings after"
-" they have made a choice. It is automatically hidden while the banner or "
-"preferences dialog is open."
+"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
+" and Google Consent Mode v2 ready, with no pageview limits."
 msgstr ""
-"방문자가 선택을 마친 후 쿠키 설정을 다시 열 수 있게 해주는 작은 아이콘 전용 버튼입니다. 배너 또는 환경설정 대화상자가 열려 있는 "
-"동안에는 자동으로 숨겨집니다."
+"무료, 다국어 지원, 완전한 설정 가능 쿠키 동의 배너 — GDPR/ePrivacy 및 Google Consent Mode v2 지원, "
+"페이지뷰 제한 없음."
 
-msgid "About"
-msgstr "정보"
+#. Author of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro"
+msgstr "Lynbro"
 
+#. Author URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/about-tab.php:28
 msgid "About Lynbro Cookie Consent"
 msgstr "Lynbro Cookie Consent 소개"
 
-msgid "Accept all"
-msgstr "모두 허용"
-
-msgid "Accept button"
-msgstr "허용 버튼"
-
-msgid "Accept rate"
-msgstr "동의율"
-
-msgid "Accessible label"
-msgstr "접근성 레이블"
-
-msgid "Add a custom language"
-msgstr "사용자 정의 언어 추가"
-
-msgid ""
-"Add a small language dropdown to the banner so visitors can switch language "
-"manually (their choice is remembered)."
-msgstr "방문자가 직접 언어를 전환할 수 있도록 배너에 작은 언어 드롭다운을 추가합니다(선택한 언어는 기억됩니다)."
-
-msgid "Add your privacy policy link"
-msgstr "개인정보 처리방침 링크 추가"
-
-msgid "Additional CSS"
-msgstr "추가 CSS"
-
-msgid ""
-"Allow the website to remember choices you make (such as language or region) "
-"to provide enhanced, personalized features."
-msgstr "웹사이트가 사용자가 선택한 내용(언어 또는 지역 등)을 기억하여 향상된 맞춤 기능을 제공하도록 허용합니다."
-
-msgid "Already downloaded on demand:"
-msgstr "이미 다운로드됨(필요 시):"
-
-msgid "Always allow %s"
-msgstr "항상 %s 허용"
-
-msgid "Always on"
-msgstr "항상 켜짐"
-
-msgid "Android"
-msgstr "Android"
-
-msgid "Anonymous statistics"
-msgstr "익명 통계"
-
-msgid "Auto (follow visitor’s system)"
-msgstr "자동(방문자의 시스템 따름)"
-
-msgid "Auto by region"
-msgstr "지역별 자동"
-
-msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
-msgstr "지역별 자동(EU는 선택 동의, 미국은 선택 거부, 나머지는 선택에 따름)"
-
-msgid ""
-"Auto uses the light colors by default and the dark colors when the visitor’s"
-" device prefers a dark color scheme."
-msgstr "자동 모드는 기본적으로 밝은 색상을 사용하며, 방문자의 기기가 어두운 색상 테마를 선호하면 어두운 색상을 사용합니다."
-
-msgid "Auto-block trackers"
-msgstr "추적기 자동 차단"
-
-msgid "Auto-detect visitor language"
-msgstr "방문자 언어 자동 감지"
-
-msgid "Automatic tracker blocking"
-msgstr "추적기 자동 차단"
-
-msgid ""
-"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
-"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
-msgstr ""
-"해당 카테고리가 허용될 때까지 알려진 타사 추적기(Google Analytics, GTM, Meta Pixel, Hotjar, "
-"Clarity 등)를 자동으로 차단합니다."
-
-msgid ""
-"Automatically show the banner in the visitor’s browser language when it is "
-"one of the offered languages."
-msgstr "방문자의 브라우저 언어가 제공되는 언어 중 하나인 경우, 배너를 해당 언어로 자동 표시합니다."
-
-msgid "Average time to decision"
-msgstr "선택까지 걸린 평균 시간"
-
-msgid "Background color"
-msgstr "배경색"
-
-msgid "Banner background"
-msgstr "배너 배경"
-
-msgid "Banner description"
-msgstr "배너 설명"
-
-msgid "Banner max width (px)"
-msgstr "배너 최대 너비(px)"
-
-msgid "Banner shown"
-msgstr "배너 표시됨"
-
-msgid "Banner text on background"
-msgstr "배경 위의 배너 텍스트"
-
-msgid "Banner title"
-msgstr "배너 제목"
-
-msgid ""
-"Base z-index for the banner, overlay, modal and floating button. Increase it"
-" if another element covers the banner; lower it if the banner covers "
-"something it should not."
-msgstr ""
-"배너, 오버레이, 모달 및 플로팅 버튼의 기본 z-index입니다. 다른 요소가 배너를 가리면 값을 높이고, 배너가 가려서는 안 되는 "
-"요소를 가리면 값을 낮추세요."
-
-msgid ""
-"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
-"translated default."
-msgstr "기본 HTML 허용: 링크, 굵게, 기울임꼴, 줄바꿈. 번역된 기본값을 사용하려면 비워 두세요."
-
-msgid "Benchmark sharing"
-msgstr "벤치마크 공유"
-
-msgid ""
-"Benchmark sharing is on. Your first comparison will appear here after the "
-"weekly report has run."
-msgstr "벤치마크 공유가 켜져 있습니다. 주간 보고서가 실행된 후 첫 번째 비교가 여기에 표시됩니다."
-
-msgid ""
-"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
-"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
-"\"allow\" button."
-msgstr ""
-"동의할 때까지 임베드 콘텐츠(YouTube, Vimeo, Google Maps, 소셜 임베드, reCAPTCHA 등)를 차단하고, "
-"'허용' 버튼이 있는 깔끔한 플레이스홀더를 표시합니다."
-
-msgid "Blocking & Embeds"
-msgstr "차단 및 임베드"
-
-msgid "Bottom bar"
-msgstr "하단 바"
-
-msgid "Bottom left"
-msgstr "왼쪽 하단"
-
-msgid "Bottom right"
-msgstr "오른쪽 하단"
-
-msgid "Box corner"
-msgstr "모서리 박스"
-
-msgid "Browser languages"
-msgstr "브라우저 언어"
-
-msgid "Button icon"
-msgstr "버튼 아이콘"
-
-msgid "Button text"
-msgstr "버튼 텍스트"
-
-msgid "Button text on Accept button"
-msgstr "동의 버튼 텍스트"
-
-msgid "Button text on Reject button"
-msgstr "거부 버튼 텍스트"
-
-msgid "CCPA / CPRA opt-out link"
-msgstr "CCPA / CPRA 옵트아웃 링크"
-
-msgid "Categories"
-msgstr "카테고리"
-
-msgid "Category"
-msgstr "카테고리"
-
-msgid "Category “%s” — description"
-msgstr "카테고리 “%s” — 설명"
-
-msgid "Category “%s” — name"
-msgstr "카테고리 “%s” — 이름"
-
-msgid "Center modal (with overlay)"
-msgstr "중앙 모달(오버레이 포함)"
-
-msgid "Choose language"
-msgstr "언어 선택"
-
-msgid ""
-"Collect anonymous statistics (how many visitors accept, reject or open "
-"preferences). Fully aggregated and cookieless — no IP address or personal "
-"data is stored. Shown in the Statistics tab."
-msgstr ""
-"익명 통계를 수집합니다(동의, 거부 또는 환경설정을 여는 방문자 수). 완전히 집계되며 쿠키를 사용하지 않습니다 — IP 주소나 "
-"개인정보는 저장되지 않습니다. 통계 탭에 표시됩니다."
-
-msgid ""
-"Comma-separated page/post IDs where the banner should not be shown (e.g. "
-"landing pages)."
-msgstr "배너가 표시되지 않아야 하는 페이지/글 ID를 쉼표로 구분하여 입력하세요(예: 랜딩 페이지)."
-
-msgid ""
-"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
-"plugin helps with compliance but does not constitute legal advice."
-msgstr ""
-"GDPR/ePrivacy 및 Google Consent Mode v2 쿠키 배너를 설정하세요. 이 플러그인은 규정 준수를 돕지만 법률 "
-"자문을 제공하지는 않습니다."
-
-msgid "Consent Log"
-msgstr "동의 로그"
-
-msgid "Consent Mode"
-msgstr "동의 모드"
-
-msgid "Consent Mode v2"
-msgstr "동의 모드 v2"
-
-msgid "Consent logging is disabled."
-msgstr "동의 기록이 비활성화되어 있습니다."
-
-msgid "Consent mode"
-msgstr "동의 모드"
-
-msgid "Content from %s is blocked"
-msgstr "%s의 콘텐츠가 차단되어 있습니다"
-
-msgid "Cookie Consent"
-msgstr "쿠키 동의"
-
-msgid "Cookie settings"
-msgstr "쿠키 설정"
-
-msgid "Corner radius (px)"
-msgstr "모서리 반경(px)"
-
-msgid "Custom CSS"
-msgstr "사용자 정의 CSS"
-
-msgid "Dark"
-msgstr "다크"
-
-msgid "Dark colors"
-msgstr "어두운 색상"
-
-msgid "Date (UTC)"
-msgstr "날짜(UTC)"
-
-msgid "Design"
-msgstr "디자인"
-
-msgid "Desktop"
-msgstr "데스크톱"
-
-msgid "Devices"
-msgstr "기기"
-
-msgid "Do Not Sell or Share My Personal Information"
-msgstr "내 개인정보를 판매하거나 공유하지 마세요"
-
-msgid "Download all settings as a JSON file to reuse on another site."
-msgstr "다른 사이트에서 재사용할 수 있도록 모든 설정을 JSON 파일로 다운로드합니다."
-
-msgid "Edge offset (px)"
-msgstr "가장자리 오프셋(px)"
-
-msgid "Edit texts per language"
-msgstr "언어별 텍스트 편집"
-
-msgid "Embed consent category"
-msgstr "임베드 동의 카테고리"
-
-msgid "Embed placeholders"
-msgstr "임베드 자리 표시자"
-
-msgid ""
-"Embeds are unblocked when the visitor grants this category (or clicks "
-"\"allow\" on the placeholder)."
-msgstr "방문자가 이 카테고리에 동의하거나 자리 표시자에서 \"허용\"을 클릭하면 임베드가 차단 해제됩니다."
-
-msgid "Enable Google Consent Mode v2 signals"
-msgstr "Google Consent Mode v2 신호 활성화"
-
-msgid "Enable this category"
-msgstr "이 카테고리 활성화"
-
-msgid "Engagement (last 30 days)"
-msgstr "참여도(최근 30일)"
-
-msgid ""
-"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
-"owners find it. No pressure — only if you have a minute."
-msgstr ""
-"Lynbro Cookie Consent가 마음에 드시나요? 짧고 솔직한 리뷰가 다른 사이트 운영자들에게 큰 도움이 됩니다. 부담 없이, "
-"시간 되실 때만 부탁드립니다."
-
-msgid ""
-"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
-"that is not bundled. After saving, fill in its texts below."
-msgstr ""
-"번들로 제공되지 않는 언어를 추가하려면 WordPress 로케일 코드를 입력하세요(예: pt_PT 또는 ca). 저장한 후 아래에 해당 "
-"언어의 텍스트를 입력하세요."
-
-msgid "Exclude pages/posts"
-msgstr "페이지/글 제외"
-
-msgid "Export CSV"
-msgstr "CSV 내보내기"
-
-msgid "Export settings"
-msgstr "설정 내보내기"
-
-msgid "Export settings (JSON)"
-msgstr "설정 내보내기(JSON)"
-
-msgid "Feedback"
-msgstr "피드백"
-
-msgid "Feedback on this plugin"
-msgstr "이 플러그인에 대한 피드백"
-
-msgid "Floating box (corner)"
-msgstr "플로팅 상자(모서리)"
-
-msgid "Floating settings button"
-msgstr "플로팅 설정 버튼"
-
-msgid "Gap from the screen edges for the floating box layout."
-msgstr "플로팅 상자 레이아웃에서 화면 가장자리와의 간격입니다."
-
-msgid "General"
-msgstr "일반"
-
-msgid "Get support"
-msgstr "지원 받기"
-
-msgid "Global Privacy Control (GPC)"
-msgstr "Global Privacy Control(GPC)"
-
-msgid "Good contrast (%s:1) — meets WCAG AA."
-msgstr "대비가 좋습니다(%s:1) — WCAG AA를 충족합니다."
-
-msgid "Google Consent Mode v2"
-msgstr "Google Consent Mode v2"
-
-msgid ""
-"Have an idea, a problem or a request? Send it straight to the developers. "
-"This is entirely optional and only sent when you click Send."
-msgstr ""
-"아이디어, 문제 또는 요청이 있으신가요? 개발자에게 바로 보내세요. 이는 전적으로 선택 사항이며, 보내기를 클릭할 때만 전송됩니다."
-
-msgid ""
-"Help us understand how visitors interact with the website by collecting and "
-"reporting information anonymously."
-msgstr "정보를 익명으로 수집하고 보고하여 방문자가 웹사이트와 어떻게 상호작용하는지 이해하는 데 도움을 줍니다."
-
-msgid ""
-"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
-"visitors with GPC are automatically opted out and shown a visible "
-"confirmation (required by California from 2026)."
-msgstr ""
-"브라우저의 Global Privacy Control 신호를 준수합니다. 옵트아웃(미국/CCPA) 모드에서는 GPC를 사용하는 방문자가 "
-"자동으로 옵트아웃 처리되며, 눈에 잘 띄는 확인 메시지가 표시됩니다(2026년부터 캘리포니아에서 요구됨)."
-
-msgid "Horizontal"
-msgstr "가로"
-
-msgid "How you compare"
-msgstr "내 사이트의 비교 결과"
-
-msgid "Icon"
-msgstr "아이콘"
-
-msgid "Icon color"
-msgstr "아이콘 색상"
-
-msgid "Idea for a new feature or plugin"
-msgstr "새 기능 또는 플러그인 아이디어"
-
-msgid "Import settings"
-msgstr "설정 가져오기"
-
-msgid "Importing overwrites your current settings."
-msgstr "가져오면 현재 설정이 덮어써집니다."
-
-msgid ""
-"Increase this number whenever your cookie policy changes. Visitors will be "
-"asked to consent again."
-msgstr "쿠키 정책이 변경될 때마다 이 숫자를 늘리세요. 방문자에게 다시 동의를 요청합니다."
-
-msgid "Installed version"
-msgstr "설치된 버전"
-
-msgid "Invalid security token."
-msgstr "보안 토큰이 유효하지 않습니다."
-
-msgid ""
-"It works out of the box with GDPR-ready defaults — an equal Reject button "
-"and non-essential cookies blocked until consent."
-msgstr ""
-"별도 설정 없이 GDPR 준비 기본값으로 바로 작동합니다. 즉, 거부 버튼을 동등하게 표시하고 동의 전에는 비필수 쿠키를 차단합니다."
-
-msgid "Language"
-msgstr "언어"
-
-msgid "Language downloaded and activated."
-msgstr "언어를 다운로드하고 활성화했습니다."
-
-msgid "Language settings saved."
-msgstr "언어 설정을 저장했습니다."
-
-msgid "Language switches"
-msgstr "언어 전환"
-
-msgid "Languages"
-msgstr "언어"
-
-msgid "Last 30 days"
-msgstr "지난 30일"
-
-msgid "Last 365 days"
-msgstr "지난 365일"
-
-msgid "Last 7 days"
-msgstr "지난 7일"
-
-msgid "Leave a review"
-msgstr "리뷰 남기기"
-
-msgid "Leave empty to use the Accept button color."
-msgstr "수락 버튼 색상을 사용하려면 비워 두세요."
-
-msgid "Leave empty to use the Button text color."
-msgstr "버튼 텍스트 색상을 사용하려면 비워 두세요."
-
-msgid "Leave empty to use the translated default."
-msgstr "번역된 기본값을 사용하려면 비워 두세요."
-
-msgid "Legal mode"
-msgstr "법적 모드"
-
-msgid "Light"
-msgstr "밝음"
-
-msgid "Light colors"
-msgstr "밝은 색상"
-
-msgid "Linux"
-msgstr "Linux"
-
-msgid "Live preview (updates as you change Design and General settings):"
-msgstr "실시간 미리보기(디자인 및 일반 설정을 변경하면 업데이트됩니다):"
-
-msgid "Load content from %s"
-msgstr "%s에서 콘텐츠 불러오기"
-
-msgid "Local consent log"
-msgstr "로컬 동의 로그"
-
-msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
-msgstr "대비가 낮습니다(%s:1). WCAG AA를 충족하려면 최소 4.5:1을 목표로 하세요."
-
+#: admin/about-tab.php:30
 msgid ""
 "Lynbro Cookie Consent is a free, privacy-first cookie banner built by "
 "Lynbro. Our goal is a beautiful, genuinely multilingual, GDPR/ePrivacy-ready"
@@ -503,346 +61,97 @@ msgstr ""
 "다국어를 지원하며 GDPR/ePrivacy에 대비되어 있고, 거부 버튼을 동등하게 제공하는 배너를 만드는 것입니다. 페이지뷰 제한도, "
 "필수 기능의 유료 장벽도, 프런트엔드 추적도 없습니다."
 
-msgid "Manage opened"
-msgstr "관리 창 열림"
+#: admin/about-tab.php:35 includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Lynbro 방문"
 
-msgid "Manage preferences"
-msgstr "기본 설정 관리"
-
-msgid "Manage-preferences button"
-msgstr "기본 설정 관리 버튼"
-
-msgid "Marketing"
-msgstr "마케팅"
-
-msgid ""
-"Maximum width of the floating box and center modal. Set 0 to use the "
-"default."
-msgstr "플로팅 박스와 중앙 모달의 최대 너비입니다. 기본값을 사용하려면 0으로 설정하세요."
-
-msgid "Message"
-msgstr "메시지"
-
-msgid "Method"
-msgstr "방법"
-
-msgid "Mobile"
-msgstr "모바일"
-
-msgid "Necessary"
-msgstr "필수"
-
-msgid ""
-"Necessary cookies are always active and cannot be disabled. Choose which "
-"optional categories visitors can control."
-msgstr "필수 쿠키는 항상 활성화되며 비활성화할 수 없습니다. 방문자가 제어할 수 있는 선택적 카테고리를 선택하세요."
-
-msgid ""
-"Need a language that is not bundled? Request it and we will generate it for "
-"your site. The translation file is stored in your uploads folder (never "
-"overwritten on update) and activated automatically."
-msgstr ""
-"번들에 포함되지 않은 언어가 필요하신가요? 요청해 주시면 사이트용으로 생성해 드립니다. 번역 파일은 업로드 폴더에 저장되며(업데이트 시 "
-"덮어쓰이지 않음) 자동으로 활성화됩니다."
-
-msgid "No consent records yet."
-msgstr "아직 동의 기록이 없습니다."
-
-msgid "No data yet."
-msgstr "아직 데이터가 없습니다."
-
-msgid "No file was uploaded."
-msgstr "업로드된 파일이 없습니다."
-
-msgid "No thanks, don’t show this again"
-msgstr "괜찮습니다. 다시 표시하지 않기"
-
-msgid "Notice only"
-msgstr "알림만"
-
-msgid "Off"
-msgstr "꺼짐"
-
-msgid "Offered languages"
-msgstr "제공 언어"
-
-msgid "Offset from corner (px)"
-msgstr "모서리에서의 오프셋(px)"
-
-msgid "On"
-msgstr "켜짐"
-
-msgid "Once Weekly"
-msgstr "주 1회"
-
-msgid "Only if you would like a reply. Leave empty to send anonymously."
-msgstr "답장을 원하실 때만 입력하세요. 익명으로 보내려면 비워 두세요."
-
-msgid "Opacity"
-msgstr "불투명도"
-
-msgid "Operating systems"
-msgstr "운영 체제"
-
-msgid "Opt-in everywhere"
-msgstr "모든 곳에서 옵트인"
-
-msgid "Opt-in everywhere (GDPR — safest)"
-msgstr "모든 곳에서 옵트인(GDPR — 가장 안전함)"
-
-msgid "Opt-out everywhere"
-msgstr "모든 곳에서 옵트아웃"
-
-msgid "Opt-out everywhere (CCPA style)"
-msgstr "모든 곳에서 옵트아웃(CCPA 방식)"
-
-msgid ""
-"Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
-"selectors."
-msgstr "배너 스타일시트에 추가되는 선택적 CSS입니다. .lynbro-cc 선택자를 대상으로 하세요."
-
-msgid "Other"
-msgstr "기타"
-
-msgid ""
-"Override any banner text for a specific language. Leave a field empty to use"
-" the bundled translation (or the English default). Priority: your override →"
-" bundled translation → default."
-msgstr ""
-"특정 언어의 배너 문구를 재정의합니다. 번들 번역(또는 영어 기본값)을 사용하려면 필드를 비워 두세요. 우선순위: 사용자 재정의 → 번들"
-" 번역 → 기본값."
-
-msgid "Overview"
-msgstr "개요"
-
-msgid "Period"
-msgstr "기간"
-
-msgid "Please choose a valid language code."
-msgstr "유효한 언어 코드를 선택해 주세요."
-
-msgid "Please enter a message before sending."
-msgstr "전송하기 전에 메시지를 입력해 주세요."
-
-msgid "Please upload a .json settings file."
-msgstr ".json 설정 파일을 업로드해 주세요."
-
+#: admin/about-tab.php:38
 msgid "Plugin home page"
 msgstr "플러그인 홈페이지"
 
-msgid "Policy URL"
-msgstr "정책 URL"
+#: admin/about-tab.php:41
+msgid "Get support"
+msgstr "지원 받기"
 
-msgid "Policy version"
-msgstr "정책 버전"
+#: admin/about-tab.php:44
+msgid "Leave a review"
+msgstr "리뷰 남기기"
 
-msgid "Position"
-msgstr "위치"
+#: admin/about-tab.php:48
+msgid "Version & updates"
+msgstr "버전 및 업데이트"
 
-msgid "Preferences"
-msgstr "환경설정"
+#: admin/about-tab.php:51
+msgid "Installed version"
+msgstr "설치된 버전"
 
-msgid "Privacy Policy & Terms"
-msgstr "개인정보 처리방침 및 이용약관"
+#: admin/about-tab.php:57
+msgid "Updates"
+msgstr "업데이트"
 
-msgid "Privacy/Cookie policy URL"
-msgstr "개인정보 처리방침/쿠키 정책 URL"
-
+#: admin/about-tab.php:60
 msgid ""
-"Private, cookieless statistics stored only in your own database. They are "
-"fully aggregated — no IP address, no visitor identifier and no personal data"
-" is ever recorded. Because of that, these statistics do not by themselves "
-"require consent."
+"Updates are delivered automatically through WordPress.org — there is no "
+"custom updater and the free version never phones home."
 msgstr ""
-"비공개이며 쿠키를 사용하지 않는 통계로, 자체 데이터베이스에만 저장됩니다. 이 통계는 완전히 집계된 형태이며 IP 주소, 방문자 식별자,"
-" 개인정보는 전혀 기록되지 않습니다. 따라서 이 통계 자체만으로는 동의가 필요하지 않습니다."
+"업데이트는 WordPress.org를 통해 자동으로 제공됩니다. 별도의 맞춤 업데이트 기능은 없으며, 무료 버전은 외부 서버로 정보를 "
+"전송하지 않습니다."
 
-msgid "Read more"
-msgstr "자세히 보기"
+#: admin/about-tab.php:62
+msgid "View changelog"
+msgstr "변경 기록 보기"
 
-msgid "Recent consent records"
-msgstr "최근 동의 기록"
-
+#: admin/about-tab.php:70
 msgid ""
-"Records older than this are deleted automatically. Set to 0 to keep records "
-"indefinitely."
-msgstr "이보다 오래된 기록은 자동으로 삭제됩니다. 기록을 무기한 보관하려면 0으로 설정하세요."
+"This plugin helps with cookie compliance but does not constitute legal "
+"advice."
+msgstr "이 플러그인은 쿠키 규정 준수를 돕지만 법률 자문에 해당하지 않습니다."
 
-msgid "Region"
-msgstr "지역"
-
-msgid ""
-"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
-"the safest opt-in model is used. No external geolocation API is called."
-msgstr ""
-"지역은 CDN/엣지 헤더(예: Cloudflare)를 통해 감지됩니다. 알 수 없는 경우 가장 안전한 옵트인 모델이 사용됩니다. 외부 "
-"위치 정보 API는 호출되지 않습니다."
-
-msgid ""
-"Register as the consent provider for the WP Consent API plugin and notify "
-"other plugins of the visitor’s choice (functional, preferences, statistics, "
-"marketing)."
-msgstr ""
-"WP Consent API 플러그인의 동의 제공자로 등록하고 다른 플러그인에 방문자의 선택(기능, 환경설정, 통계, 마케팅)을 알립니다."
-
-msgid "Reject all"
-msgstr "모두 거부"
-
-msgid "Reject button"
-msgstr "거부 버튼"
-
-msgid "Report a bug"
-msgstr "버그 신고"
-
-msgid "Request a language"
-msgstr "언어 요청"
-
-msgid "Request this language"
-msgstr "이 언어 요청하기"
-
-msgid ""
-"Required for the website to function and cannot be switched off. They are "
-"usually set in response to actions you make, such as setting privacy "
-"preferences or logging in."
-msgstr ""
-"웹사이트가 정상적으로 작동하는 데 필요하며 끌 수 없습니다. 보통 개인정보 기본 설정을 지정하거나 로그인하는 등 사용자가 수행한 작업에 "
-"대한 응답으로 설정됩니다."
-
-msgid ""
-"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
-"focus. Default is 0.55."
-msgstr "평상시 투명도(0.2–1.0). 버튼은 마우스를 올리거나 포커스될 때 완전히 불투명해집니다. 기본값은 0.55입니다."
-
-msgid "Retention (days)"
-msgstr "보관 기간(일)"
-
-msgid "Round"
-msgstr "둥글게"
-
-msgid "Rounded"
-msgstr "둥근 모서리"
-
-msgid ""
-"Rounding of the banner, box and modal corners. Set 0 to use the default."
-msgstr "배너, 상자, 모달 모서리의 둥근 정도입니다. 0으로 설정하면 기본값을 사용합니다."
-
-msgid "Save language settings"
-msgstr "언어 설정 저장"
-
-msgid "Save preferences"
-msgstr "환경설정 저장"
-
-msgid "Save-preferences button"
-msgstr "환경설정 저장 버튼"
-
+#: admin/feedback-tab.php:26 admin/feedback-tab.php:74
 msgid "Send feedback"
 msgstr "피드백 보내기"
 
-#. translators: %s: link to the portal privacy/terms page.
+#: admin/feedback-tab.php:28
 msgid ""
-"Sends only the plugin name, version and language code to the Lynbro portal. "
-"See our %s."
-msgstr "플러그인 이름, 버전, 언어 코드만 Lynbro 포털로 전송합니다. 자세한 내용은 %s를 참조하세요."
-
-msgid "Set"
-msgstr "설정"
-
-msgid ""
-"Sets all consent signals to \"denied\" by default before consent, then "
-"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
-"ad_user_data, ad_personalization, functionality_storage, "
-"personalization_storage, security_storage)."
+"Have an idea, a problem or a request? Send it straight to the developers. "
+"This is entirely optional and only sent when you click Send."
 msgstr ""
-"동의 전에는 모든 동의 신호를 기본적으로 \"denied\"로 설정한 뒤, 방문자의 선택에 따라 업데이트합니다(ad_storage, "
-"analytics_storage, ad_user_data, ad_personalization, functionality_storage, "
-"personalization_storage, security_storage)."
+"아이디어, 문제 또는 요청이 있으신가요? 개발자에게 바로 보내세요. 이는 전적으로 선택 사항이며, 보내기를 클릭할 때만 전송됩니다."
 
-msgid "Settings"
-msgstr "설정"
+#: admin/feedback-tab.php:37
+msgid "Category"
+msgstr "카테고리"
 
-msgid "Settings imported successfully."
-msgstr "설정을 성공적으로 가져왔습니다."
+#: admin/feedback-tab.php:47
+msgid "Message"
+msgstr "메시지"
 
-msgid "Shape"
-msgstr "모양"
-
-msgid ""
-"Share anonymous statistics to help improve the plugin — and see how your "
-"accept rate compares to the average. Off by default. Sends only aggregated "
-"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
-"a week."
-msgstr ""
-"익명 통계를 공유해 플러그인 개선에 도움을 주고, 사이트의 수락률이 평균과 비교해 어느 정도인지 확인하세요. 기본적으로 꺼져 있습니다. "
-"집계된 수치와 사이트 도메인만(방문자 IP는 절대 포함되지 않음) Lynbro 포털로 일주일에 한 번 전송합니다."
-
-msgid ""
-"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
-"mode."
-msgstr "옵트아웃 모드에서 \"내 개인정보를 판매하거나 공유하지 마세요\" 링크를 표시합니다."
-
-msgid "Show floating settings button on the site"
-msgstr "사이트에 플로팅 설정 버튼 표시"
-
-msgid "Show language switcher"
-msgstr "언어 전환기 표시"
-
-msgid ""
-"Show the cookie icon (recommended). When off, the accessible label is shown "
-"as a small text button instead."
-msgstr "쿠키 아이콘을 표시합니다(권장). 끄면 대신 접근성 레이블이 작은 텍스트 버튼으로 표시됩니다."
-
-msgid "Size (px)"
-msgstr "크기(px)"
-
-msgid ""
-"Sorry, that language could not be fetched right now. Please try again later."
-msgstr "죄송합니다. 지금은 해당 언어를 가져올 수 없습니다. 나중에 다시 시도해 주세요."
-
-msgid "Sorry, the message could not be sent. Please try again later."
-msgstr "죄송합니다. 메시지를 보내지 못했습니다. 나중에 다시 시도해 주세요."
-
-msgid "Square"
-msgstr "정사각형"
-
-msgid "Stacking (z-index base)"
-msgstr "쌓임 순서(z-index 기준값)"
-
-msgid "Statistics"
-msgstr "통계"
-
-msgid ""
-"Statistics are currently turned off. Enable “Collect anonymous statistics” "
-"in the General tab to start collecting aggregated numbers."
-msgstr "현재 통계가 꺼져 있습니다. 집계 수치 수집을 시작하려면 일반 탭에서 “익명 통계 수집”을 활성화하세요."
-
-msgid "Statistics are disabled."
-msgstr "통계가 비활성화되어 있습니다."
-
-msgid ""
-"Store a privacy-respecting proof of consent in your own database. No raw IP "
-"address is stored — only a salted, anonymised hash for de-duplication."
-msgstr ""
-"개인정보 보호를 고려한 동의 증명을 자체 데이터베이스에 저장합니다. 원본 IP 주소는 저장되지 않으며, 중복 제거를 위한 솔트 처리된 "
-"익명화 해시만 저장됩니다."
-
-msgid "Tablet"
-msgstr "태블릿"
-
+#: admin/feedback-tab.php:51
 msgid "Tell us what you think, what is missing, or what went wrong…"
 msgstr "의견, 부족한 점 또는 문제가 있었던 점을 알려 주세요…"
 
-msgid "Text color"
-msgstr "텍스트 색상"
+#: admin/feedback-tab.php:55
+msgid "Your email (optional)"
+msgstr "이메일 주소(선택 사항)"
 
-msgid "Thank you! Your message was sent."
-msgstr "감사합니다! 메시지가 전송되었습니다."
+#: admin/feedback-tab.php:59
+msgid "Only if you would like a reply. Leave empty to send anonymously."
+msgstr "답장을 원하실 때만 입력하세요. 익명으로 보내려면 비워 두세요."
 
-#. translators: %s: the average accept rate across opted-in sites.
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/feedback-tab.php:68
+#, php-format
 msgid ""
-"The average accept rate across opted-in sites is %s%%. Yours will show here "
-"once visitors start choosing."
-msgstr "참여를 선택한 사이트 전체의 평균 수락률은 %s%%입니다. 방문자가 선택을 시작하면 내 사이트의 수치가 여기에 표시됩니다."
+"Your message, the plugin version and your site domain are sent to the Lynbro"
+" portal. See our %s."
+msgstr "메시지, 플러그인 버전 및 사이트 도메인이 Lynbro 포털로 전송됩니다. %s에서 자세한 내용을 확인하세요."
 
+#: admin/feedback-tab.php:69 admin/languages-tab.php:224
+#: admin/settings.php:433
+msgid "Privacy Policy & Terms"
+msgstr "개인정보 처리방침 및 이용약관"
+
+#: admin/languages-tab.php:31
 msgid ""
 "The banner language follows a cache-safe cascade: the current page language "
 "(Polylang/WPML/TranslatePress), then your site language, then English. "
@@ -853,12 +162,37 @@ msgstr ""
 "언어, 영어 순입니다. 브라우저 자동 감지와 선택 사항인 배너 내 전환기는 전적으로 방문자의 브라우저에서 이루어지므로 페이지 캐시에 전혀"
 " 영향을 주지 않습니다."
 
-msgid "The file does not contain valid Lynbro Cookie Consent settings."
-msgstr "파일에 유효한 Lynbro Cookie Consent 설정이 없습니다."
+#: admin/languages-tab.php:40
+msgid "Auto-detect visitor language"
+msgstr "방문자 언어 자동 감지"
 
-msgid "Theme"
-msgstr "테마"
+#: admin/languages-tab.php:44
+msgid ""
+"The banner speaks the language of the page. When the page language is not "
+"one of the offered languages, show the banner in the visitor’s browser "
+"language instead."
+msgstr ""
+"배너는 페이지의 언어를 따릅니다. 페이지 언어가 제공된 언어 중 하나가 아닌 경우, 대신 방문자의 브라우저 언어로 배너를 표시합니다."
 
+#: admin/languages-tab.php:49
+msgid "Show language switcher"
+msgstr "언어 전환기 표시"
+
+#: admin/languages-tab.php:53
+msgid ""
+"Add a small language dropdown to the banner so visitors can switch language "
+"manually (their choice is remembered)."
+msgstr "방문자가 직접 언어를 전환할 수 있도록 배너에 작은 언어 드롭다운을 추가합니다(선택한 언어는 기억됩니다)."
+
+#: admin/languages-tab.php:58 admin/languages-tab.php:61
+msgid "Offered languages"
+msgstr "제공 언어"
+
+#: admin/languages-tab.php:71
+msgid "site language"
+msgstr "사이트 언어"
+
+#: admin/languages-tab.php:78
 msgid ""
 "These are the languages prepared for browser auto-detection and the "
 "switcher. Languages with a bundled translation appear here automatically. "
@@ -867,16 +201,32 @@ msgstr ""
 "브라우저 자동 감지와 전환기에 사용할 수 있도록 준비된 언어입니다. 번들 번역이 있는 언어는 여기에 자동으로 표시됩니다. 사이트 언어는 "
 "항상 포함됩니다."
 
-msgid ""
-"This complements manual script marking. All detection is local; no external "
-"request is made."
-msgstr "이 기능은 수동 스크립트 표시를 보완합니다. 모든 감지는 로컬에서 이루어지며, 외부 요청은 발생하지 않습니다."
+#: admin/languages-tab.php:83
+msgid "Add a custom language"
+msgstr "사용자 정의 언어 추가"
 
+#: admin/languages-tab.php:88
 msgid ""
-"This plugin helps with cookie compliance but does not constitute legal "
-"advice."
-msgstr "이 플러그인은 쿠키 규정 준수를 돕지만 법률 자문에 해당하지 않습니다."
+"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
+"that is not bundled. After saving, fill in its texts below."
+msgstr ""
+"번들로 제공되지 않는 언어를 추가하려면 WordPress 로케일 코드를 입력하세요(예: pt_PT 또는 ca). 저장한 후 아래에 해당 "
+"언어의 텍스트를 입력하세요."
 
+#: admin/languages-tab.php:94
+msgid "Edit texts per language"
+msgstr "언어별 텍스트 편집"
+
+#: admin/languages-tab.php:96
+msgid ""
+"Override any banner text for a specific language. Leave a field empty to use"
+" the bundled translation (or the English default). Priority: your override →"
+" bundled translation → default."
+msgstr ""
+"특정 언어의 배너 문구를 재정의합니다. 번들 번역(또는 영어 기본값)을 사용하려면 필드를 비워 두세요. 우선순위: 사용자 재정의 → 번들"
+" 번역 → 기본값."
+
+#: admin/languages-tab.php:147
 msgid ""
 "Tip: cookie/consent wording can have legal implications. Have the legal "
 "parts of any translation reviewed by a person familiar with your "
@@ -884,33 +234,773 @@ msgid ""
 msgstr ""
 "팁: 쿠키/동의 문구는 법적 영향을 미칠 수 있습니다. 번역의 법적 부분은 해당 관할 지역에 정통한 사람이 검토하도록 하세요."
 
+#: admin/languages-tab.php:150
+msgid "Save language settings"
+msgstr "언어 설정 저장"
+
+#: admin/languages-tab.php:189
+msgid "Request a language"
+msgstr "언어 요청"
+
+#: admin/languages-tab.php:191
 msgid ""
-"To view this content from %s, you need to accept the relevant cookies. The "
-"provider may set cookies and collect personal data."
-msgstr "%s의 이 콘텐츠를 보려면 관련 쿠키를 허용해야 합니다. 제공업체가 쿠키를 설정하고 개인정보를 수집할 수 있습니다."
+"Need a language that is not bundled? Request it and we will generate it for "
+"your site. The translation file is stored in your uploads folder (never "
+"overwritten on update) and activated automatically."
+msgstr ""
+"번들에 포함되지 않은 언어가 필요하신가요? 요청해 주시면 사이트용으로 생성해 드립니다. 번역 파일은 업로드 폴더에 저장되며(업데이트 시 "
+"덮어쓰이지 않음) 자동으로 활성화됩니다."
 
-msgid "Today"
-msgstr "오늘"
+#: admin/languages-tab.php:196
+msgid "Already downloaded on demand:"
+msgstr "이미 다운로드됨(필요 시):"
 
-msgid "Too many requests."
-msgstr "요청이 너무 많습니다."
+#: admin/languages-tab.php:212 admin/settings.php:1119
+msgid "Language"
+msgstr "언어"
 
-msgid "Tools"
-msgstr "도구"
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/languages-tab.php:223
+#, php-format
+msgid ""
+"Sends only the plugin name, version and language code to the Lynbro portal. "
+"See our %s."
+msgstr "플러그인 이름, 버전, 언어 코드만 Lynbro 포털로 전송합니다. 자세한 내용은 %s를 참조하세요."
 
+#: admin/languages-tab.php:231
+msgid "Request this language"
+msgstr "이 언어 요청하기"
+
+#: admin/network-page.php:20 admin/network-page.php:282 admin/settings.php:251
+#: admin/settings.php:1118
+msgid "Categories"
+msgstr "카테고리"
+
+#: admin/network-page.php:20
+msgid "The ones set on the site"
+msgstr "사이트에서 설정한 항목"
+
+#: admin/network-page.php:20 admin/settings.php:757
+msgid "Only what the site really uses (no banner when nothing needs consent)"
+msgstr "사이트에서 실제로 사용하는 항목만 표시 (동의가 필요한 항목이 없으면 배너를 표시하지 않음)"
+
+#: admin/network-page.php:21 admin/settings.php:769
+msgid "Texts"
+msgstr "문구"
+
+#: admin/network-page.php:21
+msgid "Plugin default or the site's own"
+msgstr "플러그인 기본값 또는 사이트 자체 설정"
+
+#: admin/network-page.php:21 admin/settings.php:773
+msgid "Short texts that name only what the site uses"
+msgstr "사이트에서 사용하는 항목만 표시하는 짧은 문구"
+
+#: admin/network-page.php:22 admin/settings.php:344
+msgid "Consent mode"
+msgstr "동의 모드"
+
+#: admin/network-page.php:23 admin/settings.php:455 admin/settings.php:639
+msgid "Position"
+msgstr "위치"
+
+#: admin/network-page.php:23 admin/settings.php:460
+msgid "Bottom bar"
+msgstr "하단 바"
+
+#: admin/network-page.php:23
+msgid "Box in a corner"
+msgstr "모서리 상자"
+
+#: admin/network-page.php:23
+msgid "Centered dialog"
+msgstr "가운데 대화상자"
+
+#: admin/network-page.php:23 admin/settings.php:461
 msgid "Top bar"
 msgstr "상단 바"
 
-msgid "Top left"
-msgstr "왼쪽 상단"
+#: admin/network-page.php:24
+msgid "Colour scheme"
+msgstr "색상 테마"
 
+#: admin/network-page.php:24
+msgid "Like the site (theme colours)"
+msgstr "사이트와 동일 (테마 색상)"
+
+#: admin/network-page.php:24 admin/settings.php:497
+msgid "Light"
+msgstr "밝음"
+
+#: admin/network-page.php:24 admin/settings.php:498
+msgid "Dark"
+msgstr "다크"
+
+#: admin/network-page.php:24
+msgid "Light or dark, as the visitor's device"
+msgstr "방문자 기기에 따라 라이트 또는 다크 모드"
+
+#: admin/network-page.php:25 admin/settings.php:538
+msgid "Font"
+msgstr "글꼴"
+
+#: admin/network-page.php:25 admin/settings.php:541
+msgid "As the page"
+msgstr "페이지와 동일"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme body font"
+msgstr "테마 본문 글꼴"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme heading font"
+msgstr "테마 제목 글꼴"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "System font"
+msgstr "시스템 글꼴"
+
+#: admin/network-page.php:26
+msgid "Title font"
+msgstr "제목 글꼴"
+
+#: admin/network-page.php:26
+msgid "As the text"
+msgstr "텍스트와 동일"
+
+#: admin/network-page.php:27
+msgid "Edge"
+msgstr "가장자리"
+
+#: admin/network-page.php:27
+msgid "Shadow"
+msgstr "그림자"
+
+#: admin/network-page.php:27
+msgid "Line in the button colour"
+msgstr "버튼 색상의 선"
+
+#: admin/network-page.php:27
+msgid "None"
+msgstr "없음"
+
+#: admin/network-page.php:28
+msgid "Line width (px)"
+msgstr "선 너비(px)"
+
+#: admin/network-page.php:29
+msgid "Background"
+msgstr "배경"
+
+#: admin/network-page.php:30
+msgid "Text"
+msgstr "텍스트"
+
+#: admin/network-page.php:31
+msgid "Allow button"
+msgstr "허용 버튼"
+
+#: admin/network-page.php:32
+msgid "Decline button (keep it like Allow)"
+msgstr "거부 버튼 (허용 버튼과 동일하게 유지)"
+
+#: admin/network-page.php:33 admin/settings.php:583 admin/settings.php:608
+msgid "Button text"
+msgstr "버튼 텍스트"
+
+#: admin/network-page.php:34
+msgid "Background (dark)"
+msgstr "배경 (다크 모드)"
+
+#: admin/network-page.php:35
+msgid "Text (dark)"
+msgstr "텍스트 (다크 모드)"
+
+#: admin/network-page.php:36
+msgid "Allow button (dark)"
+msgstr "허용 버튼 (다크 모드)"
+
+#: admin/network-page.php:37
+msgid "Decline button (dark)"
+msgstr "거부 버튼 (다크 모드)"
+
+#: admin/network-page.php:38
+msgid "Button text (dark)"
+msgstr "버튼 텍스트 (다크 모드)"
+
+#: admin/network-page.php:39
+msgid "Banner corner radius (px, 0 = default)"
+msgstr "배너 모서리 반경 (px, 0 = 기본값)"
+
+#: admin/network-page.php:40
+msgid "Button corner radius (px, -1 = as the banner/theme)"
+msgstr "버튼 모서리 반경 (px, -1 = 배너/테마 설정과 동일)"
+
+#: admin/network-page.php:41
+msgid "Box/dialog width (px, 0 = default)"
+msgstr "상자/대화상자 너비 (px, 0 = 기본값)"
+
+#: admin/network-page.php:42
+msgid "Compact on phones (about a fifth of the screen)"
+msgstr "휴대전화에서는 작게 표시 (화면의 약 5분의 1)"
+
+#: admin/network-page.php:43
+msgid "Floating cookie button"
+msgstr "플로팅 쿠키 버튼"
+
+#: admin/network-page.php:55 admin/network-page.php:56 admin/settings.php:59
+#: admin/settings.php:60 admin/settings.php:263
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "쿠키 동의"
+
+#: admin/network-page.php:93
+msgid "Sorry, you are not allowed to do that."
+msgstr "죄송합니다. 이 작업을 수행할 권한이 없습니다."
+
+#: admin/network-page.php:185 admin/network-page.php:282
+msgid "Set for this site"
+msgstr "이 사이트에 설정"
+
+#: admin/network-page.php:222
+msgid "Cookie Consent — network"
+msgstr "쿠키 동의 — 네트워크"
+
+#. translators: %d: number of sites
+#: admin/network-page.php:225
+#, php-format
+msgid "Saved. %d site changed."
+msgid_plural "Saved. %d sites changed."
+msgstr[0] "저장했습니다. 사이트 %d개가 변경되었습니다."
+
+#: admin/network-page.php:227
+msgid "Every site was checked again."
+msgstr "모든 사이트를 다시 확인했습니다."
+
+#: admin/network-page.php:230
+msgid "Defaults for every site"
+msgstr "모든 사이트의 기본값"
+
+#: admin/network-page.php:230
+msgid "Sites"
+msgstr "사이트"
+
+#: admin/network-page.php:254
+msgid ""
+"Every site uses these values unless it has its own. Saving shows what "
+"changes on each site first."
+msgstr "사이트별 설정이 없는 경우 모든 사이트에 이 값이 적용됩니다. 저장하기 전에 각 사이트의 변경 사항을 확인할 수 있습니다."
+
+#: admin/network-page.php:263
+msgid ""
+"Also make every site use these values (drops what sites set for them on "
+"their own screen)"
+msgstr "모든 사이트에 이 값도 적용 (각 사이트 화면에서 개별 설정한 값 삭제)"
+
+#: admin/network-page.php:264 admin/network-page.php:327
+msgid "Show what changes"
+msgstr "변경 사항 보기"
+
+#: admin/network-page.php:279
+msgid "Check every site again (chat, video and maps, tags)"
+msgstr "모든 사이트 다시 확인 (채팅, 동영상, 지도, 태그)"
+
+#: admin/network-page.php:282 admin/network-page.php:347
+msgid "Site"
+msgstr "사이트"
+
+#: admin/network-page.php:282
+msgid "Banner"
+msgstr "배너"
+
+#: admin/network-page.php:282
+msgid "Found"
+msgstr "발견됨"
+
+#: admin/network-page.php:297
+msgid "yes"
+msgstr "예"
+
+#: admin/network-page.php:297
+msgid "no"
+msgstr "아니요"
+
+#: admin/network-page.php:301
+msgid "Edit"
+msgstr "편집"
+
+#. translators: %s: site address
+#: admin/network-page.php:317
+#, php-format
+msgid "Set for %s"
+msgstr "%s에 설정"
+
+#: admin/network-page.php:318
+msgid "Tick what this site sets itself; the rest follows the network."
+msgstr "이 사이트에서 자체적으로 설정하는 항목을 선택하세요. 나머지는 네트워크 설정을 따릅니다."
+
+#: admin/network-page.php:339
+msgid "Nothing to apply."
+msgstr "적용할 항목이 없습니다."
+
+#: admin/network-page.php:343
+msgid "No site would change."
+msgstr "변경될 사이트가 없습니다."
+
+#. translators: %d: number of sites
+#: admin/network-page.php:346
+#, php-format
+msgid "%d site changes:"
+msgid_plural "%d sites change:"
+msgstr[0] "사이트 %d곳 변경:"
+
+#: admin/network-page.php:347
+msgid "Setting"
+msgstr "설정"
+
+#: admin/network-page.php:347
+msgid "Before"
+msgstr "이전"
+
+#: admin/network-page.php:347
+msgid "After"
+msgstr "이후"
+
+#: admin/network-page.php:360
+msgid "Apply"
+msgstr "적용"
+
+#: admin/network-page.php:361
+msgid "Cancel"
+msgstr "취소"
+
+#: admin/settings.php:104 admin/statistics-tab.php:119
+#: includes/languages.php:290 public/banner.php:702
+msgid "Accept all"
+msgstr "모두 허용"
+
+#: admin/settings.php:105 admin/statistics-tab.php:120
+#: includes/languages.php:294 public/banner.php:693
+msgid "Reject all"
+msgstr "모두 거부"
+
+#: admin/settings.php:106 includes/languages.php:298 public/banner.php:696
+msgid "Manage preferences"
+msgstr "기본 설정 관리"
+
+#. translators: %s: WCAG contrast ratio, e.g. 3.1.
+#: admin/settings.php:108
+#, php-format
+msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
+msgstr "대비가 낮습니다(%s:1). WCAG AA를 충족하려면 최소 4.5:1을 목표로 하세요."
+
+#. translators: %s: WCAG contrast ratio, e.g. 7.4.
+#: admin/settings.php:110
+#, php-format
+msgid "Good contrast (%s:1) — meets WCAG AA."
+msgstr "대비가 좋습니다(%s:1) — WCAG AA를 충족합니다."
+
+#: admin/settings.php:111
+msgid "Banner text on background"
+msgstr "배경 위의 배너 텍스트"
+
+#: admin/settings.php:112
+msgid "Button text on Accept button"
+msgstr "동의 버튼 텍스트"
+
+#: admin/settings.php:113
+msgid "Button text on Reject button"
+msgstr "거부 버튼 텍스트"
+
+#: admin/settings.php:114
+msgid "Colours meet WCAG AA accessibility"
+msgstr "색상이 WCAG AA 접근성 기준을 충족합니다"
+
+#. translators: %s: number of colour pairs that fail the contrast check.
+#: admin/settings.php:116
+#, php-format
+msgid "Some colours have low contrast (%s) — see details."
+msgstr "일부 색상은 대비가 낮습니다(%s) — 세부 정보를 확인하세요."
+
+#: admin/settings.php:117
+msgid "Details"
+msgstr "세부 정보"
+
+#: admin/settings.php:118
+msgid "Hide details"
+msgstr "세부 정보 숨기기"
+
+#: admin/settings.php:119
+msgid ""
+"Apply this design preset? It will overwrite your current Design settings "
+"(you can still review before saving)."
+msgstr "이 디자인 프리셋을 적용하시겠습니까? 현재 디자인 설정을 덮어씁니다(저장하기 전에 검토할 수 있습니다)."
+
+#: admin/settings.php:120
+msgid "Preset applied. Review the preview, then Save Changes to keep it."
+msgstr "프리셋이 적용되었습니다. 미리보기를 검토한 다음 변경 사항 저장을 눌러 유지하세요."
+
+#: admin/settings.php:146
+msgid "Full-width bar at the bottom, light and neutral."
+msgstr "하단에 전체 너비로 표시되는 밝고 중립적인 바입니다."
+
+#: admin/settings.php:162
+msgid "Soft floating card in the bottom-right corner."
+msgstr "오른쪽 하단 모서리에 부드럽게 떠 있는 카드입니다."
+
+#: admin/settings.php:179
+msgid "Centered dialog with a dimmed overlay, dark theme."
+msgstr "어두운 테마, 어둡게 처리된 오버레이가 있는 중앙 대화상자입니다."
+
+#: admin/settings.php:195
+msgid "Slim, square bar pinned to the top of the page."
+msgstr "페이지 상단에 고정되는 얇고 각진 바입니다."
+
+#: admin/settings.php:211
+msgid "Calm, low-contrast palette in a rounded corner box."
+msgstr "모서리가 둥근 상자에 차분한 저대비 팔레트입니다."
+
+#: admin/settings.php:242 includes/competitors.php:203
+#: includes/consent-log.php:406 includes/feedback.php:35
+#: includes/i18n-ondemand.php:90 includes/import-export.php:22
+#: includes/import-export.php:50 includes/languages.php:529
+msgid "You do not have sufficient permissions to access this page."
+msgstr "이 페이지에 접근할 충분한 권한이 없습니다."
+
+#: admin/settings.php:249
+msgid "General"
+msgstr "일반"
+
+#: admin/settings.php:250
+msgid "Design"
+msgstr "디자인"
+
+#: admin/settings.php:252
+msgid "Blocking & Embeds"
+msgstr "차단 및 임베드"
+
+#: admin/settings.php:253
+msgid "Languages"
+msgstr "언어"
+
+#: admin/settings.php:254
+msgid "Consent Mode"
+msgstr "동의 모드"
+
+#: admin/settings.php:255 admin/settings.php:411 includes/options.php:72
+#: includes/presets.php:213
+msgid "Statistics"
+msgstr "통계"
+
+#: admin/settings.php:256
+msgid "Consent Log"
+msgstr "동의 로그"
+
+#: admin/settings.php:257
+msgid "Feedback"
+msgstr "피드백"
+
+#: admin/settings.php:258 includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "도구"
+
+#: admin/settings.php:259
+msgid "About"
+msgstr "정보"
+
+#: admin/settings.php:275
+msgid ""
+"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
+"plugin helps with compliance but does not constitute legal advice."
+msgstr ""
+"GDPR/ePrivacy 및 Google Consent Mode v2 쿠키 배너를 설정하세요. 이 플러그인은 규정 준수를 돕지만 법률 "
+"자문을 제공하지는 않습니다."
+
+#: admin/settings.php:293
+msgid "Live preview (updates as you change Design and General settings):"
+msgstr "실시간 미리보기(디자인 및 일반 설정을 변경하면 업데이트됩니다):"
+
+#: admin/settings.php:295
+msgid "Preview device width"
+msgstr "미리보기 기기 너비"
+
+#: admin/settings.php:296 admin/settings.php:298 admin/statistics-tab.php:67
+msgid "Desktop"
+msgstr "데스크톱"
+
+#: admin/settings.php:300 admin/settings.php:302 admin/statistics-tab.php:68
+msgid "Tablet"
+msgstr "태블릿"
+
+#: admin/settings.php:304 admin/settings.php:306 admin/statistics-tab.php:69
+msgid "Mobile"
+msgstr "모바일"
+
+#: admin/settings.php:330 includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "접근성"
+
+#: admin/settings.php:349
+msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
+msgstr "지역별 자동(EU는 선택 동의, 미국은 선택 거부, 나머지는 선택에 따름)"
+
+#: admin/settings.php:350
+msgid "Opt-in everywhere (GDPR — safest)"
+msgstr "모든 곳에서 옵트인(GDPR — 가장 안전함)"
+
+#: admin/settings.php:351
+msgid "Opt-out everywhere (CCPA style)"
+msgstr "모든 곳에서 옵트아웃(CCPA 방식)"
+
+#: admin/settings.php:352 admin/settings.php:1046
+msgid "Notice only"
+msgstr "알림만"
+
+#: admin/settings.php:359
+msgid ""
+"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
+"the safest opt-in model is used. No external geolocation API is called."
+msgstr ""
+"지역은 CDN/엣지 헤더(예: Cloudflare)를 통해 감지됩니다. 알 수 없는 경우 가장 안전한 옵트인 모델이 사용됩니다. 외부 "
+"위치 정보 API는 호출되지 않습니다."
+
+#: admin/settings.php:363
+msgid "Privacy/Cookie policy URL"
+msgstr "개인정보 처리방침/쿠키 정책 URL"
+
+#: admin/settings.php:372 includes/languages.php:283
+msgid "Banner title"
+msgstr "배너 제목"
+
+#: admin/settings.php:378
+msgid "Leave empty to use the translated default."
+msgstr "번역된 기본값을 사용하려면 비워 두세요."
+
+#: admin/settings.php:382 includes/languages.php:287
+msgid "Banner description"
+msgstr "배너 설명"
+
+#: admin/settings.php:387
+msgid ""
+"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
+"translated default."
+msgstr "기본 HTML 허용: 링크, 굵게, 기울임꼴, 줄바꿈. 번역된 기본값을 사용하려면 비워 두세요."
+
+#: admin/settings.php:391 admin/settings.php:1117
+msgid "Policy version"
+msgstr "정책 버전"
+
+#: admin/settings.php:396
+msgid ""
+"Increase this number whenever your cookie policy changes. Visitors will be "
+"asked to consent again."
+msgstr "쿠키 정책이 변경될 때마다 이 숫자를 늘리세요. 방문자에게 다시 동의를 요청합니다."
+
+#: admin/settings.php:400
+msgid "Exclude pages/posts"
+msgstr "페이지/글 제외"
+
+#: admin/settings.php:406
+msgid ""
+"Comma-separated page/post IDs where the banner should not be shown (e.g. "
+"landing pages)."
+msgstr "배너가 표시되지 않아야 하는 페이지/글 ID를 쉼표로 구분하여 입력하세요(예: 랜딩 페이지)."
+
+#: admin/settings.php:414
+msgid "Anonymous statistics"
+msgstr "익명 통계"
+
+#: admin/settings.php:420
+msgid ""
+"Collect anonymous statistics (how many visitors accept, reject or open "
+"preferences). Fully aggregated and cookieless — no IP address or personal "
+"data is stored. Shown in the Statistics tab."
+msgstr ""
+"익명 통계를 수집합니다(동의, 거부 또는 환경설정을 여는 방문자 수). 완전히 집계되며 쿠키를 사용하지 않습니다 — IP 주소나 "
+"개인정보는 저장되지 않습니다. 통계 탭에 표시됩니다."
+
+#: admin/settings.php:425
+msgid "Benchmark sharing"
+msgstr "벤치마크 공유"
+
+#: admin/settings.php:430
+msgid ""
+"Share anonymous statistics to help improve the plugin — and see how your "
+"accept rate compares to the average. Off by default. Sends only aggregated "
+"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
+"a week."
+msgstr ""
+"익명 통계를 공유해 플러그인 개선에 도움을 주고, 사이트의 수락률이 평균과 비교해 어느 정도인지 확인하세요. 기본적으로 꺼져 있습니다. "
+"집계된 수치와 사이트 도메인만(방문자 IP는 절대 포함되지 않음) Lynbro 포털로 일주일에 한 번 전송합니다."
+
+#: admin/settings.php:442
+msgid "Design presets"
+msgstr "디자인 프리셋"
+
+#: admin/settings.php:443
+msgid ""
+"One-click starting points. Applying a preset fills the Design fields below "
+"and updates the live preview — review it, then Save Changes to keep it."
+msgstr ""
+"한 번의 클릭으로 시작할 수 있는 옵션입니다. 프리셋을 적용하면 아래 디자인 필드가 채워지고 실시간 미리보기가 업데이트됩니다 — 검토한 "
+"다음 변경 사항 저장을 눌러 유지하세요."
+
+#: admin/settings.php:462
+msgid "Floating box (corner)"
+msgstr "플로팅 상자(모서리)"
+
+#: admin/settings.php:463
+msgid "Center modal (with overlay)"
+msgstr "중앙 모달(오버레이 포함)"
+
+#: admin/settings.php:473
+msgid "Box corner"
+msgstr "모서리 박스"
+
+#: admin/settings.php:478 admin/settings.php:644
+msgid "Bottom right"
+msgstr "오른쪽 하단"
+
+#: admin/settings.php:479 admin/settings.php:645
+msgid "Bottom left"
+msgstr "왼쪽 하단"
+
+#: admin/settings.php:480 admin/settings.php:646
 msgid "Top right"
 msgstr "오른쪽 상단"
 
-#. translators: %d: total number of consent records.
-msgid "Total records: %d (showing the 50 most recent)."
-msgstr "총 기록: %d개(최근 50개 표시)."
+#: admin/settings.php:481 admin/settings.php:647
+msgid "Top left"
+msgstr "왼쪽 상단"
 
+#: admin/settings.php:488
+msgid "Used only when Position is \"Floating box\"."
+msgstr "위치가 \"플로팅 박스\"일 때만 사용됩니다."
+
+#: admin/settings.php:492
+msgid "Theme"
+msgstr "테마"
+
+#: admin/settings.php:499
+msgid "Auto (follow visitor’s system)"
+msgstr "자동(방문자의 시스템 따름)"
+
+#: admin/settings.php:500
+msgid ""
+"Like the site (theme colours, font and corners; light and dark from the "
+"theme)"
+msgstr "사이트처럼 (테마 색상, 글꼴 및 모서리; 테마의 밝은 모드와 어두운 모드)"
+
+#: admin/settings.php:507
+msgid ""
+"Auto uses the light colors by default and the dark colors when the visitor’s"
+" device prefers a dark color scheme."
+msgstr "자동 모드는 기본적으로 밝은 색상을 사용하며, 방문자의 기기가 어두운 색상 테마를 선호하면 어두운 색상을 사용합니다."
+
+#: admin/settings.php:511
+msgid "Banner max width (px)"
+msgstr "배너 최대 너비(px)"
+
+#: admin/settings.php:516
+msgid ""
+"Maximum width of the floating box and center modal. Set 0 to use the "
+"default."
+msgstr "플로팅 박스와 중앙 모달의 최대 너비입니다. 기본값을 사용하려면 0으로 설정하세요."
+
+#: admin/settings.php:520
+msgid "Corner radius (px)"
+msgstr "모서리 반경(px)"
+
+#: admin/settings.php:525
+msgid ""
+"Rounding of the banner, box and modal corners. Set 0 to use the default."
+msgstr "배너, 상자, 모달 모서리의 둥근 정도입니다. 0으로 설정하면 기본값을 사용합니다."
+
+#: admin/settings.php:529
+msgid "Button corner radius (px)"
+msgstr "버튼 모서리 반경(px)"
+
+#: admin/settings.php:534
+msgid ""
+"-1 follows the banner (or the theme's buttons with the \"Like the site\" "
+"scheme)."
+msgstr "-1이면 배너 설정을 따릅니다(‘사이트 스타일 따르기’ 구성에서는 테마의 버튼 설정을 따릅니다)."
+
+#: admin/settings.php:548
+msgid "Phones"
+msgstr "휴대전화"
+
+#: admin/settings.php:552
+msgid "Compact: about a fifth of the screen, Decline and Allow side by side"
+msgstr "컴팩트: 화면의 약 5분의 1 크기, 거부와 허용 버튼을 나란히 표시"
+
+#: admin/settings.php:556
+msgid "Edge offset (px)"
+msgstr "가장자리 오프셋(px)"
+
+#: admin/settings.php:561
+msgid "Gap from the screen edges for the floating box layout."
+msgstr "플로팅 상자 레이아웃에서 화면 가장자리와의 간격입니다."
+
+#: admin/settings.php:565
+msgid "Stacking (z-index base)"
+msgstr "쌓임 순서(z-index 기준값)"
+
+#: admin/settings.php:570
+msgid ""
+"Base z-index for the banner, overlay, modal and floating button. Increase it"
+" if another element covers the banner; lower it if the banner covers "
+"something it should not."
+msgstr ""
+"배너, 오버레이, 모달 및 플로팅 버튼의 기본 z-index입니다. 다른 요소가 배너를 가리면 값을 높이고, 배너가 가려서는 안 되는 "
+"요소를 가리면 값을 낮추세요."
+
+#: admin/settings.php:575
+msgid "Light colors"
+msgstr "밝은 색상"
+
+#: admin/settings.php:579 admin/settings.php:604
+msgid "Banner background"
+msgstr "배너 배경"
+
+#: admin/settings.php:580 admin/settings.php:605
+msgid "Text color"
+msgstr "텍스트 색상"
+
+#: admin/settings.php:581 admin/settings.php:606 includes/languages.php:291
+msgid "Accept button"
+msgstr "허용 버튼"
+
+#: admin/settings.php:582 admin/settings.php:607 includes/languages.php:295
+msgid "Reject button"
+msgstr "거부 버튼"
+
+#: admin/settings.php:600
+msgid "Dark colors"
+msgstr "어두운 색상"
+
+#: admin/settings.php:625
+msgid "Floating settings button"
+msgstr "플로팅 설정 버튼"
+
+#: admin/settings.php:626
+msgid ""
+"A small icon-only button that lets visitors reopen the cookie settings after"
+" they have made a choice. It is automatically hidden while the banner or "
+"preferences dialog is open."
+msgstr ""
+"방문자가 선택을 마친 후 쿠키 설정을 다시 열 수 있게 해주는 작은 아이콘 전용 버튼입니다. 배너 또는 환경설정 대화상자가 열려 있는 "
+"동안에는 자동으로 숨겨집니다."
+
+#: admin/settings.php:629
+msgid "Visibility"
+msgstr "표시 여부"
+
+#: admin/settings.php:633
+msgid "Show floating settings button on the site"
+msgstr "사이트에 플로팅 설정 버튼 표시"
+
+#: admin/settings.php:635
 msgid ""
 "Unchecking this hides the floating button completely — visitors will not see"
 " a way to reopen their cookie settings (unless you add the "
@@ -919,644 +1009,151 @@ msgstr ""
 "이 옵션의 선택을 해제하면 플로팅 버튼이 완전히 숨겨집니다 — 방문자는 쿠키 설정을 다시 열 방법을 볼 수 없습니다(어딘가에 "
 "[lynbro_cookie_settings] 쇼트코드를 추가하지 않는 한)."
 
-msgid "Updates"
-msgstr "업데이트"
+#: admin/settings.php:657
+msgid "Shape"
+msgstr "모양"
 
+#: admin/settings.php:662
+msgid "Round"
+msgstr "둥글게"
+
+#: admin/settings.php:663
+msgid "Rounded"
+msgstr "둥근 모서리"
+
+#: admin/settings.php:664
+msgid "Square"
+msgstr "정사각형"
+
+#: admin/settings.php:674
+msgid "Size (px)"
+msgstr "크기(px)"
+
+#: admin/settings.php:679
+msgid "Width and height of the button (24–96). Default is 40."
+msgstr "버튼의 너비와 높이(24–96). 기본값은 40입니다."
+
+#: admin/settings.php:683
+msgid "Offset from corner (px)"
+msgstr "모서리에서의 오프셋(px)"
+
+#: admin/settings.php:685
+msgid "Horizontal"
+msgstr "가로"
+
+#: admin/settings.php:689
+msgid "Vertical"
+msgstr "세로"
+
+#: admin/settings.php:696
+msgid "Background color"
+msgstr "배경색"
+
+#: admin/settings.php:703
+msgid "Leave empty to use the Accept button color."
+msgstr "수락 버튼 색상을 사용하려면 비워 두세요."
+
+#: admin/settings.php:707
+msgid "Icon color"
+msgstr "아이콘 색상"
+
+#: admin/settings.php:714
+msgid "Leave empty to use the Button text color."
+msgstr "버튼 텍스트 색상을 사용하려면 비워 두세요."
+
+#: admin/settings.php:718
+msgid "Opacity"
+msgstr "불투명도"
+
+#: admin/settings.php:723
 msgid ""
-"Updates are delivered automatically through WordPress.org — there is no "
-"custom updater and the free version never phones home."
-msgstr ""
-"업데이트는 WordPress.org를 통해 자동으로 제공됩니다. 별도의 맞춤 업데이트 기능은 없으며, 무료 버전은 외부 서버로 정보를 "
-"전송하지 않습니다."
+"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
+"focus. Default is 0.55."
+msgstr "평상시 투명도(0.2–1.0). 버튼은 마우스를 올리거나 포커스될 때 완전히 불투명해집니다. 기본값은 0.55입니다."
 
+#: admin/settings.php:727
+msgid "Accessible label"
+msgstr "접근성 레이블"
+
+#: admin/settings.php:733
 msgid ""
 "Used as the tooltip and screen-reader label. Leave empty for the translated "
 "default."
 msgstr "툴팁 및 스크린 리더 레이블로 사용됩니다. 번역된 기본값을 사용하려면 비워 두세요."
 
-msgid "Used only when Position is \"Floating box\"."
-msgstr "위치가 \"플로팅 박스\"일 때만 사용됩니다."
+#: admin/settings.php:737
+msgid "Icon"
+msgstr "아이콘"
 
+#: admin/settings.php:741
 msgid ""
-"Used to track visitors across websites to display relevant advertising and "
-"measure campaign effectiveness."
-msgstr "관련 광고를 표시하고 캠페인 효과를 측정하기 위해 여러 웹사이트에서 방문자를 추적하는 데 사용됩니다."
+"Show the cookie icon (recommended). When off, the accessible label is shown "
+"as a small text button instead."
+msgstr "쿠키 아이콘을 표시합니다(권장). 끄면 대신 접근성 레이블이 작은 텍스트 버튼으로 표시됩니다."
 
-msgid "Version & updates"
-msgstr "버전 및 업데이트"
-
-msgid "Vertical"
-msgstr "세로"
-
-msgid "View changelog"
-msgstr "변경 기록 보기"
-
-msgid "Visibility"
-msgstr "표시 여부"
-
-msgid "Visit Lynbro"
-msgstr "Lynbro 방문"
-
-msgid "WP Consent API"
-msgstr "WP Consent API"
-
+#: admin/settings.php:750
 msgid ""
-"We detected a Global Privacy Control signal and automatically opted you out "
-"of non-essential cookies."
-msgstr "Global Privacy Control 신호가 감지되어 필수가 아닌 쿠키를 자동으로 거부했습니다."
+"Necessary cookies are always active and cannot be disabled. Choose which "
+"optional categories visitors can control."
+msgstr "필수 쿠키는 항상 활성화되며 비활성화할 수 없습니다. 방문자가 제어할 수 있는 선택적 카테고리를 선택하세요."
 
+#: admin/settings.php:753
+msgid "Which categories"
+msgstr "적용할 카테고리"
+
+#: admin/settings.php:756
+msgid "The ones ticked below"
+msgstr "아래에서 선택한 항목"
+
+#: admin/settings.php:765
+msgid "Found on this site:"
+msgstr "이 사이트에서 발견됨:"
+
+#: admin/settings.php:765
+msgid "nothing that needs consent"
+msgstr "동의가 필요한 항목 없음"
+
+#: admin/settings.php:772
+msgid "Plugin default or your own"
+msgstr "플러그인 기본값 또는 직접 설정"
+
+#: admin/settings.php:784 includes/languages.php:318 public/banner.php:682
+msgid "Always on"
+msgstr "항상 켜짐"
+
+#: admin/settings.php:792
+msgid "Enable this category"
+msgstr "이 카테고리 활성화"
+
+#: admin/settings.php:806
+msgid "Automatic tracker blocking"
+msgstr "추적기 자동 차단"
+
+#: admin/settings.php:810
 msgid ""
-"We use cookies to enhance your browsing experience, serve personalized "
-"content and analyze our traffic. You can accept all cookies, reject non-"
-"essential ones, or manage your preferences."
+"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
+"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
 msgstr ""
-"저희는 쿠키를 사용하여 탐색 경험을 개선하고, 맞춤형 콘텐츠를 제공하며, 트래픽을 분석합니다. 모든 쿠키를 허용하거나, 필수가 아닌 "
-"쿠키를 거부하거나, 기본 설정을 관리할 수 있습니다."
+"해당 카테고리가 허용될 때까지 알려진 타사 추적기(Google Analytics, GTM, Meta Pixel, Hotjar, "
+"Clarity 등)를 자동으로 차단합니다."
 
-msgid "We value your privacy"
-msgstr "개인정보를 소중히 여깁니다"
-
-msgid "Width and height of the button (24–96). Default is 40."
-msgstr "버튼의 너비와 높이(24–96). 기본값은 40입니다."
-
-msgid "Windows"
-msgstr "Windows"
-
-msgid "Write a review"
-msgstr "리뷰 작성"
-
-msgid "Yesterday"
-msgstr "어제"
-
-msgid "You can still block your own scripts manually:"
-msgstr "자체 스크립트는 여전히 수동으로 차단할 수 있습니다:"
-
-msgid "You do not have sufficient permissions to access this page."
-msgstr "이 페이지에 접근할 충분한 권한이 없습니다."
-
-#. translators: 1: this site's accept rate, 2: the average accept rate across
-#. opted-in sites.
+#: admin/settings.php:812
 msgid ""
-"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
-" sites is %2$s%%."
-msgstr "지난 7일 동안의 허용률은 %1$s%%입니다. 참여한 사이트의 평균은 %2$s%%입니다."
-
-msgid "Your consent banner is live"
-msgstr "동의 배너가 활성화되어 있습니다"
-
-msgid "Your email (optional)"
-msgstr "이메일 주소(선택 사항)"
-
-#. translators: %s: link to the portal privacy/terms page.
-msgid ""
-"Your message, the plugin version and your site domain are sent to the Lynbro"
-" portal. See our %s."
-msgstr "메시지, 플러그인 버전 및 사이트 도메인이 Lynbro 포털로 전송됩니다. %s에서 자세한 내용을 확인하세요."
-
-msgid "\"Read more\" link"
-msgstr "\"자세히 보기\" 링크"
-
-msgid "iOS"
-msgstr "iOS"
-
-msgid "macOS"
-msgstr "macOS"
-
-msgid "site language"
-msgstr "사이트 언어"
-
-msgid ""
-"Preparing your language… This can take about a minute the first time. It "
-"will be added automatically — you can keep working."
-msgstr "언어를 준비하고 있습니다… 처음에는 약 1분 정도 걸릴 수 있습니다. 자동으로 추가되므로 계속 작업하셔도 됩니다."
-
-#. %s: comma-separated list of language names.
-msgid "Language ready and activated: %s"
-msgstr "언어가 준비되어 활성화되었습니다: %s"
-
-#. %s: comma-separated list of language names.
-msgid "Could not prepare: %s. Please try again later."
-msgstr "준비하지 못했습니다: %s. 나중에 다시 시도해 주세요."
-
-msgid "Accessibility"
-msgstr "접근성"
-
-msgid ""
-"Apply this design preset? It will overwrite your current Design settings "
-"(you can still review before saving)."
-msgstr "이 디자인 프리셋을 적용하시겠습니까? 현재 디자인 설정을 덮어씁니다(저장하기 전에 검토할 수 있습니다)."
-
-msgid "Calm, low-contrast palette in a rounded corner box."
-msgstr "모서리가 둥근 상자에 차분한 저대비 팔레트입니다."
-
-msgid "Centered dialog with a dimmed overlay, dark theme."
-msgstr "어두운 테마, 어둡게 처리된 오버레이가 있는 중앙 대화상자입니다."
-
-msgid "Colours meet WCAG AA accessibility"
-msgstr "색상이 WCAG AA 접근성 기준을 충족합니다"
-
-msgid "Design presets"
-msgstr "디자인 프리셋"
-
-msgid "Details"
-msgstr "세부 정보"
-
-msgid "Full-width bar at the bottom, light and neutral."
-msgstr "하단에 전체 너비로 표시되는 밝고 중립적인 바입니다."
-
-msgid "Hide details"
-msgstr "세부 정보 숨기기"
-
-msgid ""
-"One-click starting points. Applying a preset fills the Design fields below "
-"and updates the live preview — review it, then Save Changes to keep it."
-msgstr ""
-"한 번의 클릭으로 시작할 수 있는 옵션입니다. 프리셋을 적용하면 아래 디자인 필드가 채워지고 실시간 미리보기가 업데이트됩니다 — 검토한 "
-"다음 변경 사항 저장을 눌러 유지하세요."
-
-msgid "Preset applied. Review the preview, then Save Changes to keep it."
-msgstr "프리셋이 적용되었습니다. 미리보기를 검토한 다음 변경 사항 저장을 눌러 유지하세요."
-
-msgid "Preview device width"
-msgstr "미리보기 기기 너비"
-
-msgid "Slim, square bar pinned to the top of the page."
-msgstr "페이지 상단에 고정되는 얇고 각진 바입니다."
-
-msgid "Soft floating card in the bottom-right corner."
-msgstr "오른쪽 하단 모서리에 부드럽게 떠 있는 카드입니다."
-
-msgid "Some colours have low contrast (%s) — see details."
-msgstr "일부 색상은 대비가 낮습니다(%s) — 세부 정보를 확인하세요."
-
-msgid "\"Always on\" badge on necessary cookies"
-msgstr "필수 쿠키에 \"항상 활성화\" 배지 표시"
-
-msgid "Our plugins"
-msgstr "우리 플러그인"
-
-msgid "Insufficient permissions."
-msgstr "권한이 부족합니다."
-
-msgid "Lynbro plugins"
-msgstr "Lynbro 플러그인"
-
-msgid ""
-"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
-" credits, your data stays on your site."
-msgstr ""
-"관대한 개인정보 보호 중심의 워드프레스 플러그인 — 덴마크에서 제작. 무료 코어, 크레딧 없음, 데이터는 사이트에만 저장됩니다."
-
-msgid "More from Lynbro"
-msgstr "Lynbro의 더 많은 플러그인"
-
-msgid ""
-"The rest of the suite. What is already on this site is marked; nothing "
-"installs without you asking for it."
-msgstr "나머지 제품군입니다. 이미 설치된 것은 표시되며, 직접 요청하지 않으면 아무것도 설치되지 않습니다."
-
-msgid "Active"
-msgstr "활성화됨"
-
-msgid "Installed"
-msgstr "설치됨"
-
-msgid "On WordPress.org"
-msgstr "WordPress.org에서"
-
-msgid "Coming soon"
-msgstr "곧 출시"
-
-msgid "Activate"
-msgstr "활성화"
-
-msgid "Install now"
-msgstr "지금 설치"
-
-msgid "View on WordPress.org"
-msgstr "WordPress.org에서 보기"
-
-msgid "Learn more"
-msgstr "자세히 알아보기"
-
-msgid "About Lynbro"
-msgstr "Lynbro 소개"
-
-msgid ""
-"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
-"free cores — no credits, no paywalls on the essentials, your data on your "
-"own site. Made in Denmark."
-msgstr ""
-"Lynbro는 진정한 무료, 개인정보 보호 중심의 워드프레스 플러그인을 제공합니다 — 무료 코어, 크레딧 없음, 필수 기능에 페이월 "
-"없음, 데이터는 사이트에만 저장. 덴마크 제작."
-
-msgid "Suggest a feature or report a bug"
-msgstr "기능 제안 또는 버그 신고"
-
-msgid ""
-"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
-"nothing is sent from your site."
-msgstr "피드백은 plugins.lynbro.dk의 공개 로드맵을 새 탭에서 엽니다 — 사이트에서 아무것도 전송되지 않습니다."
-
-msgid ""
-"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
-" this site)."
-msgstr "공유 Lynbro 컴포넌트 v%1$s, %2$s 제공 (%3$d개 버전 중 최신)."
-
-msgid "Is %s doing its job?"
-msgstr "%s이(가) 제대로 작동하나요?"
-
-msgid ""
-"You have used it for a couple of weeks now. If it works for you, a short "
-"review on WordPress.org helps other site owners find it — honest ones, "
-"critical ones included."
-msgstr ""
-"몇 주간 사용하셨네요. 잘 작동한다면 WordPress.org에 짧은 후기가 다른 사이트 운영자에게 도움이 됩니다 — 솔직한 비판도 "
-"환영합니다."
-
-msgid ""
-"You have used it for a couple of weeks now. If it works for you — or if "
-"something is missing — tell us on our public roadmap. That is how we decide "
-"what to build next."
-msgstr ""
-"몇 주간 사용하셨네요. 잘 작동하거나 부족한 점이 있다면 공개 로드맵에 의견을 남겨주세요. 그 의견으로 다음 개발 방향을 정합니다."
-
-msgid "(opens in a new tab)"
-msgstr "(새 탭에서 열림)"
-
-msgid "Share feedback"
-msgstr "피드백 보내기"
-
-msgid "Maybe later"
-msgstr "나중에"
-
-msgid "Don't ask again"
-msgstr "다시 묻지 않기"
-
-msgid "Something not working? Ask for help"
-msgstr "문제가 있나요? 도움 요청하기"
-
-msgid "WooCommerce is active"
-msgstr "WooCommerce가 활성화됨"
-
-msgid "a form plugin is active"
-msgstr "폼 플러그인이 활성화됨"
-
-msgid "the site is set up for Denmark"
-msgstr "사이트가 덴마크로 설정됨"
-
-msgid "comments are open"
-msgstr "댓글이 열려 있음"
-
-msgid "tracking tags are active"
-msgstr "추적 태그가 활성화됨"
-
-msgid "visitors can create accounts"
-msgstr "방문자가 계정 생성 가능"
-
-msgid "Suggested because %l."
-msgstr "%l 때문에 추천됨."
-
-msgid "Suggested for this site"
-msgstr "이 사이트에 추천"
-
-msgid "Hide suggestions"
-msgstr "추천 숨기기"
-
-msgid ""
-"Other Lynbro plugins that fit what this site uses. Nothing is installed "
-"unless you click."
-msgstr "이 사이트에 맞는 다른 Lynbro 플러그인입니다. 클릭하지 않으면 설치되지 않습니다."
-
-msgid "All Lynbro plugins"
-msgstr "모든 Lynbro 플러그인"
-
-msgid ""
-"Picked from what this site already uses — read on this site, nothing is sent"
-" anywhere."
-msgstr "이 사이트에서 이미 사용하는 것에서 선택됨 — 사이트에서만 읽으며, 외부로 전송되지 않습니다."
-
-msgid ""
-"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
-"defaults. 100% local — nothing leaves your site."
-msgstr ""
-"이 플러그인의 설정을 JSON 백업으로 내보내거나 기본값으로 재설정하세요. 100% 로컬 — 사이트 밖으로 데이터가 전송되지 않습니다."
-
-msgid "Reset all settings to defaults?"
-msgstr "모든 설정을 기본값으로 재설정하시겠습니까?"
-
-msgid "Reset to defaults"
-msgstr "기본값으로 재설정"
-
-msgid "Lynbro Cookie Consent"
-msgstr "Lynbro 쿠키 동의"
-
-msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
-msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
-
-msgid ""
-"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
-" and Google Consent Mode v2 ready, with no pageview limits."
-msgstr ""
-"무료, 다국어 지원, 완전한 설정 가능 쿠키 동의 배너 — GDPR/ePrivacy 및 Google Consent Mode v2 지원, "
-"페이지뷰 제한 없음."
-
-msgid "Lynbro"
-msgstr "Lynbro"
-
-msgid "https://lynbro.dk"
-msgstr "https://lynbro.dk"
-
-msgid "Image Optimizer"
-msgstr "이미지 최적화"
-
-msgid ""
-"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
-"all on your own server."
-msgstr "WebP 및 AVIF로 변환하고, 큰 이미지는 자동으로 크기 조정하며, 서버에서 직접 지연 로딩합니다."
-
-msgid "AI Studio"
-msgstr "AI 스튜디오"
-
-msgid ""
-"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
-" credits in between."
-msgstr "자신의 OpenAI 키로 AI를 활용해 게시글을 작성하고 그림을 그립니다 — 중간 수수료 없이 실비로 이용하세요."
-
-msgid "Analytics"
-msgstr "분석"
-
-msgid ""
-"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
-"your database."
-msgstr "퍼널 기능이 포함된 자체 호스팅, 쿠키 없는 분석. 방문자 데이터는 데이터베이스를 벗어나지 않습니다."
-
-msgid "Tags"
-msgstr "태그"
-
-msgid ""
-"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
-"waits for consent."
-msgstr "GA4, 태그 관리자, Google Ads, Meta 픽셀 등 코딩 없이 — 각 태그는 동의 후 실행됩니다."
-
-msgid "Forms"
-msgstr "폼"
-
-msgid ""
-"Forms with entries saved for free and no cap, conditional logic checked "
-"server-side, and signed webhooks."
-msgstr "입력값 저장 무료, 무제한. 조건부 논리는 서버에서 검증, 서명된 웹훅 지원."
-
-msgid "Verify"
-msgstr "검증"
-
-msgid ""
-"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
-" one-time code by e-mail or SMS."
-msgstr "오타가 있는 이메일 도메인과 잘못된 전화번호를 잡아내고, 이메일 또는 SMS로 일회용 코드로 확인합니다."
-
-msgid "Cache"
-msgstr "캐시"
-
-msgid ""
-"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
-"every purge verified against the cache itself."
-msgstr "nginx FastCGI 캐시와 Redis 오브젝트 캐시를 신뢰성 있게 비우고, 모든 삭제는 캐시에서 직접 검증됩니다."
-
-msgid "Translate"
-msgstr "번역"
-
-msgid ""
-"Run your site in several languages, with machine translation on your own "
-"OpenAI key — nothing metered, nothing sold by the word."
-msgstr "여러 언어로 사이트 운영, 자신의 OpenAI 키로 기계 번역 — 단어당 과금이나 제한 없음."
-
-msgid "Shield"
-msgstr "보호"
-
-msgid ""
-"Security headers, HTTPS with HSTS, a small firewall against injection probes"
-" and the hardening switches every site needs."
-msgstr "보안 헤더, HSTS 포함 HTTPS, 인젝션 탐지용 소형 방화벽과 필수 보안 스위치 제공."
-
-msgid "Anti-Spam"
-msgstr "스팸 방지"
-
-msgid ""
-"Spam checks that run on your own server. No account, no subscription, every "
-"block says why — and a held message is never lost."
-msgstr "스팸 검사는 자체 서버에서 실행. 계정, 구독 불필요, 차단 사유 표시 — 보류 메시지는 절대 유실되지 않습니다."
-
-msgid "Login Guard"
-msgstr "로그인 가드"
-
-msgid ""
-"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
-" three ways back in."
-msgstr "wp-login.php 이동, 로그인 실패 제한, 앱 기반 2단계 인증 — 복구 방법 3가지 제공."
-
-msgid ""
-"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
-" button and 35 languages."
-msgstr "GDPR 및 ePrivacy 배너, Consent Mode v2, 동등하게 눈에 띄는 거부 버튼, 35개 언어 지원."
-
-msgid "Activity Log"
-msgstr "활동 로그"
-
-msgid ""
-"Who did what, when and from where — written down on your own server, "
-"searchable, exportable, and deleted on your schedule."
-msgstr "누가 언제 어디서 무엇을 했는지 — 서버에 기록, 검색 및 내보내기 가능, 예약 삭제 지원."
-
-msgid "Data Retention"
-msgstr "데이터 보관 기간"
-
-msgid ""
-"Find where personal data actually sits in your database, then delete it on a"
-" schedule — with a dry run before every deletion."
-msgstr "개인정보가 실제로 저장된 위치를 찾아 예약 삭제 — 삭제 전 미리보기 제공."
-
-msgid ""
-"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
-"overlay, no page limit."
-msgstr ""
-"모든 페이지를 WCAG 2.2 AA 기준으로 검사하고, 안전하게 수정 가능한 부분만 자동 수정. 오버레이나 페이지 제한 없음."
-
-msgid "SEO"
-msgstr "SEO"
-
-msgid ""
-"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
-"phones home."
-msgstr "가벼운 SEO, 무료 LocalBusiness 스키마, 사이트맵, 소셜 카드 제공. 외부 전송 없음."
-
-msgid "SMTP Mailer"
-msgstr "SMTP 메일러"
-
-msgid ""
-"WordPress email through your own SMTP server — with an email log, resend, a "
-"backup connection and failure alerts."
-msgstr "자체 SMTP 서버를 통한 워드프레스 이메일 — 이메일 로그, 재전송, 백업 연결, 실패 알림 포함."
-
-msgid "Social Feed"
-msgstr "소셜 피드"
-
-msgid ""
-"An Instagram feed on your site without a Meta token stored in WordPress."
-msgstr "WordPress에 Meta 토큰 저장 없이 사이트에 인스타그램 피드 표시."
-
-msgid "Reviews Cache"
-msgstr "리뷰 캐시"
-
-msgid "Show your Google reviews without putting an API key in WordPress."
-msgstr "API 키를 WordPress에 저장하지 않고 Google 리뷰 표시."
-
-msgid "Links"
-msgstr "링크"
-
-msgid ""
-"Find broken links and manage redirects on your own server, with the reason "
-"for every verdict."
-msgstr "서버에서 직접 끊어진 링크를 찾고 리디렉션 관리, 모든 판정 사유 제공."
-
-msgid "Danadresse Autofill"
-msgstr "Danadresse 자동완성"
-
-msgid ""
-"Danish address autocomplete and validation for WooCommerce, WPForms, "
-"Gravity, Fluent, Formidable and EDD."
-msgstr ""
-"WooCommerce, WPForms, Gravity, Fluent, Formidable, EDD용 덴마크 주소 자동완성 및 검증."
-
-msgid "Soge Lookup"
-msgstr "Soge 조회"
-
-msgid ""
-"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
-"number."
-msgstr "덴마크 차량(DMR) 및 기업(CVR)을 번호판, VIN 또는 CVR 번호로 조회하세요."
-
-msgid "CVR Checkout"
-msgstr "CVR 결제"
-
-msgid ""
-"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
-" validation and an EAN/GLN field."
-msgstr ""
-"WooCommerce용 덴마크 B2B 결제: CVR 기업 자동 입력, CVR/EU-VAT(VIES) 검증 및 EAN/GLN 필드 제공."
-
-msgid "Danish Shipping"
-msgstr "덴마크 배송"
-
-msgid ""
-"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
-"checkout, plus clean shipping methods."
-msgstr "WooCommerce 결제 시 PostNord 및 GLS Denmark의 무료 픽업 포인트 선택, 간편한 배송 방법 제공."
-
-msgid "API Auth"
-msgstr "API 인증"
-
-msgid ""
-"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
-"and a journal of refusals."
-msgstr "실제로 취소할 수 있는 REST API용 JSON Web Token, 범위 및 거부 이력 포함."
-
-msgid ""
-"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
-"categories can be brought over. The banner texts here start from Lynbro's "
-"own, translated defaults."
-msgstr ""
-"Cookiebot은 배너 문구를 Cookiebot 계정에 저장하므로 카테고리만 가져올 수 있습니다. 여기의 배너 문구는 Lynbro의 "
-"기본 번역 문구를 사용합니다."
-
-msgid ""
-"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
-"categories map to Preferences, Statistics and Marketing; set your texts on "
-"the Languages tab."
-msgstr ""
-"Borlabs Cookie는 자체 형식으로 설정을 저장하며, 해당 설정은 읽을 수 없습니다. 카테고리는 환경설정, 통계, 마케팅에 "
-"대응합니다. 문구는 언어 탭에서 설정하세요."
-
-msgid "%s is active, so Lynbro Cookie Consent stays silent."
-msgstr "%s이(가) 활성화되어 있어 Lynbro Cookie Consent는 표시되지 않습니다."
-
-msgid ""
-"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
-"keeps no consent records while the other plugin is active."
-msgstr ""
-"방문자에게는 배너가 하나만 표시됩니다. 다른 플러그인이 활성화된 동안에는 저희 배너가 표시되지 않고, 스크립트를 차단하거나 동의 기록을 "
-"저장하지 않습니다."
-
-msgid "See what can be brought over"
-msgstr "가져올 수 있는 항목 보기"
-
-msgid "Banner texts in: %s"
-msgstr "배너 문구 위치: %s"
-
-msgid "Categories: %s"
-msgstr "카테고리: %s"
-
-msgid "Policy link: %s"
-msgstr "정책 링크: %s"
-
-msgid "Bring over the texts and categories from %s"
-msgstr "%s의 문구와 카테고리 가져오기"
-
-msgid ""
-"Nothing of the other plugin is changed. After bringing them over, check the "
-"result here, then deactivate the other plugin: our banner takes over from "
-"that moment."
-msgstr ""
-"다른 플러그인의 설정은 변경되지 않습니다. 가져온 후 여기에서 결과를 확인한 다음 다른 플러그인을 비활성화하세요. 그 시점부터 저희 "
-"배너가 대신 표시됩니다."
-
-msgid "Booking"
-msgstr "예약"
-
-msgid ""
-"Appointment booking for one business on your own server: services, staff, "
-"schedules, reminders and a one-click move from Amelia."
-msgstr ""
-"자체 서버에서 한 사업체의 예약을 관리하세요. 서비스, 직원, 일정, 알림을 제공하며 Amelia에서 클릭 한 번으로 이전할 수 "
-"있습니다."
-
-msgid "Contact Buttons"
-msgstr "연락처 버튼"
-
-msgid ""
-"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
-"load only when a visitor asks."
-msgstr ""
-"WhatsApp, Messenger, 전화, 실시간 채팅을 빠른 버튼 하나로 제공하세요. 방문자가 요청할 때만 채팅 스크립트가 "
-"로드됩니다."
-
-msgid "Site Check"
-msgstr "사이트 점검"
-
-msgid ""
-"A free website check for your visitors: HTTPS, headers, cookies before "
-"consent, accessibility, SPF/DKIM/DMARC — report on screen."
-msgstr ""
-"방문자를 위한 무료 웹사이트 점검: HTTPS, 헤더, 동의 전 쿠키, 접근성, SPF/DKIM/DMARC를 화면에서 보고서로 "
-"확인하세요."
-
-msgid "Newsletter"
-msgstr "뉴스레터"
-
-msgid ""
-"Self-hosted newsletters with safe sending: consent records, a test after the"
-" last edit and approval by typing the exact recipient count."
-msgstr ""
-"안전한 발송을 지원하는 자체 호스팅 뉴스레터: 동의 기록, 마지막 수정 후 테스트, 정확한 수신자 수를 입력하는 승인 절차를 제공합니다."
-
+"This complements manual script marking. All detection is local; no external "
+"request is made."
+msgstr "이 기능은 수동 스크립트 표시를 보완합니다. 모든 감지는 로컬에서 이루어지며, 외부 요청은 발생하지 않습니다."
+
+#: admin/settings.php:816
 msgid "Emoji images from WordPress.org"
 msgstr "WordPress.org의 이모지 이미지"
 
+#: admin/settings.php:820
 msgid ""
 "Do not load emoji images from WordPress.org; visitors see emoji in their own"
 " device font."
 msgstr "WordPress.org에서 이모지 이미지를 불러오지 않습니다. 방문자는 기기의 글꼴로 이모지를 표시합니다."
 
+#: admin/settings.php:822
 msgid ""
 "WordPress swaps emoji for images hosted on WordPress.org in browsers without"
 " an emoji font, which sends the visitor's IP address to WordPress.org before"
@@ -1566,47 +1163,63 @@ msgstr ""
 "전에 방문자의 IP 주소가 WordPress.org로 전송됩니다. 기본적으로 활성화되어 있으며, 관리자와 편집기에는 영향을 주지 "
 "않습니다."
 
-msgid "Remember the choice for (days)"
-msgstr "선택 사항을 기억할 기간(일)"
+#: admin/settings.php:826
+msgid "Embed placeholders"
+msgstr "임베드 자리 표시자"
 
+#: admin/settings.php:830
 msgid ""
-"Accepting and rejecting are both remembered this long; after that the banner"
-" asks again. 1 to 365 days, 365 by default."
+"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
+"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
+"\"allow\" button."
 msgstr ""
-"수락 및 거부 선택은 모두 이 기간 동안 기억되며, 기간이 지나면 배너가 다시 표시됩니다. 1~365일, 기본값은 365일입니다."
+"동의할 때까지 임베드 콘텐츠(YouTube, Vimeo, Google Maps, 소셜 임베드, reCAPTCHA 등)를 차단하고, "
+"'허용' 버튼이 있는 깔끔한 플레이스홀더를 표시합니다."
 
+#: admin/settings.php:835
+msgid "Embed consent category"
+msgstr "임베드 동의 카테고리"
+
+#: admin/settings.php:847
 msgid ""
-"The banner speaks the language of the page. When the page language is not "
-"one of the offered languages, show the banner in the visitor’s browser "
-"language instead."
+"Embeds are unblocked when the visitor grants this category (or clicks "
+"\"allow\" on the placeholder)."
+msgstr "방문자가 이 카테고리에 동의하거나 자리 표시자에서 \"허용\"을 클릭하면 임베드가 차단 해제됩니다."
+
+#: admin/settings.php:852
+msgid "You can still block your own scripts manually:"
+msgstr "자체 스크립트는 여전히 수동으로 차단할 수 있습니다:"
+
+#: admin/settings.php:861
+msgid "Google Consent Mode v2"
+msgstr "Google Consent Mode v2"
+
+#: admin/settings.php:865
+msgid "Enable Google Consent Mode v2 signals"
+msgstr "Google Consent Mode v2 신호 활성화"
+
+#: admin/settings.php:868
+msgid ""
+"Sets all consent signals to \"denied\" by default before consent, then "
+"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
+"ad_user_data, ad_personalization, functionality_storage, "
+"personalization_storage, security_storage)."
 msgstr ""
-"배너는 페이지의 언어를 따릅니다. 페이지 언어가 제공된 언어 중 하나가 아닌 경우, 대신 방문자의 브라우저 언어로 배너를 표시합니다."
+"동의 전에는 모든 동의 신호를 기본적으로 \"denied\"로 설정한 뒤, 방문자의 선택에 따라 업데이트합니다(ad_storage, "
+"analytics_storage, ad_user_data, ad_personalization, functionality_storage, "
+"personalization_storage, security_storage)."
 
-msgid "Show more"
-msgstr "더 보기"
-
-msgid "\"Show more\" toggle under the shortened text on phones"
-msgstr "휴대폰에서 축약된 텍스트 아래의 \"더 보기\" 토글"
-
-msgid "Show less"
-msgstr "간단히 보기"
-
-msgid "\"Show less\" toggle on phones"
-msgstr "휴대폰에서의 \"간단히 보기\" 토글"
-
-msgid ""
-"Like the site (theme colours, font and corners; light and dark from the "
-"theme)"
-msgstr "사이트처럼 (테마 색상, 글꼴 및 모서리; 테마의 밝은 모드와 어두운 모드)"
-
+#: admin/settings.php:873
 msgid "Google tags before consent"
 msgstr "동의 전 Google 태그"
 
+#: admin/settings.php:878
 msgid ""
 "Basic: Google Analytics, Tag Manager and Google Ads wait until the visitor "
 "consents (recommended)"
 msgstr "기본: 방문자가 동의할 때까지 Google 애널리틱스, 태그 관리자 및 Google Ads가 대기합니다(권장)."
 
+#: admin/settings.php:882
 msgid ""
 "Advanced: Google tags load at once with every signal \"denied\" and send "
 "cookieless pings, which Google uses for conversion modelling"
@@ -1614,6 +1227,7 @@ msgstr ""
 "고급: 모든 신호를 \"거부\"로 설정한 상태로 Google 태그를 즉시 로드하고 쿠키를 사용하지 않는 핑을 전송합니다. Google은 "
 "이를 전환 모델링에 사용합니다."
 
+#: admin/settings.php:885
 msgid ""
 "Advanced mode sets no Google cookies before consent, but the visitor’s "
 "browser does contact Google. Other trackers wait for consent in both modes."
@@ -1621,14 +1235,17 @@ msgstr ""
 "고급 모드에서는 동의 전에 Google 쿠키를 설정하지 않지만, 방문자의 브라우저는 Google에 연결됩니다. 두 모드 모두 다른 "
 "추적기는 동의할 때까지 대기합니다."
 
+#: admin/settings.php:889
 msgid "Microsoft consent signals"
 msgstr "Microsoft 동의 신호"
 
+#: admin/settings.php:893
 msgid ""
 "Send the choice to Microsoft Advertising (UET Consent Mode) and Microsoft "
 "Clarity"
 msgstr "선택 사항을 Microsoft Advertising(UET 동의 모드) 및 Microsoft Clarity에 전송"
 
+#: admin/settings.php:895
 msgid ""
 "Microsoft requires these signals for visitors from the EEA, the UK and "
 "Switzerland. Both start as \"denied\" and follow the Marketing and "
@@ -1636,3 +1253,1335 @@ msgid ""
 msgstr ""
 "Microsoft는 EEA, 영국 및 스위스 방문자에 대해 이러한 신호를 요구합니다. 두 신호는 모두 처음에 \"거부\"로 설정되며 "
 "마케팅 및 통계 카테고리를 따릅니다."
+
+#: admin/settings.php:899
+msgid "Remember the choice for (days)"
+msgstr "선택 사항을 기억할 기간(일)"
+
+#: admin/settings.php:904
+msgid ""
+"Accepting and rejecting are both remembered this long; after that the banner"
+" asks again. 1 to 365 days, 365 by default."
+msgstr ""
+"수락 및 거부 선택은 모두 이 기간 동안 기억되며, 기간이 지나면 배너가 다시 표시됩니다. 1~365일, 기본값은 365일입니다."
+
+#: admin/settings.php:908
+msgid "Global Privacy Control (GPC)"
+msgstr "Global Privacy Control(GPC)"
+
+#: admin/settings.php:912
+msgid ""
+"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
+"visitors with GPC are automatically opted out and shown a visible "
+"confirmation (required by California from 2026)."
+msgstr ""
+"브라우저의 Global Privacy Control 신호를 준수합니다. 옵트아웃(미국/CCPA) 모드에서는 GPC를 사용하는 방문자가 "
+"자동으로 옵트아웃 처리되며, 눈에 잘 띄는 확인 메시지가 표시됩니다(2026년부터 캘리포니아에서 요구됨)."
+
+#: admin/settings.php:917
+msgid "CCPA / CPRA opt-out link"
+msgstr "CCPA / CPRA 옵트아웃 링크"
+
+#: admin/settings.php:921
+msgid ""
+"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
+"mode."
+msgstr "옵트아웃 모드에서 \"내 개인정보를 판매하거나 공유하지 마세요\" 링크를 표시합니다."
+
+#: admin/settings.php:926
+msgid "WP Consent API"
+msgstr "WP Consent API"
+
+#: admin/settings.php:930
+msgid ""
+"Register as the consent provider for the WP Consent API plugin and notify "
+"other plugins of the visitor’s choice (functional, preferences, statistics, "
+"marketing)."
+msgstr ""
+"WP Consent API 플러그인의 동의 제공자로 등록하고 다른 플러그인에 방문자의 선택(기능, 환경설정, 통계, 마케팅)을 알립니다."
+
+#: admin/settings.php:947
+msgid "Local consent log"
+msgstr "로컬 동의 로그"
+
+#: admin/settings.php:951
+msgid ""
+"Store a privacy-respecting proof of consent in your own database. No raw IP "
+"address is stored — only a salted, anonymised hash for de-duplication."
+msgstr ""
+"개인정보 보호를 고려한 동의 증명을 자체 데이터베이스에 저장합니다. 원본 IP 주소는 저장되지 않으며, 중복 제거를 위한 솔트 처리된 "
+"익명화 해시만 저장됩니다."
+
+#: admin/settings.php:956
+msgid "Retention (days)"
+msgstr "보관 기간(일)"
+
+#: admin/settings.php:961
+msgid ""
+"Records older than this are deleted automatically. Set to 0 to keep records "
+"indefinitely."
+msgstr "이보다 오래된 기록은 자동으로 삭제됩니다. 기록을 무기한 보관하려면 0으로 설정하세요."
+
+#: admin/settings.php:977
+msgid "Export settings"
+msgstr "설정 내보내기"
+
+#: admin/settings.php:978
+msgid "Download all settings as a JSON file to reuse on another site."
+msgstr "다른 사이트에서 재사용할 수 있도록 모든 설정을 JSON 파일로 다운로드합니다."
+
+#: admin/settings.php:981 includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "설정 내보내기(JSON)"
+
+#: admin/settings.php:1005 admin/settings.php:1013
+msgid "Import settings"
+msgstr "설정 가져오기"
+
+#: admin/settings.php:1012
+msgid "Importing overwrites your current settings."
+msgstr "가져오면 현재 설정이 덮어써집니다."
+
+#: admin/settings.php:1043
+msgid "Auto by region"
+msgstr "지역별 자동"
+
+#: admin/settings.php:1044
+msgid "Opt-in everywhere"
+msgstr "모든 곳에서 옵트인"
+
+#: admin/settings.php:1045
+msgid "Opt-out everywhere"
+msgstr "모든 곳에서 옵트아웃"
+
+#: admin/settings.php:1058
+msgid "Your consent banner is live"
+msgstr "동의 배너가 활성화되어 있습니다"
+
+#: admin/settings.php:1059
+msgid ""
+"It works out of the box with GDPR-ready defaults — an equal Reject button "
+"and non-essential cookies blocked until consent."
+msgstr ""
+"별도 설정 없이 GDPR 준비 기본값으로 바로 작동합니다. 즉, 거부 버튼을 동등하게 표시하고 동의 전에는 비필수 쿠키를 차단합니다."
+
+#: admin/settings.php:1063
+msgid "Legal mode"
+msgstr "법적 모드"
+
+#: admin/settings.php:1067
+msgid "Consent Mode v2"
+msgstr "동의 모드 v2"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "On"
+msgstr "켜짐"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "Off"
+msgstr "꺼짐"
+
+#: admin/settings.php:1071
+msgid "Auto-block trackers"
+msgstr "추적기 자동 차단"
+
+#: admin/settings.php:1075
+msgid "Policy URL"
+msgstr "정책 URL"
+
+#: admin/settings.php:1077
+msgid "Set"
+msgstr "설정"
+
+#: admin/settings.php:1079
+msgid "Add your privacy policy link"
+msgstr "개인정보 처리방침 링크 추가"
+
+#: admin/settings.php:1099
+msgid "Recent consent records"
+msgstr "최근 동의 기록"
+
+#. translators: %d: total number of consent records.
+#: admin/settings.php:1104
+#, php-format
+msgid "Total records: %d (showing the 50 most recent)."
+msgstr "총 기록: %d개(최근 50개 표시)."
+
+#: admin/settings.php:1109
+msgid "Export CSV"
+msgstr "CSV 내보내기"
+
+#: admin/settings.php:1115
+msgid "Date (UTC)"
+msgstr "날짜(UTC)"
+
+#: admin/settings.php:1116
+msgid "Method"
+msgstr "방법"
+
+#: admin/settings.php:1120
+msgid "Region"
+msgstr "지역"
+
+#: admin/settings.php:1125
+msgid "No consent records yet."
+msgstr "아직 동의 기록이 없습니다."
+
+#: admin/statistics-tab.php:27 admin/statistics-tab.php:174
+msgid "No data yet."
+msgstr "아직 데이터가 없습니다."
+
+#: admin/statistics-tab.php:59
+msgid "Today"
+msgstr "오늘"
+
+#: admin/statistics-tab.php:60
+msgid "Yesterday"
+msgstr "어제"
+
+#: admin/statistics-tab.php:61
+msgid "Last 7 days"
+msgstr "지난 7일"
+
+#: admin/statistics-tab.php:62
+msgid "Last 30 days"
+msgstr "지난 30일"
+
+#: admin/statistics-tab.php:63
+msgid "Last 365 days"
+msgstr "지난 365일"
+
+#: admin/statistics-tab.php:72
+msgid "Windows"
+msgstr "Windows"
+
+#: admin/statistics-tab.php:73
+msgid "macOS"
+msgstr "macOS"
+
+#: admin/statistics-tab.php:74
+msgid "Linux"
+msgstr "Linux"
+
+#: admin/statistics-tab.php:75
+msgid "Android"
+msgstr "Android"
+
+#: admin/statistics-tab.php:76
+msgid "iOS"
+msgstr "iOS"
+
+#: admin/statistics-tab.php:77 admin/statistics-tab.php:197
+msgid "Other"
+msgstr "기타"
+
+#: admin/statistics-tab.php:83
+msgid ""
+"Private, cookieless statistics stored only in your own database. They are "
+"fully aggregated — no IP address, no visitor identifier and no personal data"
+" is ever recorded. Because of that, these statistics do not by themselves "
+"require consent."
+msgstr ""
+"비공개이며 쿠키를 사용하지 않는 통계로, 자체 데이터베이스에만 저장됩니다. 이 통계는 완전히 집계된 형태이며 IP 주소, 방문자 식별자,"
+" 개인정보는 전혀 기록되지 않습니다. 따라서 이 통계 자체만으로는 동의가 필요하지 않습니다."
+
+#: admin/statistics-tab.php:88
+msgid ""
+"Statistics are currently turned off. Enable “Collect anonymous statistics” "
+"in the General tab to start collecting aggregated numbers."
+msgstr "현재 통계가 꺼져 있습니다. 집계 수치 수집을 시작하려면 일반 탭에서 “익명 통계 수집”을 활성화하세요."
+
+#: admin/statistics-tab.php:113
+msgid "Overview"
+msgstr "개요"
+
+#: admin/statistics-tab.php:117
+msgid "Period"
+msgstr "기간"
+
+#: admin/statistics-tab.php:118
+msgid "Banner shown"
+msgstr "배너 표시됨"
+
+#: admin/statistics-tab.php:121
+msgid "Manage opened"
+msgstr "관리 창 열림"
+
+#: admin/statistics-tab.php:122
+msgid "Accept rate"
+msgstr "동의율"
+
+#: admin/statistics-tab.php:160
+msgid "Engagement (last 30 days)"
+msgstr "참여도(최근 30일)"
+
+#: admin/statistics-tab.php:163
+msgid "Average time to decision"
+msgstr "선택까지 걸린 평균 시간"
+
+#. translators: %s: number of seconds, e.g. 4.2.
+#: admin/statistics-tab.php:169
+#, php-format
+msgid "%s seconds (from banner shown to the visitor’s choice)."
+msgstr "%s초(배너가 표시된 시점부터 방문자가 선택할 때까지)."
+
+#: admin/statistics-tab.php:179
+msgid "Language switches"
+msgstr "언어 전환"
+
+#: admin/statistics-tab.php:186
+msgid "Devices"
+msgstr "기기"
+
+#: admin/statistics-tab.php:190
+msgid "Operating systems"
+msgstr "운영 체제"
+
+#: admin/statistics-tab.php:194
+msgid "Browser languages"
+msgstr "브라우저 언어"
+
+#: admin/statistics-tab.php:226
+msgid ""
+"Benchmark sharing is on. Your first comparison will appear here after the "
+"weekly report has run."
+msgstr "벤치마크 공유가 켜져 있습니다. 주간 보고서가 실행된 후 첫 번째 비교가 여기에 표시됩니다."
+
+#: admin/statistics-tab.php:238
+msgid "How you compare"
+msgstr "내 사이트의 비교 결과"
+
+#. translators: 1: this site's accept rate, 2: the average accept rate across
+#. opted-in sites.
+#: admin/statistics-tab.php:244
+#, php-format
+msgid ""
+"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
+" sites is %2$s%%."
+msgstr "지난 7일 동안의 허용률은 %1$s%%입니다. 참여한 사이트의 평균은 %2$s%%입니다."
+
+#. translators: %s: the average accept rate across opted-in sites.
+#: admin/statistics-tab.php:253
+#, php-format
+msgid ""
+"The average accept rate across opted-in sites is %s%%. Yours will show here "
+"once visitors start choosing."
+msgstr "참여를 선택한 사이트 전체의 평균 수락률은 %s%%입니다. 방문자가 선택을 시작하면 내 사이트의 수치가 여기에 표시됩니다."
+
+#: includes/competitors.php:166
+msgid ""
+"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
+"categories can be brought over. The banner texts here start from Lynbro's "
+"own, translated defaults."
+msgstr ""
+"Cookiebot은 배너 문구를 Cookiebot 계정에 저장하므로 카테고리만 가져올 수 있습니다. 여기의 배너 문구는 Lynbro의 "
+"기본 번역 문구를 사용합니다."
+
+#: includes/competitors.php:168
+msgid ""
+"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
+"categories map to Preferences, Statistics and Marketing; set your texts on "
+"the Languages tab."
+msgstr ""
+"Borlabs Cookie는 자체 형식으로 설정을 저장하며, 해당 설정은 읽을 수 없습니다. 카테고리는 환경설정, 통계, 마케팅에 "
+"대응합니다. 문구는 언어 탭에서 설정하세요."
+
+#. translators: %s: name of the other consent plugin, e.g. Complianz.
+#: includes/competitors.php:249
+#, php-format
+msgid "%s is active, so Lynbro Cookie Consent stays silent."
+msgstr "%s이(가) 활성화되어 있어 Lynbro Cookie Consent는 표시되지 않습니다."
+
+#: includes/competitors.php:251
+msgid ""
+"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
+"keeps no consent records while the other plugin is active."
+msgstr ""
+"방문자에게는 배너가 하나만 표시됩니다. 다른 플러그인이 활성화된 동안에는 저희 배너가 표시되지 않고, 스크립트를 차단하거나 동의 기록을 "
+"저장하지 않습니다."
+
+#: includes/competitors.php:254
+msgid "See what can be brought over"
+msgstr "가져올 수 있는 항목 보기"
+
+#. translators: %s: list of languages.
+#: includes/competitors.php:268
+#, php-format
+msgid "Banner texts in: %s"
+msgstr "배너 문구 위치: %s"
+
+#. translators: %s: list of category keys.
+#: includes/competitors.php:272
+#, php-format
+msgid "Categories: %s"
+msgstr "카테고리: %s"
+
+#. translators: %s: address of the cookie or privacy policy.
+#: includes/competitors.php:276
+#, php-format
+msgid "Policy link: %s"
+msgstr "정책 링크: %s"
+
+#. translators: %s: name of the other consent plugin.
+#: includes/competitors.php:286
+#, php-format
+msgid "Bring over the texts and categories from %s"
+msgstr "%s의 문구와 카테고리 가져오기"
+
+#: includes/competitors.php:288
+msgid ""
+"Nothing of the other plugin is changed. After bringing them over, check the "
+"result here, then deactivate the other plugin: our banner takes over from "
+"that moment."
+msgstr ""
+"다른 플러그인의 설정은 변경되지 않습니다. 가져온 후 여기에서 결과를 확인한 다음 다른 플러그인을 비활성화하세요. 그 시점부터 저희 "
+"배너가 대신 표시됩니다."
+
+#: includes/consent-log.php:205
+msgid "Consent logging is disabled."
+msgstr "동의 기록이 비활성화되어 있습니다."
+
+#: includes/consent-log.php:209 includes/stats.php:166
+msgid "Invalid security token."
+msgstr "보안 토큰이 유효하지 않습니다."
+
+#: includes/consent-log.php:212
+msgid "Too many requests."
+msgstr "요청이 너무 많습니다."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:227
+#, php-format
+msgid "Content from %s is blocked"
+msgstr "%s의 콘텐츠가 차단되어 있습니다"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:229
+#, php-format
+msgid ""
+"To view this content from %s, you need to accept the relevant cookies. The "
+"provider may set cookies and collect personal data."
+msgstr "%s의 이 콘텐츠를 보려면 관련 쿠키를 허용해야 합니다. 제공업체가 쿠키를 설정하고 개인정보를 수집할 수 있습니다."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:231
+#, php-format
+msgid "Load content from %s"
+msgstr "%s에서 콘텐츠 불러오기"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:233
+#, php-format
+msgid "Always allow %s"
+msgstr "항상 %s 허용"
+
+#: includes/feedback.php:22
+msgid "Feedback on this plugin"
+msgstr "이 플러그인에 대한 피드백"
+
+#: includes/feedback.php:23
+msgid "Idea for a new feature or plugin"
+msgstr "새 기능 또는 플러그인 아이디어"
+
+#: includes/feedback.php:24
+msgid "Report a bug"
+msgstr "버그 신고"
+
+#: includes/feedback.php:124
+msgid "Thank you! Your message was sent."
+msgstr "감사합니다! 메시지가 전송되었습니다."
+
+#: includes/feedback.php:125
+msgid "Please enter a message before sending."
+msgstr "전송하기 전에 메시지를 입력해 주세요."
+
+#: includes/feedback.php:126
+msgid "Sorry, the message could not be sent. Please try again later."
+msgstr "죄송합니다. 메시지를 보내지 못했습니다. 나중에 다시 시도해 주세요."
+
+#: includes/i18n-ondemand.php:370
+msgid "Language downloaded and activated."
+msgstr "언어를 다운로드하고 활성화했습니다."
+
+#: includes/i18n-ondemand.php:371
+msgid ""
+"Preparing your language… This can take about a minute the first time. It "
+"will be added automatically — you can keep working."
+msgstr "언어를 준비하고 있습니다… 처음에는 약 1분 정도 걸릴 수 있습니다. 자동으로 추가되므로 계속 작업하셔도 됩니다."
+
+#: includes/i18n-ondemand.php:372
+msgid ""
+"Sorry, that language could not be fetched right now. Please try again later."
+msgstr "죄송합니다. 지금은 해당 언어를 가져올 수 없습니다. 나중에 다시 시도해 주세요."
+
+#: includes/i18n-ondemand.php:373
+msgid "Please choose a valid language code."
+msgstr "유효한 언어 코드를 선택해 주세요."
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:417
+#, php-format
+msgid "Language ready and activated: %s"
+msgstr "언어가 준비되어 활성화되었습니다: %s"
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:429
+#, php-format
+msgid "Could not prepare: %s. Please try again later."
+msgstr "준비하지 못했습니다: %s. 나중에 다시 시도해 주세요."
+
+#: includes/import-export.php:102
+msgid "Settings imported successfully."
+msgstr "설정을 성공적으로 가져왔습니다."
+
+#: includes/import-export.php:103
+msgid "No file was uploaded."
+msgstr "업로드된 파일이 없습니다."
+
+#: includes/import-export.php:104
+msgid "Please upload a .json settings file."
+msgstr ".json 설정 파일을 업로드해 주세요."
+
+#: includes/import-export.php:105
+msgid "The file does not contain valid Lynbro Cookie Consent settings."
+msgstr "파일에 유효한 Lynbro Cookie Consent 설정이 없습니다."
+
+#: includes/languages.php:299
+msgid "Manage-preferences button"
+msgstr "기본 설정 관리 버튼"
+
+#: includes/languages.php:302 public/banner.php:699
+msgid "Save preferences"
+msgstr "환경설정 저장"
+
+#: includes/languages.php:303
+msgid "Save-preferences button"
+msgstr "환경설정 저장 버튼"
+
+#: includes/languages.php:306 public/banner.php:648
+msgid "Read more"
+msgstr "자세히 보기"
+
+#: includes/languages.php:307
+msgid "\"Read more\" link"
+msgstr "\"자세히 보기\" 링크"
+
+#: includes/languages.php:310 public/banner.php:645
+msgid "Show more"
+msgstr "더 보기"
+
+#: includes/languages.php:311
+msgid "\"Show more\" toggle under the shortened text on phones"
+msgstr "휴대폰에서 축약된 텍스트 아래의 \"더 보기\" 토글"
+
+#: includes/languages.php:314
+msgid "Show less"
+msgstr "간단히 보기"
+
+#: includes/languages.php:315
+msgid "\"Show less\" toggle on phones"
+msgstr "휴대폰에서의 \"간단히 보기\" 토글"
+
+#: includes/languages.php:319
+msgid "\"Always on\" badge on necessary cookies"
+msgstr "필수 쿠키에 \"항상 활성화\" 배지 표시"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:328
+#, php-format
+msgid "Category “%s” — name"
+msgstr "카테고리 “%s” — 이름"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:333
+#, php-format
+msgid "Category “%s” — description"
+msgstr "카테고리 “%s” — 설명"
+
+#: includes/languages.php:585
+msgid "Language settings saved."
+msgstr "언어 설정을 저장했습니다."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "우리 플러그인"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "이미지 최적화"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr "WebP 및 AVIF로 변환하고, 큰 이미지는 자동으로 크기 조정하며, 서버에서 직접 지연 로딩합니다."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "AI 스튜디오"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr "자신의 OpenAI 키로 AI를 활용해 게시글을 작성하고 그림을 그립니다 — 중간 수수료 없이 실비로 이용하세요."
+
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "분석"
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr "퍼널 기능이 포함된 자체 호스팅, 쿠키 없는 분석. 방문자 데이터는 데이터베이스를 벗어나지 않습니다."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "태그"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr "GA4, 태그 관리자, Google Ads, Meta 픽셀 등 코딩 없이 — 각 태그는 동의 후 실행됩니다."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "폼"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr "입력값 저장 무료, 무제한. 조건부 논리는 서버에서 검증, 서명된 웹훅 지원."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "검증"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr "오타가 있는 이메일 도메인과 잘못된 전화번호를 잡아내고, 이메일 또는 SMS로 일회용 코드로 확인합니다."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "캐시"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr "nginx FastCGI 캐시와 Redis 오브젝트 캐시를 신뢰성 있게 비우고, 모든 삭제는 캐시에서 직접 검증됩니다."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "예약"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"자체 서버에서 한 사업체의 예약을 관리하세요. 서비스, 직원, 일정, 알림을 제공하며 Amelia에서 클릭 한 번으로 이전할 수 "
+"있습니다."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "번역"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr "여러 언어로 사이트 운영, 자신의 OpenAI 키로 기계 번역 — 단어당 과금이나 제한 없음."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "연락처 버튼"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, 전화, 실시간 채팅을 빠른 버튼 하나로 제공하세요. 방문자가 요청할 때만 채팅 스크립트가 "
+"로드됩니다."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "보호"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr "보안 헤더, HSTS 포함 HTTPS, 인젝션 탐지용 소형 방화벽과 필수 보안 스위치 제공."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "스팸 방지"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr "스팸 검사는 자체 서버에서 실행. 계정, 구독 불필요, 차단 사유 표시 — 보류 메시지는 절대 유실되지 않습니다."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "로그인 가드"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr "wp-login.php 이동, 로그인 실패 제한, 앱 기반 2단계 인증 — 복구 방법 3가지 제공."
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr "GDPR 및 ePrivacy 배너, Consent Mode v2, 동등하게 눈에 띄는 거부 버튼, 35개 언어 지원."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "활동 로그"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr "누가 언제 어디서 무엇을 했는지 — 서버에 기록, 검색 및 내보내기 가능, 예약 삭제 지원."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "데이터 보관 기간"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr "개인정보가 실제로 저장된 위치를 찾아 예약 삭제 — 삭제 전 미리보기 제공."
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"모든 페이지를 WCAG 2.2 AA 기준으로 검사하고, 안전하게 수정 가능한 부분만 자동 수정. 오버레이나 페이지 제한 없음."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "사이트 점검"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"방문자를 위한 무료 웹사이트 점검: HTTPS, 헤더, 동의 전 쿠키, 접근성, SPF/DKIM/DMARC를 화면에서 보고서로 "
+"확인하세요."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr "가벼운 SEO, 무료 LocalBusiness 스키마, 사이트맵, 소셜 카드 제공. 외부 전송 없음."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP 메일러"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr "자체 SMTP 서버를 통한 워드프레스 이메일 — 이메일 로그, 재전송, 백업 연결, 실패 알림 포함."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "뉴스레터"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"안전한 발송을 지원하는 자체 호스팅 뉴스레터: 동의 기록, 마지막 수정 후 테스트, 정확한 수신자 수를 입력하는 승인 절차를 제공합니다."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "소셜 피드"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr "WordPress에 Meta 토큰 저장 없이 사이트에 인스타그램 피드 표시."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "리뷰 캐시"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "API 키를 WordPress에 저장하지 않고 Google 리뷰 표시."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "링크"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr "서버에서 직접 끊어진 링크를 찾고 리디렉션 관리, 모든 판정 사유 제공."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Danadresse 자동완성"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"WooCommerce, WPForms, Gravity, Fluent, Formidable, EDD용 덴마크 주소 자동완성 및 검증."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Soge 조회"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr "덴마크 차량(DMR) 및 기업(CVR)을 번호판, VIN 또는 CVR 번호로 조회하세요."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR 결제"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"WooCommerce용 덴마크 B2B 결제: CVR 기업 자동 입력, CVR/EU-VAT(VIES) 검증 및 EAN/GLN 필드 제공."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "덴마크 배송"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr "WooCommerce 결제 시 PostNord 및 GLS Denmark의 무료 픽업 포인트 선택, 간편한 배송 방법 제공."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "API 인증"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr "실제로 취소할 수 있는 REST API용 JSON Web Token, 범위 및 거부 이력 포함."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "권한이 부족합니다."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Lynbro 플러그인"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"관대한 개인정보 보호 중심의 워드프레스 플러그인 — 덴마크에서 제작. 무료 코어, 크레딧 없음, 데이터는 사이트에만 저장됩니다."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Lynbro의 더 많은 플러그인"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr "나머지 제품군입니다. 이미 설치된 것은 표시되며, 직접 요청하지 않으면 아무것도 설치되지 않습니다."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "활성화됨"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "설치됨"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "WordPress.org에서"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "곧 출시"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "활성화"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "지금 설치"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "WordPress.org에서 보기"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "자세히 알아보기"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "Lynbro 소개"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro는 진정한 무료, 개인정보 보호 중심의 워드프레스 플러그인을 제공합니다 — 무료 코어, 크레딧 없음, 필수 기능에 페이월 "
+"없음, 데이터는 사이트에만 저장. 덴마크 제작."
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "기능 제안 또는 버그 신고"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr "피드백은 plugins.lynbro.dk의 공개 로드맵을 새 탭에서 엽니다 — 사이트에서 아무것도 전송되지 않습니다."
+
+#. translators: 1: version number, 2: plugin folder name, 3: number of
+#. distinct versions found.
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr "공유 Lynbro 컴포넌트 v%1$s, %2$s 제공 (%3$d개 버전 중 최신)."
+
+#. translators: %s: plugin name.
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "%s이(가) 제대로 작동하나요?"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"몇 주간 사용하셨네요. 잘 작동한다면 WordPress.org에 짧은 후기가 다른 사이트 운영자에게 도움이 됩니다 — 솔직한 비판도 "
+"환영합니다."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"몇 주간 사용하셨네요. 잘 작동하거나 부족한 점이 있다면 공개 로드맵에 의견을 남겨주세요. 그 의견으로 다음 개발 방향을 정합니다."
+
+#: includes/lynbro-core/lynbro-core.php:1361 includes/onboarding.php:114
+msgid "Write a review"
+msgstr "리뷰 작성"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(새 탭에서 열림)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "피드백 보내기"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "나중에"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "다시 묻지 않기"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "문제가 있나요? 도움 요청하기"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce가 활성화됨"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "폼 플러그인이 활성화됨"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "사이트가 덴마크로 설정됨"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "댓글이 열려 있음"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "추적 태그가 활성화됨"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "방문자가 계정 생성 가능"
+
+#. translators: %l: list of reasons, e.g. "WooCommerce is active and the site
+#. is set up for Denmark".
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "%l 때문에 추천됨."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "이 사이트에 추천"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "추천 숨기기"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr "이 사이트에 맞는 다른 Lynbro 플러그인입니다. 클릭하지 않으면 설치되지 않습니다."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "모든 Lynbro 플러그인"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr "이 사이트에서 이미 사용하는 것에서 선택됨 — 사이트에서만 읽으며, 외부로 전송되지 않습니다."
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"이 플러그인의 설정을 JSON 백업으로 내보내거나 기본값으로 재설정하세요. 100% 로컬 — 사이트 밖으로 데이터가 전송되지 않습니다."
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "모든 설정을 기본값으로 재설정하시겠습니까?"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "기본값으로 재설정"
+
+#: includes/onboarding.php:30 includes/presets.php:66
+msgid "Settings"
+msgstr "설정"
+
+#: includes/onboarding.php:110
+msgid ""
+"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
+"owners find it. No pressure — only if you have a minute."
+msgstr ""
+"Lynbro Cookie Consent가 마음에 드시나요? 짧고 솔직한 리뷰가 다른 사이트 운영자들에게 큰 도움이 됩니다. 부담 없이, "
+"시간 되실 때만 부탁드립니다."
+
+#: includes/onboarding.php:117
+msgid "No thanks, don’t show this again"
+msgstr "괜찮습니다. 다시 표시하지 않기"
+
+#: includes/options.php:60 includes/presets.php:204
+msgid "Necessary"
+msgstr "필수"
+
+#: includes/options.php:61
+msgid ""
+"Required for the website to function and cannot be switched off. They are "
+"usually set in response to actions you make, such as setting privacy "
+"preferences or logging in."
+msgstr ""
+"웹사이트가 정상적으로 작동하는 데 필요하며 끌 수 없습니다. 보통 개인정보 기본 설정을 지정하거나 로그인하는 등 사용자가 수행한 작업에 "
+"대한 응답으로 설정됩니다."
+
+#: includes/options.php:66
+msgid "Preferences"
+msgstr "환경설정"
+
+#: includes/options.php:67
+msgid ""
+"Allow the website to remember choices you make (such as language or region) "
+"to provide enhanced, personalized features."
+msgstr "웹사이트가 사용자가 선택한 내용(언어 또는 지역 등)을 기억하여 향상된 맞춤 기능을 제공하도록 허용합니다."
+
+#: includes/options.php:73
+msgid ""
+"Help us understand how visitors interact with the website by collecting and "
+"reporting information anonymously."
+msgstr "정보를 익명으로 수집하고 보고하여 방문자가 웹사이트와 어떻게 상호작용하는지 이해하는 데 도움을 줍니다."
+
+#: includes/options.php:78 includes/presets.php:212
+msgid "Marketing"
+msgstr "마케팅"
+
+#: includes/options.php:79
+msgid ""
+"Used to track visitors across websites to display relevant advertising and "
+"measure campaign effectiveness."
+msgstr "관련 광고를 표시하고 캠페인 효과를 측정하기 위해 여러 웹사이트에서 방문자를 추적하는 데 사용됩니다."
+
+#: includes/options.php:287
+msgid "We value your privacy"
+msgstr "개인정보를 소중히 여깁니다"
+
+#: includes/options.php:302
+msgid ""
+"We use cookies to enhance your browsing experience, serve personalized "
+"content and analyze our traffic. You can accept all cookies, reject non-"
+"essential ones, or manage your preferences."
+msgstr ""
+"저희는 쿠키를 사용하여 탐색 경험을 개선하고, 맞춤형 콘텐츠를 제공하며, 트래픽을 분석합니다. 모든 쿠키를 허용하거나, 필수가 아닌 "
+"쿠키를 거부하거나, 기본 설정을 관리할 수 있습니다."
+
+#: includes/options.php:557 includes/presets.php:224 includes/shortcode.php:32
+msgid "Cookie settings"
+msgstr "쿠키 설정"
+
+#: includes/presets.php:56
+msgid ""
+"We only use cookies that the site needs to work and to remember your choices"
+" (such as language). Our visitor statistics are cookie-free and store "
+"nothing on your device. We do not use cookies for marketing or to follow you"
+" across other sites."
+msgstr ""
+"사이트 운영에 필요하거나 언어와 같은 선택 사항을 기억하는 데 필요한 쿠키만 사용합니다. 방문자 통계는 쿠키를 사용하지 않으며 기기에 "
+"아무것도 저장하지 않습니다. 마케팅이나 다른 사이트에서의 활동 추적을 위해 쿠키를 사용하지 않습니다."
+
+#: includes/presets.php:57
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat, the provider sets its own cookies — only if you say yes. Our "
+"statistics are cookie-free."
+msgstr ""
+"이 사이트는 필수 쿠키만으로도 작동합니다. 채팅을 이용하려는 경우, 허용한 때에만 제공업체가 자체 쿠키를 설정합니다. 통계에는 쿠키를 "
+"사용하지 않습니다."
+
+#: includes/presets.php:58
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to "
+"watch videos and maps, the provider sets its own cookies — only if you say "
+"yes. Our statistics are cookie-free."
+msgstr ""
+"이 사이트는 필수 쿠키만으로도 작동합니다. 동영상과 지도를 보려는 경우, 허용한 때에만 제공업체가 자체 쿠키를 설정합니다. 통계에는 "
+"쿠키를 사용하지 않습니다."
+
+#: includes/presets.php:59
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat or watch videos and maps, the provider sets its own cookies — only"
+" if you say yes. Our statistics are cookie-free."
+msgstr ""
+"이 사이트는 필수 쿠키만으로도 작동합니다. 채팅을 이용하거나 동영상과 지도를 보려는 경우, 허용한 때에만 제공업체가 자체 쿠키를 "
+"설정합니다. 통계에는 쿠키를 사용하지 않습니다."
+
+#: includes/presets.php:62
+msgid "Cookies on this site"
+msgstr "이 사이트의 쿠키"
+
+#: includes/presets.php:64
+msgid "Allow"
+msgstr "허용"
+
+#: includes/presets.php:65
+msgid "Decline"
+msgstr "거부"
+
+#: includes/presets.php:79 includes/presets.php:210
+msgid "Chat"
+msgstr "채팅"
+
+#: includes/presets.php:80
+msgid ""
+"The chat is run by an outside provider. It loads, and sets the provider's "
+"cookies, only when you allow it."
+msgstr "채팅은 외부 제공업체에서 운영합니다. 허용한 경우에만 채팅이 로드되고 제공업체의 쿠키가 설정됩니다."
+
+#: includes/presets.php:83 includes/presets.php:211
+msgid "Content from others (video, maps)"
+msgstr "외부 콘텐츠(동영상, 지도)"
+
+#: includes/presets.php:84
+msgid ""
+"Videos and maps come from their providers, who set their own cookies. They "
+"load only when you allow them; until then you see a placeholder."
+msgstr ""
+"동영상과 지도는 제공업체에서 제공하며, 제공업체가 자체 쿠키를 설정합니다. 허용한 경우에만 로드되며, 그전까지는 대체 화면이 표시됩니다."
+
+#: includes/presets.php:200
+msgid ""
+"This page lists what the site stores on your device and why. Cookies from "
+"outside services are set only after you allow them."
+msgstr ""
+"이 페이지에서는 사이트가 기기에 저장하는 항목과 그 이유를 확인할 수 있습니다. 외부 서비스의 쿠키는 허용한 후에만 설정됩니다."
+
+#: includes/presets.php:205
+msgid "remembers your cookie choice; set only when you make one."
+msgstr "쿠키 선택 사항을 기억합니다. 선택한 경우에만 설정됩니다."
+
+#: includes/presets.php:206
+msgid "remembers the language you chose; set only when you pick one."
+msgstr "선택한 언어를 기억합니다. 언어를 선택한 경우에만 설정됩니다."
+
+#: includes/presets.php:221
+msgid "only after you allow it."
+msgstr "허용한 후에만 설정됩니다."
+
+#: includes/stats.php:156
+msgid "Statistics are disabled."
+msgstr "통계가 비활성화되어 있습니다."
+
+#: includes/telemetry.php:65
+msgid "Once Weekly"
+msgstr "주 1회"
+
+#: public/banner.php:184
+msgid ""
+"We detected a Global Privacy Control signal and automatically opted you out "
+"of non-essential cookies."
+msgstr "Global Privacy Control 신호가 감지되어 필수가 아닌 쿠키를 자동으로 거부했습니다."
+
+#: public/banner.php:185 public/banner.php:633
+msgid "Choose language"
+msgstr "언어 선택"
+
+#: public/banner.php:659
+msgid "Do Not Sell or Share My Personal Information"
+msgstr "내 개인정보를 판매하거나 공유하지 마세요"
+
+msgid "Box only from screen width (px, 0 = always)"
+msgstr "화면 너비(px) 기준으로 박스만 표시(0 = 항상)"
+
+msgid ""
+"On narrower screens the box becomes the bottom bar. For example 980: a box "
+"on desktops, the bar on tablets and phones."
+msgstr ""
+"화면이 더 좁아지면 박스가 하단 바로 바뀝니다. 예: 980이면 데스크톱에서는 박스, 태블릿과 휴대전화에서는 하단 바가 표시됩니다."
+
+msgid "General texts (earlier versions)"
+msgstr "일반 텍스트(이전 버전)"
+
+msgid "Chat (%s)"
+msgstr "채팅 (%s)"
+
+msgid "Statistics (%s)"
+msgstr "통계 (%s)"
+
+msgid ""
+"Counts visits and how the site is used. The provider loads, and sets its "
+"cookies, only when you allow it."
+msgstr "방문 횟수와 사이트 이용 방식을 집계합니다. 허용한 경우에만 제공업체가 로드되고 쿠키를 설정합니다."
+
+msgid "Advertising and content from others (%s)"
+msgstr "광고 및 타사 콘텐츠 (%s)"
+
+msgid ""
+"Advertising services measure and show ads; videos and maps come from their "
+"providers. They load, and set their cookies, only when you allow them."
+msgstr ""
+"광고 서비스는 광고를 측정하고 표시하며, 동영상과 지도는 각 제공업체에서 제공됩니다. 허용한 경우에만 로드되고 쿠키를 설정합니다."
+
+msgid "Content from others (video, maps) — %s"
+msgstr "타사 콘텐츠(동영상, 지도) — %s"
+
+msgid "The site works without cookies beyond the necessary ones."
+msgstr "필수 쿠키 외에는 쿠키 없이도 사이트를 이용할 수 있습니다."
+
+msgid ""
+"If you want to use the chat or watch videos and maps, the provider sets its "
+"own cookies — only if you say yes."
+msgstr "채팅을 이용하거나 동영상과 지도를 보려면 제공업체가 자체 쿠키를 설정합니다. 동의한 경우에만 설정됩니다."
+
+msgid ""
+"If you want to use the chat, the provider sets its own cookies — only if you"
+" say yes."
+msgstr "채팅을 이용하려면 제공업체가 자체 쿠키를 설정합니다. 동의한 경우에만 설정됩니다."
+
+msgid ""
+"If you want to watch videos and maps, the provider sets its own cookies — "
+"only if you say yes."
+msgstr "동영상과 지도를 보려면 제공업체가 자체 쿠키를 설정합니다. 동의한 경우에만 설정됩니다."
+
+msgid "Visitor statistics (%s) set cookies only if you allow them."
+msgstr "방문자 통계 (%s)는 허용한 경우에만 쿠키를 설정합니다."
+
+msgid "Advertising services (%s) set cookies only if you allow them."
+msgstr "광고 서비스 (%s)는 허용한 경우에만 쿠키를 설정합니다."
+
+msgid "Cookie declaration – %s"
+msgstr "쿠키 안내 – %s"
+
+msgid ""
+"Which cookies %s uses, why, and how to change your consent. Without your "
+"consent, only necessary cookies are set."
+msgstr "%s에서 사용하는 쿠키와 그 목적, 동의 변경 방법을 안내합니다. 동의하지 않으면 필수 쿠키만 설정됩니다."
+
+msgid ""
+"Which cookies %s uses and why: only necessary ones that remember your cookie"
+" choice and language, set when you choose."
+msgstr "%s에서 사용하는 쿠키와 그 목적을 안내합니다. 쿠키 선택과 언어를 기억하는 필수 쿠키만 선택 시 설정됩니다."
+
+#~ msgid "Additional CSS"
+#~ msgstr "추가 CSS"
+
+#~ msgid ""
+#~ "Automatically show the banner in the visitor’s browser language when it is "
+#~ "one of the offered languages."
+#~ msgstr "방문자의 브라우저 언어가 제공되는 언어 중 하나이면 해당 언어로 배너를 자동 표시합니다."
+
+#~ msgid "Button icon"
+#~ msgstr "버튼 아이콘"
+
+#~ msgid "Custom CSS"
+#~ msgstr "사용자 지정 CSS"
+
+#~ msgid ""
+#~ "Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
+#~ "selectors."
+#~ msgstr "배너 스타일시트에 추가할 선택적 CSS입니다. .lynbro-cc 선택자를 대상으로 지정하세요."

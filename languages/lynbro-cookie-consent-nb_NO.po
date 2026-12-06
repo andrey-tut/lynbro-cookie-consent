@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Lynbro Cookie Consent 0.4.0\n"
-"Report-Msgid-Bugs-To: https://plugins-wp.lynbro.dk/lynbro-cookie-consent\n"
-"POT-Creation-Date: 2026-06-03T00:00:00+00:00\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lynbro-cookie-consent\n"
+"POT-Creation-Date: 2026-12-01T07:35:39+00:00\n"
 "PO-Revision-Date: 2026-06-03 00:00+0000\n"
 "Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
 "Language-Team: Lynbro <support@lynbro.dk>\n"
@@ -17,519 +17,40 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Domain: lynbro-cookie-consent\n"
 
-#. translators: %s: number of seconds, e.g. 4.2.
-msgid "%s seconds (from banner shown to the visitor’s choice)."
-msgstr "%s sekunder (fra banneret vises til den besøkende gjør et valg)."
+#. Plugin Name of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro Cookie Consent"
+msgstr "Lynbro Cookie Consent"
 
+#. Plugin URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
+msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
+
+#. Description of the plugin
+#: lynbro-cookie-consent.php
 msgid ""
-"A small icon-only button that lets visitors reopen the cookie settings after"
-" they have made a choice. It is automatically hidden while the banner or "
-"preferences dialog is open."
+"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
+" and Google Consent Mode v2 ready, with no pageview limits."
 msgstr ""
-"En liten knapp med bare ikon som lar besøkende åpne innstillingene for "
-"informasjonskapsler på nytt etter at de har gjort et valg. Den skjules "
-"automatisk mens banneret eller dialogboksen for innstillinger er åpen."
+"Gratis, flerspråklig og fullt konfigurerbar cookie-samtykkebanner — klar for"
+" GDPR/ePrivacy og Google Consent Mode v2, uten sidevisningsbegrensninger."
 
-msgid "About"
-msgstr "Om"
+#. Author of the plugin
+#: lynbro-cookie-consent.php
+msgid "Lynbro"
+msgstr "Lynbro"
 
+#. Author URI of the plugin
+#: lynbro-cookie-consent.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/about-tab.php:28
 msgid "About Lynbro Cookie Consent"
 msgstr "Om Lynbro Cookie Consent"
 
-msgid "Accept all"
-msgstr "Godta alle"
-
-msgid "Accept button"
-msgstr "Godta-knapp"
-
-msgid "Accept rate"
-msgstr "Andel som godtar"
-
-msgid "Accessible label"
-msgstr "Tilgjengelig etikett"
-
-msgid "Add a custom language"
-msgstr "Legg til et egendefinert språk"
-
-msgid ""
-"Add a small language dropdown to the banner so visitors can switch language "
-"manually (their choice is remembered)."
-msgstr ""
-"Legg til en liten språkvelger i banneret slik at besøkende kan bytte språk "
-"manuelt (valget deres huskes)."
-
-msgid "Add your privacy policy link"
-msgstr "Legg til lenken til personvernerklæringen din"
-
-msgid "Additional CSS"
-msgstr "Ekstra CSS"
-
-msgid ""
-"Allow the website to remember choices you make (such as language or region) "
-"to provide enhanced, personalized features."
-msgstr ""
-"Tillat at nettstedet husker valg du gjør (som språk eller region), for å "
-"tilby forbedrede og persontilpassede funksjoner."
-
-msgid "Already downloaded on demand:"
-msgstr "Allerede lastet ned ved behov:"
-
-msgid "Always allow %s"
-msgstr "Tillat alltid %s"
-
-msgid "Always on"
-msgstr "Alltid på"
-
-msgid "Android"
-msgstr "Android"
-
-msgid "Anonymous statistics"
-msgstr "Anonym statistikk"
-
-msgid "Auto (follow visitor’s system)"
-msgstr "Automatisk (følg den besøkendes system)"
-
-msgid "Auto by region"
-msgstr "Automatisk etter region"
-
-msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
-msgstr ""
-"Automatisk etter region (EU: aktivt samtykke, USA: reservasjon, resten: "
-"etter valg)"
-
-msgid ""
-"Auto uses the light colors by default and the dark colors when the visitor’s"
-" device prefers a dark color scheme."
-msgstr ""
-"Automatisk bruker de lyse fargene som standard og de mørke fargene når den "
-"besøkendes enhet foretrekker et mørkt fargeskjema."
-
-msgid "Auto-block trackers"
-msgstr "Blokker sporere automatisk"
-
-msgid "Auto-detect visitor language"
-msgstr "Oppdag besøkendes språk automatisk"
-
-msgid "Automatic tracker blocking"
-msgstr "Automatisk blokkering av sporere"
-
-msgid ""
-"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
-"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
-msgstr ""
-"Blokker automatisk kjente tredjepartssporere (Google Analytics, GTM, Meta "
-"Pixel, Hotjar, Clarity og flere) til den tilhørende kategorien er godkjent."
-
-msgid ""
-"Automatically show the banner in the visitor’s browser language when it is "
-"one of the offered languages."
-msgstr ""
-"Vis automatisk banneret på den besøkendes nettleserspråk når det er ett av "
-"språkene som tilbys."
-
-msgid "Average time to decision"
-msgstr "Gjennomsnittlig tid til valg"
-
-msgid "Background color"
-msgstr "Bakgrunnsfarge"
-
-msgid "Banner background"
-msgstr "Bannerbakgrunn"
-
-msgid "Banner description"
-msgstr "Bannerbeskrivelse"
-
-msgid "Banner max width (px)"
-msgstr "Maks. bredde for banner (px)"
-
-msgid "Banner shown"
-msgstr "Banner vist"
-
-msgid "Banner text on background"
-msgstr "Bannertekst på bakgrunnen"
-
-msgid "Banner title"
-msgstr "Bannertittel"
-
-msgid ""
-"Base z-index for the banner, overlay, modal and floating button. Increase it"
-" if another element covers the banner; lower it if the banner covers "
-"something it should not."
-msgstr ""
-"Basis-z-index for banneret, overlegget, dialogvinduet og den flytende "
-"knappen. Øk den hvis et annet element dekker banneret; senk den hvis "
-"banneret dekker noe det ikke skal."
-
-msgid ""
-"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
-"translated default."
-msgstr ""
-"Grunnleggende HTML er tillatt: lenker, fet skrift, kursiv, linjeskift. La "
-"stå tomt for den oversatte standardteksten."
-
-msgid "Benchmark sharing"
-msgstr "Deling av referansetall"
-
-msgid ""
-"Benchmark sharing is on. Your first comparison will appear here after the "
-"weekly report has run."
-msgstr ""
-"Deling av referansetall er på. Den første sammenligningen din vises her "
-"etter at ukesrapporten er kjørt."
-
-msgid ""
-"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
-"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
-"\"allow\" button."
-msgstr ""
-"Blokker innebygd innhold (YouTube, Vimeo, Google Maps, innbygginger fra "
-"sosiale medier, reCAPTCHA og mer) frem til samtykke er gitt, og vis en "
-"ryddig plassholder med en «tillat»-knapp."
-
-msgid "Blocking & Embeds"
-msgstr "Blokkering og innbygginger"
-
-msgid "Bottom bar"
-msgstr "Bunnfelt"
-
-msgid "Bottom left"
-msgstr "Nede til venstre"
-
-msgid "Bottom right"
-msgstr "Nede til høyre"
-
-msgid "Box corner"
-msgstr "Boks i hjørnet"
-
-msgid "Browser languages"
-msgstr "Nettleserspråk"
-
-msgid "Button icon"
-msgstr "Knappeikon"
-
-msgid "Button text"
-msgstr "Knappetekst"
-
-msgid "Button text on Accept button"
-msgstr "Knappetekst på Godta-knappen"
-
-msgid "Button text on Reject button"
-msgstr "Knappetekst på Avslå-knappen"
-
-msgid "CCPA / CPRA opt-out link"
-msgstr "CCPA-/CPRA-lenke for reservasjon"
-
-msgid "Categories"
-msgstr "Kategorier"
-
-msgid "Category"
-msgstr "Kategori"
-
-msgid "Category “%s” — description"
-msgstr "Kategori «%s» – beskrivelse"
-
-msgid "Category “%s” — name"
-msgstr "Kategori «%s» – navn"
-
-msgid "Center modal (with overlay)"
-msgstr "Sentrert modalvindu (med overlegg)"
-
-msgid "Choose language"
-msgstr "Velg språk"
-
-msgid ""
-"Collect anonymous statistics (how many visitors accept, reject or open "
-"preferences). Fully aggregated and cookieless — no IP address or personal "
-"data is stored. Shown in the Statistics tab."
-msgstr ""
-"Samle inn anonym statistikk (hvor mange besøkende som godtar, avviser eller "
-"åpner innstillinger). Fullt aggregert og uten informasjonskapsler — ingen "
-"IP-adresse eller personopplysninger lagres. Vises i Statistikk-fanen."
-
-msgid ""
-"Comma-separated page/post IDs where the banner should not be shown (e.g. "
-"landing pages)."
-msgstr ""
-"Kommaseparerte side-/innleggs-ID-er der banneret ikke skal vises (f.eks. "
-"landingssider)."
-
-msgid ""
-"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
-"plugin helps with compliance but does not constitute legal advice."
-msgstr ""
-"Konfigurer samtykkebanneret for informasjonskapsler for GDPR/ePrivacy og "
-"Google Consent Mode v2. Denne utvidelsen hjelper med etterlevelse, men "
-"utgjør ikke juridisk rådgivning."
-
-msgid "Consent Log"
-msgstr "Samtykkelogg"
-
-msgid "Consent Mode"
-msgstr "Samtykkemodus"
-
-msgid "Consent Mode v2"
-msgstr "Samtykkemodus v2"
-
-msgid "Consent logging is disabled."
-msgstr "Samtykkeloggføring er deaktivert."
-
-msgid "Consent mode"
-msgstr "Samtykkemodus"
-
-msgid "Content from %s is blocked"
-msgstr "Innhold fra %s er blokkert"
-
-msgid "Cookie Consent"
-msgstr "Samtykke til informasjonskapsler"
-
-msgid "Cookie settings"
-msgstr "Innstillinger for informasjonskapsler"
-
-msgid "Corner radius (px)"
-msgstr "Hjørneradius (px)"
-
-msgid "Custom CSS"
-msgstr "Egendefinert CSS"
-
-msgid "Dark"
-msgstr "Mørk"
-
-msgid "Dark colors"
-msgstr "Mørke farger"
-
-msgid "Date (UTC)"
-msgstr "Dato (UTC)"
-
-msgid "Design"
-msgstr "Design"
-
-msgid "Desktop"
-msgstr "Datamaskin"
-
-msgid "Devices"
-msgstr "Enheter"
-
-msgid "Do Not Sell or Share My Personal Information"
-msgstr "Ikke selg eller del personopplysningene mine"
-
-msgid "Download all settings as a JSON file to reuse on another site."
-msgstr ""
-"Last ned alle innstillinger som en JSON-fil for gjenbruk på et annet "
-"nettsted."
-
-msgid "Edge offset (px)"
-msgstr "Avstand fra kant (px)"
-
-msgid "Edit texts per language"
-msgstr "Rediger tekster for hvert språk"
-
-msgid "Embed consent category"
-msgstr "Samtykkekategori for innebygd innhold"
-
-msgid "Embed placeholders"
-msgstr "Plassholdere for innebygd innhold"
-
-msgid ""
-"Embeds are unblocked when the visitor grants this category (or clicks "
-"\"allow\" on the placeholder)."
-msgstr ""
-"Innebygd innhold blir tilgjengelig når den besøkende gir samtykke til denne "
-"kategorien (eller klikker på «tillat» på plassholderen)."
-
-msgid "Enable Google Consent Mode v2 signals"
-msgstr "Aktiver signaler for Google Consent Mode v2"
-
-msgid "Enable this category"
-msgstr "Aktiver denne kategorien"
-
-msgid "Engagement (last 30 days)"
-msgstr "Engasjement (siste 30 dager)"
-
-msgid ""
-"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
-"owners find it. No pressure — only if you have a minute."
-msgstr ""
-"Liker du Lynbro Cookie Consent? En kort, ærlig anmeldelse hjelper andre "
-"nettstedseiere med å finne utvidelsen. Ikke noe press — bare hvis du har et "
-"minutt."
-
-msgid ""
-"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
-"that is not bundled. After saving, fill in its texts below."
-msgstr ""
-"Angi en WordPress-lokalekode (for eksempel pt_PT eller ca) for å tilby et "
-"språk som ikke er inkludert. Etter lagring fyller du inn tekstene for "
-"språket nedenfor."
-
-msgid "Exclude pages/posts"
-msgstr "Ekskluder sider/innlegg"
-
-msgid "Export CSV"
-msgstr "Eksporter CSV"
-
-msgid "Export settings"
-msgstr "Eksporter innstillinger"
-
-msgid "Export settings (JSON)"
-msgstr "Eksporter innstillinger (JSON)"
-
-msgid "Feedback"
-msgstr "Tilbakemelding"
-
-msgid "Feedback on this plugin"
-msgstr "Tilbakemelding om denne utvidelsen"
-
-msgid "Floating box (corner)"
-msgstr "Flytende boks (hjørne)"
-
-msgid "Floating settings button"
-msgstr "Flytende innstillingsknapp"
-
-msgid "Gap from the screen edges for the floating box layout."
-msgstr "Avstand fra skjermkantene for oppsettet med flytende boks."
-
-msgid "General"
-msgstr "Generelt"
-
-msgid "Get support"
-msgstr "Få brukerstøtte"
-
-msgid "Global Privacy Control (GPC)"
-msgstr "Global Privacy Control (GPC)"
-
-msgid "Good contrast (%s:1) — meets WCAG AA."
-msgstr "God kontrast (%s:1) — oppfyller WCAG AA."
-
-msgid "Google Consent Mode v2"
-msgstr "Google Consent Mode v2"
-
-msgid ""
-"Have an idea, a problem or a request? Send it straight to the developers. "
-"This is entirely optional and only sent when you click Send."
-msgstr ""
-"Har du en idé, et problem eller en forespørsel? Send det direkte til "
-"utviklerne. Dette er helt valgfritt og sendes bare når du klikker på Send."
-
-msgid ""
-"Help us understand how visitors interact with the website by collecting and "
-"reporting information anonymously."
-msgstr ""
-"Hjelp oss å forstå hvordan besøkende samhandler med nettstedet ved å samle "
-"inn og rapportere informasjon anonymt."
-
-msgid ""
-"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
-"visitors with GPC are automatically opted out and shown a visible "
-"confirmation (required by California from 2026)."
-msgstr ""
-"Respekter nettleserens Global Privacy Control-signal. I opt-out-modus "
-"(USA/CCPA) blir besøkende med GPC automatisk reservert og får en synlig "
-"bekreftelse (påkrevd i California fra 2026)."
-
-msgid "Horizontal"
-msgstr "Horisontal"
-
-msgid "How you compare"
-msgstr "Hvordan du ligger an"
-
-msgid "Icon"
-msgstr "Ikon"
-
-msgid "Icon color"
-msgstr "Ikonfarge"
-
-msgid "Idea for a new feature or plugin"
-msgstr "Idé til en ny funksjon eller utvidelse"
-
-msgid "Import settings"
-msgstr "Importer innstillinger"
-
-msgid "Importing overwrites your current settings."
-msgstr "Importering overskriver de gjeldende innstillingene dine."
-
-msgid ""
-"Increase this number whenever your cookie policy changes. Visitors will be "
-"asked to consent again."
-msgstr ""
-"Øk dette tallet hver gang cookie-erklæringen din endres. Besøkende blir bedt"
-" om å samtykke på nytt."
-
-msgid "Installed version"
-msgstr "Installert versjon"
-
-msgid "Invalid security token."
-msgstr "Ugyldig sikkerhetstoken."
-
-msgid ""
-"It works out of the box with GDPR-ready defaults — an equal Reject button "
-"and non-essential cookies blocked until consent."
-msgstr ""
-"Det fungerer uten videre med GDPR-klare standardinnstillinger — en "
-"likeverdig Avslå-knapp og ikke-nødvendige informasjonskapsler blokkert frem "
-"til samtykke."
-
-msgid "Language"
-msgstr "Språk"
-
-msgid "Language downloaded and activated."
-msgstr "Språket er lastet ned og aktivert."
-
-msgid "Language settings saved."
-msgstr "Språkinnstillingene er lagret."
-
-msgid "Language switches"
-msgstr "Språkbytter"
-
-msgid "Languages"
-msgstr "Språk"
-
-msgid "Last 30 days"
-msgstr "Siste 30 dager"
-
-msgid "Last 365 days"
-msgstr "Siste 365 dager"
-
-msgid "Last 7 days"
-msgstr "Siste 7 dager"
-
-msgid "Leave a review"
-msgstr "Legg igjen en omtale"
-
-msgid "Leave empty to use the Accept button color."
-msgstr "La stå tomt for å bruke Godta-knappens farge."
-
-msgid "Leave empty to use the Button text color."
-msgstr "La stå tomt for å bruke knappetekstfargen."
-
-msgid "Leave empty to use the translated default."
-msgstr "La stå tomt for å bruke den oversatte standardverdien."
-
-msgid "Legal mode"
-msgstr "Juridisk modus"
-
-msgid "Light"
-msgstr "Lys"
-
-msgid "Light colors"
-msgstr "Lyse farger"
-
-msgid "Linux"
-msgstr "Linux"
-
-msgid "Live preview (updates as you change Design and General settings):"
-msgstr ""
-"Forhåndsvisning i sanntid (oppdateres når du endrer innstillingene for "
-"design og generelt):"
-
-msgid "Load content from %s"
-msgstr "Last inn innhold fra %s"
-
-msgid "Local consent log"
-msgstr "Lokal samtykkelogg"
-
-msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
-msgstr "Lav kontrast (%s:1). Sikt på minst 4,5:1 for å oppfylle WCAG AA."
-
+#: admin/about-tab.php:30
 msgid ""
 "Lynbro Cookie Consent is a free, privacy-first cookie banner built by "
 "Lynbro. Our goal is a beautiful, genuinely multilingual, GDPR/ePrivacy-ready"
@@ -542,380 +63,102 @@ msgstr ""
 "begrensninger på sidevisninger, ingen betalingsmur for det nødvendige og "
 "ingen front-end-sporing."
 
-msgid "Manage opened"
-msgstr "Administrering åpnet"
+#: admin/about-tab.php:35 includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Besøk Lynbro"
 
-msgid "Manage preferences"
-msgstr "Administrer preferanser"
-
-msgid "Manage-preferences button"
-msgstr "Knapp for å administrere preferanser"
-
-msgid "Marketing"
-msgstr "Markedsføring"
-
-msgid ""
-"Maximum width of the floating box and center modal. Set 0 to use the "
-"default."
-msgstr ""
-"Maksimal bredde på den flytende boksen og den sentrerte modalen. Sett 0 for "
-"å bruke standardverdien."
-
-msgid "Message"
-msgstr "Melding"
-
-msgid "Method"
-msgstr "Metode"
-
-msgid "Mobile"
-msgstr "Mobil"
-
-msgid "Necessary"
-msgstr "Nødvendige"
-
-msgid ""
-"Necessary cookies are always active and cannot be disabled. Choose which "
-"optional categories visitors can control."
-msgstr ""
-"Nødvendige informasjonskapsler er alltid aktive og kan ikke deaktiveres. "
-"Velg hvilke valgfrie kategorier besøkende kan kontrollere."
-
-msgid ""
-"Need a language that is not bundled? Request it and we will generate it for "
-"your site. The translation file is stored in your uploads folder (never "
-"overwritten on update) and activated automatically."
-msgstr ""
-"Trenger du et språk som ikke er inkludert? Be om det, så genererer vi det "
-"for nettstedet ditt. Oversettelsesfilen lagres i opplastingsmappen din "
-"(skrives aldri over ved oppdatering) og aktiveres automatisk."
-
-msgid "No consent records yet."
-msgstr "Ingen samtykkeoppføringer ennå."
-
-msgid "No data yet."
-msgstr "Ingen data ennå."
-
-msgid "No file was uploaded."
-msgstr "Ingen fil ble lastet opp."
-
-msgid "No thanks, don’t show this again"
-msgstr "Nei takk, ikke vis dette igjen"
-
-msgid "Notice only"
-msgstr "Kun varsel"
-
-msgid "Off"
-msgstr "Av"
-
-msgid "Offered languages"
-msgstr "Tilgjengelige språk"
-
-msgid "Offset from corner (px)"
-msgstr "Forskyvning fra hjørnet (px)"
-
-msgid "On"
-msgstr "På"
-
-msgid "Once Weekly"
-msgstr "Én gang i uken"
-
-msgid "Only if you would like a reply. Leave empty to send anonymously."
-msgstr "Bare hvis du ønsker svar. La stå tomt for å sende anonymt."
-
-msgid "Opacity"
-msgstr "Ugjennomsiktighet"
-
-msgid "Operating systems"
-msgstr "Operativsystemer"
-
-msgid "Opt-in everywhere"
-msgstr "Aktivt samtykke overalt"
-
-msgid "Opt-in everywhere (GDPR — safest)"
-msgstr "Aktivt samtykke overalt (GDPR — tryggest)"
-
-msgid "Opt-out everywhere"
-msgstr "Reservasjonsmodell overalt"
-
-msgid "Opt-out everywhere (CCPA style)"
-msgstr "Reservasjonsmodell overalt (CCPA-stil)"
-
-msgid ""
-"Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
-"selectors."
-msgstr ""
-"Valgfri CSS som legges til i bannerets stilark. Bruk .lynbro-cc-selektorene "
-"som mål."
-
-msgid "Other"
-msgstr "Annet"
-
-msgid ""
-"Override any banner text for a specific language. Leave a field empty to use"
-" the bundled translation (or the English default). Priority: your override →"
-" bundled translation → default."
-msgstr ""
-"Overstyr bannertekst for et bestemt språk. La et felt stå tomt for å bruke "
-"den medfølgende oversettelsen (eller engelsk standardtekst). Prioritet: din "
-"overstyring → medfølgende oversettelse → standardtekst."
-
-msgid "Overview"
-msgstr "Oversikt"
-
-msgid "Period"
-msgstr "Periode"
-
-msgid "Please choose a valid language code."
-msgstr "Velg en gyldig språkkode."
-
-msgid "Please enter a message before sending."
-msgstr "Skriv inn en melding før du sender."
-
-msgid "Please upload a .json settings file."
-msgstr "Last opp en .json-innstillingsfil."
-
+#: admin/about-tab.php:38
 msgid "Plugin home page"
 msgstr "Utvidelsens hjemmeside"
 
-msgid "Policy URL"
-msgstr "URL til retningslinjer"
+#: admin/about-tab.php:41
+msgid "Get support"
+msgstr "Få brukerstøtte"
 
-msgid "Policy version"
-msgstr "Policyversjon"
+#: admin/about-tab.php:44
+msgid "Leave a review"
+msgstr "Legg igjen en omtale"
 
-msgid "Position"
-msgstr "Plassering"
+#: admin/about-tab.php:48
+msgid "Version & updates"
+msgstr "Versjon og oppdateringer"
 
-msgid "Preferences"
-msgstr "Preferanser"
+#: admin/about-tab.php:51
+msgid "Installed version"
+msgstr "Installert versjon"
 
-msgid "Privacy Policy & Terms"
-msgstr "Personvernerklæring og vilkår"
+#: admin/about-tab.php:57
+msgid "Updates"
+msgstr "Oppdateringer"
 
-msgid "Privacy/Cookie policy URL"
-msgstr "URL til personvern-/informasjonskapselpolicy"
-
+#: admin/about-tab.php:60
 msgid ""
-"Private, cookieless statistics stored only in your own database. They are "
-"fully aggregated — no IP address, no visitor identifier and no personal data"
-" is ever recorded. Because of that, these statistics do not by themselves "
-"require consent."
+"Updates are delivered automatically through WordPress.org — there is no "
+"custom updater and the free version never phones home."
 msgstr ""
-"Privat statistikk uten informasjonskapsler som bare lagres i din egen "
-"database. Den er fullstendig aggregert — ingen IP-adresse, ingen "
-"besøksidentifikator og ingen personopplysninger registreres noen gang. "
-"Derfor krever ikke denne statistikken i seg selv samtykke."
+"Oppdateringer leveres automatisk via WordPress.org — det finnes ingen egen "
+"oppdateringsfunksjon, og gratisversjonen sender aldri data hjem."
 
-msgid "Read more"
-msgstr "Les mer"
+#: admin/about-tab.php:62
+msgid "View changelog"
+msgstr "Vis endringslogg"
 
-msgid "Recent consent records"
-msgstr "Nylige samtykkeregistreringer"
-
+#: admin/about-tab.php:70
 msgid ""
-"Records older than this are deleted automatically. Set to 0 to keep records "
-"indefinitely."
+"This plugin helps with cookie compliance but does not constitute legal "
+"advice."
 msgstr ""
-"Oppføringer som er eldre enn dette, slettes automatisk. Sett til 0 for å "
-"beholde oppføringer på ubestemt tid."
+"Denne utvidelsen hjelper med etterlevelse av regler for informasjonskapsler,"
+" men utgjør ikke juridisk rådgivning."
 
-msgid "Region"
-msgstr "Region"
-
-msgid ""
-"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
-"the safest opt-in model is used. No external geolocation API is called."
-msgstr ""
-"Regionen oppdages fra CDN-/edge-headere (f.eks. Cloudflare). Når den er "
-"ukjent, brukes den tryggeste modellen med aktivt samtykke. Ingen eksterne "
-"API-er for geolokalisering kalles."
-
-msgid ""
-"Register as the consent provider for the WP Consent API plugin and notify "
-"other plugins of the visitor’s choice (functional, preferences, statistics, "
-"marketing)."
-msgstr ""
-"Registrer som samtykkeleverandør for WP Consent API-utvidelsen og varsle "
-"andre utvidelser om den besøkendes valg (funksjonelle, preferanser, "
-"statistikk, markedsføring)."
-
-msgid "Reject all"
-msgstr "Avvis alle"
-
-msgid "Reject button"
-msgstr "Avvis-knapp"
-
-msgid "Report a bug"
-msgstr "Rapporter en feil"
-
-msgid "Request a language"
-msgstr "Be om et språk"
-
-msgid "Request this language"
-msgstr "Be om dette språket"
-
-msgid ""
-"Required for the website to function and cannot be switched off. They are "
-"usually set in response to actions you make, such as setting privacy "
-"preferences or logging in."
-msgstr ""
-"Nødvendig for at nettstedet skal fungere og kan ikke slås av. De settes "
-"vanligvis som svar på handlinger du utfører, for eksempel når du angir "
-"personverninnstillinger eller logger inn."
-
-msgid ""
-"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
-"focus. Default is 0.55."
-msgstr ""
-"Gjennomsiktighet i hviletilstand (0.2–1.0). Knappen blir helt ugjennomsiktig"
-" når musepekeren holdes over den eller ved fokus. Standard er 0.55."
-
-msgid "Retention (days)"
-msgstr "Oppbevaring (dager)"
-
-msgid "Round"
-msgstr "Rund"
-
-msgid "Rounded"
-msgstr "Avrundet"
-
-msgid ""
-"Rounding of the banner, box and modal corners. Set 0 to use the default."
-msgstr ""
-"Avrunding av hjørnene på banneret, boksen og modalvinduet. Sett til 0 for å "
-"bruke standardinnstillingen."
-
-msgid "Save language settings"
-msgstr "Lagre språkinnstillinger"
-
-msgid "Save preferences"
-msgstr "Lagre preferanser"
-
-msgid "Save-preferences button"
-msgstr "Knapp for å lagre preferanser"
-
+#: admin/feedback-tab.php:26 admin/feedback-tab.php:74
 msgid "Send feedback"
 msgstr "Send tilbakemelding"
 
-#. translators: %s: link to the portal privacy/terms page.
+#: admin/feedback-tab.php:28
 msgid ""
-"Sends only the plugin name, version and language code to the Lynbro portal. "
-"See our %s."
+"Have an idea, a problem or a request? Send it straight to the developers. "
+"This is entirely optional and only sent when you click Send."
 msgstr ""
-"Sender bare navnet på utvidelsen, versjonen og språkkoden til Lynbro-"
-"portalen. Se vår %s."
+"Har du en idé, et problem eller en forespørsel? Send det direkte til "
+"utviklerne. Dette er helt valgfritt og sendes bare når du klikker på Send."
 
-msgid "Set"
-msgstr "Angi"
+#: admin/feedback-tab.php:37
+msgid "Category"
+msgstr "Kategori"
 
-msgid ""
-"Sets all consent signals to \"denied\" by default before consent, then "
-"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
-"ad_user_data, ad_personalization, functionality_storage, "
-"personalization_storage, security_storage)."
-msgstr ""
-"Setter alle samtykkesignaler til \"denied\" som standard før samtykke, og "
-"oppdaterer dem deretter basert på den besøkendes valg (ad_storage, "
-"analytics_storage, ad_user_data, ad_personalization, functionality_storage, "
-"personalization_storage, security_storage)."
+#: admin/feedback-tab.php:47
+msgid "Message"
+msgstr "Melding"
 
-msgid "Settings"
-msgstr "Innstillinger"
-
-msgid "Settings imported successfully."
-msgstr "Innstillingene ble importert."
-
-msgid "Shape"
-msgstr "Form"
-
-msgid ""
-"Share anonymous statistics to help improve the plugin — and see how your "
-"accept rate compares to the average. Off by default. Sends only aggregated "
-"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
-"a week."
-msgstr ""
-"Del anonym statistikk for å bidra til å forbedre utvidelsen — og se hvordan "
-"akseptgraden din er sammenlignet med gjennomsnittet. Slått av som standard. "
-"Sender bare aggregerte tall og nettstedets domene (aldri besøkendes IP-"
-"adresser) til Lynbro-portalen, én gang i uken."
-
-msgid ""
-"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
-"mode."
-msgstr ""
-"Vis en «Do Not Sell or Share My Personal Information»-lenke i opt-out-modus."
-
-msgid "Show floating settings button on the site"
-msgstr "Vis flytende innstillingsknapp på nettstedet"
-
-msgid "Show language switcher"
-msgstr "Vis språkvelger"
-
-msgid ""
-"Show the cookie icon (recommended). When off, the accessible label is shown "
-"as a small text button instead."
-msgstr ""
-"Vis informasjonskapselikonet (anbefalt). Når dette er av, vises den "
-"tilgjengelige etiketten i stedet som en liten tekstknapp."
-
-msgid "Size (px)"
-msgstr "Størrelse (px)"
-
-msgid ""
-"Sorry, that language could not be fetched right now. Please try again later."
-msgstr ""
-"Beklager, det språket kunne ikke hentes akkurat nå. Prøv igjen senere."
-
-msgid "Sorry, the message could not be sent. Please try again later."
-msgstr "Beklager, meldingen kunne ikke sendes. Prøv igjen senere."
-
-msgid "Square"
-msgstr "Kvadrat"
-
-msgid "Stacking (z-index base)"
-msgstr "Stabling (z-index-base)"
-
-msgid "Statistics"
-msgstr "Statistikk"
-
-msgid ""
-"Statistics are currently turned off. Enable “Collect anonymous statistics” "
-"in the General tab to start collecting aggregated numbers."
-msgstr ""
-"Statistikk er for øyeblikket slått av. Aktiver «Samle anonym statistikk» i "
-"fanen Generelt for å begynne å samle aggregerte tall."
-
-msgid "Statistics are disabled."
-msgstr "Statistikk er deaktivert."
-
-msgid ""
-"Store a privacy-respecting proof of consent in your own database. No raw IP "
-"address is stored — only a salted, anonymised hash for de-duplication."
-msgstr ""
-"Lagre et personvernvennlig samtykkebevis i din egen database. Ingen IP-"
-"adresse lagres i klartekst — bare en saltet, anonymisert hash for å unngå "
-"duplikater."
-
-msgid "Tablet"
-msgstr "Nettbrett"
-
+#: admin/feedback-tab.php:51
 msgid "Tell us what you think, what is missing, or what went wrong…"
 msgstr "Fortell oss hva du synes, hva som mangler, eller hva som gikk galt…"
 
-msgid "Text color"
-msgstr "Tekstfarge"
+#: admin/feedback-tab.php:55
+msgid "Your email (optional)"
+msgstr "E-postadressen din (valgfritt)"
 
-msgid "Thank you! Your message was sent."
-msgstr "Takk! Meldingen din ble sendt."
+#: admin/feedback-tab.php:59
+msgid "Only if you would like a reply. Leave empty to send anonymously."
+msgstr "Bare hvis du ønsker svar. La stå tomt for å sende anonymt."
 
-#. translators: %s: the average accept rate across opted-in sites.
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/feedback-tab.php:68
+#, php-format
 msgid ""
-"The average accept rate across opted-in sites is %s%%. Yours will show here "
-"once visitors start choosing."
+"Your message, the plugin version and your site domain are sent to the Lynbro"
+" portal. See our %s."
 msgstr ""
-"Gjennomsnittlig akseptgrad på tvers av nettsteder som har meldt seg på, er "
-"%s%%. Din vises her når besøkende begynner å velge."
+"Meldingen din, utvidelsesversjonen og domenet til nettstedet ditt sendes til"
+" Lynbro-portalen. Se vår %s."
 
+#: admin/feedback-tab.php:69 admin/languages-tab.php:224
+#: admin/settings.php:433
+msgid "Privacy Policy & Terms"
+msgstr "Personvernerklæring og vilkår"
+
+#: admin/languages-tab.php:31
 msgid ""
 "The banner language follows a cache-safe cascade: the current page language "
 "(Polylang/WPML/TranslatePress), then your site language, then English. "
@@ -928,12 +171,40 @@ msgstr ""
 " i banneret skjer utelukkende i den besøkendes nettleser, slik at "
 "sidebufringen aldri påvirkes."
 
-msgid "The file does not contain valid Lynbro Cookie Consent settings."
-msgstr "Filen inneholder ikke gyldige Lynbro Cookie Consent-innstillinger."
+#: admin/languages-tab.php:40
+msgid "Auto-detect visitor language"
+msgstr "Oppdag besøkendes språk automatisk"
 
-msgid "Theme"
-msgstr "Tema"
+#: admin/languages-tab.php:44
+msgid ""
+"The banner speaks the language of the page. When the page language is not "
+"one of the offered languages, show the banner in the visitor’s browser "
+"language instead."
+msgstr ""
+"Banneret bruker sidens språk. Når sidens språk ikke er ett av de "
+"tilgjengelige språkene, vises banneret i besøkendes nettleserspråk i stedet."
 
+#: admin/languages-tab.php:49
+msgid "Show language switcher"
+msgstr "Vis språkvelger"
+
+#: admin/languages-tab.php:53
+msgid ""
+"Add a small language dropdown to the banner so visitors can switch language "
+"manually (their choice is remembered)."
+msgstr ""
+"Legg til en liten språkvelger i banneret slik at besøkende kan bytte språk "
+"manuelt (valget deres huskes)."
+
+#: admin/languages-tab.php:58 admin/languages-tab.php:61
+msgid "Offered languages"
+msgstr "Tilgjengelige språk"
+
+#: admin/languages-tab.php:71
+msgid "site language"
+msgstr "nettstedsspråk"
+
+#: admin/languages-tab.php:78
 msgid ""
 "These are the languages prepared for browser auto-detection and the "
 "switcher. Languages with a bundled translation appear here automatically. "
@@ -943,20 +214,34 @@ msgstr ""
 " og språkvelgeren. Språk med medfølgende oversettelse vises automatisk her. "
 "Nettstedsspråket ditt er alltid inkludert."
 
-msgid ""
-"This complements manual script marking. All detection is local; no external "
-"request is made."
-msgstr ""
-"Dette supplerer manuell skriptmerking. All gjenkjenning skjer lokalt; ingen "
-"ekstern forespørsel sendes."
+#: admin/languages-tab.php:83
+msgid "Add a custom language"
+msgstr "Legg til et egendefinert språk"
 
+#: admin/languages-tab.php:88
 msgid ""
-"This plugin helps with cookie compliance but does not constitute legal "
-"advice."
+"Enter a WordPress locale code (for example pt_PT or ca) to offer a language "
+"that is not bundled. After saving, fill in its texts below."
 msgstr ""
-"Denne utvidelsen hjelper med etterlevelse av regler for informasjonskapsler,"
-" men utgjør ikke juridisk rådgivning."
+"Angi en WordPress-lokalekode (for eksempel pt_PT eller ca) for å tilby et "
+"språk som ikke er inkludert. Etter lagring fyller du inn tekstene for "
+"språket nedenfor."
 
+#: admin/languages-tab.php:94
+msgid "Edit texts per language"
+msgstr "Rediger tekster for hvert språk"
+
+#: admin/languages-tab.php:96
+msgid ""
+"Override any banner text for a specific language. Leave a field empty to use"
+" the bundled translation (or the English default). Priority: your override →"
+" bundled translation → default."
+msgstr ""
+"Overstyr bannertekst for et bestemt språk. La et felt stå tomt for å bruke "
+"den medfølgende oversettelsen (eller engelsk standardtekst). Prioritet: din "
+"overstyring → medfølgende oversettelse → standardtekst."
+
+#: admin/languages-tab.php:147
 msgid ""
 "Tip: cookie/consent wording can have legal implications. Have the legal "
 "parts of any translation reviewed by a person familiar with your "
@@ -966,36 +251,820 @@ msgstr ""
 "Få de juridiske delene av enhver oversettelse gjennomgått av en person som "
 "kjenner rettsområdet ditt."
 
+#: admin/languages-tab.php:150
+msgid "Save language settings"
+msgstr "Lagre språkinnstillinger"
+
+#: admin/languages-tab.php:189
+msgid "Request a language"
+msgstr "Be om et språk"
+
+#: admin/languages-tab.php:191
 msgid ""
-"To view this content from %s, you need to accept the relevant cookies. The "
-"provider may set cookies and collect personal data."
+"Need a language that is not bundled? Request it and we will generate it for "
+"your site. The translation file is stored in your uploads folder (never "
+"overwritten on update) and activated automatically."
 msgstr ""
-"For å se dette innholdet fra %s, må du godta de relevante "
-"informasjonskapslene. Leverandøren kan sette informasjonskapsler og samle "
-"inn personopplysninger."
+"Trenger du et språk som ikke er inkludert? Be om det, så genererer vi det "
+"for nettstedet ditt. Oversettelsesfilen lagres i opplastingsmappen din "
+"(skrives aldri over ved oppdatering) og aktiveres automatisk."
 
-msgid "Today"
-msgstr "I dag"
+#: admin/languages-tab.php:196
+msgid "Already downloaded on demand:"
+msgstr "Allerede lastet ned ved behov:"
 
-msgid "Too many requests."
-msgstr "For mange forespørsler."
+#: admin/languages-tab.php:212 admin/settings.php:1119
+msgid "Language"
+msgstr "Språk"
 
-msgid "Tools"
-msgstr "Verktøy"
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/languages-tab.php:223
+#, php-format
+msgid ""
+"Sends only the plugin name, version and language code to the Lynbro portal. "
+"See our %s."
+msgstr ""
+"Sender bare navnet på utvidelsen, versjonen og språkkoden til Lynbro-"
+"portalen. Se vår %s."
 
+#: admin/languages-tab.php:231
+msgid "Request this language"
+msgstr "Be om dette språket"
+
+#: admin/network-page.php:20 admin/network-page.php:282 admin/settings.php:251
+#: admin/settings.php:1118
+msgid "Categories"
+msgstr "Kategorier"
+
+#: admin/network-page.php:20
+msgid "The ones set on the site"
+msgstr "De som er angitt på nettstedet"
+
+#: admin/network-page.php:20 admin/settings.php:757
+msgid "Only what the site really uses (no banner when nothing needs consent)"
+msgstr ""
+"Bare det nettstedet faktisk bruker (ingen banner når ingenting krever "
+"samtykke)"
+
+#: admin/network-page.php:21 admin/settings.php:769
+msgid "Texts"
+msgstr "Tekster"
+
+#: admin/network-page.php:21
+msgid "Plugin default or the site's own"
+msgstr "Pluginens standardinnstillinger eller nettstedets egne"
+
+#: admin/network-page.php:21 admin/settings.php:773
+msgid "Short texts that name only what the site uses"
+msgstr "Korte tekster som bare nevner det nettstedet bruker"
+
+#: admin/network-page.php:22 admin/settings.php:344
+msgid "Consent mode"
+msgstr "Samtykkemodus"
+
+#: admin/network-page.php:23 admin/settings.php:455 admin/settings.php:639
+msgid "Position"
+msgstr "Plassering"
+
+#: admin/network-page.php:23 admin/settings.php:460
+msgid "Bottom bar"
+msgstr "Bunnfelt"
+
+#: admin/network-page.php:23
+msgid "Box in a corner"
+msgstr "Boks i et hjørne"
+
+#: admin/network-page.php:23
+msgid "Centered dialog"
+msgstr "Dialogboks midt på skjermen"
+
+#: admin/network-page.php:23 admin/settings.php:461
 msgid "Top bar"
 msgstr "Topplinje"
 
-msgid "Top left"
-msgstr "Øverst til venstre"
+#: admin/network-page.php:24
+msgid "Colour scheme"
+msgstr "Fargevalg"
 
+#: admin/network-page.php:24
+msgid "Like the site (theme colours)"
+msgstr "Som på nettstedet (temafarger)"
+
+#: admin/network-page.php:24 admin/settings.php:497
+msgid "Light"
+msgstr "Lys"
+
+#: admin/network-page.php:24 admin/settings.php:498
+msgid "Dark"
+msgstr "Mørk"
+
+#: admin/network-page.php:24
+msgid "Light or dark, as the visitor's device"
+msgstr "Lys eller mørk, etter den besøkendes enhet"
+
+#: admin/network-page.php:25 admin/settings.php:538
+msgid "Font"
+msgstr "Skrifttype"
+
+#: admin/network-page.php:25 admin/settings.php:541
+msgid "As the page"
+msgstr "Som på siden"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme body font"
+msgstr "Temaets brødtekstskrift"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "Theme heading font"
+msgstr "Temaets overskriftsskrift"
+
+#: admin/network-page.php:25 admin/network-page.php:26 admin/settings.php:541
+msgid "System font"
+msgstr "Systemskrift"
+
+#: admin/network-page.php:26
+msgid "Title font"
+msgstr "Tittelfont"
+
+#: admin/network-page.php:26
+msgid "As the text"
+msgstr "Som teksten"
+
+#: admin/network-page.php:27
+msgid "Edge"
+msgstr "Kant"
+
+#: admin/network-page.php:27
+msgid "Shadow"
+msgstr "Skygge"
+
+#: admin/network-page.php:27
+msgid "Line in the button colour"
+msgstr "Linje i knappens farge"
+
+#: admin/network-page.php:27
+msgid "None"
+msgstr "Ingen"
+
+#: admin/network-page.php:28
+msgid "Line width (px)"
+msgstr "Linjebredde (px)"
+
+#: admin/network-page.php:29
+msgid "Background"
+msgstr "Bakgrunn"
+
+#: admin/network-page.php:30
+msgid "Text"
+msgstr "Tekst"
+
+#: admin/network-page.php:31
+msgid "Allow button"
+msgstr "Tillat-knapp"
+
+#: admin/network-page.php:32
+msgid "Decline button (keep it like Allow)"
+msgstr "Avslå-knapp (samme stil som Tillat)"
+
+#: admin/network-page.php:33 admin/settings.php:583 admin/settings.php:608
+msgid "Button text"
+msgstr "Knappetekst"
+
+#: admin/network-page.php:34
+msgid "Background (dark)"
+msgstr "Bakgrunn (mørk)"
+
+#: admin/network-page.php:35
+msgid "Text (dark)"
+msgstr "Tekst (mørk)"
+
+#: admin/network-page.php:36
+msgid "Allow button (dark)"
+msgstr "Tillat-knapp (mørk)"
+
+#: admin/network-page.php:37
+msgid "Decline button (dark)"
+msgstr "Avslå-knapp (mørk)"
+
+#: admin/network-page.php:38
+msgid "Button text (dark)"
+msgstr "Knappetekst (mørk)"
+
+#: admin/network-page.php:39
+msgid "Banner corner radius (px, 0 = default)"
+msgstr "Hjørneradius for banner (px, 0 = standard)"
+
+#: admin/network-page.php:40
+msgid "Button corner radius (px, -1 = as the banner/theme)"
+msgstr "Hjørneradius for knapp (px, -1 = som banneret/temaet)"
+
+#: admin/network-page.php:41
+msgid "Box/dialog width (px, 0 = default)"
+msgstr "Bredde på boks/dialog (px, 0 = standard)"
+
+#: admin/network-page.php:42
+msgid "Compact on phones (about a fifth of the screen)"
+msgstr "Kompakt på telefoner (omtrent en femtedel av skjermen)"
+
+#: admin/network-page.php:43
+msgid "Floating cookie button"
+msgstr "Flytende informasjonskapselknapp"
+
+#: admin/network-page.php:55 admin/network-page.php:56 admin/settings.php:59
+#: admin/settings.php:60 admin/settings.php:263
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Samtykke til informasjonskapsler"
+
+#: admin/network-page.php:93
+msgid "Sorry, you are not allowed to do that."
+msgstr "Beklager, du har ikke tillatelse til å gjøre dette."
+
+#: admin/network-page.php:185 admin/network-page.php:282
+msgid "Set for this site"
+msgstr "Angi for dette nettstedet"
+
+#: admin/network-page.php:222
+msgid "Cookie Consent — network"
+msgstr "Cookie Consent — nettverk"
+
+#. translators: %d: number of sites
+#: admin/network-page.php:225
+#, php-format
+msgid "Saved. %d site changed."
+msgid_plural "Saved. %d sites changed."
+msgstr[0] "Lagret. %d nettsted er endret."
+msgstr[1] "Lagret. %d nettsteder er endret."
+
+#: admin/network-page.php:227
+msgid "Every site was checked again."
+msgstr "Alle nettsteder ble kontrollert på nytt."
+
+#: admin/network-page.php:230
+msgid "Defaults for every site"
+msgstr "Standardinnstillinger for alle nettsteder"
+
+#: admin/network-page.php:230
+msgid "Sites"
+msgstr "Nettsteder"
+
+#: admin/network-page.php:254
+msgid ""
+"Every site uses these values unless it has its own. Saving shows what "
+"changes on each site first."
+msgstr ""
+"Alle nettsteder bruker disse verdiene med mindre de har egne. Når du lagrer,"
+" vises først hva som endres på hvert nettsted."
+
+#: admin/network-page.php:263
+msgid ""
+"Also make every site use these values (drops what sites set for them on "
+"their own screen)"
+msgstr ""
+"La også alle nettsteder bruke disse verdiene (fjerner verdier nettstedene "
+"har angitt på sin egen skjerm)"
+
+#: admin/network-page.php:264 admin/network-page.php:327
+msgid "Show what changes"
+msgstr "Vis hva som endres"
+
+#: admin/network-page.php:279
+msgid "Check every site again (chat, video and maps, tags)"
+msgstr "Kontroller alle nettsteder på nytt (chat, video og kart, tagger)"
+
+#: admin/network-page.php:282 admin/network-page.php:347
+msgid "Site"
+msgstr "Nettsted"
+
+#: admin/network-page.php:282
+msgid "Banner"
+msgstr "Banner"
+
+#: admin/network-page.php:282
+msgid "Found"
+msgstr "Funnet"
+
+#: admin/network-page.php:297
+msgid "yes"
+msgstr "ja"
+
+#: admin/network-page.php:297
+msgid "no"
+msgstr "nei"
+
+#: admin/network-page.php:301
+msgid "Edit"
+msgstr "Rediger"
+
+#. translators: %s: site address
+#: admin/network-page.php:317
+#, php-format
+msgid "Set for %s"
+msgstr "Angi for %s"
+
+#: admin/network-page.php:318
+msgid "Tick what this site sets itself; the rest follows the network."
+msgstr ""
+"Merk av for det dette nettstedet setter selv; resten følger nettverket."
+
+#: admin/network-page.php:339
+msgid "Nothing to apply."
+msgstr "Ingenting å bruke."
+
+#: admin/network-page.php:343
+msgid "No site would change."
+msgstr "Ingen nettsteder vil bli endret."
+
+#. translators: %d: number of sites
+#: admin/network-page.php:346
+#, php-format
+msgid "%d site changes:"
+msgid_plural "%d sites change:"
+msgstr[0] "%d nettsted endres:"
+msgstr[1] "%d nettsteder endres:"
+
+#: admin/network-page.php:347
+msgid "Setting"
+msgstr "Innstilling"
+
+#: admin/network-page.php:347
+msgid "Before"
+msgstr "Før"
+
+#: admin/network-page.php:347
+msgid "After"
+msgstr "Etter"
+
+#: admin/network-page.php:360
+msgid "Apply"
+msgstr "Bruk"
+
+#: admin/network-page.php:361
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: admin/settings.php:104 admin/statistics-tab.php:119
+#: includes/languages.php:290 public/banner.php:702
+msgid "Accept all"
+msgstr "Godta alle"
+
+#: admin/settings.php:105 admin/statistics-tab.php:120
+#: includes/languages.php:294 public/banner.php:693
+msgid "Reject all"
+msgstr "Avvis alle"
+
+#: admin/settings.php:106 includes/languages.php:298 public/banner.php:696
+msgid "Manage preferences"
+msgstr "Administrer preferanser"
+
+#. translators: %s: WCAG contrast ratio, e.g. 3.1.
+#: admin/settings.php:108
+#, php-format
+msgid "Low contrast (%s:1). Aim for at least 4.5:1 to meet WCAG AA."
+msgstr "Lav kontrast (%s:1). Sikt på minst 4,5:1 for å oppfylle WCAG AA."
+
+#. translators: %s: WCAG contrast ratio, e.g. 7.4.
+#: admin/settings.php:110
+#, php-format
+msgid "Good contrast (%s:1) — meets WCAG AA."
+msgstr "God kontrast (%s:1) — oppfyller WCAG AA."
+
+#: admin/settings.php:111
+msgid "Banner text on background"
+msgstr "Bannertekst på bakgrunnen"
+
+#: admin/settings.php:112
+msgid "Button text on Accept button"
+msgstr "Knappetekst på Godta-knappen"
+
+#: admin/settings.php:113
+msgid "Button text on Reject button"
+msgstr "Knappetekst på Avslå-knappen"
+
+#: admin/settings.php:114
+msgid "Colours meet WCAG AA accessibility"
+msgstr "Fargene oppfyller WCAG AA-krav til tilgjengelighet"
+
+#. translators: %s: number of colour pairs that fail the contrast check.
+#: admin/settings.php:116
+#, php-format
+msgid "Some colours have low contrast (%s) — see details."
+msgstr "Noen farger har lav kontrast (%s) — se detaljer."
+
+#: admin/settings.php:117
+msgid "Details"
+msgstr "Detaljer"
+
+#: admin/settings.php:118
+msgid "Hide details"
+msgstr "Skjul detaljer"
+
+#: admin/settings.php:119
+msgid ""
+"Apply this design preset? It will overwrite your current Design settings "
+"(you can still review before saving)."
+msgstr ""
+"Vil du bruke denne forhåndsinnstillingen for design? Den overskriver de "
+"gjeldende designinnstillingene dine (du kan fortsatt se gjennom før du "
+"lagrer)."
+
+#: admin/settings.php:120
+msgid "Preset applied. Review the preview, then Save Changes to keep it."
+msgstr ""
+"Forhåndsinnstillingen er brukt. Se gjennom forhåndsvisningen, og klikk "
+"deretter på Lagre endringer for å beholde den."
+
+#: admin/settings.php:146
+msgid "Full-width bar at the bottom, light and neutral."
+msgstr "Linje i full bredde nederst, lys og nøytral."
+
+#: admin/settings.php:162
+msgid "Soft floating card in the bottom-right corner."
+msgstr "Mykt, flytende kort nederst til høyre."
+
+#: admin/settings.php:179
+msgid "Centered dialog with a dimmed overlay, dark theme."
+msgstr "Sentrert dialog med dempet overlegg og mørkt tema."
+
+#: admin/settings.php:195
+msgid "Slim, square bar pinned to the top of the page."
+msgstr "Slank linje med rette hjørner, festet øverst på siden."
+
+#: admin/settings.php:211
+msgid "Calm, low-contrast palette in a rounded corner box."
+msgstr "Rolig palett med lav kontrast i en boks med avrundede hjørner."
+
+#: admin/settings.php:242 includes/competitors.php:203
+#: includes/consent-log.php:406 includes/feedback.php:35
+#: includes/i18n-ondemand.php:90 includes/import-export.php:22
+#: includes/import-export.php:50 includes/languages.php:529
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+"Du har ikke tilstrekkelige tillatelser til å få tilgang til denne siden."
+
+#: admin/settings.php:249
+msgid "General"
+msgstr "Generelt"
+
+#: admin/settings.php:250
+msgid "Design"
+msgstr "Design"
+
+#: admin/settings.php:252
+msgid "Blocking & Embeds"
+msgstr "Blokkering og innbygginger"
+
+#: admin/settings.php:253
+msgid "Languages"
+msgstr "Språk"
+
+#: admin/settings.php:254
+msgid "Consent Mode"
+msgstr "Samtykkemodus"
+
+#: admin/settings.php:255 admin/settings.php:411 includes/options.php:72
+#: includes/presets.php:213
+msgid "Statistics"
+msgstr "Statistikk"
+
+#: admin/settings.php:256
+msgid "Consent Log"
+msgstr "Samtykkelogg"
+
+#: admin/settings.php:257
+msgid "Feedback"
+msgstr "Tilbakemelding"
+
+#: admin/settings.php:258 includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "Verktøy"
+
+#: admin/settings.php:259
+msgid "About"
+msgstr "Om"
+
+#: admin/settings.php:275
+msgid ""
+"Configure your GDPR/ePrivacy and Google Consent Mode v2 cookie banner. This "
+"plugin helps with compliance but does not constitute legal advice."
+msgstr ""
+"Konfigurer samtykkebanneret for informasjonskapsler for GDPR/ePrivacy og "
+"Google Consent Mode v2. Denne utvidelsen hjelper med etterlevelse, men "
+"utgjør ikke juridisk rådgivning."
+
+#: admin/settings.php:293
+msgid "Live preview (updates as you change Design and General settings):"
+msgstr ""
+"Forhåndsvisning i sanntid (oppdateres når du endrer innstillingene for "
+"design og generelt):"
+
+#: admin/settings.php:295
+msgid "Preview device width"
+msgstr "Bredde på forhåndsvisningsenhet"
+
+#: admin/settings.php:296 admin/settings.php:298 admin/statistics-tab.php:67
+msgid "Desktop"
+msgstr "Datamaskin"
+
+#: admin/settings.php:300 admin/settings.php:302 admin/statistics-tab.php:68
+msgid "Tablet"
+msgstr "Nettbrett"
+
+#: admin/settings.php:304 admin/settings.php:306 admin/statistics-tab.php:69
+msgid "Mobile"
+msgstr "Mobil"
+
+#: admin/settings.php:330 includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "Tilgjengelighet"
+
+#: admin/settings.php:349
+msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
+msgstr ""
+"Automatisk etter region (EU: aktivt samtykke, USA: reservasjon, resten: "
+"etter valg)"
+
+#: admin/settings.php:350
+msgid "Opt-in everywhere (GDPR — safest)"
+msgstr "Aktivt samtykke overalt (GDPR — tryggest)"
+
+#: admin/settings.php:351
+msgid "Opt-out everywhere (CCPA style)"
+msgstr "Reservasjonsmodell overalt (CCPA-stil)"
+
+#: admin/settings.php:352 admin/settings.php:1046
+msgid "Notice only"
+msgstr "Kun varsel"
+
+#: admin/settings.php:359
+msgid ""
+"Region is detected from CDN/edge headers (e.g. Cloudflare). When unknown, "
+"the safest opt-in model is used. No external geolocation API is called."
+msgstr ""
+"Regionen oppdages fra CDN-/edge-headere (f.eks. Cloudflare). Når den er "
+"ukjent, brukes den tryggeste modellen med aktivt samtykke. Ingen eksterne "
+"API-er for geolokalisering kalles."
+
+#: admin/settings.php:363
+msgid "Privacy/Cookie policy URL"
+msgstr "URL til personvern-/informasjonskapselpolicy"
+
+#: admin/settings.php:372 includes/languages.php:283
+msgid "Banner title"
+msgstr "Bannertittel"
+
+#: admin/settings.php:378
+msgid "Leave empty to use the translated default."
+msgstr "La stå tomt for å bruke den oversatte standardverdien."
+
+#: admin/settings.php:382 includes/languages.php:287
+msgid "Banner description"
+msgstr "Bannerbeskrivelse"
+
+#: admin/settings.php:387
+msgid ""
+"Basic HTML allowed: links, bold, italic, line breaks. Leave empty for the "
+"translated default."
+msgstr ""
+"Grunnleggende HTML er tillatt: lenker, fet skrift, kursiv, linjeskift. La "
+"stå tomt for den oversatte standardteksten."
+
+#: admin/settings.php:391 admin/settings.php:1117
+msgid "Policy version"
+msgstr "Policyversjon"
+
+#: admin/settings.php:396
+msgid ""
+"Increase this number whenever your cookie policy changes. Visitors will be "
+"asked to consent again."
+msgstr ""
+"Øk dette tallet hver gang cookie-erklæringen din endres. Besøkende blir bedt"
+" om å samtykke på nytt."
+
+#: admin/settings.php:400
+msgid "Exclude pages/posts"
+msgstr "Ekskluder sider/innlegg"
+
+#: admin/settings.php:406
+msgid ""
+"Comma-separated page/post IDs where the banner should not be shown (e.g. "
+"landing pages)."
+msgstr ""
+"Kommaseparerte side-/innleggs-ID-er der banneret ikke skal vises (f.eks. "
+"landingssider)."
+
+#: admin/settings.php:414
+msgid "Anonymous statistics"
+msgstr "Anonym statistikk"
+
+#: admin/settings.php:420
+msgid ""
+"Collect anonymous statistics (how many visitors accept, reject or open "
+"preferences). Fully aggregated and cookieless — no IP address or personal "
+"data is stored. Shown in the Statistics tab."
+msgstr ""
+"Samle inn anonym statistikk (hvor mange besøkende som godtar, avviser eller "
+"åpner innstillinger). Fullt aggregert og uten informasjonskapsler — ingen "
+"IP-adresse eller personopplysninger lagres. Vises i Statistikk-fanen."
+
+#: admin/settings.php:425
+msgid "Benchmark sharing"
+msgstr "Deling av referansetall"
+
+#: admin/settings.php:430
+msgid ""
+"Share anonymous statistics to help improve the plugin — and see how your "
+"accept rate compares to the average. Off by default. Sends only aggregated "
+"numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
+"a week."
+msgstr ""
+"Del anonym statistikk for å bidra til å forbedre utvidelsen — og se hvordan "
+"akseptgraden din er sammenlignet med gjennomsnittet. Slått av som standard. "
+"Sender bare aggregerte tall og nettstedets domene (aldri besøkendes IP-"
+"adresser) til Lynbro-portalen, én gang i uken."
+
+#: admin/settings.php:442
+msgid "Design presets"
+msgstr "Forhåndsinnstillinger for design"
+
+#: admin/settings.php:443
+msgid ""
+"One-click starting points. Applying a preset fills the Design fields below "
+"and updates the live preview — review it, then Save Changes to keep it."
+msgstr ""
+"Startpunkter med ett klikk. Når du bruker en forhåndsinnstilling, fylles "
+"designfeltene nedenfor ut, og forhåndsvisningen oppdateres direkte — se "
+"gjennom den, og klikk deretter på Lagre endringer for å beholde den."
+
+#: admin/settings.php:462
+msgid "Floating box (corner)"
+msgstr "Flytende boks (hjørne)"
+
+#: admin/settings.php:463
+msgid "Center modal (with overlay)"
+msgstr "Sentrert modalvindu (med overlegg)"
+
+#: admin/settings.php:473
+msgid "Box corner"
+msgstr "Boks i hjørnet"
+
+#: admin/settings.php:478 admin/settings.php:644
+msgid "Bottom right"
+msgstr "Nede til høyre"
+
+#: admin/settings.php:479 admin/settings.php:645
+msgid "Bottom left"
+msgstr "Nede til venstre"
+
+#: admin/settings.php:480 admin/settings.php:646
 msgid "Top right"
 msgstr "Øverst til høyre"
 
-#. translators: %d: total number of consent records.
-msgid "Total records: %d (showing the 50 most recent)."
-msgstr "Totalt antall poster: %d (viser de 50 nyeste)."
+#: admin/settings.php:481 admin/settings.php:647
+msgid "Top left"
+msgstr "Øverst til venstre"
 
+#: admin/settings.php:488
+msgid "Used only when Position is \"Floating box\"."
+msgstr "Brukes bare når Plassering er \"Flytende boks\"."
+
+#: admin/settings.php:492
+msgid "Theme"
+msgstr "Tema"
+
+#: admin/settings.php:499
+msgid "Auto (follow visitor’s system)"
+msgstr "Automatisk (følg den besøkendes system)"
+
+#: admin/settings.php:500
+msgid ""
+"Like the site (theme colours, font and corners; light and dark from the "
+"theme)"
+msgstr ""
+"Som på nettstedet (temafarger, skrifttype og hjørner; lys og mørk fra "
+"temaet)"
+
+#: admin/settings.php:507
+msgid ""
+"Auto uses the light colors by default and the dark colors when the visitor’s"
+" device prefers a dark color scheme."
+msgstr ""
+"Automatisk bruker de lyse fargene som standard og de mørke fargene når den "
+"besøkendes enhet foretrekker et mørkt fargeskjema."
+
+#: admin/settings.php:511
+msgid "Banner max width (px)"
+msgstr "Maks. bredde for banner (px)"
+
+#: admin/settings.php:516
+msgid ""
+"Maximum width of the floating box and center modal. Set 0 to use the "
+"default."
+msgstr ""
+"Maksimal bredde på den flytende boksen og den sentrerte modalen. Sett 0 for "
+"å bruke standardverdien."
+
+#: admin/settings.php:520
+msgid "Corner radius (px)"
+msgstr "Hjørneradius (px)"
+
+#: admin/settings.php:525
+msgid ""
+"Rounding of the banner, box and modal corners. Set 0 to use the default."
+msgstr ""
+"Avrunding av hjørnene på banneret, boksen og modalvinduet. Sett til 0 for å "
+"bruke standardinnstillingen."
+
+#: admin/settings.php:529
+msgid "Button corner radius (px)"
+msgstr "Hjørneradius på knapp (px)"
+
+#: admin/settings.php:534
+msgid ""
+"-1 follows the banner (or the theme's buttons with the \"Like the site\" "
+"scheme)."
+msgstr ""
+"-1 følger banneret (eller knappene i temaet med «Lik nettstedet»-oppsettet)."
+
+#: admin/settings.php:548
+msgid "Phones"
+msgstr "Telefoner"
+
+#: admin/settings.php:552
+msgid "Compact: about a fifth of the screen, Decline and Allow side by side"
+msgstr ""
+"Kompakt: omtrent en femtedel av skjermen, Avslå og Tillat ved siden av "
+"hverandre"
+
+#: admin/settings.php:556
+msgid "Edge offset (px)"
+msgstr "Avstand fra kant (px)"
+
+#: admin/settings.php:561
+msgid "Gap from the screen edges for the floating box layout."
+msgstr "Avstand fra skjermkantene for oppsettet med flytende boks."
+
+#: admin/settings.php:565
+msgid "Stacking (z-index base)"
+msgstr "Stabling (z-index-base)"
+
+#: admin/settings.php:570
+msgid ""
+"Base z-index for the banner, overlay, modal and floating button. Increase it"
+" if another element covers the banner; lower it if the banner covers "
+"something it should not."
+msgstr ""
+"Basis-z-index for banneret, overlegget, dialogvinduet og den flytende "
+"knappen. Øk den hvis et annet element dekker banneret; senk den hvis "
+"banneret dekker noe det ikke skal."
+
+#: admin/settings.php:575
+msgid "Light colors"
+msgstr "Lyse farger"
+
+#: admin/settings.php:579 admin/settings.php:604
+msgid "Banner background"
+msgstr "Bannerbakgrunn"
+
+#: admin/settings.php:580 admin/settings.php:605
+msgid "Text color"
+msgstr "Tekstfarge"
+
+#: admin/settings.php:581 admin/settings.php:606 includes/languages.php:291
+msgid "Accept button"
+msgstr "Godta-knapp"
+
+#: admin/settings.php:582 admin/settings.php:607 includes/languages.php:295
+msgid "Reject button"
+msgstr "Avvis-knapp"
+
+#: admin/settings.php:600
+msgid "Dark colors"
+msgstr "Mørke farger"
+
+#: admin/settings.php:625
+msgid "Floating settings button"
+msgstr "Flytende innstillingsknapp"
+
+#: admin/settings.php:626
+msgid ""
+"A small icon-only button that lets visitors reopen the cookie settings after"
+" they have made a choice. It is automatically hidden while the banner or "
+"preferences dialog is open."
+msgstr ""
+"En liten knapp med bare ikon som lar besøkende åpne innstillingene for "
+"informasjonskapsler på nytt etter at de har gjort et valg. Den skjules "
+"automatisk mens banneret eller dialogboksen for innstillinger er åpen."
+
+#: admin/settings.php:629
+msgid "Visibility"
+msgstr "Synlighet"
+
+#: admin/settings.php:633
+msgid "Show floating settings button on the site"
+msgstr "Vis flytende innstillingsknapp på nettstedet"
+
+#: admin/settings.php:635
 msgid ""
 "Unchecking this hides the floating button completely — visitors will not see"
 " a way to reopen their cookie settings (unless you add the "
@@ -1006,16 +1075,75 @@ msgstr ""
 "informasjonskapsler på nytt (med mindre du legger til kortkoden "
 "[lynbro_cookie_settings] et sted)."
 
-msgid "Updates"
-msgstr "Oppdateringer"
+#: admin/settings.php:657
+msgid "Shape"
+msgstr "Form"
 
+#: admin/settings.php:662
+msgid "Round"
+msgstr "Rund"
+
+#: admin/settings.php:663
+msgid "Rounded"
+msgstr "Avrundet"
+
+#: admin/settings.php:664
+msgid "Square"
+msgstr "Kvadrat"
+
+#: admin/settings.php:674
+msgid "Size (px)"
+msgstr "Størrelse (px)"
+
+#: admin/settings.php:679
+msgid "Width and height of the button (24–96). Default is 40."
+msgstr "Bredde og høyde på knappen (24–96). Standard er 40."
+
+#: admin/settings.php:683
+msgid "Offset from corner (px)"
+msgstr "Forskyvning fra hjørnet (px)"
+
+#: admin/settings.php:685
+msgid "Horizontal"
+msgstr "Horisontal"
+
+#: admin/settings.php:689
+msgid "Vertical"
+msgstr "Vertikal"
+
+#: admin/settings.php:696
+msgid "Background color"
+msgstr "Bakgrunnsfarge"
+
+#: admin/settings.php:703
+msgid "Leave empty to use the Accept button color."
+msgstr "La stå tomt for å bruke Godta-knappens farge."
+
+#: admin/settings.php:707
+msgid "Icon color"
+msgstr "Ikonfarge"
+
+#: admin/settings.php:714
+msgid "Leave empty to use the Button text color."
+msgstr "La stå tomt for å bruke knappetekstfargen."
+
+#: admin/settings.php:718
+msgid "Opacity"
+msgstr "Ugjennomsiktighet"
+
+#: admin/settings.php:723
 msgid ""
-"Updates are delivered automatically through WordPress.org — there is no "
-"custom updater and the free version never phones home."
+"Resting transparency (0.2–1.0). The button becomes fully opaque on hover or "
+"focus. Default is 0.55."
 msgstr ""
-"Oppdateringer leveres automatisk via WordPress.org — det finnes ingen egen "
-"oppdateringsfunksjon, og gratisversjonen sender aldri data hjem."
+"Gjennomsiktighet i hviletilstand (0.2–1.0). Knappen blir helt ugjennomsiktig"
+" når musepekeren holdes over den eller ved fokus. Standard er 0.55."
 
+#: admin/settings.php:727
+msgid "Accessible label"
+msgstr "Tilgjengelig etikett"
+
+#: admin/settings.php:733
 msgid ""
 "Used as the tooltip and screen-reader label. Leave empty for the translated "
 "default."
@@ -1023,710 +1151,79 @@ msgstr ""
 "Brukes som verktøytips og skjermleseretikett. La stå tomt for den oversatte "
 "standardteksten."
 
-msgid "Used only when Position is \"Floating box\"."
-msgstr "Brukes bare når Plassering er \"Flytende boks\"."
+#: admin/settings.php:737
+msgid "Icon"
+msgstr "Ikon"
 
+#: admin/settings.php:741
 msgid ""
-"Used to track visitors across websites to display relevant advertising and "
-"measure campaign effectiveness."
+"Show the cookie icon (recommended). When off, the accessible label is shown "
+"as a small text button instead."
 msgstr ""
-"Brukes til å spore besøkende på tvers av nettsteder for å vise relevant "
-"annonsering og måle kampanjenes effektivitet."
+"Vis informasjonskapselikonet (anbefalt). Når dette er av, vises den "
+"tilgjengelige etiketten i stedet som en liten tekstknapp."
 
-msgid "Version & updates"
-msgstr "Versjon og oppdateringer"
-
-msgid "Vertical"
-msgstr "Vertikal"
-
-msgid "View changelog"
-msgstr "Vis endringslogg"
-
-msgid "Visibility"
-msgstr "Synlighet"
-
-msgid "Visit Lynbro"
-msgstr "Besøk Lynbro"
-
-msgid "WP Consent API"
-msgstr "WP Consent API"
-
+#: admin/settings.php:750
 msgid ""
-"We detected a Global Privacy Control signal and automatically opted you out "
-"of non-essential cookies."
+"Necessary cookies are always active and cannot be disabled. Choose which "
+"optional categories visitors can control."
 msgstr ""
-"Vi oppdaget et Global Privacy Control-signal og valgte automatisk bort ikke-"
-"nødvendige informasjonskapsler for deg."
+"Nødvendige informasjonskapsler er alltid aktive og kan ikke deaktiveres. "
+"Velg hvilke valgfrie kategorier besøkende kan kontrollere."
 
+#: admin/settings.php:753
+msgid "Which categories"
+msgstr "Hvilke kategorier"
+
+#: admin/settings.php:756
+msgid "The ones ticked below"
+msgstr "De som er merket av nedenfor"
+
+#: admin/settings.php:765
+msgid "Found on this site:"
+msgstr "Funnet på dette nettstedet:"
+
+#: admin/settings.php:765
+msgid "nothing that needs consent"
+msgstr "ingenting som krever samtykke"
+
+#: admin/settings.php:772
+msgid "Plugin default or your own"
+msgstr "Pluginens standardvalg eller ditt eget"
+
+#: admin/settings.php:784 includes/languages.php:318 public/banner.php:682
+msgid "Always on"
+msgstr "Alltid på"
+
+#: admin/settings.php:792
+msgid "Enable this category"
+msgstr "Aktiver denne kategorien"
+
+#: admin/settings.php:806
+msgid "Automatic tracker blocking"
+msgstr "Automatisk blokkering av sporere"
+
+#: admin/settings.php:810
 msgid ""
-"We use cookies to enhance your browsing experience, serve personalized "
-"content and analyze our traffic. You can accept all cookies, reject non-"
-"essential ones, or manage your preferences."
+"Automatically block known third-party trackers (Google Analytics, GTM, Meta "
+"Pixel, Hotjar, Clarity, and more) until the matching category is granted."
 msgstr ""
-"Vi bruker informasjonskapsler for å forbedre nettleseropplevelsen din, vise "
-"personlig tilpasset innhold og analysere trafikken vår. Du kan godta alle "
-"informasjonskapsler, avvise ikke-nødvendige eller administrere preferansene "
-"dine."
+"Blokker automatisk kjente tredjepartssporere (Google Analytics, GTM, Meta "
+"Pixel, Hotjar, Clarity og flere) til den tilhørende kategorien er godkjent."
 
-msgid "We value your privacy"
-msgstr "Vi verdsetter personvernet ditt"
-
-msgid "Width and height of the button (24–96). Default is 40."
-msgstr "Bredde og høyde på knappen (24–96). Standard er 40."
-
-msgid "Windows"
-msgstr "Windows"
-
-msgid "Write a review"
-msgstr "Skriv en omtale"
-
-msgid "Yesterday"
-msgstr "I går"
-
-msgid "You can still block your own scripts manually:"
-msgstr "Du kan fortsatt blokkere egne skript manuelt:"
-
-msgid "You do not have sufficient permissions to access this page."
-msgstr ""
-"Du har ikke tilstrekkelige tillatelser til å få tilgang til denne siden."
-
-#. translators: 1: this site's accept rate, 2: the average accept rate across
-#. opted-in sites.
+#: admin/settings.php:812
 msgid ""
-"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
-" sites is %2$s%%."
+"This complements manual script marking. All detection is local; no external "
+"request is made."
 msgstr ""
-"Akseptraten din de siste 7 dagene er %1$s%%. Gjennomsnittet for nettsteder "
-"som har valgt å delta, er %2$s%%."
+"Dette supplerer manuell skriptmerking. All gjenkjenning skjer lokalt; ingen "
+"ekstern forespørsel sendes."
 
-msgid "Your consent banner is live"
-msgstr "Samtykkebanneret ditt er aktivt"
-
-msgid "Your email (optional)"
-msgstr "E-postadressen din (valgfritt)"
-
-#. translators: %s: link to the portal privacy/terms page.
-msgid ""
-"Your message, the plugin version and your site domain are sent to the Lynbro"
-" portal. See our %s."
-msgstr ""
-"Meldingen din, utvidelsesversjonen og domenet til nettstedet ditt sendes til"
-" Lynbro-portalen. Se vår %s."
-
-msgid "\"Read more\" link"
-msgstr "«Les mer»-lenke"
-
-msgid "iOS"
-msgstr "iOS"
-
-msgid "macOS"
-msgstr "macOS"
-
-msgid "site language"
-msgstr "nettstedsspråk"
-
-msgid ""
-"Preparing your language… This can take about a minute the first time. It "
-"will be added automatically — you can keep working."
-msgstr ""
-"Forbereder språket ditt … Dette kan ta omtrent et minutt første gang. Det "
-"blir lagt til automatisk — du kan fortsette å jobbe."
-
-#. %s: comma-separated list of language names.
-msgid "Language ready and activated: %s"
-msgstr "Språket er klart og aktivert: %s"
-
-#. %s: comma-separated list of language names.
-msgid "Could not prepare: %s. Please try again later."
-msgstr "Kunne ikke klargjøre: %s. Prøv igjen senere."
-
-msgid "Accessibility"
-msgstr "Tilgjengelighet"
-
-msgid ""
-"Apply this design preset? It will overwrite your current Design settings "
-"(you can still review before saving)."
-msgstr ""
-"Vil du bruke denne forhåndsinnstillingen for design? Den overskriver de "
-"gjeldende designinnstillingene dine (du kan fortsatt se gjennom før du "
-"lagrer)."
-
-msgid "Calm, low-contrast palette in a rounded corner box."
-msgstr "Rolig palett med lav kontrast i en boks med avrundede hjørner."
-
-msgid "Centered dialog with a dimmed overlay, dark theme."
-msgstr "Sentrert dialog med dempet overlegg og mørkt tema."
-
-msgid "Colours meet WCAG AA accessibility"
-msgstr "Fargene oppfyller WCAG AA-krav til tilgjengelighet"
-
-msgid "Design presets"
-msgstr "Forhåndsinnstillinger for design"
-
-msgid "Details"
-msgstr "Detaljer"
-
-msgid "Full-width bar at the bottom, light and neutral."
-msgstr "Linje i full bredde nederst, lys og nøytral."
-
-msgid "Hide details"
-msgstr "Skjul detaljer"
-
-msgid ""
-"One-click starting points. Applying a preset fills the Design fields below "
-"and updates the live preview — review it, then Save Changes to keep it."
-msgstr ""
-"Startpunkter med ett klikk. Når du bruker en forhåndsinnstilling, fylles "
-"designfeltene nedenfor ut, og forhåndsvisningen oppdateres direkte — se "
-"gjennom den, og klikk deretter på Lagre endringer for å beholde den."
-
-msgid "Preset applied. Review the preview, then Save Changes to keep it."
-msgstr ""
-"Forhåndsinnstillingen er brukt. Se gjennom forhåndsvisningen, og klikk "
-"deretter på Lagre endringer for å beholde den."
-
-msgid "Preview device width"
-msgstr "Bredde på forhåndsvisningsenhet"
-
-msgid "Slim, square bar pinned to the top of the page."
-msgstr "Slank linje med rette hjørner, festet øverst på siden."
-
-msgid "Soft floating card in the bottom-right corner."
-msgstr "Mykt, flytende kort nederst til høyre."
-
-msgid "Some colours have low contrast (%s) — see details."
-msgstr "Noen farger har lav kontrast (%s) — se detaljer."
-
-msgid "\"Always on\" badge on necessary cookies"
-msgstr "\"Alltid på\"-merke på nødvendige informasjonskapsler"
-
-msgid "Our plugins"
-msgstr "Våre utvidelser"
-
-msgid "Insufficient permissions."
-msgstr "Utilstrekkelige tillatelser."
-
-msgid "Lynbro plugins"
-msgstr "Lynbro-utvidelser"
-
-msgid ""
-"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
-" credits, your data stays on your site."
-msgstr ""
-"Sjenerøse, personvernfokuserte WordPress-utvidelser — utviklet i Danmark. "
-"Gratis kjerne, ingen kreditering, dine data forblir på ditt nettsted."
-
-msgid "More from Lynbro"
-msgstr "Mer fra Lynbro"
-
-msgid ""
-"The rest of the suite. What is already on this site is marked; nothing "
-"installs without you asking for it."
-msgstr ""
-"Resten av pakken. Det som allerede er på dette nettstedet er merket; "
-"ingenting installeres uten at du ber om det."
-
-msgid "Active"
-msgstr "Aktiv"
-
-msgid "Installed"
-msgstr "Installert"
-
-msgid "On WordPress.org"
-msgstr "På WordPress.org"
-
-msgid "Coming soon"
-msgstr "Kommer snart"
-
-msgid "Activate"
-msgstr "Aktiver"
-
-msgid "Install now"
-msgstr "Installer nå"
-
-msgid "View on WordPress.org"
-msgstr "Vis på WordPress.org"
-
-msgid "Learn more"
-msgstr "Les mer"
-
-msgid "About Lynbro"
-msgstr "Om Lynbro"
-
-msgid ""
-"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
-"free cores — no credits, no paywalls on the essentials, your data on your "
-"own site. Made in Denmark."
-msgstr ""
-"Lynbro lager ekte gratis, personvernfokuserte WordPress-utvidelser med "
-"sjenerøs gratis kjerne — ingen kreditering, ingen betalingsmur på det "
-"essensielle, dine data på ditt eget nettsted. Laget i Danmark."
-
-msgid "Suggest a feature or report a bug"
-msgstr "Foreslå en funksjon eller rapporter en feil"
-
-msgid ""
-"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
-"nothing is sent from your site."
-msgstr ""
-"Tilbakemelding åpner vår offentlige veikart på plugins.lynbro.dk i en ny "
-"fane — ingenting sendes fra ditt nettsted."
-
-msgid ""
-"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
-" this site)."
-msgstr ""
-"Delte Lynbro-komponenter v%1$s, levert av %2$s (nyeste av %3$d versjoner på "
-"dette nettstedet)."
-
-msgid "Is %s doing its job?"
-msgstr "Gjør %s jobben sin?"
-
-msgid ""
-"You have used it for a couple of weeks now. If it works for you, a short "
-"review on WordPress.org helps other site owners find it — honest ones, "
-"critical ones included."
-msgstr ""
-"Du har brukt den i et par uker nå. Hvis den fungerer for deg, hjelper en "
-"kort anmeldelse på WordPress.org andre nettstedeiere å finne den — ærlige, "
-"også kritiske, er velkomne."
-
-msgid ""
-"You have used it for a couple of weeks now. If it works for you — or if "
-"something is missing — tell us on our public roadmap. That is how we decide "
-"what to build next."
-msgstr ""
-"Du har brukt den i et par uker nå. Hvis den fungerer for deg — eller hvis "
-"noe mangler — si ifra på vårt offentlige veikart. Det er slik vi bestemmer "
-"hva vi bygger videre."
-
-msgid "(opens in a new tab)"
-msgstr "(åpnes i ny fane)"
-
-msgid "Share feedback"
-msgstr "Del tilbakemelding"
-
-msgid "Maybe later"
-msgstr "Kanskje senere"
-
-msgid "Don't ask again"
-msgstr "Ikke spør igjen"
-
-msgid "Something not working? Ask for help"
-msgstr "Noe som ikke fungerer? Be om hjelp"
-
-msgid "WooCommerce is active"
-msgstr "WooCommerce er aktiv"
-
-msgid "a form plugin is active"
-msgstr "et skjemautvidelse er aktiv"
-
-msgid "the site is set up for Denmark"
-msgstr "nettstedet er satt opp for Danmark"
-
-msgid "comments are open"
-msgstr "kommentarer er åpne"
-
-msgid "tracking tags are active"
-msgstr "sporingskoder er aktive"
-
-msgid "visitors can create accounts"
-msgstr "besøkende kan opprette kontoer"
-
-msgid "Suggested because %l."
-msgstr "Foreslått fordi %l."
-
-msgid "Suggested for this site"
-msgstr "Foreslått for dette nettstedet"
-
-msgid "Hide suggestions"
-msgstr "Skjul forslag"
-
-msgid ""
-"Other Lynbro plugins that fit what this site uses. Nothing is installed "
-"unless you click."
-msgstr ""
-"Andre Lynbro-utvidelser som passer til det dette nettstedet bruker. "
-"Ingenting installeres med mindre du klikker."
-
-msgid "All Lynbro plugins"
-msgstr "Alle Lynbro-utvidelser"
-
-msgid ""
-"Picked from what this site already uses — read on this site, nothing is sent"
-" anywhere."
-msgstr ""
-"Valgt ut fra det dette nettstedet allerede bruker — leses på dette "
-"nettstedet, ingenting sendes ut."
-
-msgid ""
-"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
-"defaults. 100% local — nothing leaves your site."
-msgstr ""
-"Eksporter denne pluginens innstillinger som en JSON-sikkerhetskopi, eller "
-"tilbakestill til standard. 100 % lokalt — ingenting forlater nettstedet "
-"ditt."
-
-msgid "Reset all settings to defaults?"
-msgstr "Tilbakestill alle innstillinger til standard?"
-
-msgid "Reset to defaults"
-msgstr "Tilbakestill til standard"
-
-msgid "Lynbro Cookie Consent"
-msgstr "Lynbro Cookie Consent"
-
-msgid "https://plugins.lynbro.dk/lynbro-cookie-consent"
-msgstr "https://plugins.lynbro.dk/lynbro-cookie-consent"
-
-msgid ""
-"Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
-" and Google Consent Mode v2 ready, with no pageview limits."
-msgstr ""
-"Gratis, flerspråklig og fullt konfigurerbar cookie-samtykkebanner — klar for"
-" GDPR/ePrivacy og Google Consent Mode v2, uten sidevisningsbegrensninger."
-
-msgid "Lynbro"
-msgstr "Lynbro"
-
-msgid "https://lynbro.dk"
-msgstr "https://lynbro.dk"
-
-msgid "Image Optimizer"
-msgstr "Bildeoptimalisering"
-
-msgid ""
-"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
-"all on your own server."
-msgstr ""
-"Konverter til WebP og AVIF, tilpass store bilder og last inn bilder etter "
-"behov — alt på din egen server."
-
-msgid "AI Studio"
-msgstr "AI Studio"
-
-msgid ""
-"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
-" credits in between."
-msgstr ""
-"Skriv og illustrer innlegg med AI på din egen OpenAI-nøkkel — til kostpris, "
-"uten mellomledd."
-
-msgid "Analytics"
-msgstr "Analyse"
-
-msgid ""
-"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
-"your database."
-msgstr ""
-"Egenhostet, cookieløs analyse med traktoppfølging. Besøksdata forlater aldri"
-" databasen din."
-
-msgid "Tags"
-msgstr "Tagger"
-
-msgid ""
-"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
-"waits for consent."
-msgstr ""
-"GA4, Tag Manager, Google Ads, Meta Pixel og mer uten kode — hver tag venter "
-"på samtykke."
-
-msgid "Forms"
-msgstr "Skjemaer"
-
-msgid ""
-"Forms with entries saved for free and no cap, conditional logic checked "
-"server-side, and signed webhooks."
-msgstr ""
-"Skjemaer med gratis lagring av innsendte data, ingen grense, betinget logikk"
-" sjekket på serveren og signerte webhooks."
-
-msgid "Verify"
-msgstr "Verifiser"
-
-msgid ""
-"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
-" one-time code by e-mail or SMS."
-msgstr ""
-"Fang opp feilstavede e-postdomener og ugyldige telefonnumre, og bekreft dem "
-"med engangskode på e-post eller SMS."
-
-msgid "Cache"
-msgstr "Cache"
-
-msgid ""
-"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
-"every purge verified against the cache itself."
-msgstr ""
-"Pålitelig tømming for nginx FastCGI-cache og Redis objekt-cache, med hver "
-"tømming verifisert mot cachen selv."
-
-msgid "Translate"
-msgstr "Oversett"
-
-msgid ""
-"Run your site in several languages, with machine translation on your own "
-"OpenAI key — nothing metered, nothing sold by the word."
-msgstr ""
-"Kjør nettstedet ditt på flere språk, med maskinoversettelse på din egen "
-"OpenAI-nøkkel — ingen måling, ingen betaling per ord."
-
-msgid "Shield"
-msgstr "Skjold"
-
-msgid ""
-"Security headers, HTTPS with HSTS, a small firewall against injection probes"
-" and the hardening switches every site needs."
-msgstr ""
-"Sikkerhetsoverskrifter, HTTPS med HSTS, en liten brannmur mot "
-"injeksjonsforsøk og de sikkerhetsinnstillingene alle nettsteder trenger."
-
-msgid "Anti-Spam"
-msgstr "Anti-spam"
-
-msgid ""
-"Spam checks that run on your own server. No account, no subscription, every "
-"block says why — and a held message is never lost."
-msgstr ""
-"Spamkontroller som kjøres på din egen server. Ingen konto, ingen abonnement,"
-" hvert blokkering forklares — og en holdt melding går aldri tapt."
-
-msgid "Login Guard"
-msgstr "Innloggingsbeskyttelse"
-
-msgid ""
-"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
-" three ways back in."
-msgstr ""
-"Flytt wp-login.php, begrens mislykkede innlogginger og legg til app-basert "
-"tofaktor — med tre måter å komme inn igjen."
-
-msgid ""
-"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
-" button and 35 languages."
-msgstr ""
-"Et GDPR- og ePrivacy-banner med Consent Mode v2, like synlig Avslå-knapp og "
-"35 språk."
-
-msgid "Activity Log"
-msgstr "Aktivitetslogg"
-
-msgid ""
-"Who did what, when and from where — written down on your own server, "
-"searchable, exportable, and deleted on your schedule."
-msgstr ""
-"Hvem gjorde hva, når og hvorfra — lagret på din egen server, søkbart, kan "
-"eksporteres og slettes etter din tidsplan."
-
-msgid "Data Retention"
-msgstr "Databevaring"
-
-msgid ""
-"Find where personal data actually sits in your database, then delete it on a"
-" schedule — with a dry run before every deletion."
-msgstr ""
-"Finn hvor personopplysninger faktisk ligger i databasen din, og slett dem "
-"etter en tidsplan — med prøvetørk før hver sletting."
-
-msgid ""
-"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
-"overlay, no page limit."
-msgstr ""
-"Skann hver side mot WCAG 2.2 AA og fiks det som trygt kan rettes. Ingen "
-"overlegg, ingen sidetallgrense."
-
-msgid "SEO"
-msgstr "SEO"
-
-msgid ""
-"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
-"phones home."
-msgstr ""
-"Enkel SEO med gratis LocalBusiness-skjema, sitemaps og sosiale kort. "
-"Ingenting sender data ut."
-
-msgid "SMTP Mailer"
-msgstr "SMTP Mailer"
-
-msgid ""
-"WordPress email through your own SMTP server — with an email log, resend, a "
-"backup connection and failure alerts."
-msgstr ""
-"WordPress e-post via din egen SMTP-server — med e-postlogg, videresending, "
-"backup-tilkobling og feilmeldinger."
-
-msgid "Social Feed"
-msgstr "Sosial feed"
-
-msgid ""
-"An Instagram feed on your site without a Meta token stored in WordPress."
-msgstr ""
-"En Instagram-feed på nettstedet ditt uten at Meta-token lagres i WordPress."
-
-msgid "Reviews Cache"
-msgstr "Anmeldelsesbuffer"
-
-msgid "Show your Google reviews without putting an API key in WordPress."
-msgstr "Vis Google-anmeldelsene dine uten å legge inn API-nøkkel i WordPress."
-
-msgid "Links"
-msgstr "Lenker"
-
-msgid ""
-"Find broken links and manage redirects on your own server, with the reason "
-"for every verdict."
-msgstr ""
-"Finn brutte lenker og administrer videresendinger på din egen server, med "
-"årsak for hver vurdering."
-
-msgid "Danadresse Autofill"
-msgstr "Danadresse Autofyll"
-
-msgid ""
-"Danish address autocomplete and validation for WooCommerce, WPForms, "
-"Gravity, Fluent, Formidable and EDD."
-msgstr ""
-"Dansk adresseautofullføring og validering for WooCommerce, WPForms, Gravity,"
-" Fluent, Formidable og EDD."
-
-msgid "Soge Lookup"
-msgstr "Soge Lookup"
-
-msgid ""
-"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
-"number."
-msgstr ""
-"Slå opp danske kjøretøy (DMR) og selskaper (CVR) etter registreringsnummer, "
-"VIN eller CVR-nummer."
-
-msgid "CVR Checkout"
-msgstr "CVR-kasse"
-
-msgid ""
-"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
-" validation and an EAN/GLN field."
-msgstr ""
-"Dansk B2B-kasse for WooCommerce: automatisk utfylling av CVR-selskap, "
-"CVR/EU-MVA (VIES) validering og EAN/GLN-felt."
-
-msgid "Danish Shipping"
-msgstr "Dansk frakt"
-
-msgid ""
-"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
-"checkout, plus clean shipping methods."
-msgstr ""
-"Gratis valg av utleveringssted for PostNord og GLS Danmark i WooCommerce-"
-"kassen, samt ryddige fraktmetoder."
-
-msgid "API Auth"
-msgstr "API-autentisering"
-
-msgid ""
-"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
-"and a journal of refusals."
-msgstr ""
-"JSON Web Tokens for REST API som faktisk kan tilbakekalles, med "
-"tilgangsnivåer og logg over avslag."
-
-msgid ""
-"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
-"categories can be brought over. The banner texts here start from Lynbro's "
-"own, translated defaults."
-msgstr ""
-"Cookiebot lagrer bannertekstene sine i Cookiebot-kontoen din, så bare "
-"kategoriene kan overføres. Bannertekstene her bygger på Lynbros egne, "
-"oversatte standardtekster."
-
-msgid ""
-"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
-"categories map to Preferences, Statistics and Marketing; set your texts on "
-"the Languages tab."
-msgstr ""
-"Borlabs Cookie lagrer innstillingene sine i sitt eget format, som ikke leses"
-" inn. Kategoriene tilsvarer Preferanser, Statistikk og Markedsføring. Angi "
-"tekstene dine under fanen Språk."
-
-msgid "%s is active, so Lynbro Cookie Consent stays silent."
-msgstr "%s er aktiv, så Lynbro Cookie Consent holder seg inaktiv."
-
-msgid ""
-"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
-"keeps no consent records while the other plugin is active."
-msgstr ""
-"Besøkende ser ett banner, ikke to: Vårt banner vises ikke, blokkerer ingen "
-"skript og lagrer ingen samtykker så lenge den andre utvidelsen er aktiv."
-
-msgid "See what can be brought over"
-msgstr "Se hva som kan overføres"
-
-msgid "Banner texts in: %s"
-msgstr "Bannertekster i: %s"
-
-msgid "Categories: %s"
-msgstr "Kategorier: %s"
-
-msgid "Policy link: %s"
-msgstr "Lenke til personvernerklæring: %s"
-
-msgid "Bring over the texts and categories from %s"
-msgstr "Overfør tekstene og kategoriene fra %s"
-
-msgid ""
-"Nothing of the other plugin is changed. After bringing them over, check the "
-"result here, then deactivate the other plugin: our banner takes over from "
-"that moment."
-msgstr ""
-"Ingenting endres i den andre utvidelsen. Når du har overført dem, "
-"kontrollerer du resultatet her og deaktiverer deretter den andre utvidelsen."
-" Vårt banner tar over fra det øyeblikket."
-
-msgid "Booking"
-msgstr "Booking"
-
-msgid ""
-"Appointment booking for one business on your own server: services, staff, "
-"schedules, reminders and a one-click move from Amelia."
-msgstr ""
-"Timebestilling for én virksomhet på din egen server: tjenester, ansatte, "
-"timeplaner, påminnelser og enkel overføring fra Amelia."
-
-msgid "Contact Buttons"
-msgstr "Kontaktknapper"
-
-msgid ""
-"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
-"load only when a visitor asks."
-msgstr ""
-"WhatsApp, Messenger, telefon og livechat i én rask knapp – chattskript "
-"lastes bare når en besøkende ber om det."
-
-msgid "Site Check"
-msgstr "Nettstedssjekk"
-
-msgid ""
-"A free website check for your visitors: HTTPS, headers, cookies before "
-"consent, accessibility, SPF/DKIM/DMARC — report on screen."
-msgstr ""
-"En gratis nettstedssjekk for de besøkende dine: HTTPS, headere, "
-"informasjonskapsler før samtykke, tilgjengelighet, SPF/DKIM/DMARC – rapport "
-"på skjermen."
-
-msgid "Newsletter"
-msgstr "Nyhetsbrev"
-
-msgid ""
-"Self-hosted newsletters with safe sending: consent records, a test after the"
-" last edit and approval by typing the exact recipient count."
-msgstr ""
-"Nyhetsbrev på egen server med trygg utsending: samtykkeregistre, en test "
-"etter siste endring og godkjenning ved å skrive inn nøyaktig antall "
-"mottakere."
-
+#: admin/settings.php:816
 msgid "Emoji images from WordPress.org"
 msgstr "Emojibilder fra WordPress.org"
 
+#: admin/settings.php:820
 msgid ""
 "Do not load emoji images from WordPress.org; visitors see emoji in their own"
 " device font."
@@ -1734,6 +1231,7 @@ msgstr ""
 "Ikke last inn emojibilder fra WordPress.org; besøkende ser emojier med "
 "enhetens egen skrifttype."
 
+#: admin/settings.php:822
 msgid ""
 "WordPress swaps emoji for images hosted on WordPress.org in browsers without"
 " an emoji font, which sends the visitor's IP address to WordPress.org before"
@@ -1744,46 +1242,61 @@ msgstr ""
 "samtykke er gitt. Aktivert som standard; administratoren og "
 "redigeringsverktøyet påvirkes ikke."
 
-msgid "Remember the choice for (days)"
-msgstr "Husk valget i (dager)"
+#: admin/settings.php:826
+msgid "Embed placeholders"
+msgstr "Plassholdere for innebygd innhold"
 
+#: admin/settings.php:830
 msgid ""
-"Accepting and rejecting are both remembered this long; after that the banner"
-" asks again. 1 to 365 days, 365 by default."
+"Block embedded content (YouTube, Vimeo, Google Maps, social embeds, "
+"reCAPTCHA, and more) until consent, showing a tidy placeholder with an "
+"\"allow\" button."
 msgstr ""
-"Både godkjenning og avvisning huskes så lenge; deretter spør banneret på "
-"nytt. 1 til 365 dager, 365 som standard."
+"Blokker innebygd innhold (YouTube, Vimeo, Google Maps, innbygginger fra "
+"sosiale medier, reCAPTCHA og mer) frem til samtykke er gitt, og vis en "
+"ryddig plassholder med en «tillat»-knapp."
 
+#: admin/settings.php:835
+msgid "Embed consent category"
+msgstr "Samtykkekategori for innebygd innhold"
+
+#: admin/settings.php:847
 msgid ""
-"The banner speaks the language of the page. When the page language is not "
-"one of the offered languages, show the banner in the visitor’s browser "
-"language instead."
+"Embeds are unblocked when the visitor grants this category (or clicks "
+"\"allow\" on the placeholder)."
 msgstr ""
-"Banneret bruker sidens språk. Når sidens språk ikke er ett av de "
-"tilgjengelige språkene, vises banneret i besøkendes nettleserspråk i stedet."
+"Innebygd innhold blir tilgjengelig når den besøkende gir samtykke til denne "
+"kategorien (eller klikker på «tillat» på plassholderen)."
 
-msgid "Show more"
-msgstr "Vis mer"
+#: admin/settings.php:852
+msgid "You can still block your own scripts manually:"
+msgstr "Du kan fortsatt blokkere egne skript manuelt:"
 
-msgid "\"Show more\" toggle under the shortened text on phones"
-msgstr "«Vis mer»-bryter under den forkortede teksten på telefoner"
+#: admin/settings.php:861
+msgid "Google Consent Mode v2"
+msgstr "Google Consent Mode v2"
 
-msgid "Show less"
-msgstr "Vis mindre"
+#: admin/settings.php:865
+msgid "Enable Google Consent Mode v2 signals"
+msgstr "Aktiver signaler for Google Consent Mode v2"
 
-msgid "\"Show less\" toggle on phones"
-msgstr "«Vis mindre»-bryter på telefoner"
-
+#: admin/settings.php:868
 msgid ""
-"Like the site (theme colours, font and corners; light and dark from the "
-"theme)"
+"Sets all consent signals to \"denied\" by default before consent, then "
+"updates them based on the visitor’s choice (ad_storage, analytics_storage, "
+"ad_user_data, ad_personalization, functionality_storage, "
+"personalization_storage, security_storage)."
 msgstr ""
-"Som på nettstedet (temafarger, skrifttype og hjørner; lys og mørk fra "
-"temaet)"
+"Setter alle samtykkesignaler til \"denied\" som standard før samtykke, og "
+"oppdaterer dem deretter basert på den besøkendes valg (ad_storage, "
+"analytics_storage, ad_user_data, ad_personalization, functionality_storage, "
+"personalization_storage, security_storage)."
 
+#: admin/settings.php:873
 msgid "Google tags before consent"
 msgstr "Google-tagger før samtykke"
 
+#: admin/settings.php:878
 msgid ""
 "Basic: Google Analytics, Tag Manager and Google Ads wait until the visitor "
 "consents (recommended)"
@@ -1791,6 +1304,7 @@ msgstr ""
 "Grunnleggende: Google Analytics, Tag Manager og Google Ads venter til den "
 "besøkende samtykker (anbefalt)"
 
+#: admin/settings.php:882
 msgid ""
 "Advanced: Google tags load at once with every signal \"denied\" and send "
 "cookieless pings, which Google uses for conversion modelling"
@@ -1799,6 +1313,7 @@ msgstr ""
 "«denied» og sender cookieløse ping som Google bruker til "
 "konverteringsmodellering"
 
+#: admin/settings.php:885
 msgid ""
 "Advanced mode sets no Google cookies before consent, but the visitor’s "
 "browser does contact Google. Other trackers wait for consent in both modes."
@@ -1807,9 +1322,11 @@ msgstr ""
 " besøkendes nettleser kontakter Google. Andre sporingsverktøy venter på "
 "samtykke i begge modusene."
 
+#: admin/settings.php:889
 msgid "Microsoft consent signals"
 msgstr "Microsoft-samtykkesignaler"
 
+#: admin/settings.php:893
 msgid ""
 "Send the choice to Microsoft Advertising (UET Consent Mode) and Microsoft "
 "Clarity"
@@ -1817,6 +1334,7 @@ msgstr ""
 "Send valget til Microsoft Advertising (UET Consent Mode) og Microsoft "
 "Clarity"
 
+#: admin/settings.php:895
 msgid ""
 "Microsoft requires these signals for visitors from the EEA, the UK and "
 "Switzerland. Both start as \"denied\" and follow the Marketing and "
@@ -1825,3 +1343,1481 @@ msgstr ""
 "Microsoft krever disse signalene for besøkende fra EØS, Storbritannia og "
 "Sveits. Begge starter som «denied» og følger kategoriene Markedsføring og "
 "Statistikk."
+
+#: admin/settings.php:899
+msgid "Remember the choice for (days)"
+msgstr "Husk valget i (dager)"
+
+#: admin/settings.php:904
+msgid ""
+"Accepting and rejecting are both remembered this long; after that the banner"
+" asks again. 1 to 365 days, 365 by default."
+msgstr ""
+"Både godkjenning og avvisning huskes så lenge; deretter spør banneret på "
+"nytt. 1 til 365 dager, 365 som standard."
+
+#: admin/settings.php:908
+msgid "Global Privacy Control (GPC)"
+msgstr "Global Privacy Control (GPC)"
+
+#: admin/settings.php:912
+msgid ""
+"Honor the browser Global Privacy Control signal. In opt-out (US/CCPA) mode, "
+"visitors with GPC are automatically opted out and shown a visible "
+"confirmation (required by California from 2026)."
+msgstr ""
+"Respekter nettleserens Global Privacy Control-signal. I opt-out-modus "
+"(USA/CCPA) blir besøkende med GPC automatisk reservert og får en synlig "
+"bekreftelse (påkrevd i California fra 2026)."
+
+#: admin/settings.php:917
+msgid "CCPA / CPRA opt-out link"
+msgstr "CCPA-/CPRA-lenke for reservasjon"
+
+#: admin/settings.php:921
+msgid ""
+"Show a \"Do Not Sell or Share My Personal Information\" link in opt-out "
+"mode."
+msgstr ""
+"Vis en «Do Not Sell or Share My Personal Information»-lenke i opt-out-modus."
+
+#: admin/settings.php:926
+msgid "WP Consent API"
+msgstr "WP Consent API"
+
+#: admin/settings.php:930
+msgid ""
+"Register as the consent provider for the WP Consent API plugin and notify "
+"other plugins of the visitor’s choice (functional, preferences, statistics, "
+"marketing)."
+msgstr ""
+"Registrer som samtykkeleverandør for WP Consent API-utvidelsen og varsle "
+"andre utvidelser om den besøkendes valg (funksjonelle, preferanser, "
+"statistikk, markedsføring)."
+
+#: admin/settings.php:947
+msgid "Local consent log"
+msgstr "Lokal samtykkelogg"
+
+#: admin/settings.php:951
+msgid ""
+"Store a privacy-respecting proof of consent in your own database. No raw IP "
+"address is stored — only a salted, anonymised hash for de-duplication."
+msgstr ""
+"Lagre et personvernvennlig samtykkebevis i din egen database. Ingen IP-"
+"adresse lagres i klartekst — bare en saltet, anonymisert hash for å unngå "
+"duplikater."
+
+#: admin/settings.php:956
+msgid "Retention (days)"
+msgstr "Oppbevaring (dager)"
+
+#: admin/settings.php:961
+msgid ""
+"Records older than this are deleted automatically. Set to 0 to keep records "
+"indefinitely."
+msgstr ""
+"Oppføringer som er eldre enn dette, slettes automatisk. Sett til 0 for å "
+"beholde oppføringer på ubestemt tid."
+
+#: admin/settings.php:977
+msgid "Export settings"
+msgstr "Eksporter innstillinger"
+
+#: admin/settings.php:978
+msgid "Download all settings as a JSON file to reuse on another site."
+msgstr ""
+"Last ned alle innstillinger som en JSON-fil for gjenbruk på et annet "
+"nettsted."
+
+#: admin/settings.php:981 includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "Eksporter innstillinger (JSON)"
+
+#: admin/settings.php:1005 admin/settings.php:1013
+msgid "Import settings"
+msgstr "Importer innstillinger"
+
+#: admin/settings.php:1012
+msgid "Importing overwrites your current settings."
+msgstr "Importering overskriver de gjeldende innstillingene dine."
+
+#: admin/settings.php:1043
+msgid "Auto by region"
+msgstr "Automatisk etter region"
+
+#: admin/settings.php:1044
+msgid "Opt-in everywhere"
+msgstr "Aktivt samtykke overalt"
+
+#: admin/settings.php:1045
+msgid "Opt-out everywhere"
+msgstr "Reservasjonsmodell overalt"
+
+#: admin/settings.php:1058
+msgid "Your consent banner is live"
+msgstr "Samtykkebanneret ditt er aktivt"
+
+#: admin/settings.php:1059
+msgid ""
+"It works out of the box with GDPR-ready defaults — an equal Reject button "
+"and non-essential cookies blocked until consent."
+msgstr ""
+"Det fungerer uten videre med GDPR-klare standardinnstillinger — en "
+"likeverdig Avslå-knapp og ikke-nødvendige informasjonskapsler blokkert frem "
+"til samtykke."
+
+#: admin/settings.php:1063
+msgid "Legal mode"
+msgstr "Juridisk modus"
+
+#: admin/settings.php:1067
+msgid "Consent Mode v2"
+msgstr "Samtykkemodus v2"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "On"
+msgstr "På"
+
+#: admin/settings.php:1068 admin/settings.php:1072
+msgid "Off"
+msgstr "Av"
+
+#: admin/settings.php:1071
+msgid "Auto-block trackers"
+msgstr "Blokker sporere automatisk"
+
+#: admin/settings.php:1075
+msgid "Policy URL"
+msgstr "URL til retningslinjer"
+
+#: admin/settings.php:1077
+msgid "Set"
+msgstr "Angi"
+
+#: admin/settings.php:1079
+msgid "Add your privacy policy link"
+msgstr "Legg til lenken til personvernerklæringen din"
+
+#: admin/settings.php:1099
+msgid "Recent consent records"
+msgstr "Nylige samtykkeregistreringer"
+
+#. translators: %d: total number of consent records.
+#: admin/settings.php:1104
+#, php-format
+msgid "Total records: %d (showing the 50 most recent)."
+msgstr "Totalt antall poster: %d (viser de 50 nyeste)."
+
+#: admin/settings.php:1109
+msgid "Export CSV"
+msgstr "Eksporter CSV"
+
+#: admin/settings.php:1115
+msgid "Date (UTC)"
+msgstr "Dato (UTC)"
+
+#: admin/settings.php:1116
+msgid "Method"
+msgstr "Metode"
+
+#: admin/settings.php:1120
+msgid "Region"
+msgstr "Region"
+
+#: admin/settings.php:1125
+msgid "No consent records yet."
+msgstr "Ingen samtykkeoppføringer ennå."
+
+#: admin/statistics-tab.php:27 admin/statistics-tab.php:174
+msgid "No data yet."
+msgstr "Ingen data ennå."
+
+#: admin/statistics-tab.php:59
+msgid "Today"
+msgstr "I dag"
+
+#: admin/statistics-tab.php:60
+msgid "Yesterday"
+msgstr "I går"
+
+#: admin/statistics-tab.php:61
+msgid "Last 7 days"
+msgstr "Siste 7 dager"
+
+#: admin/statistics-tab.php:62
+msgid "Last 30 days"
+msgstr "Siste 30 dager"
+
+#: admin/statistics-tab.php:63
+msgid "Last 365 days"
+msgstr "Siste 365 dager"
+
+#: admin/statistics-tab.php:72
+msgid "Windows"
+msgstr "Windows"
+
+#: admin/statistics-tab.php:73
+msgid "macOS"
+msgstr "macOS"
+
+#: admin/statistics-tab.php:74
+msgid "Linux"
+msgstr "Linux"
+
+#: admin/statistics-tab.php:75
+msgid "Android"
+msgstr "Android"
+
+#: admin/statistics-tab.php:76
+msgid "iOS"
+msgstr "iOS"
+
+#: admin/statistics-tab.php:77 admin/statistics-tab.php:197
+msgid "Other"
+msgstr "Annet"
+
+#: admin/statistics-tab.php:83
+msgid ""
+"Private, cookieless statistics stored only in your own database. They are "
+"fully aggregated — no IP address, no visitor identifier and no personal data"
+" is ever recorded. Because of that, these statistics do not by themselves "
+"require consent."
+msgstr ""
+"Privat statistikk uten informasjonskapsler som bare lagres i din egen "
+"database. Den er fullstendig aggregert — ingen IP-adresse, ingen "
+"besøksidentifikator og ingen personopplysninger registreres noen gang. "
+"Derfor krever ikke denne statistikken i seg selv samtykke."
+
+#: admin/statistics-tab.php:88
+msgid ""
+"Statistics are currently turned off. Enable “Collect anonymous statistics” "
+"in the General tab to start collecting aggregated numbers."
+msgstr ""
+"Statistikk er for øyeblikket slått av. Aktiver «Samle anonym statistikk» i "
+"fanen Generelt for å begynne å samle aggregerte tall."
+
+#: admin/statistics-tab.php:113
+msgid "Overview"
+msgstr "Oversikt"
+
+#: admin/statistics-tab.php:117
+msgid "Period"
+msgstr "Periode"
+
+#: admin/statistics-tab.php:118
+msgid "Banner shown"
+msgstr "Banner vist"
+
+#: admin/statistics-tab.php:121
+msgid "Manage opened"
+msgstr "Administrering åpnet"
+
+#: admin/statistics-tab.php:122
+msgid "Accept rate"
+msgstr "Andel som godtar"
+
+#: admin/statistics-tab.php:160
+msgid "Engagement (last 30 days)"
+msgstr "Engasjement (siste 30 dager)"
+
+#: admin/statistics-tab.php:163
+msgid "Average time to decision"
+msgstr "Gjennomsnittlig tid til valg"
+
+#. translators: %s: number of seconds, e.g. 4.2.
+#: admin/statistics-tab.php:169
+#, php-format
+msgid "%s seconds (from banner shown to the visitor’s choice)."
+msgstr "%s sekunder (fra banneret vises til den besøkende gjør et valg)."
+
+#: admin/statistics-tab.php:179
+msgid "Language switches"
+msgstr "Språkbytter"
+
+#: admin/statistics-tab.php:186
+msgid "Devices"
+msgstr "Enheter"
+
+#: admin/statistics-tab.php:190
+msgid "Operating systems"
+msgstr "Operativsystemer"
+
+#: admin/statistics-tab.php:194
+msgid "Browser languages"
+msgstr "Nettleserspråk"
+
+#: admin/statistics-tab.php:226
+msgid ""
+"Benchmark sharing is on. Your first comparison will appear here after the "
+"weekly report has run."
+msgstr ""
+"Deling av referansetall er på. Den første sammenligningen din vises her "
+"etter at ukesrapporten er kjørt."
+
+#: admin/statistics-tab.php:238
+msgid "How you compare"
+msgstr "Hvordan du ligger an"
+
+#. translators: 1: this site's accept rate, 2: the average accept rate across
+#. opted-in sites.
+#: admin/statistics-tab.php:244
+#, php-format
+msgid ""
+"Your accept rate over the last 7 days is %1$s%%. The average across opted-in"
+" sites is %2$s%%."
+msgstr ""
+"Akseptraten din de siste 7 dagene er %1$s%%. Gjennomsnittet for nettsteder "
+"som har valgt å delta, er %2$s%%."
+
+#. translators: %s: the average accept rate across opted-in sites.
+#: admin/statistics-tab.php:253
+#, php-format
+msgid ""
+"The average accept rate across opted-in sites is %s%%. Yours will show here "
+"once visitors start choosing."
+msgstr ""
+"Gjennomsnittlig akseptgrad på tvers av nettsteder som har meldt seg på, er "
+"%s%%. Din vises her når besøkende begynner å velge."
+
+#: includes/competitors.php:166
+msgid ""
+"Cookiebot keeps its banner texts in your Cookiebot account, so only its "
+"categories can be brought over. The banner texts here start from Lynbro's "
+"own, translated defaults."
+msgstr ""
+"Cookiebot lagrer bannertekstene sine i Cookiebot-kontoen din, så bare "
+"kategoriene kan overføres. Bannertekstene her bygger på Lynbros egne, "
+"oversatte standardtekster."
+
+#: includes/competitors.php:168
+msgid ""
+"Borlabs Cookie keeps its settings in its own format, which is not read. Its "
+"categories map to Preferences, Statistics and Marketing; set your texts on "
+"the Languages tab."
+msgstr ""
+"Borlabs Cookie lagrer innstillingene sine i sitt eget format, som ikke leses"
+" inn. Kategoriene tilsvarer Preferanser, Statistikk og Markedsføring. Angi "
+"tekstene dine under fanen Språk."
+
+#. translators: %s: name of the other consent plugin, e.g. Complianz.
+#: includes/competitors.php:249
+#, php-format
+msgid "%s is active, so Lynbro Cookie Consent stays silent."
+msgstr "%s er aktiv, så Lynbro Cookie Consent holder seg inaktiv."
+
+#: includes/competitors.php:251
+msgid ""
+"Visitors see one banner, not two: ours is not shown, blocks no scripts and "
+"keeps no consent records while the other plugin is active."
+msgstr ""
+"Besøkende ser ett banner, ikke to: Vårt banner vises ikke, blokkerer ingen "
+"skript og lagrer ingen samtykker så lenge den andre utvidelsen er aktiv."
+
+#: includes/competitors.php:254
+msgid "See what can be brought over"
+msgstr "Se hva som kan overføres"
+
+#. translators: %s: list of languages.
+#: includes/competitors.php:268
+#, php-format
+msgid "Banner texts in: %s"
+msgstr "Bannertekster i: %s"
+
+#. translators: %s: list of category keys.
+#: includes/competitors.php:272
+#, php-format
+msgid "Categories: %s"
+msgstr "Kategorier: %s"
+
+#. translators: %s: address of the cookie or privacy policy.
+#: includes/competitors.php:276
+#, php-format
+msgid "Policy link: %s"
+msgstr "Lenke til personvernerklæring: %s"
+
+#. translators: %s: name of the other consent plugin.
+#: includes/competitors.php:286
+#, php-format
+msgid "Bring over the texts and categories from %s"
+msgstr "Overfør tekstene og kategoriene fra %s"
+
+#: includes/competitors.php:288
+msgid ""
+"Nothing of the other plugin is changed. After bringing them over, check the "
+"result here, then deactivate the other plugin: our banner takes over from "
+"that moment."
+msgstr ""
+"Ingenting endres i den andre utvidelsen. Når du har overført dem, "
+"kontrollerer du resultatet her og deaktiverer deretter den andre utvidelsen."
+" Vårt banner tar over fra det øyeblikket."
+
+#: includes/consent-log.php:205
+msgid "Consent logging is disabled."
+msgstr "Samtykkeloggføring er deaktivert."
+
+#: includes/consent-log.php:209 includes/stats.php:166
+msgid "Invalid security token."
+msgstr "Ugyldig sikkerhetstoken."
+
+#: includes/consent-log.php:212
+msgid "Too many requests."
+msgstr "For mange forespørsler."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:227
+#, php-format
+msgid "Content from %s is blocked"
+msgstr "Innhold fra %s er blokkert"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:229
+#, php-format
+msgid ""
+"To view this content from %s, you need to accept the relevant cookies. The "
+"provider may set cookies and collect personal data."
+msgstr ""
+"For å se dette innholdet fra %s, må du godta de relevante "
+"informasjonskapslene. Leverandøren kan sette informasjonskapsler og samle "
+"inn personopplysninger."
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:231
+#, php-format
+msgid "Load content from %s"
+msgstr "Last inn innhold fra %s"
+
+#. translators: %s: name of the embedded service, e.g. YouTube.
+#: includes/embeds.php:233
+#, php-format
+msgid "Always allow %s"
+msgstr "Tillat alltid %s"
+
+#: includes/feedback.php:22
+msgid "Feedback on this plugin"
+msgstr "Tilbakemelding om denne utvidelsen"
+
+#: includes/feedback.php:23
+msgid "Idea for a new feature or plugin"
+msgstr "Idé til en ny funksjon eller utvidelse"
+
+#: includes/feedback.php:24
+msgid "Report a bug"
+msgstr "Rapporter en feil"
+
+#: includes/feedback.php:124
+msgid "Thank you! Your message was sent."
+msgstr "Takk! Meldingen din ble sendt."
+
+#: includes/feedback.php:125
+msgid "Please enter a message before sending."
+msgstr "Skriv inn en melding før du sender."
+
+#: includes/feedback.php:126
+msgid "Sorry, the message could not be sent. Please try again later."
+msgstr "Beklager, meldingen kunne ikke sendes. Prøv igjen senere."
+
+#: includes/i18n-ondemand.php:370
+msgid "Language downloaded and activated."
+msgstr "Språket er lastet ned og aktivert."
+
+#: includes/i18n-ondemand.php:371
+msgid ""
+"Preparing your language… This can take about a minute the first time. It "
+"will be added automatically — you can keep working."
+msgstr ""
+"Forbereder språket ditt … Dette kan ta omtrent et minutt første gang. Det "
+"blir lagt til automatisk — du kan fortsette å jobbe."
+
+#: includes/i18n-ondemand.php:372
+msgid ""
+"Sorry, that language could not be fetched right now. Please try again later."
+msgstr ""
+"Beklager, det språket kunne ikke hentes akkurat nå. Prøv igjen senere."
+
+#: includes/i18n-ondemand.php:373
+msgid "Please choose a valid language code."
+msgstr "Velg en gyldig språkkode."
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:417
+#, php-format
+msgid "Language ready and activated: %s"
+msgstr "Språket er klart og aktivert: %s"
+
+#. translators: %s: comma-separated list of language names.
+#: includes/i18n-ondemand.php:429
+#, php-format
+msgid "Could not prepare: %s. Please try again later."
+msgstr "Kunne ikke klargjøre: %s. Prøv igjen senere."
+
+#: includes/import-export.php:102
+msgid "Settings imported successfully."
+msgstr "Innstillingene ble importert."
+
+#: includes/import-export.php:103
+msgid "No file was uploaded."
+msgstr "Ingen fil ble lastet opp."
+
+#: includes/import-export.php:104
+msgid "Please upload a .json settings file."
+msgstr "Last opp en .json-innstillingsfil."
+
+#: includes/import-export.php:105
+msgid "The file does not contain valid Lynbro Cookie Consent settings."
+msgstr "Filen inneholder ikke gyldige Lynbro Cookie Consent-innstillinger."
+
+#: includes/languages.php:299
+msgid "Manage-preferences button"
+msgstr "Knapp for å administrere preferanser"
+
+#: includes/languages.php:302 public/banner.php:699
+msgid "Save preferences"
+msgstr "Lagre preferanser"
+
+#: includes/languages.php:303
+msgid "Save-preferences button"
+msgstr "Knapp for å lagre preferanser"
+
+#: includes/languages.php:306 public/banner.php:648
+msgid "Read more"
+msgstr "Les mer"
+
+#: includes/languages.php:307
+msgid "\"Read more\" link"
+msgstr "«Les mer»-lenke"
+
+#: includes/languages.php:310 public/banner.php:645
+msgid "Show more"
+msgstr "Vis mer"
+
+#: includes/languages.php:311
+msgid "\"Show more\" toggle under the shortened text on phones"
+msgstr "«Vis mer»-bryter under den forkortede teksten på telefoner"
+
+#: includes/languages.php:314
+msgid "Show less"
+msgstr "Vis mindre"
+
+#: includes/languages.php:315
+msgid "\"Show less\" toggle on phones"
+msgstr "«Vis mindre»-bryter på telefoner"
+
+#: includes/languages.php:319
+msgid "\"Always on\" badge on necessary cookies"
+msgstr "\"Alltid på\"-merke på nødvendige informasjonskapsler"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:328
+#, php-format
+msgid "Category “%s” — name"
+msgstr "Kategori «%s» – navn"
+
+#. translators: %s: consent category slug.
+#: includes/languages.php:333
+#, php-format
+msgid "Category “%s” — description"
+msgstr "Kategori «%s» – beskrivelse"
+
+#: includes/languages.php:585
+msgid "Language settings saved."
+msgstr "Språkinnstillingene er lagret."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "Våre utvidelser"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "Bildeoptimalisering"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Konverter til WebP og AVIF, tilpass store bilder og last inn bilder etter "
+"behov — alt på din egen server."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "AI Studio"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Skriv og illustrer innlegg med AI på din egen OpenAI-nøkkel — til kostpris, "
+"uten mellomledd."
+
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "Analyse"
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Egenhostet, cookieløs analyse med traktoppfølging. Besøksdata forlater aldri"
+" databasen din."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "Tagger"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel og mer uten kode — hver tag venter "
+"på samtykke."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "Skjemaer"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Skjemaer med gratis lagring av innsendte data, ingen grense, betinget logikk"
+" sjekket på serveren og signerte webhooks."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "Verifiser"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Fang opp feilstavede e-postdomener og ugyldige telefonnumre, og bekreft dem "
+"med engangskode på e-post eller SMS."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "Cache"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Pålitelig tømming for nginx FastCGI-cache og Redis objekt-cache, med hver "
+"tømming verifisert mot cachen selv."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "Booking"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Timebestilling for én virksomhet på din egen server: tjenester, ansatte, "
+"timeplaner, påminnelser og enkel overføring fra Amelia."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "Oversett"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Kjør nettstedet ditt på flere språk, med maskinoversettelse på din egen "
+"OpenAI-nøkkel — ingen måling, ingen betaling per ord."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "Kontaktknapper"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, telefon og livechat i én rask knapp – chattskript "
+"lastes bare når en besøkende ber om det."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "Skjold"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Sikkerhetsoverskrifter, HTTPS med HSTS, en liten brannmur mot "
+"injeksjonsforsøk og de sikkerhetsinnstillingene alle nettsteder trenger."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "Anti-spam"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Spamkontroller som kjøres på din egen server. Ingen konto, ingen abonnement,"
+" hvert blokkering forklares — og en holdt melding går aldri tapt."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "Innloggingsbeskyttelse"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"Flytt wp-login.php, begrens mislykkede innlogginger og legg til app-basert "
+"tofaktor — med tre måter å komme inn igjen."
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"Et GDPR- og ePrivacy-banner med Consent Mode v2, like synlig Avslå-knapp og "
+"35 språk."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "Aktivitetslogg"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Hvem gjorde hva, når og hvorfra — lagret på din egen server, søkbart, kan "
+"eksporteres og slettes etter din tidsplan."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "Databevaring"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Finn hvor personopplysninger faktisk ligger i databasen din, og slett dem "
+"etter en tidsplan — med prøvetørk før hver sletting."
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Skann hver side mot WCAG 2.2 AA og fiks det som trygt kan rettes. Ingen "
+"overlegg, ingen sidetallgrense."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "Nettstedssjekk"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"En gratis nettstedssjekk for de besøkende dine: HTTPS, headere, "
+"informasjonskapsler før samtykke, tilgjengelighet, SPF/DKIM/DMARC – rapport "
+"på skjermen."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Enkel SEO med gratis LocalBusiness-skjema, sitemaps og sosiale kort. "
+"Ingenting sender data ut."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP Mailer"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"WordPress e-post via din egen SMTP-server — med e-postlogg, videresending, "
+"backup-tilkobling og feilmeldinger."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "Nyhetsbrev"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"Nyhetsbrev på egen server med trygg utsending: samtykkeregistre, en test "
+"etter siste endring og godkjenning ved å skrive inn nøyaktig antall "
+"mottakere."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "Sosial feed"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr ""
+"En Instagram-feed på nettstedet ditt uten at Meta-token lagres i WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "Anmeldelsesbuffer"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "Vis Google-anmeldelsene dine uten å legge inn API-nøkkel i WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "Lenker"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Finn brutte lenker og administrer videresendinger på din egen server, med "
+"årsak for hver vurdering."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Danadresse Autofyll"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"Dansk adresseautofullføring og validering for WooCommerce, WPForms, Gravity,"
+" Fluent, Formidable og EDD."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Soge Lookup"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Slå opp danske kjøretøy (DMR) og selskaper (CVR) etter registreringsnummer, "
+"VIN eller CVR-nummer."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR-kasse"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"Dansk B2B-kasse for WooCommerce: automatisk utfylling av CVR-selskap, "
+"CVR/EU-MVA (VIES) validering og EAN/GLN-felt."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "Dansk frakt"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Gratis valg av utleveringssted for PostNord og GLS Danmark i WooCommerce-"
+"kassen, samt ryddige fraktmetoder."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "API-autentisering"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON Web Tokens for REST API som faktisk kan tilbakekalles, med "
+"tilgangsnivåer og logg over avslag."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "Utilstrekkelige tillatelser."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Lynbro-utvidelser"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Sjenerøse, personvernfokuserte WordPress-utvidelser — utviklet i Danmark. "
+"Gratis kjerne, ingen kreditering, dine data forblir på ditt nettsted."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Mer fra Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Resten av pakken. Det som allerede er på dette nettstedet er merket; "
+"ingenting installeres uten at du ber om det."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "Aktiv"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "Installert"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "På WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "Kommer snart"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "Aktiver"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "Installer nå"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "Vis på WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "Les mer"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "Om Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro lager ekte gratis, personvernfokuserte WordPress-utvidelser med "
+"sjenerøs gratis kjerne — ingen kreditering, ingen betalingsmur på det "
+"essensielle, dine data på ditt eget nettsted. Laget i Danmark."
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "Foreslå en funksjon eller rapporter en feil"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Tilbakemelding åpner vår offentlige veikart på plugins.lynbro.dk i en ny "
+"fane — ingenting sendes fra ditt nettsted."
+
+#. translators: 1: version number, 2: plugin folder name, 3: number of
+#. distinct versions found.
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Delte Lynbro-komponenter v%1$s, levert av %2$s (nyeste av %3$d versjoner på "
+"dette nettstedet)."
+
+#. translators: %s: plugin name.
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "Gjør %s jobben sin?"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Du har brukt den i et par uker nå. Hvis den fungerer for deg, hjelper en "
+"kort anmeldelse på WordPress.org andre nettstedeiere å finne den — ærlige, "
+"også kritiske, er velkomne."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Du har brukt den i et par uker nå. Hvis den fungerer for deg — eller hvis "
+"noe mangler — si ifra på vårt offentlige veikart. Det er slik vi bestemmer "
+"hva vi bygger videre."
+
+#: includes/lynbro-core/lynbro-core.php:1361 includes/onboarding.php:114
+msgid "Write a review"
+msgstr "Skriv en omtale"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(åpnes i ny fane)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "Del tilbakemelding"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "Kanskje senere"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "Ikke spør igjen"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "Noe som ikke fungerer? Be om hjelp"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce er aktiv"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "et skjemautvidelse er aktiv"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "nettstedet er satt opp for Danmark"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "kommentarer er åpne"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "sporingskoder er aktive"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "besøkende kan opprette kontoer"
+
+#. translators: %l: list of reasons, e.g. "WooCommerce is active and the site
+#. is set up for Denmark".
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "Foreslått fordi %l."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "Foreslått for dette nettstedet"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "Skjul forslag"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Andre Lynbro-utvidelser som passer til det dette nettstedet bruker. "
+"Ingenting installeres med mindre du klikker."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "Alle Lynbro-utvidelser"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Valgt ut fra det dette nettstedet allerede bruker — leses på dette "
+"nettstedet, ingenting sendes ut."
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Eksporter denne pluginens innstillinger som en JSON-sikkerhetskopi, eller "
+"tilbakestill til standard. 100 % lokalt — ingenting forlater nettstedet "
+"ditt."
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "Tilbakestill alle innstillinger til standard?"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "Tilbakestill til standard"
+
+#: includes/onboarding.php:30 includes/presets.php:66
+msgid "Settings"
+msgstr "Innstillinger"
+
+#: includes/onboarding.php:110
+msgid ""
+"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
+"owners find it. No pressure — only if you have a minute."
+msgstr ""
+"Liker du Lynbro Cookie Consent? En kort, ærlig anmeldelse hjelper andre "
+"nettstedseiere med å finne utvidelsen. Ikke noe press — bare hvis du har et "
+"minutt."
+
+#: includes/onboarding.php:117
+msgid "No thanks, don’t show this again"
+msgstr "Nei takk, ikke vis dette igjen"
+
+#: includes/options.php:60 includes/presets.php:204
+msgid "Necessary"
+msgstr "Nødvendige"
+
+#: includes/options.php:61
+msgid ""
+"Required for the website to function and cannot be switched off. They are "
+"usually set in response to actions you make, such as setting privacy "
+"preferences or logging in."
+msgstr ""
+"Nødvendig for at nettstedet skal fungere og kan ikke slås av. De settes "
+"vanligvis som svar på handlinger du utfører, for eksempel når du angir "
+"personverninnstillinger eller logger inn."
+
+#: includes/options.php:66
+msgid "Preferences"
+msgstr "Preferanser"
+
+#: includes/options.php:67
+msgid ""
+"Allow the website to remember choices you make (such as language or region) "
+"to provide enhanced, personalized features."
+msgstr ""
+"Tillat at nettstedet husker valg du gjør (som språk eller region), for å "
+"tilby forbedrede og persontilpassede funksjoner."
+
+#: includes/options.php:73
+msgid ""
+"Help us understand how visitors interact with the website by collecting and "
+"reporting information anonymously."
+msgstr ""
+"Hjelp oss å forstå hvordan besøkende samhandler med nettstedet ved å samle "
+"inn og rapportere informasjon anonymt."
+
+#: includes/options.php:78 includes/presets.php:212
+msgid "Marketing"
+msgstr "Markedsføring"
+
+#: includes/options.php:79
+msgid ""
+"Used to track visitors across websites to display relevant advertising and "
+"measure campaign effectiveness."
+msgstr ""
+"Brukes til å spore besøkende på tvers av nettsteder for å vise relevant "
+"annonsering og måle kampanjenes effektivitet."
+
+#: includes/options.php:287
+msgid "We value your privacy"
+msgstr "Vi verdsetter personvernet ditt"
+
+#: includes/options.php:302
+msgid ""
+"We use cookies to enhance your browsing experience, serve personalized "
+"content and analyze our traffic. You can accept all cookies, reject non-"
+"essential ones, or manage your preferences."
+msgstr ""
+"Vi bruker informasjonskapsler for å forbedre nettleseropplevelsen din, vise "
+"personlig tilpasset innhold og analysere trafikken vår. Du kan godta alle "
+"informasjonskapsler, avvise ikke-nødvendige eller administrere preferansene "
+"dine."
+
+#: includes/options.php:557 includes/presets.php:224 includes/shortcode.php:32
+msgid "Cookie settings"
+msgstr "Innstillinger for informasjonskapsler"
+
+#: includes/presets.php:56
+msgid ""
+"We only use cookies that the site needs to work and to remember your choices"
+" (such as language). Our visitor statistics are cookie-free and store "
+"nothing on your device. We do not use cookies for marketing or to follow you"
+" across other sites."
+msgstr ""
+"Vi bruker bare informasjonskapsler som nettstedet trenger for å fungere og "
+"for å huske valgene dine (for eksempel språk). Besøksstatistikken vår er fri"
+" for informasjonskapsler og lagrer ingenting på enheten din. Vi bruker ikke "
+"informasjonskapsler til markedsføring eller til å følge deg på andre "
+"nettsteder."
+
+#: includes/presets.php:57
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat, the provider sets its own cookies — only if you say yes. Our "
+"statistics are cookie-free."
+msgstr ""
+"Nettstedet fungerer uten andre informasjonskapsler enn de nødvendige. Hvis "
+"du vil bruke chatten, setter leverandøren sine egne informasjonskapsler – "
+"bare hvis du sier ja. Statistikken vår er fri for informasjonskapsler."
+
+#: includes/presets.php:58
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to "
+"watch videos and maps, the provider sets its own cookies — only if you say "
+"yes. Our statistics are cookie-free."
+msgstr ""
+"Nettstedet fungerer uten andre informasjonskapsler enn de nødvendige. Hvis "
+"du vil se videoer og kart, setter leverandøren sine egne informasjonskapsler"
+" – bare hvis du sier ja. Statistikken vår er fri for informasjonskapsler."
+
+#: includes/presets.php:59
+msgid ""
+"The site works without cookies beyond the necessary ones. If you want to use"
+" the chat or watch videos and maps, the provider sets its own cookies — only"
+" if you say yes. Our statistics are cookie-free."
+msgstr ""
+"Nettstedet fungerer uten andre informasjonskapsler enn de nødvendige. Hvis "
+"du vil bruke chatten eller se videoer og kart, setter leverandøren sine egne"
+" informasjonskapsler – bare hvis du sier ja. Statistikken vår er fri for "
+"informasjonskapsler."
+
+#: includes/presets.php:62
+msgid "Cookies on this site"
+msgstr "Informasjonskapsler på dette nettstedet"
+
+#: includes/presets.php:64
+msgid "Allow"
+msgstr "Tillat"
+
+#: includes/presets.php:65
+msgid "Decline"
+msgstr "Avslå"
+
+#: includes/presets.php:79 includes/presets.php:210
+msgid "Chat"
+msgstr "Chat"
+
+#: includes/presets.php:80
+msgid ""
+"The chat is run by an outside provider. It loads, and sets the provider's "
+"cookies, only when you allow it."
+msgstr ""
+"Chatten drives av en ekstern leverandør. Den lastes inn og setter "
+"leverandørens informasjonskapsler bare når du tillater det."
+
+#: includes/presets.php:83 includes/presets.php:211
+msgid "Content from others (video, maps)"
+msgstr "Innhold fra andre (video, kart)"
+
+#: includes/presets.php:84
+msgid ""
+"Videos and maps come from their providers, who set their own cookies. They "
+"load only when you allow them; until then you see a placeholder."
+msgstr ""
+"Videoer og kart leveres av leverandørene sine, som setter egne "
+"informasjonskapsler. De lastes bare inn når du tillater det; frem til da ser"
+" du en plassholder."
+
+#: includes/presets.php:200
+msgid ""
+"This page lists what the site stores on your device and why. Cookies from "
+"outside services are set only after you allow them."
+msgstr ""
+"Denne siden viser hva nettstedet lagrer på enheten din, og hvorfor. "
+"Informasjonskapsler fra eksterne tjenester settes bare etter at du har "
+"tillatt det."
+
+#: includes/presets.php:205
+msgid "remembers your cookie choice; set only when you make one."
+msgstr ""
+"husker valget ditt om informasjonskapsler; settes bare når du foretar et "
+"valg."
+
+#: includes/presets.php:206
+msgid "remembers the language you chose; set only when you pick one."
+msgstr "husker språket du valgte; settes bare når du velger et språk."
+
+#: includes/presets.php:221
+msgid "only after you allow it."
+msgstr "først etter at du tillater det."
+
+#: includes/stats.php:156
+msgid "Statistics are disabled."
+msgstr "Statistikk er deaktivert."
+
+#: includes/telemetry.php:65
+msgid "Once Weekly"
+msgstr "Én gang i uken"
+
+#: public/banner.php:184
+msgid ""
+"We detected a Global Privacy Control signal and automatically opted you out "
+"of non-essential cookies."
+msgstr ""
+"Vi oppdaget et Global Privacy Control-signal og valgte automatisk bort ikke-"
+"nødvendige informasjonskapsler for deg."
+
+#: public/banner.php:185 public/banner.php:633
+msgid "Choose language"
+msgstr "Velg språk"
+
+#: public/banner.php:659
+msgid "Do Not Sell or Share My Personal Information"
+msgstr "Ikke selg eller del personopplysningene mine"
+
+msgid "Box only from screen width (px, 0 = always)"
+msgstr "Vis boks kun fra denne skjermbredden (px, 0 = alltid)"
+
+msgid ""
+"On narrower screens the box becomes the bottom bar. For example 980: a box "
+"on desktops, the bar on tablets and phones."
+msgstr ""
+"På smalere skjermer blir boksen til en bunnlinje. For eksempel 980: en boks "
+"på datamaskiner, en linje på nettbrett og telefoner."
+
+msgid "General texts (earlier versions)"
+msgstr "Generelle tekster (tidligere versjoner)"
+
+msgid "Chat (%s)"
+msgstr "Chat (%s)"
+
+msgid "Statistics (%s)"
+msgstr "Statistikk (%s)"
+
+msgid ""
+"Counts visits and how the site is used. The provider loads, and sets its "
+"cookies, only when you allow it."
+msgstr ""
+"Teller besøk og hvordan nettstedet brukes. Leverandøren lastes inn og lagrer"
+" informasjonskapsler bare når du gir tillatelse."
+
+msgid "Advertising and content from others (%s)"
+msgstr "Reklame og innhold fra andre (%s)"
+
+msgid ""
+"Advertising services measure and show ads; videos and maps come from their "
+"providers. They load, and set their cookies, only when you allow them."
+msgstr ""
+"Reklametjenester måler og viser annonser. Videoer og kart leveres av sine "
+"respektive leverandører. De lastes inn og lagrer informasjonskapsler bare "
+"når du gir tillatelse."
+
+msgid "Content from others (video, maps) — %s"
+msgstr "Innhold fra andre (video, kart) — %s"
+
+msgid "The site works without cookies beyond the necessary ones."
+msgstr "Nettstedet fungerer uten andre informasjonskapsler enn de nødvendige."
+
+msgid ""
+"If you want to use the chat or watch videos and maps, the provider sets its "
+"own cookies — only if you say yes."
+msgstr ""
+"Hvis du vil bruke chatten eller se videoer og kart, lagrer leverandøren egne"
+" informasjonskapsler – bare hvis du sier ja."
+
+msgid ""
+"If you want to use the chat, the provider sets its own cookies — only if you"
+" say yes."
+msgstr ""
+"Hvis du vil bruke chatten, lagrer leverandøren egne informasjonskapsler – "
+"bare hvis du sier ja."
+
+msgid ""
+"If you want to watch videos and maps, the provider sets its own cookies — "
+"only if you say yes."
+msgstr ""
+"Hvis du vil se videoer og kart, lagrer leverandøren egne informasjonskapsler"
+" – bare hvis du sier ja."
+
+msgid "Visitor statistics (%s) set cookies only if you allow them."
+msgstr ""
+"Besøksstatistikk (%s) lagrer informasjonskapsler bare hvis du gir "
+"tillatelse."
+
+msgid "Advertising services (%s) set cookies only if you allow them."
+msgstr ""
+"Reklametjenester (%s) lagrer informasjonskapsler bare hvis du gir "
+"tillatelse."
+
+msgid "Cookie declaration – %s"
+msgstr "Informasjon om informasjonskapsler – %s"
+
+msgid ""
+"Which cookies %s uses, why, and how to change your consent. Without your "
+"consent, only necessary cookies are set."
+msgstr ""
+"Hvilke informasjonskapsler %s bruker, hvorfor de brukes, og hvordan du "
+"endrer samtykket ditt. Uten samtykke brukes bare nødvendige "
+"informasjonskapsler."
+
+msgid ""
+"Which cookies %s uses and why: only necessary ones that remember your cookie"
+" choice and language, set when you choose."
+msgstr ""
+"Hvilke informasjonskapsler %s bruker, og hvorfor: bare nødvendige "
+"informasjonskapsler som husker valget ditt og språket ditt, og som settes "
+"når du velger."
+
+#~ msgid "Additional CSS"
+#~ msgstr "Ekstra CSS"
+
+#~ msgid ""
+#~ "Automatically show the banner in the visitor’s browser language when it is "
+#~ "one of the offered languages."
+#~ msgstr ""
+#~ "Vis automatisk banneret på den besøkendes nettleserspråk når det er blant "
+#~ "språkene som tilbys."
+
+#~ msgid "Button icon"
+#~ msgstr "Knappikon"
+
+#~ msgid "Custom CSS"
+#~ msgstr "Egendefinert CSS"
+
+#~ msgid ""
+#~ "Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
+#~ "selectors."
+#~ msgstr ""
+#~ "Valgfri CSS som legges til i bannerets stilark. Bruk .lynbro-cc-selektorene."

@@ -412,6 +412,13 @@ function lynbro_cookie_consent_strings_for_locale( $locale ) {
 			$out[ $key ] = (string) $overrides[ $key ];
 			continue;
 		}
+		if ( ! empty( $entry['parts'] ) ) {
+			$out[ $key ] = lynbro_cookie_consent_join_parts(
+				$entry['parts'],
+				$mo ? array( $mo, 'translate' ) : null
+			);
+			continue;
+		}
 		$default     = (string) $entry['default'];
 		$out[ $key ] = $mo ? (string) $mo->translate( $default ) : $default;
 	}

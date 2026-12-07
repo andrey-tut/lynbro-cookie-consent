@@ -1,14 +1,14 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the lynbro-cookie-consent 0.6.9 package.
+# This file is distributed under the same license as the lynbro-cookie-consent 0.7.2 package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: lynbro-cookie-consent 0.6.9\n"
+"Project-Id-Version: lynbro-cookie-consent 0.7.2\n"
 "Report-Msgid-Bugs-To: https://soge.dk\n"
-"POT-Creation-Date: 2026-12-05 13:41+0100\n"
+"POT-Creation-Date: 2026-12-07 04:32+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -548,16 +548,16 @@ msgid "Cancel"
 msgstr ""
 
 #: admin/settings.php:104 admin/statistics-tab.php:119
-#: includes/languages.php:290 public/banner.php:790
+#: includes/languages.php:290 public/banner.php:874
 msgid "Accept all"
 msgstr ""
 
 #: admin/settings.php:105 admin/statistics-tab.php:120
-#: includes/languages.php:294 public/banner.php:781
+#: includes/languages.php:294 public/banner.php:865
 msgid "Reject all"
 msgstr ""
 
-#: admin/settings.php:106 includes/languages.php:298 public/banner.php:784
+#: admin/settings.php:106 includes/languages.php:298 public/banner.php:868
 msgid "Manage preferences"
 msgstr ""
 
@@ -1052,7 +1052,7 @@ msgstr ""
 msgid "nothing that needs consent"
 msgstr ""
 
-#: admin/settings.php:791 includes/languages.php:318 public/banner.php:770
+#: admin/settings.php:791 includes/languages.php:318 public/banner.php:854
 msgid "Always on"
 msgstr ""
 
@@ -1635,7 +1635,7 @@ msgstr ""
 msgid "Manage-preferences button"
 msgstr ""
 
-#: includes/languages.php:302 public/banner.php:787
+#: includes/languages.php:302 public/banner.php:871
 msgid "Save preferences"
 msgstr ""
 
@@ -1643,7 +1643,7 @@ msgstr ""
 msgid "Save-preferences button"
 msgstr ""
 
-#: includes/languages.php:306 public/banner.php:736
+#: includes/languages.php:306 public/banner.php:820
 msgid "Read more"
 msgstr ""
 
@@ -1651,7 +1651,7 @@ msgstr ""
 msgid "\"Read more\" link"
 msgstr ""
 
-#: includes/languages.php:310 public/banner.php:733
+#: includes/languages.php:310 public/banner.php:817
 msgid "Show more"
 msgstr ""
 
@@ -2078,7 +2078,7 @@ msgid ""
 "what to build next."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1361 includes/onboarding.php:114
+#: includes/lynbro-core/lynbro-core.php:1361
 msgid "Write a review"
 msgstr ""
 
@@ -2173,18 +2173,8 @@ msgstr ""
 msgid "Reset to defaults"
 msgstr ""
 
-#: includes/onboarding.php:30 includes/presets.php:68
+#: includes/onboarding.php:27 includes/presets.php:68
 msgid "Settings"
-msgstr ""
-
-#: includes/onboarding.php:110
-msgid ""
-"Enjoying Lynbro Cookie Consent? A short, honest review helps other site "
-"owners find it. No pressure — only if you have a minute."
-msgstr ""
-
-#: includes/onboarding.php:117
-msgid "No thanks, don’t show this again"
 msgstr ""
 
 #: includes/options.php:60 includes/presets.php:292
@@ -2235,7 +2225,7 @@ msgid ""
 "essential ones, or manage your preferences."
 msgstr ""
 
-#: includes/options.php:585 includes/presets.php:312 includes/shortcode.php:32
+#: includes/options.php:588 includes/presets.php:312 includes/shortcode.php:32
 msgid "Cookie settings"
 msgstr ""
 
@@ -2382,19 +2372,19 @@ msgstr ""
 msgid "only after you allow it."
 msgstr ""
 
-#: includes/seo.php:63
+#: includes/seo.php:71
 #, php-format
 msgid "Cookie declaration – %s"
 msgstr ""
 
-#: includes/seo.php:78
+#: includes/seo.php:86
 #, php-format
 msgid ""
 "Which cookies %s uses, why, and how to change your consent. Without your "
 "consent, only necessary cookies are set."
 msgstr ""
 
-#: includes/seo.php:81
+#: includes/seo.php:89
 #, php-format
 msgid ""
 "Which cookies %s uses and why: only necessary ones that remember your cookie "
@@ -2409,17 +2399,17 @@ msgstr ""
 msgid "Once Weekly"
 msgstr ""
 
-#: public/banner.php:220
+#: public/banner.php:304
 msgid ""
 "We detected a Global Privacy Control signal and automatically opted you out "
 "of non-essential cookies."
 msgstr ""
 
-#: public/banner.php:221 public/banner.php:721
+#: public/banner.php:305 public/banner.php:805
 msgid "Choose language"
 msgstr ""
 
-#: public/banner.php:747
+#: public/banner.php:831
 msgid "Do Not Sell or Share My Personal Information"
 msgstr ""
 

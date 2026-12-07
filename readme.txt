@@ -4,7 +4,7 @@ Tags: cookie consent, cookie banner, cookie notice, gdpr, consent mode
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.7.1
+Stable tag: 0.7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -333,6 +333,9 @@ screen makes.
   [Privacy Policy](https://wordpress.org/about/privacy/)
 
 == Changelog ==
+
+= 0.7.2 =
+* One review request only: the plugin's own review notice is gone, so only the shared Lynbro prompt can ask, and a "don't show again" given to the old notice is kept.
 
 = 0.7.1 =
 * The cookie declaration link (banner "Read more", footer link, the page's SEO) points only at a published page. An attachment or a revision also reports the status "publish" (it inherits its parent's), so a declaration setting that held one sent visitors to an image page or quietly fell back to the policy address. Such a setting, a draft page or a deleted page now counts as unset: the site's published page with the declaration (the one at /cookies/ first) is used, and the policy address only when there is none. Saving the settings keeps only a page, and no longer clears the declaration page when the form does not carry it.

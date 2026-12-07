@@ -2,11 +2,8 @@
 /**
  * Onboarding & engagement (Wave D, deliberately gentle — no admin spam).
  *
- * Two small, polite touches:
- *  1. A "Settings" link in the plugin row on the Plugins screen.
- *  2. ONE neutral review request ("Enjoying it? A review helps") drawn inside
- *     our own settings page, only after ~7 days of use. No "5 stars" pressure,
- *     no repeated nags, dismissed forever per-user.
+ * A "Settings" link in the plugin row on the Plugins screen. The one review
+ * request comes from the shared Lynbro core, on this plugin's own screen.
  *
  * Nothing is printed through admin notices and activation does not navigate
  * anywhere: the dashboard belongs to the site owner, so everything this plugin
@@ -75,70 +72,26 @@ function lynbro_cookie_consent_redirect_legacy_settings_url() {
 add_action( 'admin_init', 'lynbro_cookie_consent_redirect_legacy_settings_url' );
 
 /**
- * Draw the single, delayed, dismissible review request.
+ * Carry an old "don't ask again" answer over to the shared review prompt.
  *
- * Runs on the lynbro_cookie_consent_page_notices action, which only our own
- * settings page fires, so it never follows the user around the dashboard.
- * Conditions: admin with manage_options, at least 7 days since activation, and
- * not previously dismissed by this user. No rating widget, no "5 stars".
- *
- * @return void
- */
-function lynbro_cookie_consent_review_notice() {
-	if ( ! current_user_can( 'manage_options' ) ) {
-		return;
-	}
-
-	// Already dismissed forever by this user?
-	if ( get_user_meta( get_current_user_id(), 'lynbro_cookie_consent_review_dismissed', true ) ) {
-		return;
-	}
-
-	$activated = (int) get_option( 'lynbro_cookie_consent_activated_at', 0 );
-	if ( ! $activated || ( time() - $activated ) < 7 * DAY_IN_SECONDS ) {
-		return;
-	}
-
-	$dismiss_url = wp_nonce_url(
-		add_query_arg( 'lynbro_cc_dismiss_review', '1' ),
-		'lynbro_cookie_consent_dismiss_review'
-	);
-	$support_url = 'https://wordpress.org/support/plugin/lynbro-cookie-consent/reviews/';
-	?>
-	<div class="notice notice-info inline lynbro-cc-review-notice">
-		<p>
-			<?php echo esc_html__( 'Enjoying Lynbro Cookie Consent? A short, honest review helps other site owners find it. No pressure — only if you have a minute.', 'lynbro-cookie-consent' ); ?>
-		</p>
-		<p>
-			<a class="button button-secondary" href="<?php echo esc_url( $support_url ); ?>" target="_blank" rel="noopener noreferrer">
-				<?php echo esc_html__( 'Write a review', 'lynbro-cookie-consent' ); ?>
-			</a>
-			<a class="button-link" href="<?php echo esc_url( $dismiss_url ); ?>">
-				<?php echo esc_html__( 'No thanks, don’t show this again', 'lynbro-cookie-consent' ); ?>
-			</a>
-		</p>
-	</div>
-	<?php
-}
-add_action( 'lynbro_cookie_consent_page_notices', 'lynbro_cookie_consent_review_notice' );
-
-/**
- * Persist the "dismiss forever" choice (per user) when the link is clicked.
+ * Earlier versions drew their own review request and stored the answer in
+ * lynbro_cookie_consent_review_dismissed. The one review request now comes from the shared Lynbro
+ * core, so a user who said "no" before is recorded as "never" in the core's
+ * per-user state and is not asked again.
  *
  * @return void
  */
-function lynbro_cookie_consent_dismiss_review() {
-	if ( empty( $_GET['lynbro_cc_dismiss_review'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- nonce checked below.
+function lynbro_cookie_consent_migrate_review_dismissal() {
+	$user_id = get_current_user_id();
+	if ( ! $user_id || ! class_exists( 'Lynbro_Core_Feedback' ) ) {
 		return;
 	}
-	if ( ! current_user_can( 'manage_options' ) ) {
+	if ( ! get_user_meta( $user_id, 'lynbro_cookie_consent_review_dismissed', true ) ) {
 		return;
 	}
-	check_admin_referer( 'lynbro_cookie_consent_dismiss_review' );
-
-	update_user_meta( get_current_user_id(), 'lynbro_cookie_consent_review_dismissed', 1 );
-
-	wp_safe_redirect( remove_query_arg( array( 'lynbro_cc_dismiss_review', '_wpnonce' ) ) );
-	exit;
+	$state = get_user_meta( $user_id, Lynbro_Core_Feedback::USER_META, true );
+	$state = Lynbro_Core_Feedback::apply_answer( $state, 'lynbro-cookie-consent', 'never', time() );
+	update_user_meta( $user_id, Lynbro_Core_Feedback::USER_META, $state );
+	delete_user_meta( $user_id, 'lynbro_cookie_consent_review_dismissed' );
 }
-add_action( 'admin_init', 'lynbro_cookie_consent_dismiss_review' );
+add_action( 'admin_init', 'lynbro_cookie_consent_migrate_review_dismissal' );

@@ -408,10 +408,15 @@ body.lynbro-cc-modal-open {
 	outline-offset: 2px;
 }
 
-/* Floating "Cookie settings" button from the shortcode. */
-.lynbro-cc-settings-btn {
+/* "Cookie settings" button (shortcode, declaration page). Zero specificity: on a
+   theme that styles .wp-element-button its own button wins whole (colour and
+   text together); before 0.7.3 our transparent background beat the theme's
+   filled one and left its white text on the page (blog.best-choice.dk, 1.1:1).
+   banner.js still holds the pair to 4.5:1. */
+:where(.lynbro-cc-settings-btn) {
 	font: inherit;
 	cursor: pointer;
+	color: inherit;
 	border: 1px solid currentColor;
 	background: transparent;
 	border-radius: 8px;

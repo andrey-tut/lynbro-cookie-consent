@@ -2,9 +2,9 @@
 Contributors: lynbro
 Tags: cookie consent, cookie banner, cookie notice, gdpr, consent mode
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.7.2
+Stable tag: 0.7.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -333,6 +333,9 @@ screen makes.
   [Privacy Policy](https://wordpress.org/about/privacy/)
 
 == Changelog ==
+
+= 0.7.3 =
+* The "Cookie settings" button on the cookie declaration page keeps the theme's own button look. On a theme whose buttons have white text on a coloured background, the plugin's transparent background used to win and left white text on the page. The button's text is also held to 4.5:1 (WCAG AA) against what is behind it.
 
 = 0.7.2 =
 * One review request only: the plugin's own review notice is gone, so only the shared Lynbro prompt can ask, and a "don't show again" given to the old notice is kept.

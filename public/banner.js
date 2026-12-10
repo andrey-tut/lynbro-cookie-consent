@@ -1148,6 +1148,56 @@
 		}
 	}
 
+	// The colour behind an element: its own, else the first opaque ancestor's.
+	function backdrop( el ) {
+		for ( var n = el; n && 1 === n.nodeType; n = n.parentElement ) {
+			var c = parseRgb( getComputedStyle( n ).backgroundColor );
+			if ( c && c.a >= 0.9 ) {
+				return c;
+			}
+		}
+		return { r: 255, g: 255, b: 255, a: 1 };
+	}
+
+	// "Cookie settings" buttons on the page (declaration page, shortcode) are
+	// styled by the theme; where its text and background end up under 4.5:1
+	// (WCAG AA), the text takes near-black or white instead.
+	function guardSettingsButtons() {
+		var btns = document.querySelectorAll( '.lynbro-cc-settings-btn' );
+		for ( var i = 0; i < btns.length; i++ ) {
+			var el = btns[ i ];
+			// Themes animate button colours: read the end values, not a frame
+			// of the transition, and change nothing visibly while measuring.
+			el.style.setProperty( 'transition', 'none', 'important' );
+			el.style.removeProperty( 'color' );
+			var t = parseRgb( getComputedStyle( el ).color ), b = backdrop( el );
+			if ( t && contrastRatio( t, b ) < 4.5 ) {
+				el.style.setProperty( 'color', rgb( readable( b ) ), 'important' );
+			}
+			void el.offsetWidth;
+			el.style.removeProperty( 'transition' );
+		}
+	}
+
+	function watchSettingsButtons() {
+		if ( ! document.querySelector( '.lynbro-cc-settings-btn' ) ) {
+			return;
+		}
+		guardSettingsButtons();
+		window.addEventListener( 'load', guardSettingsButtons );
+		if ( window.matchMedia ) {
+			var mq = window.matchMedia( '(prefers-color-scheme: dark)' );
+			var again = function () {
+				window.requestAnimationFrame( guardSettingsButtons );
+			};
+			if ( mq.addEventListener ) {
+				mq.addEventListener( 'change', again );
+			} else if ( mq.addListener ) {
+				mq.addListener( again );
+			}
+		}
+	}
+
 	/* ---------- Init ---------- */
 
 	/* ---------- Box only on wide screens (setting "box_from") ---------- */
@@ -1180,6 +1230,7 @@
 		if ( root ) {
 			watchLook();
 		}
+		watchSettingsButtons();
 		floatBtn = document.getElementById( 'lynbro-cc-float' );
 
 		// The page already has its own way back to the settings (a footer link

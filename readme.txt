@@ -4,7 +4,7 @@ Tags: cookie consent, cookie banner, cookie notice, gdpr, consent mode
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.7.3
+Stable tag: 0.7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -333,6 +333,10 @@ screen makes.
   [Privacy Policy](https://wordpress.org/about/privacy/)
 
 == Changelog ==
+
+= 0.7.4 =
+* Better Ukrainian and Russian translation: every string was checked a second time by a native-language review against the WordPress.org glossary for the language — Russian loan-words and literal phrasing replaced, plural forms checked, the same terms used throughout.
+* On a phone, wide lists in the plugin screens show each row as a card with labels, so nothing hides past the edge of the screen.
 
 = 0.7.3 =
 * The "Cookie settings" button on the cookie declaration page keeps the theme's own button look. On a theme whose buttons have white text on a coloured background, the plugin's transparent background used to win and left white text on the page. The button's text is also held to 4.5:1 (WCAG AA) against what is behind it.

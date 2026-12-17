@@ -59,14 +59,15 @@ msgid ""
 "the essentials, and no front-end tracking."
 msgstr ""
 "Lynbro Cookie Consent — бесплатный баннер согласия на использование файлов "
-"cookie, созданный Lynbro с приоритетом конфиденциальности. Наша цель — "
-"красивый, по-настоящему многоязычный баннер, готовый к GDPR/ePrivacy, с "
-"равноценной кнопкой «Отклонить» — без ограничений на просмотры страниц, без "
-"платного доступа к базовым функциям и без отслеживания на страницах сайта."
+"cookie, созданный Lynbro с особым вниманием к конфиденциальности. Наша цель "
+"— красивый, по-настоящему многоязычный баннер, соответствующий требованиям "
+"GDPR/ePrivacy, с равноценной кнопкой «Отклонить» — без ограничений на "
+"просмотры страниц, платного доступа к базовым функциям и отслеживания на "
+"страницах сайта."
 
 #: admin/about-tab.php:35 includes/lynbro-core/lynbro-core.php:856
 msgid "Visit Lynbro"
-msgstr "Посетить Lynbro"
+msgstr "Перейти на сайт Lynbro"
 
 #: admin/about-tab.php:38
 msgid "Plugin home page"
@@ -110,8 +111,8 @@ msgid ""
 "This plugin helps with cookie compliance but does not constitute legal "
 "advice."
 msgstr ""
-"Этот плагин помогает соблюдать требования к файлам cookie, но не является "
-"юридической консультацией."
+"Этот плагин помогает соблюдать требования к использованию файлов cookie, но "
+"не является юридической консультацией."
 
 #: admin/feedback-tab.php:26 admin/feedback-tab.php:74
 msgid "Send feedback"
@@ -123,12 +124,12 @@ msgid ""
 "This is entirely optional and only sent when you click Send."
 msgstr ""
 "Есть идея, проблема или пожелание? Отправьте их напрямую разработчикам. Это "
-"совершенно необязательно: сообщение отправляется только после нажатия "
+"совершенно необязательно: сообщение отправится, только если вы щёлкнете "
 "«Отправить»."
 
 #: admin/feedback-tab.php:37
 msgid "Category"
-msgstr "Категория"
+msgstr "Рубрика"
 
 #: admin/feedback-tab.php:47
 msgid "Message"
@@ -140,7 +141,7 @@ msgstr "Расскажите нам, что вы думаете, чего не �
 
 #: admin/feedback-tab.php:55
 msgid "Your email (optional)"
-msgstr "Ваш адрес email (необязательно)"
+msgstr "Ваш адрес электронной почты (необязательно)"
 
 #: admin/feedback-tab.php:59
 msgid "Only if you would like a reply. Leave empty to send anonymously."
@@ -156,7 +157,7 @@ msgid ""
 " portal. See our %s."
 msgstr ""
 "Ваше сообщение, версия плагина и домен вашего сайта отправляются на портал "
-"Lynbro. Ознакомьтесь с нашей %s."
+"Lynbro. Подробнее — в документе %s."
 
 #: admin/feedback-tab.php:69 admin/languages-tab.php:224
 #: admin/settings.php:433
@@ -170,11 +171,11 @@ msgid ""
 "Browser auto-detection and the optional in-banner switcher happen entirely "
 "in the visitor’s browser, so your page cache is never affected."
 msgstr ""
-"Язык баннера определяется по безопасному для кэша каскаду: текущий язык "
-"страницы (Polylang/WPML/TranslatePress), затем язык вашего сайта, затем "
-"английский. Автоопределение по браузеру и необязательный переключатель в "
-"баннере работают полностью в браузере посетителя, поэтому кэш страниц не "
-"затрагивается."
+"Язык баннера выбирается по следующей последовательности, не нарушающей "
+"работу кеша: сначала язык текущей страницы (Polylang/WPML/TranslatePress), "
+"затем язык сайта и, наконец, английский. Автоопределение языка браузера и "
+"необязательный переключатель в баннере работают непосредственно в браузере "
+"посетителя, поэтому кеширование страниц не затрагивается."
 
 #: admin/languages-tab.php:40
 msgid "Auto-detect visitor language"
@@ -187,8 +188,7 @@ msgid ""
 "language instead."
 msgstr ""
 "Баннер отображается на языке страницы. Если язык страницы не входит в число "
-"предлагаемых языков, вместо этого показывать баннер на языке браузера "
-"посетителя."
+"предлагаемых, баннер отображается на языке браузера посетителя."
 
 #: admin/languages-tab.php:49
 msgid "Show language switcher"
@@ -200,7 +200,7 @@ msgid ""
 "manually (their choice is remembered)."
 msgstr ""
 "Добавьте в баннер небольшой раскрывающийся список языков, чтобы посетители "
-"могли вручную переключать язык (их выбор будет запомнен)."
+"могли вручную менять язык (выбранный вариант будет сохранён)."
 
 #: admin/languages-tab.php:58 admin/languages-tab.php:61
 msgid "Offered languages"
@@ -216,9 +216,9 @@ msgid ""
 "switcher. Languages with a bundled translation appear here automatically. "
 "Your site language is always included."
 msgstr ""
-"Это языки, доступные для автоопределения по браузеру и в переключателе. "
-"Языки со встроенным переводом появляются здесь автоматически. Язык вашего "
-"сайта всегда включен."
+"Эти языки доступны для автоматического определения по языку браузера и "
+"отображаются в переключателе. Языки, для которых в плагин включён перевод, "
+"добавляются сюда автоматически. Язык сайта всегда включён в список."
 
 #: admin/languages-tab.php:83
 msgid "Add a custom language"
@@ -230,12 +230,12 @@ msgid ""
 "that is not bundled. After saving, fill in its texts below."
 msgstr ""
 "Введите код локали WordPress (например, pt_PT или ca), чтобы добавить язык, "
-"который не входит в комплект. После сохранения заполните тексты для него "
-"ниже."
+"перевод которого не входит в состав плагина. После сохранения заполните "
+"тексты для этого языка ниже."
 
 #: admin/languages-tab.php:94
 msgid "Edit texts per language"
-msgstr "Редактировать тексты по языкам"
+msgstr "Редактировать тексты для каждого языка"
 
 #: admin/languages-tab.php:96
 msgid ""
@@ -243,10 +243,9 @@ msgid ""
 " the bundled translation (or the English default). Priority: your override →"
 " bundled translation → default."
 msgstr ""
-"Переопределите любой текст баннера для определенного языка. Оставьте поле "
-"пустым, чтобы использовать встроенный перевод (или английский текст по "
-"умолчанию). Приоритет: ваше переопределение → встроенный перевод → текст по "
-"умолчанию."
+"Задайте свой вариант любого текста баннера для конкретного языка. Оставьте "
+"поле пустым, чтобы использовать встроенный перевод (или английский текст по "
+"умолчанию). Приоритет: ваш текст → встроенный перевод → текст по умолчанию."
 
 #: admin/languages-tab.php:147
 msgid ""
@@ -255,8 +254,8 @@ msgid ""
 "jurisdiction."
 msgstr ""
 "Совет: формулировки о файлах cookie и согласии могут иметь юридические "
-"последствия. Попросите человека, знакомого с вашей юрисдикцией, проверить "
-"юридически значимые части любого перевода."
+"последствия. Попросите специалиста, знакомого с законодательством вашей "
+"страны, проверить юридически значимые части перевода."
 
 #: admin/languages-tab.php:150
 msgid "Save language settings"
@@ -272,13 +271,13 @@ msgid ""
 "your site. The translation file is stored in your uploads folder (never "
 "overwritten on update) and activated automatically."
 msgstr ""
-"Нужен язык, который не входит в комплект? Запросите его, и мы создадим его "
-"для вашего сайта. Файл перевода хранится в вашей папке uploads (не "
-"перезаписывается при обновлении) и активируется автоматически."
+"Нужен язык, перевод которого не входит в состав плагина? Запросите его, и мы"
+" подготовим перевод для вашего сайта. Файл перевода хранится в папке "
+"загрузок (не перезаписывается при обновлении) и активируется автоматически."
 
 #: admin/languages-tab.php:196
 msgid "Already downloaded on demand:"
-msgstr "Уже загружено по запросу:"
+msgstr "Уже загружены по запросу:"
 
 #: admin/languages-tab.php:212 admin/settings.php:1119
 msgid "Language"
@@ -305,13 +304,13 @@ msgstr "Категории"
 
 #: admin/network-page.php:20
 msgid "The ones set on the site"
-msgstr "Настройки сайта"
+msgstr "Заданные на сайте"
 
 #: admin/network-page.php:20 admin/settings.php:757
 msgid "Only what the site really uses (no banner when nothing needs consent)"
 msgstr ""
-"Только то, что действительно использует сайт (баннер не показывается, если "
-"согласие не требуется)"
+"Только категории, которые действительно используются на сайте (баннер не "
+"показывается, если согласие не требуется)"
 
 #: admin/network-page.php:21 admin/settings.php:769
 msgid "Texts"
@@ -319,11 +318,12 @@ msgstr "Тексты"
 
 #: admin/network-page.php:21
 msgid "Plugin default or the site's own"
-msgstr "Настройки плагина по умолчанию или собственные настройки сайта"
+msgstr "Тексты по умолчанию в плагине или собственные тексты сайта"
 
 #: admin/network-page.php:21 admin/settings.php:773
 msgid "Short texts that name only what the site uses"
-msgstr "Краткие тексты, в которых указано только то, что использует сайт"
+msgstr ""
+"Краткие тексты, в которых упоминаются только данные, используемые сайтом"
 
 #: admin/network-page.php:22 admin/settings.php:344
 msgid "Consent mode"
@@ -355,7 +355,7 @@ msgstr "Цветовая схема"
 
 #: admin/network-page.php:24
 msgid "Like the site (theme colours)"
-msgstr "Как на сайте (цвета темы)"
+msgstr "В стиле сайта (цвета темы)"
 
 #: admin/network-page.php:24 admin/settings.php:497
 msgid "Light"
@@ -367,7 +367,7 @@ msgstr "Тёмная"
 
 #: admin/network-page.php:24
 msgid "Light or dark, as the visitor's device"
-msgstr "Светлая или тёмная — как на устройстве посетителя"
+msgstr "Светлая или тёмная — в зависимости от настроек устройства посетителя"
 
 #: admin/network-page.php:25 admin/settings.php:538
 msgid "Font"
@@ -395,11 +395,11 @@ msgstr "Шрифт заголовка"
 
 #: admin/network-page.php:26
 msgid "As the text"
-msgstr "Как у текста"
+msgstr "Как у основного текста"
 
 #: admin/network-page.php:27
 msgid "Edge"
-msgstr "Край"
+msgstr "Контур"
 
 #: admin/network-page.php:27
 msgid "Shadow"
@@ -407,7 +407,7 @@ msgstr "Тень"
 
 #: admin/network-page.php:27
 msgid "Line in the button colour"
-msgstr "Линия цвета кнопки"
+msgstr "Линия того же цвета, что и кнопка"
 
 #: admin/network-page.php:27
 msgid "None"
@@ -431,7 +431,7 @@ msgstr "Кнопка «Разрешить»"
 
 #: admin/network-page.php:32
 msgid "Decline button (keep it like Allow)"
-msgstr "Кнопка «Отклонить» (оставить такой же, как «Разрешить»)"
+msgstr "Кнопка «Отклонить» (как у кнопки «Разрешить»)"
 
 #: admin/network-page.php:33 admin/settings.php:583 admin/settings.php:608
 msgid "Button text"
@@ -463,11 +463,11 @@ msgstr "Скругление углов баннера (пикс., 0 = по ум
 
 #: admin/network-page.php:40
 msgid "Button corner radius (px, -1 = as the banner/theme)"
-msgstr "Скругление углов кнопки (пикс., -1 = как у баннера/темы)"
+msgstr "Скругление углов кнопки (пикс., -1 = как у баннера или темы)"
 
 #: admin/network-page.php:41
 msgid "Box/dialog width (px, 0 = default)"
-msgstr "Ширина блока/диалогового окна (пикс., 0 = по умолчанию)"
+msgstr "Ширина блока или диалогового окна (пикс., 0 = по умолчанию)"
 
 #: admin/network-page.php:42
 msgid "Compact on phones (about a fifth of the screen)"
@@ -475,7 +475,7 @@ msgstr "Компактный вид на телефонах (около одно
 
 #: admin/network-page.php:43
 msgid "Floating cookie button"
-msgstr "Плавающая кнопка cookie"
+msgstr "Плавающая кнопка для управления файлами cookie"
 
 #: admin/network-page.php:55 admin/network-page.php:56 admin/settings.php:59
 #: admin/settings.php:60 admin/settings.php:263
@@ -493,7 +493,7 @@ msgstr "Настроить для этого сайта"
 
 #: admin/network-page.php:222
 msgid "Cookie Consent — network"
-msgstr "Согласие на cookie — сеть сайтов"
+msgstr "Согласие на использование файлов cookie — сеть сайтов"
 
 #. translators: %d: number of sites
 #: admin/network-page.php:225
@@ -530,8 +530,8 @@ msgid ""
 "Also make every site use these values (drops what sites set for them on "
 "their own screen)"
 msgstr ""
-"Также применить эти значения ко всем сайтам (сбросит настройки, заданные "
-"сайтами на собственных страницах)"
+"Также применить эти значения ко всем сайтам (сбросит индивидуальные "
+"настройки сайтов)"
 
 #: admin/network-page.php:264 admin/network-page.php:327
 msgid "Show what changes"
@@ -539,7 +539,7 @@ msgstr "Показать, что изменится"
 
 #: admin/network-page.php:279
 msgid "Check every site again (chat, video and maps, tags)"
-msgstr "Повторно проверить все сайты (чаты, видео, карты, теги)"
+msgstr "Повторно проверить все сайты (чаты, видео, карты, метки)"
 
 #: admin/network-page.php:282 admin/network-page.php:347
 msgid "Site"
@@ -574,8 +574,8 @@ msgstr "Настроить для %s"
 #: admin/network-page.php:318
 msgid "Tick what this site sets itself; the rest follows the network."
 msgstr ""
-"Отметьте, что этот сайт задаёт самостоятельно; остальное наследуется от "
-"сети."
+"Отметьте, какие параметры этот сайт задаёт самостоятельно; остальные будут "
+"использовать настройки сети."
 
 #: admin/network-page.php:339
 msgid "Nothing to apply."
@@ -617,7 +617,7 @@ msgstr "Отмена"
 #: admin/settings.php:104 admin/statistics-tab.php:119
 #: includes/languages.php:290 public/banner.php:702
 msgid "Accept all"
-msgstr "Принять все"
+msgstr "Принять всё"
 
 #: admin/settings.php:105 admin/statistics-tab.php:120
 #: includes/languages.php:294 public/banner.php:693
@@ -683,8 +683,8 @@ msgstr ""
 #: admin/settings.php:120
 msgid "Preset applied. Review the preview, then Save Changes to keep it."
 msgstr ""
-"Вариант оформления применён. Проверьте предпросмотр, затем нажмите "
-"«Сохранить изменения», чтобы сохранить настройки."
+"Вариант оформления применён. Проверьте его в предпросмотре и нажмите "
+"«Сохранить изменения», чтобы сохранить."
 
 #: admin/settings.php:146
 msgid "Full-width bar at the bottom, light and neutral."
@@ -692,11 +692,11 @@ msgstr "Панель на всю ширину внизу страницы, св�
 
 #: admin/settings.php:162
 msgid "Soft floating card in the bottom-right corner."
-msgstr "Плавающая карточка с мягким оформлением в правом нижнем углу."
+msgstr "Плавающая карточка с ненавязчивым оформлением в правом нижнем углу."
 
 #: admin/settings.php:179
 msgid "Centered dialog with a dimmed overlay, dark theme."
-msgstr "Диалоговое окно по центру с затемнённой подложкой, тёмная тема."
+msgstr "Диалоговое окно по центру на затемнённой подложке в тёмной теме."
 
 #: admin/settings.php:195
 msgid "Slim, square bar pinned to the top of the page."
@@ -704,7 +704,8 @@ msgstr "Узкая панель с прямыми углами, закреплё
 
 #: admin/settings.php:211
 msgid "Calm, low-contrast palette in a rounded corner box."
-msgstr "Спокойная низкоконтрастная палитра в блоке со скруглёнными углами."
+msgstr ""
+"Спокойная палитра с низкой контрастностью в блоке со скруглёнными углами."
 
 #: admin/settings.php:242 includes/competitors.php:203
 #: includes/consent-log.php:406 includes/feedback.php:35
@@ -723,7 +724,7 @@ msgstr "Дизайн"
 
 #: admin/settings.php:252
 msgid "Blocking & Embeds"
-msgstr "Блокировка и встраиваемое содержимое"
+msgstr "Блокировка и встраиваемые элементы"
 
 #: admin/settings.php:253
 msgid "Languages"
@@ -766,8 +767,8 @@ msgstr ""
 #: admin/settings.php:293
 msgid "Live preview (updates as you change Design and General settings):"
 msgstr ""
-"Предпросмотр в реальном времени (обновляется при изменении настроек дизайна "
-"и общих настроек):"
+"Предпросмотр в реальном времени (обновляется при изменении настроек в "
+"разделах «Дизайн» и «Общие»):"
 
 #: admin/settings.php:295
 msgid "Preview device width"
@@ -792,8 +793,8 @@ msgstr "Доступность"
 #: admin/settings.php:349
 msgid "Auto by region (EU opt-in, US opt-out, rest by choice)"
 msgstr ""
-"Авто по региону (ЕС — с предварительным согласием, США — с возможностью "
-"отказа, остальные — по выбору)"
+"Автоматически в зависимости от региона (ЕС — предварительное согласие, США —"
+" возможность отказа, в остальных регионах — на выбор)"
 
 #: admin/settings.php:350
 msgid "Opt-in everywhere (GDPR — safest)"
@@ -801,7 +802,7 @@ msgstr "Запрашивать согласие везде (GDPR — самый 
 
 #: admin/settings.php:351
 msgid "Opt-out everywhere (CCPA style)"
-msgstr "Возможность отказа везде (в стиле CCPA)"
+msgstr "Везде с возможностью отказа (модель CCPA)"
 
 #: admin/settings.php:352 admin/settings.php:1046
 msgid "Notice only"
@@ -818,7 +819,7 @@ msgstr ""
 
 #: admin/settings.php:363
 msgid "Privacy/Cookie policy URL"
-msgstr "URL-адрес политики конфиденциальности/использования файлов cookie"
+msgstr "URL политики конфиденциальности/использования файлов cookie"
 
 #: admin/settings.php:372 includes/languages.php:283
 msgid "Banner title"
@@ -852,8 +853,7 @@ msgid ""
 "asked to consent again."
 msgstr ""
 "Увеличивайте это число каждый раз, когда меняется ваша политика "
-"использования файлов cookie. Посетителям будет предложено снова дать "
-"согласие."
+"использования файлов cookie. Посетителям снова предложат дать согласие."
 
 #: admin/settings.php:400
 msgid "Exclude pages/posts"
@@ -864,8 +864,8 @@ msgid ""
 "Comma-separated page/post IDs where the banner should not be shown (e.g. "
 "landing pages)."
 msgstr ""
-"ID страниц/записей через запятую, на которых баннер не должен отображаться "
-"(например, на целевых страницах)."
+"id страниц/записей через запятую, на которых не должен отображаться баннер "
+"(например, целевые страницы)."
 
 #: admin/settings.php:414
 msgid "Anonymous statistics"
@@ -877,14 +877,14 @@ msgid ""
 "preferences). Fully aggregated and cookieless — no IP address or personal "
 "data is stored. Shown in the Statistics tab."
 msgstr ""
-"Собирать анонимную статистику (сколько посетителей принимают, отклоняют или "
-"открывают настройки). Данные полностью агрегированы и собираются без файлов "
-"cookie — IP-адреса и персональные данные не сохраняются. Отображается на "
-"вкладке «Статистика»."
+"Собирать анонимную статистику (сколько посетителей принимают или отклоняют "
+"предложение либо открывают настройки). Статистика агрегируется и собирается "
+"без файлов cookie; IP-адреса и персональные данные не сохраняются. Она "
+"отображается на вкладке «Статистика»."
 
 #: admin/settings.php:425
 msgid "Benchmark sharing"
-msgstr "Обмен данными для сравнительного анализа"
+msgstr "Обмен данными для сравнения показателей"
 
 #: admin/settings.php:430
 msgid ""
@@ -893,10 +893,10 @@ msgid ""
 "numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
 "a week."
 msgstr ""
-"Делитесь анонимной статистикой, чтобы помочь улучшить плагин и увидеть, как "
-"ваша доля согласий соотносится со средним значением. По умолчанию отключено."
-" Раз в неделю на портал Lynbro отправляются только агрегированные показатели"
-" и домен вашего сайта (IP-адреса посетителей — никогда)."
+"Делитесь анонимной статистикой, чтобы помочь улучшить плагин и сравнить "
+"процент посетителей, давших согласие, со средним показателем. По умолчанию "
+"отключено. Раз в неделю на портал Lynbro отправляются только агрегированные "
+"данные и домен вашего сайта. IP-адреса посетителей не передаются."
 
 #: admin/settings.php:442
 msgid "Design presets"
@@ -907,9 +907,9 @@ msgid ""
 "One-click starting points. Applying a preset fills the Design fields below "
 "and updates the live preview — review it, then Save Changes to keep it."
 msgstr ""
-"Быстрые варианты для начала работы. При применении варианта будут заполнены "
-"поля оформления ниже и обновлён предпросмотр в реальном времени — проверьте "
-"его, затем нажмите «Сохранить изменения», чтобы сохранить настройки."
+"Примените готовый вариант одним щелчком: заполнятся поля оформления ниже и "
+"обновится предпросмотр в реальном времени. Проверьте результат и нажмите "
+"«Сохранить изменения», чтобы сохранить его."
 
 #: admin/settings.php:462
 msgid "Floating box (corner)"
@@ -950,15 +950,15 @@ msgstr "Тема"
 
 #: admin/settings.php:499
 msgid "Auto (follow visitor’s system)"
-msgstr "Авто (следовать системным настройкам посетителя)"
+msgstr "Автоматически (с учётом системных настроек посетителя)"
 
 #: admin/settings.php:500
 msgid ""
 "Like the site (theme colours, font and corners; light and dark from the "
 "theme)"
 msgstr ""
-"Как на сайте (цвета темы, шрифт и скругления; светлая и тёмная темы — из "
-"темы оформления)"
+"Как на сайте (цвета, шрифт и скругления темы; светлый или тёмный вариант — в"
+" зависимости от темы)"
 
 #: admin/settings.php:507
 msgid ""
@@ -970,7 +970,7 @@ msgstr ""
 
 #: admin/settings.php:511
 msgid "Banner max width (px)"
-msgstr "Максимальная ширина баннера (px)"
+msgstr "Максимальная ширина баннера (пикс.)"
 
 #: admin/settings.php:516
 msgid ""
@@ -988,18 +988,20 @@ msgstr "Радиус скругления (пикс.)"
 msgid ""
 "Rounding of the banner, box and modal corners. Set 0 to use the default."
 msgstr ""
-"Скругление углов баннера, блока и модального окна. Установите 0, чтобы "
+"Скругление углов баннера, блока и модального окна. Укажите 0, чтобы "
 "использовать значение по умолчанию."
 
 #: admin/settings.php:529
 msgid "Button corner radius (px)"
-msgstr "Радиус скругления углов кнопок (px)"
+msgstr "Радиус скругления углов кнопок (пикс.)"
 
 #: admin/settings.php:534
 msgid ""
 "-1 follows the banner (or the theme's buttons with the \"Like the site\" "
 "scheme)."
-msgstr "-1 — как у баннера (или как у кнопок темы при схеме «Как на сайте»)."
+msgstr ""
+"-1 — совпадает с радиусом скругления баннера (или кнопок темы при схеме «Как"
+" на сайте»)."
 
 #: admin/settings.php:548
 msgid "Phones"
@@ -1013,11 +1015,11 @@ msgstr ""
 
 #: admin/settings.php:556
 msgid "Edge offset (px)"
-msgstr "Смещение от края (px)"
+msgstr "Смещение от края (пикс.)"
 
 #: admin/settings.php:561
 msgid "Gap from the screen edges for the floating box layout."
-msgstr "Отступ плавающего блока от краёв экрана."
+msgstr "Отступ от краёв экрана для макета с плавающим блоком."
 
 #: admin/settings.php:565
 msgid "Stacking (z-index base)"
@@ -1029,9 +1031,9 @@ msgid ""
 " if another element covers the banner; lower it if the banner covers "
 "something it should not."
 msgstr ""
-"Базовый z-index для баннера, оверлея, модального окна и плавающей кнопки. "
-"Увеличьте его, если другой элемент перекрывает баннер; уменьшите, если "
-"баннер перекрывает то, что не должен перекрывать."
+"Базовый z-index для баннера, затемняющего слоя, модального окна и плавающей "
+"кнопки. Увеличьте его, если другой элемент перекрывает баннер; уменьшите, "
+"если баннер перекрывает то, что не должен."
 
 #: admin/settings.php:575
 msgid "Light colors"
@@ -1067,9 +1069,9 @@ msgid ""
 " they have made a choice. It is automatically hidden while the banner or "
 "preferences dialog is open."
 msgstr ""
-"Небольшая кнопка только со значком, с помощью которой посетители могут снова"
-" открыть настройки файлов cookie после выбора. Она автоматически скрывается,"
-" пока открыт баннер или диалоговое окно настроек."
+"Небольшая кнопка со значком без текста, с помощью которой посетители могут "
+"снова открыть настройки файлов cookie после выбора. Она автоматически "
+"скрывается, пока открыт баннер или диалог настроек."
 
 #: admin/settings.php:629
 msgid "Visibility"
@@ -1087,7 +1089,8 @@ msgid ""
 msgstr ""
 "Если снять этот флажок, плавающая кнопка будет полностью скрыта — у "
 "посетителей не будет возможности снова открыть настройки файлов cookie (если"
-" только вы не добавите шорткод [lynbro_cookie_settings] где-либо на сайте)."
+" только вы не добавите шорткод [lynbro_cookie_settings] в любом месте "
+"сайта)."
 
 #: admin/settings.php:657
 msgid "Shape"
@@ -1095,15 +1098,15 @@ msgstr "Форма"
 
 #: admin/settings.php:662
 msgid "Round"
-msgstr "Круглый"
+msgstr "Круглая"
 
 #: admin/settings.php:663
 msgid "Rounded"
-msgstr "Скруглённый"
+msgstr "Скруглённая"
 
 #: admin/settings.php:664
 msgid "Square"
-msgstr "Квадрат"
+msgstr "Квадратная"
 
 #: admin/settings.php:674
 msgid "Size (px)"
@@ -1119,11 +1122,11 @@ msgstr "Отступ от угла (px)"
 
 #: admin/settings.php:685
 msgid "Horizontal"
-msgstr "Горизонтально"
+msgstr "По горизонтали"
 
 #: admin/settings.php:689
 msgid "Vertical"
-msgstr "Вертикально"
+msgstr "По вертикали"
 
 #: admin/settings.php:696
 msgid "Background color"
@@ -1156,15 +1159,15 @@ msgstr ""
 
 #: admin/settings.php:727
 msgid "Accessible label"
-msgstr "Метка доступности"
+msgstr "Метка для скринридера"
 
 #: admin/settings.php:733
 msgid ""
 "Used as the tooltip and screen-reader label. Leave empty for the translated "
 "default."
 msgstr ""
-"Используется как всплывающая подсказка и метка для программ чтения с экрана."
-" Оставьте пустым, чтобы использовать переведённое значение по умолчанию."
+"Используется во всплывающей подсказке и для программ чтения с экрана. "
+"Оставьте поле пустым, чтобы использовать перевод по умолчанию."
 
 #: admin/settings.php:737
 msgid "Icon"
@@ -1176,19 +1179,19 @@ msgid ""
 "as a small text button instead."
 msgstr ""
 "Показывать значок cookie (рекомендуется). Если параметр отключён, вместо "
-"него отображается метка для доступности в виде небольшой текстовой кнопки."
+"значка будет отображаться небольшая текстовая кнопка с этой меткой."
 
 #: admin/settings.php:750
 msgid ""
 "Necessary cookies are always active and cannot be disabled. Choose which "
 "optional categories visitors can control."
 msgstr ""
-"Необходимые файлы cookie всегда активны, их нельзя отключить. Выберите, "
-"какими необязательными категориями смогут управлять посетители."
+"Необходимые файлы cookie всегда включены, их нельзя отключить. Выберите, "
+"какими необязательными рубриками смогут управлять посетители."
 
 #: admin/settings.php:753
 msgid "Which categories"
-msgstr "Какие категории"
+msgstr "Какие рубрики"
 
 #: admin/settings.php:756
 msgid "The ones ticked below"
@@ -1200,11 +1203,11 @@ msgstr "Найдено на этом сайте:"
 
 #: admin/settings.php:765
 msgid "nothing that needs consent"
-msgstr "нет данных, требующих согласия"
+msgstr "ничего, для чего требуется согласие"
 
 #: admin/settings.php:772
 msgid "Plugin default or your own"
-msgstr "Настройки по умолчанию плагина или ваши собственные"
+msgstr "Настройки плагина по умолчанию или собственные"
 
 #: admin/settings.php:784 includes/languages.php:318 public/banner.php:682
 msgid "Always on"
@@ -1212,7 +1215,7 @@ msgstr "Всегда включено"
 
 #: admin/settings.php:792
 msgid "Enable this category"
-msgstr "Включить эту категорию"
+msgstr "Включить эту рубрику"
 
 #: admin/settings.php:806
 msgid "Automatic tracker blocking"
@@ -1224,16 +1227,16 @@ msgid ""
 "Pixel, Hotjar, Clarity, and more) until the matching category is granted."
 msgstr ""
 "Автоматически блокировать известные сторонние трекеры (Google Analytics, "
-"GTM, Meta Pixel, Hotjar, Clarity и другие), пока не будет предоставлено "
-"согласие на соответствующую категорию."
+"GTM, Meta Pixel, Hotjar, Clarity и другие), пока не будет получено согласие "
+"для соответствующей рубрики."
 
 #: admin/settings.php:812
 msgid ""
 "This complements manual script marking. All detection is local; no external "
 "request is made."
 msgstr ""
-"Это дополняет ручную пометку скриптов. Весь процесс обнаружения выполняется "
-"локально; внешние запросы не отправляются."
+"Это дополняет ручную разметку скриптов. Обнаружение выполняется локально; "
+"внешние запросы не отправляются."
 
 #: admin/settings.php:816
 msgid "Emoji images from WordPress.org"
@@ -1245,7 +1248,7 @@ msgid ""
 " device font."
 msgstr ""
 "Не загружать изображения эмодзи с WordPress.org; посетители будут видеть "
-"эмодзи, отображаемые шрифтом их устройства."
+"эмодзи в шрифте, используемом на их устройствах."
 
 #: admin/settings.php:822
 msgid ""
@@ -1260,7 +1263,7 @@ msgstr ""
 
 #: admin/settings.php:826
 msgid "Embed placeholders"
-msgstr "Заглушки для встраиваемого контента"
+msgstr "Заглушки для встраиваемого содержимого"
 
 #: admin/settings.php:830
 msgid ""
@@ -1274,15 +1277,15 @@ msgstr ""
 
 #: admin/settings.php:835
 msgid "Embed consent category"
-msgstr "Категория согласия для встраиваемого контента"
+msgstr "Категория согласия для встраиваемого содержимого"
 
 #: admin/settings.php:847
 msgid ""
 "Embeds are unblocked when the visitor grants this category (or clicks "
 "\"allow\" on the placeholder)."
 msgstr ""
-"Встраиваемый контент разблокируется, когда посетитель дает согласие на эту "
-"категорию (или нажимает «Разрешить» в заглушке)."
+"Встраиваемое содержимое разблокируется, когда посетитель дает согласие на "
+"эту категорию (или щёлкает по кнопке «Разрешить» в заглушке)."
 
 #: admin/settings.php:852
 msgid "You can still block your own scripts manually:"
@@ -1303,8 +1306,8 @@ msgid ""
 "ad_user_data, ad_personalization, functionality_storage, "
 "personalization_storage, security_storage)."
 msgstr ""
-"По умолчанию до получения согласия устанавливает все сигналы согласия в "
-"значение \"denied\", а затем обновляет их в соответствии с выбором "
+"По умолчанию до получения согласия для всех сигналов устанавливается "
+"значение «denied», а затем значения обновляются в соответствии с выбором "
 "посетителя (ad_storage, analytics_storage, ad_user_data, ad_personalization,"
 " functionality_storage, personalization_storage, security_storage)."
 
@@ -1325,9 +1328,9 @@ msgid ""
 "Advanced: Google tags load at once with every signal \"denied\" and send "
 "cookieless pings, which Google uses for conversion modelling"
 msgstr ""
-"Расширенный режим: теги Google загружаются сразу со значением «запрещено» "
-"для всех сигналов и отправляют запросы без файлов cookie, которые Google "
-"использует для моделирования конверсий"
+"Расширенный режим: теги Google загружаются сразу, для всех сигналов "
+"устанавливается значение «denied», а затем отправляются запросы без файлов "
+"cookie, которые Google использует для моделирования конверсий."
 
 #: admin/settings.php:885
 msgid ""
@@ -1357,8 +1360,8 @@ msgid ""
 "Statistics categories."
 msgstr ""
 "Microsoft требует эти сигналы для посетителей из ЕЭЗ, Великобритании и "
-"Швейцарии. Изначально для обоих установлено значение «запрещено»; они "
-"учитывают категории «Маркетинг» и «Статистика»."
+"Швейцарии. Изначально оба сигнала имеют значение «denied»; далее их значения"
+" зависят от выбора в категориях «Маркетинг» и «Статистика»."
 
 #: admin/settings.php:899
 msgid "Remember the choice for (days)"
@@ -1369,8 +1372,8 @@ msgid ""
 "Accepting and rejecting are both remembered this long; after that the banner"
 " asks again. 1 to 365 days, 365 by default."
 msgstr ""
-"Выбор о принятии или отклонении запоминается на этот срок, после чего баннер"
-" появится снова. От 1 до 365 дней, по умолчанию — 365."
+"Согласие и отказ запоминаются на указанный срок; затем баннер появится "
+"снова. От 1 до 365 дней, по умолчанию — 365."
 
 #: admin/settings.php:908
 msgid "Global Privacy Control (GPC)"
@@ -1382,9 +1385,10 @@ msgid ""
 "visitors with GPC are automatically opted out and shown a visible "
 "confirmation (required by California from 2026)."
 msgstr ""
-"Учитывать сигнал браузера Global Privacy Control. В режиме отказа (US/CCPA) "
-"посетители с GPC автоматически считаются отказавшимися, и им показывается "
-"видимое подтверждение (требуется в Калифорнии с 2026 года)."
+"Учитывать сигнал Global Privacy Control от браузера. В режиме отказа "
+"(US/CCPA) посетителям с сигналом GPC автоматически применяется отказ и "
+"показывается явное подтверждение (с 2026 года этого требует штат "
+"Калифорния)."
 
 #: admin/settings.php:917
 msgid "CCPA / CPRA opt-out link"
@@ -1409,7 +1413,7 @@ msgid ""
 "marketing)."
 msgstr ""
 "Зарегистрироваться в качестве поставщика согласия для плагина WP Consent API"
-" и уведомлять другие плагины о выборе посетителя (функциональные, "
+" и уведомлять другие плагины о выборе посетителя (функциональность, "
 "предпочтения, статистика, маркетинг)."
 
 #: admin/settings.php:947
@@ -1423,7 +1427,7 @@ msgid ""
 msgstr ""
 "Сохраняйте в собственной базе данных подтверждение согласия с соблюдением "
 "конфиденциальности. IP-адрес в исходном виде не сохраняется — только "
-"анонимизированный хеш с солью для исключения повторов."
+"обезличенный хеш с солью для исключения повторов."
 
 #: admin/settings.php:956
 msgid "Retention (days)"
@@ -1461,7 +1465,7 @@ msgstr "Импорт перезапишет ваши текущие настро
 
 #: admin/settings.php:1043
 msgid "Auto by region"
-msgstr "Авто по региону"
+msgstr "Автоматически с учётом региона"
 
 #: admin/settings.php:1044
 msgid "Opt-in everywhere"
@@ -1469,20 +1473,20 @@ msgstr "Запрашивать согласие везде"
 
 #: admin/settings.php:1045
 msgid "Opt-out everywhere"
-msgstr "Возможность отказа везде"
+msgstr "Разрешить отказ от согласия везде"
 
 #: admin/settings.php:1058
 msgid "Your consent banner is live"
-msgstr "Ваш баннер согласия опубликован"
+msgstr "Ваш баннер согласия активен"
 
 #: admin/settings.php:1059
 msgid ""
 "It works out of the box with GDPR-ready defaults — an equal Reject button "
 "and non-essential cookies blocked until consent."
 msgstr ""
-"Он работает сразу после установки с настройками по умолчанию, "
-"соответствующими GDPR: равнозначная кнопка «Отклонить» и блокировка "
-"необязательных файлов cookie до получения согласия."
+"Он работает сразу после установки благодаря настройкам по умолчанию, "
+"подготовленным с учётом GDPR: кнопка «Отклонить» так же заметна, как кнопка "
+"принятия, а необязательные файлы cookie блокируются до получения согласия."
 
 #: admin/settings.php:1063
 msgid "Legal mode"
@@ -1506,7 +1510,7 @@ msgstr "Автоматическая блокировка трекеров"
 
 #: admin/settings.php:1075
 msgid "Policy URL"
-msgstr "URL-адрес политики"
+msgstr "URL политики"
 
 #: admin/settings.php:1077
 msgid "Set"
@@ -1625,11 +1629,11 @@ msgstr "Период"
 
 #: admin/statistics-tab.php:118
 msgid "Banner shown"
-msgstr "Баннер показан"
+msgstr "Показы баннера"
 
 #: admin/statistics-tab.php:121
 msgid "Manage opened"
-msgstr "Открыты настройки"
+msgstr "Открытие окна управления"
 
 #: admin/statistics-tab.php:122
 msgid "Accept rate"
@@ -1637,7 +1641,7 @@ msgstr "Доля согласий"
 
 #: admin/statistics-tab.php:160
 msgid "Engagement (last 30 days)"
-msgstr "Вовлечённость (за последние 30 дней)"
+msgstr "Взаимодействие (за последние 30 дней)"
 
 #: admin/statistics-tab.php:163
 msgid "Average time to decision"
@@ -1651,7 +1655,7 @@ msgstr "%s секунд (с момента показа баннера до вы
 
 #: admin/statistics-tab.php:179
 msgid "Language switches"
-msgstr "Переключатели языков"
+msgstr "Переключения языка"
 
 #: admin/statistics-tab.php:186
 msgid "Devices"
@@ -1695,7 +1699,7 @@ msgid ""
 "The average accept rate across opted-in sites is %s%%. Yours will show here "
 "once visitors start choosing."
 msgstr ""
-"Средняя доля согласий среди сайтов, включивших сбор статистики, — %s%%. Ваш "
+"Средняя доля согласий среди сайтов, участвующих в сравнении, — %s%%. Ваш "
 "показатель появится здесь, когда посетители начнут делать выбор."
 
 #: includes/competitors.php:166
@@ -1705,8 +1709,8 @@ msgid ""
 "own, translated defaults."
 msgstr ""
 "Cookiebot хранит тексты баннера в вашей учётной записи Cookiebot, поэтому "
-"можно перенести только категории. Тексты баннера здесь изначально основаны "
-"на собственных переводах Lynbro по умолчанию."
+"можно перенести только категории. Здесь используются стандартные тексты "
+"баннера Lynbro в переводе."
 
 #: includes/competitors.php:168
 msgid ""
@@ -1741,7 +1745,7 @@ msgstr "Посмотреть, что можно перенести"
 #: includes/competitors.php:268
 #, php-format
 msgid "Banner texts in: %s"
-msgstr "Тексты баннера в: %s"
+msgstr "Язык текстов баннера: %s"
 
 #. translators: %s: list of category keys.
 #: includes/competitors.php:272
@@ -1767,7 +1771,7 @@ msgid ""
 "result here, then deactivate the other plugin: our banner takes over from "
 "that moment."
 msgstr ""
-"Настройки другого плагина не изменятся. После переноса проверьте результат "
+"Другой плагин останется без изменений. После переноса проверьте результат "
 "здесь, а затем деактивируйте другой плагин: с этого момента начнёт работать "
 "наш баннер."
 
@@ -1787,7 +1791,7 @@ msgstr "Слишком много запросов."
 #: includes/embeds.php:227
 #, php-format
 msgid "Content from %s is blocked"
-msgstr "Содержимое с %s заблокировано"
+msgstr "Содержимое от %s заблокировано"
 
 #. translators: %s: name of the embedded service, e.g. YouTube.
 #: includes/embeds.php:229
@@ -1796,9 +1800,9 @@ msgid ""
 "To view this content from %s, you need to accept the relevant cookies. The "
 "provider may set cookies and collect personal data."
 msgstr ""
-"Чтобы просмотреть этот контент от %s, необходимо принять соответствующие "
-"файлы cookie. Поставщик может устанавливать файлы cookie и собирать "
-"персональные данные."
+"Чтобы просмотреть содержимое от %s, необходимо принять соответствующие файлы"
+" cookie. Поставщик может устанавливать файлы cookie и собирать персональные "
+"данные."
 
 #. translators: %s: name of the embedded service, e.g. YouTube.
 #: includes/embeds.php:231
@@ -1818,7 +1822,7 @@ msgstr "Обратная связь по этому плагину"
 
 #: includes/feedback.php:23
 msgid "Idea for a new feature or plugin"
-msgstr "Идея для новой возможности или плагина"
+msgstr "Идея новой функции или плагина"
 
 #: includes/feedback.php:24
 msgid "Report a bug"
@@ -1830,7 +1834,7 @@ msgstr "Спасибо! Ваше сообщение отправлено."
 
 #: includes/feedback.php:125
 msgid "Please enter a message before sending."
-msgstr "Пожалуйста, введите сообщение перед отправкой."
+msgstr "Введите сообщение перед отправкой."
 
 #: includes/feedback.php:126
 msgid "Sorry, the message could not be sent. Please try again later."
@@ -1856,13 +1860,13 @@ msgstr ""
 
 #: includes/i18n-ondemand.php:373
 msgid "Please choose a valid language code."
-msgstr "Пожалуйста, выберите корректный код языка."
+msgstr "Выберите корректный код языка."
 
 #. translators: %s: comma-separated list of language names.
 #: includes/i18n-ondemand.php:417
 #, php-format
 msgid "Language ready and activated: %s"
-msgstr "Язык готов и активирован: %s"
+msgstr "Язык подготовлен и активирован: %s"
 
 #. translators: %s: comma-separated list of language names.
 #: includes/i18n-ondemand.php:429
@@ -1880,15 +1884,15 @@ msgstr "Файл не был загружен."
 
 #: includes/import-export.php:104
 msgid "Please upload a .json settings file."
-msgstr "Пожалуйста, загрузите файл настроек в формате .json."
+msgstr "Загрузите файл настроек в формате .json."
 
 #: includes/import-export.php:105
 msgid "The file does not contain valid Lynbro Cookie Consent settings."
-msgstr "Файл не содержит допустимых настроек Lynbro Cookie Consent."
+msgstr "Файл не содержит корректных настроек Lynbro Cookie Consent."
 
 #: includes/languages.php:299
 msgid "Manage-preferences button"
-msgstr "Кнопка «Управлять настройками»"
+msgstr "Кнопка «Управление настройками»"
 
 #: includes/languages.php:302 public/banner.php:699
 msgid "Save preferences"
@@ -1900,7 +1904,7 @@ msgstr "Кнопка «Сохранить настройки»"
 
 #: includes/languages.php:306 public/banner.php:648
 msgid "Read more"
-msgstr "Подробнее"
+msgstr "Читать далее"
 
 #: includes/languages.php:307
 msgid "\"Read more\" link"
@@ -1924,19 +1928,19 @@ msgstr "Переключатель «Показать меньше» на тел
 
 #: includes/languages.php:319
 msgid "\"Always on\" badge on necessary cookies"
-msgstr "Значок «Всегда включено» на необходимых cookie"
+msgstr "Значок «Всегда включено» для необходимых файлов cookie"
 
 #. translators: %s: consent category slug.
 #: includes/languages.php:328
 #, php-format
 msgid "Category “%s” — name"
-msgstr "Категория «%s» — название"
+msgstr "Рубрика «%s» — название"
 
 #. translators: %s: consent category slug.
 #: includes/languages.php:333
 #, php-format
 msgid "Category “%s” — description"
-msgstr "Категория «%s» — описание"
+msgstr "Рубрика «%s» — описание"
 
 #: includes/languages.php:585
 msgid "Language settings saved."
@@ -1949,91 +1953,93 @@ msgstr "Наши плагины"
 
 #: includes/lynbro-core/lynbro-core.php:467
 msgid "Image Optimizer"
-msgstr "Оптимизатор изображений"
+msgstr "Image Optimizer"
 
 #: includes/lynbro-core/lynbro-core.php:468
 msgid ""
 "Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
 "all on your own server."
 msgstr ""
-"Конвертируйте в WebP и AVIF, уменьшайте слишком большие изображения и "
-"используйте ленивую загрузку — всё на вашем сервере."
+"Конвертируйте изображения в WebP и AVIF, приводите слишком большие "
+"изображения к нужному размеру и загружайте их по мере необходимости — всё на"
+" вашем сервере."
 
 #: includes/lynbro-core/lynbro-core.php:471
 msgid "AI Studio"
-msgstr "AI-студия"
+msgstr "AI Studio"
 
 #: includes/lynbro-core/lynbro-core.php:472
 msgid ""
 "Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
 " credits in between."
 msgstr ""
-"Пишите и иллюстрируйте записи с помощью ИИ на вашем собственном OpenAI-ключе"
-" — по себестоимости, без посредников."
+"Пишите и иллюстрируйте записи с помощью ИИ, используя собственный ключ "
+"OpenAI, — по себестоимости и без покупки кредитов."
 
 #: includes/lynbro-core/lynbro-core.php:475
 msgid "Analytics"
-msgstr "Аналитика"
+msgstr "Analytics"
 
 #: includes/lynbro-core/lynbro-core.php:476
 msgid ""
 "Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
 "your database."
 msgstr ""
-"Самостоятельная аналитика без cookie с воронками. Данные посетителей никогда"
-" не покидают вашу базу данных."
+"Аналитика на вашем сервере без файлов cookie и с воронками. Данные "
+"посетителей не покидают вашу базу данных."
 
 #: includes/lynbro-core/lynbro-core.php:479
 msgid "Tags"
-msgstr "Теги"
+msgstr "Tags"
 
 #: includes/lynbro-core/lynbro-core.php:480
 msgid ""
 "GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
 "waits for consent."
 msgstr ""
-"GA4, Tag Manager, Google Ads, Meta Pixel и другие без кода — каждый тег ждёт"
-" согласия."
+"GA4, Tag Manager, Google Ads, Meta Pixel и другие сервисы — без кода; каждая"
+" метка активируется только после согласия."
 
 #: includes/lynbro-core/lynbro-core.php:483
 msgid "Forms"
-msgstr "Формы"
+msgstr "Forms"
 
 #: includes/lynbro-core/lynbro-core.php:484
 msgid ""
 "Forms with entries saved for free and no cap, conditional logic checked "
 "server-side, and signed webhooks."
 msgstr ""
-"Формы с бесплатным и неограниченным сохранением заявок, серверной проверкой "
-"условий и подписанными вебхуками."
+"Формы с бесплатным хранением заявок без ограничений, проверкой условной "
+"логики на сервере и подписанными вебхуками."
 
 #: includes/lynbro-core/lynbro-core.php:487
 msgid "Verify"
-msgstr "Проверка"
+msgstr "Verify"
 
 #: includes/lynbro-core/lynbro-core.php:488
 msgid ""
 "Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
 " one-time code by e-mail or SMS."
 msgstr ""
-"Обнаруживайте опечатки в e-mail и некорректные номера телефонов, "
-"подтверждайте их одноразовым кодом по e-mail или SMS."
+"Обнаруживайте ошибки в доменах адресов электронной почты и некорректные "
+"номера телефонов, а затем подтверждайте их одноразовым кодом по электронной "
+"почте или SMS."
 
 #: includes/lynbro-core/lynbro-core.php:491
 msgid "Cache"
-msgstr "Кэш"
+msgstr "Cache"
 
 #: includes/lynbro-core/lynbro-core.php:492
 msgid ""
 "Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
 "every purge verified against the cache itself."
 msgstr ""
-"Надёжная очистка кэша nginx FastCGI и Redis-объектов с проверкой каждой "
-"очистки."
+"Надёжная очистка кэша FastCGI в nginx и объектного кэша Redis; результат "
+"каждой очистки проверяется по самому кэшу."
 
 #: includes/lynbro-core/lynbro-core.php:495
 msgid "Booking"
-msgstr "Запись на приём"
+msgstr "Booking"
 
 #: includes/lynbro-core/lynbro-core.php:496
 msgid ""
@@ -2041,19 +2047,19 @@ msgid ""
 "schedules, reminders and a one-click move from Amelia."
 msgstr ""
 "Запись на приём для одной компании на собственном сервере: услуги, "
-"сотрудники, расписание, напоминания и перенос из Amelia одним нажатием."
+"сотрудники, расписание, напоминания и импорт данных из Amelia одним щелчком."
 
 #: includes/lynbro-core/lynbro-core.php:499
 msgid "Translate"
-msgstr "Перевод"
+msgstr "Translate"
 
 #: includes/lynbro-core/lynbro-core.php:500
 msgid ""
 "Run your site in several languages, with machine translation on your own "
 "OpenAI key — nothing metered, nothing sold by the word."
 msgstr ""
-"Запускайте сайт на нескольких языках с машинным переводом на вашем OpenAI-"
-"ключе — без лимитов и оплаты за слова."
+"Запускайте сайт на нескольких языках с машинным переводом через собственный "
+"ключ OpenAI — без кредитов и оплаты за каждое слово."
 
 #: includes/lynbro-core/lynbro-core.php:503
 msgid "Contact Buttons"
@@ -2064,8 +2070,8 @@ msgid ""
 "WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
 "load only when a visitor asks."
 msgstr ""
-"WhatsApp, Messenger, телефон и чат в реальном времени — в одной быстрой "
-"кнопке; скрипты чата загружаются только по запросу посетителя."
+"WhatsApp, Messenger, телефон и чат в реальном времени — в одной кнопке; "
+"скрипты чата загружаются, только когда посетитель открывает чат."
 
 #: includes/lynbro-core/lynbro-core.php:507
 msgid "Shield"
@@ -2076,8 +2082,8 @@ msgid ""
 "Security headers, HTTPS with HSTS, a small firewall against injection probes"
 " and the hardening switches every site needs."
 msgstr ""
-"Заголовки безопасности, HTTPS с HSTS, небольшой файрвол от инъекций и "
-"необходимые настройки для защиты сайта."
+"Заголовки безопасности, HTTPS с HSTS, небольшой межсетевой экран для защиты "
+"от попыток внедрения кода и необходимые настройки для защиты сайта."
 
 #: includes/lynbro-core/lynbro-core.php:511
 msgid "Anti-Spam"
@@ -2088,8 +2094,8 @@ msgid ""
 "Spam checks that run on your own server. No account, no subscription, every "
 "block says why — and a held message is never lost."
 msgstr ""
-"Проверка спама на вашем сервере. Без аккаунта и подписки, каждая блокировка "
-"объясняется — и ни одно сообщение не теряется."
+"Проверка спама на вашем сервере. Без учётной записи и подписки; для каждой "
+"блокировки указана причина, и ни одно сообщение не теряется."
 
 #: includes/lynbro-core/lynbro-core.php:515
 msgid "Login Guard"
@@ -2100,17 +2106,17 @@ msgid ""
 "Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
 " three ways back in."
 msgstr ""
-"Переместите wp-login.php, ограничьте неудачные входы и добавьте "
-"двухфакторную аутентификацию через приложение — с тремя способами "
-"восстановления доступа."
+"Переместите wp-login.php, ограничьте число неудачных попыток входа и "
+"добавьте двухфакторную аутентификацию через приложение — с тремя способами "
+"восстановить доступ."
 
 #: includes/lynbro-core/lynbro-core.php:520
 msgid ""
 "A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
 " button and 35 languages."
 msgstr ""
-"Баннер GDPR и ePrivacy с Consent Mode v2, равноправной кнопкой «Отклонить» и"
-" поддержкой 35 языков."
+"Баннер GDPR и ePrivacy с Consent Mode v2, столь же заметной кнопкой "
+"«Отклонить» и поддержкой 35 языков."
 
 #: includes/lynbro-core/lynbro-core.php:523
 msgid "Activity Log"
@@ -2121,8 +2127,8 @@ msgid ""
 "Who did what, when and from where — written down on your own server, "
 "searchable, exportable, and deleted on your schedule."
 msgstr ""
-"Кто, что, когда и откуда — фиксируется на вашем сервере, доступно для "
-"поиска, экспорта и удаления по расписанию."
+"Журнал действий на вашем сервере: кто, что, когда и откуда. Записи можно "
+"искать и экспортировать, а удалять — по заданному вами расписанию."
 
 #: includes/lynbro-core/lynbro-core.php:527
 msgid "Data Retention"
@@ -2133,16 +2139,18 @@ msgid ""
 "Find where personal data actually sits in your database, then delete it on a"
 " schedule — with a dry run before every deletion."
 msgstr ""
-"Находите, где персональные данные хранятся в вашей базе, и удаляйте их по "
-"расписанию — с пробным запуском перед каждым удалением."
+"Определите, где именно в базе данных хранятся персональные данные, и "
+"удаляйте их по расписанию — перед каждым удалением можно выполнить пробный "
+"запуск."
 
 #: includes/lynbro-core/lynbro-core.php:532
 msgid ""
 "Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
 "overlay, no page limit."
 msgstr ""
-"Проверьте каждую страницу на соответствие WCAG 2.2 AA и исправьте то, что "
-"можно безопасно. Без оверлея и лимита страниц."
+"Проверьте каждую страницу на соответствие WCAG 2.2 AA и безопасно исправьте "
+"проблемы, которые можно устранить. Без оверлеев и ограничений на число "
+"страниц."
 
 #: includes/lynbro-core/lynbro-core.php:535
 msgid "Site Check"
@@ -2165,20 +2173,20 @@ msgid ""
 "Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
 "phones home."
 msgstr ""
-"Лёгкое SEO с бесплатной схемой LocalBusiness, картами сайта и социальными "
-"карточками. Никаких внешних соединений."
+"Простые SEO-инструменты: бесплатная разметка LocalBusiness, карты сайта и "
+"карточки для соцсетей. Плагин не передаёт данные на внешние серверы."
 
 #: includes/lynbro-core/lynbro-core.php:543
 msgid "SMTP Mailer"
-msgstr "SMTP-рассыльщик"
+msgstr "SMTP-почтовый модуль"
 
 #: includes/lynbro-core/lynbro-core.php:544
 msgid ""
 "WordPress email through your own SMTP server — with an email log, resend, a "
 "backup connection and failure alerts."
 msgstr ""
-"Почта WordPress через ваш SMTP-сервер — с журналом писем, повторной "
-"отправкой, резервным соединением и уведомлениями об ошибках."
+"Почта WordPress через ваш SMTP-сервер — с журналом отправки писем, повторной"
+" отправкой, резервным подключением и уведомлениями об ошибках."
 
 #: includes/lynbro-core/lynbro-core.php:547
 msgid "Newsletter"
@@ -2200,7 +2208,8 @@ msgstr "Социальная лента"
 #: includes/lynbro-core/lynbro-core.php:552
 msgid ""
 "An Instagram feed on your site without a Meta token stored in WordPress."
-msgstr "Лента Instagram на вашем сайте без хранения Meta-токена в WordPress."
+msgstr ""
+"Лента Instagram на вашем сайте без сохранения токена Meta в WordPress."
 
 #: includes/lynbro-core/lynbro-core.php:555
 msgid "Reviews Cache"
@@ -2219,12 +2228,12 @@ msgid ""
 "Find broken links and manage redirects on your own server, with the reason "
 "for every verdict."
 msgstr ""
-"Находите битые ссылки и управляйте редиректами на своём сервере, с указанием"
-" причины каждого решения."
+"Находите неработающие ссылки и управляйте перенаправлениями на своём "
+"сервере; для каждого результата проверки указана причина."
 
 #: includes/lynbro-core/lynbro-core.php:563
 msgid "Danadresse Autofill"
-msgstr "Danadresse автозаполнение"
+msgstr "Автозаполнение Danadresse"
 
 #: includes/lynbro-core/lynbro-core.php:564
 msgid ""
@@ -2243,8 +2252,8 @@ msgid ""
 "Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
 "number."
 msgstr ""
-"Поиск датских транспортных средств (DMR) и компаний (CVR) по номеру, VIN или"
-" номеру CVR."
+"Поиск датских транспортных средств (DMR) и компаний (CVR) по номерному "
+"знаку, VIN или номеру CVR."
 
 #: includes/lynbro-core/lynbro-core.php:571
 msgid "CVR Checkout"
@@ -2255,8 +2264,8 @@ msgid ""
 "Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
 " validation and an EAN/GLN field."
 msgstr ""
-"Датская B2B оплата для WooCommerce: автозаполнение компании по CVR, проверка"
-" CVR/EU-VAT (VIES) и поле EAN/GLN."
+"Оформление заказа B2B для WooCommerce в Дании: автозаполнение данных "
+"компании по CVR, проверка CVR/EU-VAT (VIES) и поле EAN/GLN."
 
 #: includes/lynbro-core/lynbro-core.php:575
 msgid "Danish Shipping"
@@ -2267,8 +2276,8 @@ msgid ""
 "Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
 "checkout, plus clean shipping methods."
 msgstr ""
-"Бесплатный выбор пункта выдачи для PostNord и GLS Denmark при оформлении "
-"заказа WooCommerce, а также удобные способы доставки."
+"Бесплатный выбор пункта выдачи PostNord и GLS Denmark при оформлении заказа "
+"в WooCommerce, а также удобные способы доставки."
 
 #: includes/lynbro-core/lynbro-core.php:579
 msgid "API Auth"
@@ -2279,7 +2288,7 @@ msgid ""
 "JSON Web Tokens for the REST API that you can actually revoke, with scopes "
 "and a journal of refusals."
 msgstr ""
-"JSON Web Tokens для REST API с возможностью отзыва, поддержкой областей "
+"Токены JSON Web Token для REST API, которые можно отзывать, с областями "
 "доступа и журналом отказов."
 
 #: includes/lynbro-core/lynbro-core.php:780
@@ -2298,21 +2307,21 @@ msgid ""
 "Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
 " credits, your data stays on your site."
 msgstr ""
-"Щедрые, ориентированные на конфиденциальность плагины WordPress — "
-"разработаны в Дании. Бесплатные ядра, без упоминаний, ваши данные остаются "
-"на вашем сайте."
+"Плагины WordPress с приоритетом конфиденциальности и широкими бесплатными "
+"возможностями — разработаны в Дании. Основные функции бесплатны, без системы"
+" кредитов; ваши данные остаются на сайте."
 
 #: includes/lynbro-core/lynbro-core.php:799
 msgid "More from Lynbro"
-msgstr "Больше от Lynbro"
+msgstr "Другие продукты Lynbro"
 
 #: includes/lynbro-core/lynbro-core.php:800
 msgid ""
 "The rest of the suite. What is already on this site is marked; nothing "
 "installs without you asking for it."
 msgstr ""
-"Остальная часть набора. Уже установленные отмечены; ничего не "
-"устанавливается без вашего согласия."
+"Остальные плагины набора. Уже установленные на этом сайте отмечены; ничего "
+"не установится без вашего запроса."
 
 #: includes/lynbro-core/lynbro-core.php:824
 msgid "Active"
@@ -2328,7 +2337,7 @@ msgstr "На WordPress.org"
 
 #: includes/lynbro-core/lynbro-core.php:830
 msgid "Coming soon"
-msgstr "Скоро будет"
+msgstr "Скоро"
 
 #: includes/lynbro-core/lynbro-core.php:837
 msgid "Activate"
@@ -2359,10 +2368,10 @@ msgid ""
 "free cores — no credits, no paywalls on the essentials, your data on your "
 "own site. Made in Denmark."
 msgstr ""
-"Lynbro создает действительно бесплатные, ориентированные на "
-"конфиденциальность плагины WordPress с щедрыми бесплатными ядрами — без "
-"упоминаний, без ограничений на основные функции, ваши данные только на вашем"
-" сайте. Сделано в Дании."
+"Lynbro разрабатывает действительно бесплатные плагины WordPress с "
+"приоритетом конфиденциальности и широкими возможностями в бесплатной версии:"
+" без системы кредитов и платных ограничений на основные функции, а ваши "
+"данные остаются на вашем сайте. Разработано в Дании."
 
 #: includes/lynbro-core/lynbro-core.php:857
 msgid "Suggest a feature or report a bug"
@@ -2373,8 +2382,8 @@ msgid ""
 "Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
 "nothing is sent from your site."
 msgstr ""
-"Обратная связь откроет наш публичный роадмап на plugins.lynbro.dk в новой "
-"вкладке — с вашего сайта ничего не отправляется."
+"Обратная связь откроет наш публичный план развития на plugins.lynbro.dk в "
+"новой вкладке — с вашего сайта ничего не отправляется."
 
 #. translators: 1: version number, 2: plugin folder name, 3: number of
 #. distinct versions found.
@@ -2384,14 +2393,14 @@ msgid ""
 "Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
 " this site)."
 msgstr ""
-"Общие компоненты Lynbro v%1$s, предоставлено %2$s (самая новая из %3$d "
+"Общие компоненты Lynbro v%1$s, предоставлены %2$s (самая новая из %3$d "
 "версий на этом сайте)."
 
 #. translators: %s: plugin name.
 #: includes/lynbro-core/lynbro-core.php:1350
 #, php-format
 msgid "Is %s doing its job?"
-msgstr "Работает ли %s как надо?"
+msgstr "Хорошо ли работает %s?"
 
 #: includes/lynbro-core/lynbro-core.php:1354
 msgid ""
@@ -2399,9 +2408,9 @@ msgid ""
 "review on WordPress.org helps other site owners find it — honest ones, "
 "critical ones included."
 msgstr ""
-"Вы используете его уже пару недель. Если он вам подходит, короткий отзыв на "
-"WordPress.org поможет другим владельцам сайтов — любые, даже критические "
-"отзывы важны."
+"Вы пользуетесь им уже пару недель. Если он вам подходит, короткий отзыв на "
+"WordPress.org поможет другим владельцам сайтов найти его. Напишите честно — "
+"даже критический отзыв будет полезен."
 
 #: includes/lynbro-core/lynbro-core.php:1356
 msgid ""
@@ -2409,9 +2418,9 @@ msgid ""
 "something is missing — tell us on our public roadmap. That is how we decide "
 "what to build next."
 msgstr ""
-"Вы используете его уже пару недель. Если всё устраивает — или чего-то не "
-"хватает — напишите нам на публичном роадмапе. Так мы решаем, что делать "
-"дальше."
+"Вы пользуетесь им уже пару недель. Если вас всё устраивает — или чего-то не "
+"хватает — расскажите об этом в нашем публичном плане развития. Так мы "
+"решаем, что разрабатывать дальше."
 
 #: includes/lynbro-core/lynbro-core.php:1361 includes/onboarding.php:114
 msgid "Write a review"
@@ -2431,7 +2440,7 @@ msgstr "Оставить отзыв"
 
 #: includes/lynbro-core/lynbro-core.php:1365
 msgid "Maybe later"
-msgstr "Может быть позже"
+msgstr "Может быть, позже"
 
 #: includes/lynbro-core/lynbro-core.php:1366
 msgid "Don't ask again"
@@ -2447,7 +2456,7 @@ msgstr "WooCommerce активен"
 
 #: includes/lynbro-core/lynbro-core.php:1424
 msgid "a form plugin is active"
-msgstr "активен плагин формы"
+msgstr "активен плагин для форм"
 
 #: includes/lynbro-core/lynbro-core.php:1425
 msgid "the site is set up for Denmark"
@@ -2459,11 +2468,11 @@ msgstr "комментарии открыты"
 
 #: includes/lynbro-core/lynbro-core.php:1427
 msgid "tracking tags are active"
-msgstr "активны теги отслеживания"
+msgstr "активны метки отслеживания"
 
 #: includes/lynbro-core/lynbro-core.php:1428
 msgid "visitors can create accounts"
-msgstr "посетители могут создавать аккаунты"
+msgstr "посетители могут создавать учётные записи"
 
 #. translators: %l: list of reasons, e.g. "WooCommerce is active and the site
 #. is set up for Denmark".
@@ -2474,7 +2483,7 @@ msgstr "Рекомендуется, потому что %l."
 #: includes/lynbro-core/lynbro-core.php:1491
 #: includes/lynbro-core/lynbro-core.php:1522
 msgid "Suggested for this site"
-msgstr "Рекомендовано для этого сайта"
+msgstr "Рекомендуется для этого сайта"
 
 #: includes/lynbro-core/lynbro-core.php:1492
 msgid "Hide suggestions"
@@ -2485,8 +2494,8 @@ msgid ""
 "Other Lynbro plugins that fit what this site uses. Nothing is installed "
 "unless you click."
 msgstr ""
-"Другие плагины Lynbro, подходящие для этого сайта. Ничего не устанавливается"
-" без вашего действия."
+"Другие плагины Lynbro, подходящие для этого сайта. Ничего не будет "
+"установлено, пока вы не щёлкнете."
 
 #: includes/lynbro-core/lynbro-core.php:1495
 msgid "All Lynbro plugins"
@@ -2497,25 +2506,25 @@ msgid ""
 "Picked from what this site already uses — read on this site, nothing is sent"
 " anywhere."
 msgstr ""
-"Выбрано из того, что уже используется на этом сайте — читается только на "
-"этом сайте, ничего никуда не отправляется."
+"Подобраны на основе того, что уже используется на этом сайте. Данные "
+"считываются только на этом сайте и никуда не отправляются."
 
 #: includes/lynbro-core/lynbro-core.php:1643
 msgid ""
 "Export this plugin&#8217;s settings as a JSON backup, or reset them to "
 "defaults. 100% local — nothing leaves your site."
 msgstr ""
-"Экспортируйте настройки этого плагина в виде резервной копии JSON или "
-"сбросьте их к значениям по умолчанию. 100% локально — данные не покидают ваш"
-" сайт."
+"Экспортируйте настройки этого плагина в резервную копию в формате JSON или "
+"сбросьте их до значений по умолчанию. Всё происходит локально — данные не "
+"покидают ваш сайт."
 
 #: includes/lynbro-core/lynbro-core.php:1651
 msgid "Reset all settings to defaults?"
-msgstr "Сбросить все настройки к значениям по умолчанию?"
+msgstr "Сбросить все настройки до значений по умолчанию?"
 
 #: includes/lynbro-core/lynbro-core.php:1655
 msgid "Reset to defaults"
-msgstr "Сбросить к умолчаниям"
+msgstr "Сбросить до значений по умолчанию"
 
 #: includes/onboarding.php:30 includes/presets.php:66
 msgid "Settings"
@@ -2591,8 +2600,8 @@ msgid ""
 "essential ones, or manage your preferences."
 msgstr ""
 "Мы используем файлы cookie, чтобы сделать просмотр сайта удобнее, показывать"
-" персонализированный контент и анализировать посещаемость. Вы можете принять"
-" все файлы cookie, отклонить необязательные или настроить свои предпочтения."
+" персонализированное содержимое и анализировать посещаемость. Вы можете "
+"принять все файлы cookie, отклонить необязательные или изменить настройки."
 
 #: includes/options.php:557 includes/presets.php:224 includes/shortcode.php:32
 msgid "Cookie settings"
@@ -2605,10 +2614,11 @@ msgid ""
 "nothing on your device. We do not use cookies for marketing or to follow you"
 " across other sites."
 msgstr ""
-"Мы используем только файлы cookie, необходимые для работы сайта и сохранения"
-" ваших настроек (например, языка). Наша статистика посещений не использует "
-"файлы cookie и не хранит данные на вашем устройстве. Мы не используем файлы "
-"cookie для маркетинга или отслеживания вас на других сайтах."
+"Мы используем только файлы cookie, необходимые для работы сайта и "
+"запоминания вашего выбора (например, языка). Наша статистика посещений не "
+"использует файлы cookie и не хранит данные на вашем устройстве. Мы не "
+"используем файлы cookie для маркетинга или отслеживания ваших действий на "
+"других сайтах."
 
 #: includes/presets.php:57
 msgid ""
@@ -2616,9 +2626,9 @@ msgid ""
 " the chat, the provider sets its own cookies — only if you say yes. Our "
 "statistics are cookie-free."
 msgstr ""
-"Сайт работает без файлов cookie, кроме необходимых. Если вы захотите "
-"воспользоваться чатом, его провайдер установит собственные файлы cookie — "
-"только с вашего согласия. Наша статистика не использует файлы cookie."
+"На сайте используются только необходимые файлы cookie. Если вы захотите "
+"воспользоваться чатом, сторонний сервис установит свои файлы cookie только с"
+" вашего согласия. Наша статистика не использует файлы cookie."
 
 #: includes/presets.php:58
 msgid ""
@@ -2626,9 +2636,9 @@ msgid ""
 "watch videos and maps, the provider sets its own cookies — only if you say "
 "yes. Our statistics are cookie-free."
 msgstr ""
-"Сайт работает без файлов cookie, кроме необходимых. Если вы захотите "
-"посмотреть видео или карты, их провайдер установит собственные файлы cookie "
-"— только с вашего согласия. Наша статистика не использует файлы cookie."
+"На сайте используются только необходимые файлы cookie. Если вы захотите "
+"посмотреть видео или карты, соответствующий сервис установит свои файлы "
+"cookie только с вашего согласия. Наша статистика не использует файлы cookie."
 
 #: includes/presets.php:59
 msgid ""
@@ -2636,9 +2646,9 @@ msgid ""
 " the chat or watch videos and maps, the provider sets its own cookies — only"
 " if you say yes. Our statistics are cookie-free."
 msgstr ""
-"Сайт работает без файлов cookie, кроме необходимых. Если вы захотите "
-"воспользоваться чатом или посмотреть видео и карты, их провайдер установит "
-"собственные файлы cookie — только с вашего согласия. Наша статистика не "
+"На сайте используются только необходимые файлы cookie. Если вы захотите "
+"воспользоваться чатом или посмотреть видео и карты, соответствующие сервисы "
+"установят свои файлы cookie только с вашего согласия. Наша статистика не "
 "использует файлы cookie."
 
 #: includes/presets.php:62
@@ -2662,12 +2672,12 @@ msgid ""
 "The chat is run by an outside provider. It loads, and sets the provider's "
 "cookies, only when you allow it."
 msgstr ""
-"Чат предоставляется сторонним сервисом. Он загружается и устанавливает файлы"
-" cookie провайдера только после вашего разрешения."
+"Чат предоставляется сторонним сервисом. Он загружается, а файлы cookie этого"
+" сервиса устанавливаются только с вашего разрешения."
 
 #: includes/presets.php:83 includes/presets.php:211
 msgid "Content from others (video, maps)"
-msgstr "Контент сторонних сервисов (видео, карты)"
+msgstr "Содержимое сторонних сервисов (видео, карты)"
 
 #: includes/presets.php:84
 msgid ""
@@ -2716,8 +2726,8 @@ msgid ""
 "We detected a Global Privacy Control signal and automatically opted you out "
 "of non-essential cookies."
 msgstr ""
-"Мы обнаружили сигнал Global Privacy Control и автоматически отключили для "
-"вас необязательные файлы cookie."
+"Мы обнаружили сигнал Global Privacy Control и автоматически отключили "
+"необязательные файлы cookie."
 
 #: public/banner.php:185 public/banner.php:633
 msgid "Choose language"
@@ -2728,7 +2738,7 @@ msgid "Do Not Sell or Share My Personal Information"
 msgstr "Не продавать и не передавать мои персональные данные"
 
 msgid "Box only from screen width (px, 0 = always)"
-msgstr "Показывать окно только при ширине экрана от (px, 0 = всегда)"
+msgstr "Показывать окно только при ширине экрана не менее (px, 0 = всегда)"
 
 msgid ""
 "On narrower screens the box becomes the bottom bar. For example 980: a box "
@@ -2751,11 +2761,11 @@ msgid ""
 "Counts visits and how the site is used. The provider loads, and sets its "
 "cookies, only when you allow it."
 msgstr ""
-"Сбор данных о посещениях и использовании сайта. Поставщик загружается и "
-"устанавливает файлы cookie только с вашего разрешения."
+"Собирает статистику посещений и использования сайта. Сервис поставщика "
+"загружается и устанавливает файлы cookie только с вашего разрешения."
 
 msgid "Advertising and content from others (%s)"
-msgstr "Реклама и контент от сторонних поставщиков (%s)"
+msgstr "Реклама и содержимое сторонних сервисов (%s)"
 
 msgid ""
 "Advertising services measure and show ads; videos and maps come from their "
@@ -2763,10 +2773,10 @@ msgid ""
 msgstr ""
 "Рекламные сервисы измеряют эффективность рекламы и показывают её; видео и "
 "карты предоставляются сторонними поставщиками. Они загружаются и "
-"устанавливают файлы cookie только с вашего разрешения."
+"устанавливают файлы cookie только с вашего согласия."
 
 msgid "Content from others (video, maps) — %s"
-msgstr "Контент от сторонних поставщиков (видео, карты) — %s"
+msgstr "Содержимое сторонних поставщиков (видео, карты) — %s"
 
 msgid "The site works without cookies beyond the necessary ones."
 msgstr "Сайт работает без файлов cookie, кроме необходимых."
@@ -2775,8 +2785,8 @@ msgid ""
 "If you want to use the chat or watch videos and maps, the provider sets its "
 "own cookies — only if you say yes."
 msgstr ""
-"Если вы хотите пользоваться чатом или смотреть видео и карты, поставщик "
-"установит собственные файлы cookie — только с вашего согласия."
+"Если вы хотите пользоваться чатом, смотреть видео или пользоваться картами, "
+"поставщик установит собственные файлы cookie — только с вашего согласия."
 
 msgid ""
 "If you want to use the chat, the provider sets its own cookies — only if you"
@@ -2789,18 +2799,17 @@ msgid ""
 "If you want to watch videos and maps, the provider sets its own cookies — "
 "only if you say yes."
 msgstr ""
-"Если вы хотите смотреть видео и карты, поставщик установит собственные файлы"
-" cookie — только с вашего согласия."
+"Если вы хотите смотреть видео или пользоваться картами, поставщик установит "
+"собственные файлы cookie — только с вашего согласия."
 
 msgid "Visitor statistics (%s) set cookies only if you allow them."
 msgstr ""
-"Статистика посещений (%s) собирается с использованием файлов cookie только с"
-" вашего разрешения."
+"Файлы cookie для статистики посещений (%s) устанавливаются только с вашего "
+"согласия."
 
 msgid "Advertising services (%s) set cookies only if you allow them."
 msgstr ""
-"Рекламные сервисы (%s) устанавливают файлы cookie только с вашего "
-"разрешения."
+"Рекламные сервисы (%s) устанавливают файлы cookie только с вашего согласия."
 
 msgid "Cookie declaration – %s"
 msgstr "Декларация о файлах cookie — %s"
@@ -2809,9 +2818,9 @@ msgid ""
 "Which cookies %s uses, why, and how to change your consent. Without your "
 "consent, only necessary cookies are set."
 msgstr ""
-"Какие файлы cookie использует %s, для чего они нужны и как изменить "
-"настройки согласия. Без вашего согласия устанавливаются только необходимые "
-"файлы cookie."
+"Какие файлы cookie использует %s, для чего они нужны и как изменить своё "
+"решение. Без вашего согласия устанавливаются только необходимые файлы "
+"cookie."
 
 msgid ""
 "Which cookies %s uses and why: only necessary ones that remember your cookie"

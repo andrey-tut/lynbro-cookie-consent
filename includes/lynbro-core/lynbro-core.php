@@ -22,7 +22,7 @@
 defined( 'ABSPATH' ) || exit;
 
 if ( ! defined( 'LYNBRO_CORE_VERSION' ) ) {
-	define( 'LYNBRO_CORE_VERSION', '1.1.3' );
+	define( 'LYNBRO_CORE_VERSION', '1.1.4' );
 }
 
 if ( ! function_exists( 'lynbro_core_file_version' ) ) {

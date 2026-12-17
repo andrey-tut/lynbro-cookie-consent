@@ -8,7 +8,7 @@
       "icon": "🖼️",
       "tagline": "Convert to WebP and AVIF, right-size oversized images and lazy-load them — all on your own server.",
       "menu_position": 10,
-      "wporg": false
+      "wporg": true
     },
     {
       "slug": "lynbro-ai-studio",
@@ -68,6 +68,22 @@
       "icon": "📅",
       "tagline": "Appointment booking for one business on your own server: services, staff, schedules, reminders and a one-click move from Amelia.",
       "menu_position": 19,
+      "wporg": false
+    },
+    {
+      "slug": "lynbro-gift-cards",
+      "name": "Gift Cards",
+      "icon": "🎁",
+      "tagline": "Sell gift cards online or at the counter: a beautiful printable certificate, e-mail/SMS delivery and a code that works as a coupon in Amelia or Lynbro Booking, with the balance carried over.",
+      "menu_position": 22,
+      "wporg": false
+    },
+    {
+      "slug": "lynbro-booking-embed",
+      "name": "Booking Embed",
+      "icon": "🗓️",
+      "tagline": "Open teraFORM or any online booking page in a fast, mobile-first overlay from every Book button.",
+      "menu_position": 23,
       "wporg": false
     },
     {

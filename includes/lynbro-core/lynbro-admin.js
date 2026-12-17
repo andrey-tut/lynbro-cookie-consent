@@ -11,6 +11,11 @@
  *      (admin-post records it and sends you back); here it is sent in the
  *      background instead, so a broken script elsewhere on the page can never
  *      leave the prompt stuck on screen.
+ *   3. Wide tables readable on a phone. Every cell of a list table with five
+ *      or more columns gets its column heading as data-label, and the
+ *      stylesheet turns each row into a labelled card under 600px — so the
+ *      verdict and the row actions are on screen without scrolling sideways
+ *      (antispam-guard log, audit 2026-12-16).
  */
 ( function () {
 	'use strict';
@@ -83,4 +88,39 @@
 		send( link.getAttribute( 'href' ) );
 		close( box.closest( '.lynbro-suggest-wrap' ) || box );
 	} );
+}() );
+
+( function () {
+	'use strict';
+
+	function cardify() {
+		var tables = document.querySelectorAll( '.wrap table.widefat' );
+		Array.prototype.forEach.call( tables, function ( table ) {
+			var heads = table.querySelectorAll( 'thead th, thead td' );
+			if ( heads.length < 5 ) {
+				return;
+			}
+			var labels = Array.prototype.map.call( heads, function ( th ) {
+				return ( th.textContent || '' ).replace( /\s+/g, ' ' ).trim();
+			} );
+			Array.prototype.forEach.call( table.querySelectorAll( 'tbody tr' ), function ( tr ) {
+				var cells = tr.children;
+				if ( cells.length !== labels.length ) {
+					return; // A notice row spanning the table, or a layout we do not know.
+				}
+				Array.prototype.forEach.call( cells, function ( cell, i ) {
+					if ( labels[ i ] && ! cell.hasAttribute( 'data-label' ) ) {
+						cell.setAttribute( 'data-label', labels[ i ] );
+					}
+				} );
+			} );
+			table.classList.add( 'lynbro-cardify' );
+		} );
+	}
+
+	if ( 'loading' === document.readyState ) {
+		document.addEventListener( 'DOMContentLoaded', cardify );
+	} else {
+		cardify();
+	}
 }() );

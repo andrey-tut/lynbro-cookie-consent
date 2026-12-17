@@ -109,3 +109,14 @@ body[class*="lynbro"] .nav-tab-active:focus {
 	.lynbro-review .lynbro-prompt-help { margin-left: 0; flex-basis: 100%; }
 	.lynbro-grid { grid-template-columns: 1fr; }
 }
+
+/* Wide list tables on a phone: a labelled card per row (lynbro-admin.js adds the labels). */
+@media screen and (max-width: 600px) {
+	.lynbro-cardify { min-width: 0 !important; }
+	.lynbro-cardify thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+	.lynbro-cardify, .lynbro-cardify tbody, .lynbro-cardify tr, .lynbro-cardify td, .lynbro-cardify th[scope="row"] { display: block; width: auto !important; }
+	.lynbro-cardify tr { border-bottom: 1px solid #c3c4c7; padding: 8px 0; }
+	.lynbro-cardify td[data-label], .lynbro-cardify th[data-label] { position: relative; padding: 4px 10px 4px calc(7.5em + 18px); text-align: left; }
+	.lynbro-cardify td[data-label]::before, .lynbro-cardify th[data-label]::before { content: attr(data-label); position: absolute; left: 10px; width: 7.5em; font-weight: 600; color: #50575e; }
+	.lynbro-cardify td[data-label=""] { padding-left: 10px; }
+}

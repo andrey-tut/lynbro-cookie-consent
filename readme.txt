@@ -4,7 +4,7 @@ Tags: cookie consent, cookie banner, cookie notice, gdpr, consent mode
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.7.4
+Stable tag: 0.7.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -333,6 +333,13 @@ screen makes.
   [Privacy Policy](https://wordpress.org/about/privacy/)
 
 == Changelog ==
+
+= 0.7.5 =
+* Fix: on phones the placeholder for a blocked video or map grows to fit its text. Before, it kept the video's shape, and the "Load content" button and the "Always allow" box could be cut off.
+* Fix: with "only what the site uses", a tag entered in Lynbro Tags for the first time is found at once. Before, only later changes were noticed, so the new tag stayed silent and the banner did not mention it until the next scan.
+* Fix: the placeholder for blocked videos and maps uses the banner's colours. Before, it was a light box with a green button on every site, and on a dark site its text could not be read.
+* Fix: on phones a box in a corner keeps the same gap on both sides; before, it touched the edge of the screen on one side.
+* Fix: themes that draw a focus ring around every focusable element no longer put a second line around the whole banner when it opens. The buttons keep their rings.
 
 = 0.7.4 =
 * Better Ukrainian and Russian translation: every string was checked a second time by a native-language review against the WordPress.org glossary for the language — Russian loan-words and literal phrasing replaced, plural forms checked, the same terms used throughout.

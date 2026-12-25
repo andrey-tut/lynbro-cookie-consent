@@ -22,7 +22,7 @@
 defined( 'ABSPATH' ) || exit;
 
 if ( ! defined( 'LYNBRO_CORE_VERSION' ) ) {
-	define( 'LYNBRO_CORE_VERSION', '1.1.4' );
+	define( 'LYNBRO_CORE_VERSION', '1.1.5' );
 }
 
 if ( ! function_exists( 'lynbro_core_file_version' ) ) {
@@ -471,7 +471,7 @@ if ( ! function_exists( 'lynbro_core_suite_strings' ) ) {
 				'name'    => __( 'AI Studio', 'lynbro-cookie-consent' ),
 				'tagline' => __( 'Write and illustrate posts with AI on your own OpenAI key — at cost, with no credits in between.', 'lynbro-cookie-consent' ),
 			),
-			'lynbro-analytics' => array(
+			'lynbro-web-analytics' => array(
 				'name'    => __( 'Analytics', 'lynbro-cookie-consent' ),
 				'tagline' => __( 'Self-hosted, cookieless analytics with funnels. Visitor data never leaves your database.', 'lynbro-cookie-consent' ),
 			),

@@ -185,8 +185,8 @@ body.lynbro-cc-modal-open {
 /* The dialog takes focus when it opens (screen readers announce it) without
    showing a ring: a ring on first paint read as a pre-selected button. Tab
    moves on to the buttons, which keep their :focus-visible rings. */
-.lynbro-cc__dialog:focus {
-	outline: none;
+.lynbro-cc .lynbro-cc__dialog:focus {
+	outline: none !important; /* Themes ring every [tabindex] with !important. */
 }
 
 /* Wide bars: the text keeps a readable measure and the buttons get their own
@@ -474,9 +474,12 @@ body.lynbro-cc-modal-open {
 		text-align: center;
 	}
 
-	.lynbro-cc--box {
+	/* As specific as the corner rules above, or a corner box would keep its one-sided gap. */
+	.lynbro-cc--box,
+	.lynbro-cc--box[class*="lynbro-cc--corner-"] {
 		left: 10px;
 		right: 10px;
+		width: auto;
 		max-width: none;
 	}
 }
@@ -855,10 +858,15 @@ body.lynbro-cc-modal-open {
 	position: relative;
 	width: 100%;
 	max-width: 100%;
-	background: #f3f3f3;
-	border: 1px solid rgba( 0, 0, 0, 0.12 );
+	/* The banner's colours, so a dark site does not get a light box with light text. */
+	background: var(--lynbro-cc-bg, #f3f3f3);
+	color: var(--lynbro-cc-text, #1e1e1e);
+	border: 1px solid rgba( 128, 128, 128, 0.35 );
 	border-radius: 10px;
 	overflow: hidden;
+	/* The reserved video ratio is shorter than the text on a phone: with clip (not hidden) the box
+	   keeps its content's height as the minimum, so the button is never cut off. */
+	overflow: clip;
 	display: flex;
 }
 
@@ -869,6 +877,12 @@ body.lynbro-cc-modal-open {
 	max-width: 460px;
 	/* Page builders zero the embed wrapper's line-height (Elementor Google Maps). */
 	line-height: 1.5;
+}
+
+.lynbro-cc-embed .lynbro-cc-embed__title,
+.lynbro-cc-embed .lynbro-cc-embed__text,
+.lynbro-cc-embed .lynbro-cc-embed__always {
+	color: inherit;
 }
 
 .lynbro-cc-embed__title {
@@ -894,12 +908,12 @@ body.lynbro-cc-modal-open {
 	font: inherit;
 	font-weight: 600;
 	border: none;
-	border-radius: 8px;
+	border-radius: var(--lynbro-cc-btn-radius, 8px);
 	padding: 10px 18px;
 	min-height: 44px;
 	cursor: pointer;
-	color: #fff;
-	background: #1a7f5a;
+	color: var(--lynbro-cc-btn-text, #fff);
+	background: var(--lynbro-cc-accept, #1a7f5a);
 }
 
 .lynbro-cc-embed__btn:hover {

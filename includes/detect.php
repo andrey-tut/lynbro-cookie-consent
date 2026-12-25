@@ -517,3 +517,6 @@ function lynbro_cookie_consent_detect_on_save( $post_id, $post ) {
 add_action( 'save_post', 'lynbro_cookie_consent_detect_on_save', 30, 2 );
 add_action( 'update_option_lynbro_floating_buttons_settings', 'lynbro_cookie_consent_detect_scan' );
 add_action( 'update_option_lynbro_tags_settings', 'lynbro_cookie_consent_detect_scan' );
+// The very first save fires add_option_*, not update_option_*.
+add_action( 'add_option_lynbro_floating_buttons_settings', 'lynbro_cookie_consent_detect_scan' );
+add_action( 'add_option_lynbro_tags_settings', 'lynbro_cookie_consent_detect_scan' );

@@ -1159,42 +1159,60 @@
 		return { r: 255, g: 255, b: 255, a: 1 };
 	}
 
+	// Text whose end colour misses 4.5:1 (WCAG AA) on what is behind it takes the
+	// colour `fix( text, background )` gives.
+	function holdContrast( el, fix ) {
+		// Themes animate link and button colours: read the end values, not a frame
+		// of the transition, and change nothing visibly while measuring.
+		el.style.setProperty( 'transition', 'none', 'important' );
+		el.style.removeProperty( 'color' );
+		var t = parseRgb( getComputedStyle( el ).color ), b = backdrop( el );
+		if ( t && contrastRatio( t, b ) < 4.5 ) {
+			el.style.setProperty( 'color', rgb( fix( t, b ) ), 'important' );
+		}
+		void el.offsetWidth;
+		el.style.removeProperty( 'transition' );
+	}
+
 	// "Cookie settings" buttons on the page (declaration page, shortcode) are
-	// styled by the theme; where its text and background end up under 4.5:1
-	// (WCAG AA), the text takes near-black or white instead.
-	function guardSettingsButtons() {
-		var btns = document.querySelectorAll( '.lynbro-cc-settings-btn' );
-		for ( var i = 0; i < btns.length; i++ ) {
-			var el = btns[ i ];
-			// Themes animate button colours: read the end values, not a frame
-			// of the transition, and change nothing visibly while measuring.
-			el.style.setProperty( 'transition', 'none', 'important' );
-			el.style.removeProperty( 'color' );
-			var t = parseRgb( getComputedStyle( el ).color ), b = backdrop( el );
-			if ( t && contrastRatio( t, b ) < 4.5 ) {
-				el.style.setProperty( 'color', rgb( readable( b ) ), 'important' );
-			}
-			void el.offsetWidth;
-			el.style.removeProperty( 'transition' );
+	// styled by the theme: near-black or white where its own pair fails. Links in
+	// the banner text use the button colour, which is chosen to carry the button's
+	// text and may be too dark on a dark banner: the same hue, a shade lighter.
+	function guardContrast() {
+		var i, btns = document.querySelectorAll( '.lynbro-cc-settings-btn' );
+		for ( i = 0; i < btns.length; i++ ) {
+			holdContrast( btns[ i ], function ( t, b ) {
+				return readable( b );
+			} );
+		}
+		var links = root ? root.querySelectorAll( '.lynbro-cc__policy, .lynbro-cc__link' ) : [];
+		for ( i = 0; i < links.length; i++ ) {
+			holdContrast( links[ i ], function ( t, b ) {
+				return pushAway( t, b ) || readable( b );
+			} );
 		}
 	}
 
-	function watchSettingsButtons() {
-		if ( ! document.querySelector( '.lynbro-cc-settings-btn' ) ) {
+	// Now, after load (late styles) and whenever the colour scheme flips.
+	function watchContrast() {
+		if ( ! document.querySelector( '.lynbro-cc-settings-btn, .lynbro-cc__policy, .lynbro-cc__link' ) ) {
 			return;
 		}
-		guardSettingsButtons();
-		window.addEventListener( 'load', guardSettingsButtons );
+		var again = function () {
+			window.requestAnimationFrame( guardContrast );
+		};
+		guardContrast();
+		window.addEventListener( 'load', guardContrast );
 		if ( window.matchMedia ) {
 			var mq = window.matchMedia( '(prefers-color-scheme: dark)' );
-			var again = function () {
-				window.requestAnimationFrame( guardSettingsButtons );
-			};
 			if ( mq.addEventListener ) {
 				mq.addEventListener( 'change', again );
 			} else if ( mq.addListener ) {
 				mq.addListener( again );
 			}
+		}
+		if ( window.MutationObserver ) {
+			new MutationObserver( again ).observe( document.documentElement, { attributes: true, attributeFilter: [ 'data-theme', 'class' ] } );
 		}
 	}
 
@@ -1230,7 +1248,7 @@
 		if ( root ) {
 			watchLook();
 		}
-		watchSettingsButtons();
+		watchContrast();
 		floatBtn = document.getElementById( 'lynbro-cc-float' );
 
 		// The page already has its own way back to the settings (a footer link

@@ -46,12 +46,11 @@ $lynbro_cookie_consent_uploads = wp_upload_dir();
 if ( empty( $lynbro_cookie_consent_uploads['error'] ) && ! empty( $lynbro_cookie_consent_uploads['basedir'] ) ) {
 	$lynbro_cookie_consent_dir = trailingslashit( $lynbro_cookie_consent_uploads['basedir'] ) . 'lynbro-cookie-consent';
 	if ( is_dir( $lynbro_cookie_consent_dir ) ) {
-		require_once ABSPATH . 'wp-admin/includes/file.php';
-		WP_Filesystem();
-		global $wp_filesystem;
-		if ( $wp_filesystem ) {
-			$wp_filesystem->delete( $lynbro_cookie_consent_dir, true );
-		}
+		// Direct: the files were written by PHP, so PHP can delete them without FTP access.
+		require_once ABSPATH . 'wp-admin/includes/class-wp-filesystem-base.php';
+		require_once ABSPATH . 'wp-admin/includes/class-wp-filesystem-direct.php';
+		$lynbro_cookie_consent_fs = new WP_Filesystem_Direct( null );
+		$lynbro_cookie_consent_fs->delete( $lynbro_cookie_consent_dir, true );
 	}
 }
 

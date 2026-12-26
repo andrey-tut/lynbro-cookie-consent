@@ -4,7 +4,7 @@ Tags: cookie consent, cookie banner, cookie notice, gdpr, consent mode
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.7.5
+Stable tag: 0.7.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -333,6 +333,10 @@ screen makes.
   [Privacy Policy](https://wordpress.org/about/privacy/)
 
 == Changelog ==
+
+= 0.7.6 =
+* Fix: the policy link in the banner text stays readable on a dark banner. It uses the button colour, which can be too dark there; now it takes a lighter shade of the same colour when the contrast is below 4.5:1 (WCAG AA).
+* Fix: a language added with "request this language" is saved also on servers where PHP runs as another user than the owner of the WordPress files. Before, the download was dropped and the language never appeared in the banner. Deleting the plugin removes these files there too.
 
 = 0.7.5 =
 * Fix: on phones the placeholder for a blocked video or map grows to fit its text. Before, it kept the video's shape, and the "Load content" button and the "Always allow" box could be cut off.

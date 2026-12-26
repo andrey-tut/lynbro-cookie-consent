@@ -277,37 +277,35 @@ function lynbro_cookie_consent_i18n_is_mo( $binary ) {
 }
 
 /**
- * Write the .mo into the uploads languages directory using WP_Filesystem.
+ * Write the .mo into the uploads languages directory.
  *
  * @param string $locale Sanitized locale.
  * @param string $binary .mo contents.
  * @return bool
  */
 function lynbro_cookie_consent_i18n_store_mo( $locale, $binary ) {
-	global $wp_filesystem;
-
-	if ( ! function_exists( 'WP_Filesystem' ) ) {
-		require_once ABSPATH . 'wp-admin/includes/file.php';
-	}
-	if ( ! WP_Filesystem() ) {
-		return false;
-	}
-
 	$dir = lynbro_cookie_consent_i18n_uploads_dir();
 	if ( '' === $dir ) {
 		return false;
 	}
 
-	if ( ! $wp_filesystem->is_dir( $dir ) ) {
+	// Direct, not WP_Filesystem(): where PHP runs as another user than the owner of the
+	// WordPress files, that one asks for FTP access and fails, and the translation was
+	// lost without a word. The uploads folder is writable by PHP anyway.
+	require_once ABSPATH . 'wp-admin/includes/class-wp-filesystem-base.php';
+	require_once ABSPATH . 'wp-admin/includes/class-wp-filesystem-direct.php';
+	$fs = new WP_Filesystem_Direct( null );
+
+	if ( ! $fs->is_dir( $dir ) ) {
 		if ( ! wp_mkdir_p( $dir ) ) {
 			return false;
 		}
 		// Drop a basic index file so the directory can't be browsed.
-		$wp_filesystem->put_contents( $dir . 'index.php', "<?php\n// Silence is golden.\n", FS_CHMOD_FILE );
+		$fs->put_contents( $dir . 'index.php', "<?php\n// Silence is golden.\n", 0644 );
 	}
 
 	$file = $dir . 'lynbro-cookie-consent-' . $locale . '.mo';
-	if ( ! $wp_filesystem->put_contents( $file, $binary, FS_CHMOD_FILE ) ) {
+	if ( ! $fs->put_contents( $file, $binary, 0644 ) ) {
 		return false;
 	}
 

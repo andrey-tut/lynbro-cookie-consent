@@ -99,7 +99,7 @@ function lynbro_cookie_consent_competitor_import_preview( $id ) {
 	);
 	$site = lynbro_cookie_consent_sanitize_locale( get_locale() );
 
-	if ( 'cookieyes' === $id ) {
+	if ( 'cookieyes' === $id && lynbro_cookie_consent_competitor_table_exists( 'cky_banners' ) ) {
 		// phpcs:ignore WordPress.DB.DirectDatabaseQuery, WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- CookieYes keeps its banner in its own table (prefix + fixed name, no input); read once, on an admin screen. %i needs WP 6.2.
 		$row = $wpdb->get_row( "SELECT contents FROM `{$wpdb->prefix}cky_banners` WHERE status = 1 ORDER BY banner_default DESC, banner_id ASC LIMIT 1", ARRAY_A );
 		$all = $row ? json_decode( (string) $row['contents'], true ) : array();
@@ -129,7 +129,7 @@ function lynbro_cookie_consent_competitor_import_preview( $id ) {
 				$out['categories'][] = $map[ $slug ];
 			}
 		}
-	} elseif ( 'complianz' === $id ) {
+	} elseif ( 'complianz' === $id && lynbro_cookie_consent_competitor_table_exists( 'cmplz_cookiebanners' ) ) {
 		// phpcs:ignore WordPress.DB.DirectDatabaseQuery, WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Complianz keeps its banner in its own table (prefix + fixed name, no input); read once, on an admin screen. %i needs WP 6.2.
 		$row = $wpdb->get_row( "SELECT * FROM `{$wpdb->prefix}cmplz_cookiebanners` ORDER BY `default` DESC, ID ASC LIMIT 1", ARRAY_A );
 		if ( $row ) {
@@ -164,12 +164,32 @@ function lynbro_cookie_consent_competitor_import_preview( $id ) {
 		// Cookiebot's texts live in its cloud account; its categories are fixed.
 		$out['categories'] = array( 'preferences', 'statistics', 'marketing' );
 		$out['note']       = __( 'Cookiebot keeps its banner texts in your Cookiebot account, so only its categories can be brought over. The banner texts here start from Lynbro\'s own, translated defaults.', 'lynbro-cookie-consent' );
-	} else {
+	} elseif ( 'borlabs' === $id ) {
 		$out['note'] = __( 'Borlabs Cookie keeps its settings in its own format, which is not read. Its categories map to Preferences, Statistics and Marketing; set your texts on the Languages tab.', 'lynbro-cookie-consent' );
 	}
 
 	$out['categories'] = array_values( array_unique( $out['categories'] ) );
+	// Complianz answers "#" when it has no policy page: a link that goes nowhere is no link.
+	if ( 0 === strpos( trim( $out['policy_url'] ), '#' ) ) {
+		$out['policy_url'] = '';
+	}
 	return $out;
+}
+
+/**
+ * Whether another plugin's own table exists yet.
+ *
+ * Complianz creates its banner table on the first admin request, not on
+ * activation; reading it before that would log a database error.
+ *
+ * @param string $name Table name without the prefix.
+ * @return bool
+ */
+function lynbro_cookie_consent_competitor_table_exists( $name ) {
+	global $wpdb;
+	$table = $wpdb->prefix . $name;
+	// phpcs:ignore WordPress.DB.DirectDatabaseQuery -- existence check, on an admin screen only.
+	return $table === $wpdb->get_var( $wpdb->prepare( 'SHOW TABLES LIKE %s', $wpdb->esc_like( $table ) ) );
 }
 
 /**
@@ -244,6 +264,10 @@ function lynbro_cookie_consent_competitor_notice() {
 		return;
 	}
 	$name = lynbro_cookie_consent_competitor_catalog()[ $id ]['name'];
+	// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only status flag, no state change.
+	if ( $ours && isset( $_GET['lynbro-cc-imported'] ) && sanitize_key( wp_unslash( $_GET['lynbro-cc-imported'] ) ) === $id ) {
+		echo '<div class="notice notice-success is-dismissible"><p>' . esc_html__( 'Settings imported successfully.', 'lynbro-cookie-consent' ) . '</p></div>';
+	}
 	echo '<div class="notice notice-warning lynbro-cc-competitor"><p><strong>';
 	/* translators: %s: name of the other consent plugin, e.g. Complianz. */
 	echo esc_html( sprintf( __( '%s is active, so Lynbro Cookie Consent stays silent.', 'lynbro-cookie-consent' ), $name ) );
@@ -268,8 +292,9 @@ function lynbro_cookie_consent_competitor_notice() {
 		echo '<li>' . esc_html( sprintf( __( 'Banner texts in: %s', 'lynbro-cookie-consent' ), implode( ', ', $labels ) ) ) . '</li>';
 	}
 	if ( $preview['categories'] ) {
+		$names = array_intersect_key( wp_list_pluck( lynbro_cookie_consent_get_categories(), 'label' ), array_flip( $preview['categories'] ) );
 		/* translators: %s: list of category keys. */
-		echo '<li>' . esc_html( sprintf( __( 'Categories: %s', 'lynbro-cookie-consent' ), implode( ', ', $preview['categories'] ) ) ) . '</li>';
+		echo '<li>' . esc_html( sprintf( __( 'Categories: %s', 'lynbro-cookie-consent' ), implode( ', ', $names ) ) ) . '</li>';
 	}
 	if ( '' !== $preview['policy_url'] ) {
 		/* translators: %s: address of the cookie or privacy policy. */

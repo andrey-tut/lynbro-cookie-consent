@@ -1695,7 +1695,7 @@ msgstr "Se, hvad der kan overføres"
 #: includes/competitors.php:268
 #, php-format
 msgid "Banner texts in: %s"
-msgstr "Bannerekster på: %s"
+msgstr "Bannertekster på: %s"
 
 #: includes/competitors.php:272
 #, php-format

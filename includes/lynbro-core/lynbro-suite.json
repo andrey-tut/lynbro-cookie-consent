@@ -25,7 +25,7 @@
       "icon": "📊",
       "tagline": "Self-hosted, cookieless analytics with funnels. Visitor data never leaves your database.",
       "menu_position": 14,
-      "wporg": false
+      "wporg": true
     },
     {
       "slug": "lynbro-tags",

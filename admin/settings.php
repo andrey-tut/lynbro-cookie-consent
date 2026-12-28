@@ -101,6 +101,7 @@ function lynbro_cookie_consent_admin_assets( $hook ) {
 			'i18n' => array(
 				'previewTitle'    => lynbro_cookie_consent_get_title(),
 				'previewDesc'     => lynbro_cookie_consent_get_description(),
+				'previewOwn'      => (object) array_map( 'wp_strip_all_tags', lynbro_cookie_consent_overrides_for( get_locale() ) ),
 				'accept'          => __( 'Accept all', 'lynbro-cookie-consent' ),
 				'reject'          => __( 'Reject all', 'lynbro-cookie-consent' ),
 				'prefs'           => __( 'Manage preferences', 'lynbro-cookie-consent' ),

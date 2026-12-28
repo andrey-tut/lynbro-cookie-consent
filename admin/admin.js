@@ -132,8 +132,10 @@
 			return;
 		}
 		var c = activeColors();
-		var title = $( '#lynbro-cc-title' ).val() || i18n.previewTitle || '';
-		var desc = $( '#lynbro-cc-desc' ).val() || i18n.previewDesc || '';
+		// The site language's own texts (Languages tab, or brought over from another plugin) win, as in the banner.
+		var own = i18n.previewOwn || {};
+		var title = own.title || $( '#lynbro-cc-title' ).val() || i18n.previewTitle || '';
+		var desc = own.description || $( '#lynbro-cc-desc' ).val() || i18n.previewDesc || '';
 
 		var $stage = $preview.find( '.lynbro-cc-preview__stage' );
 		var $banner = $preview.find( '.lynbro-cc-preview__banner' );
@@ -152,11 +154,11 @@
 		$preview.find( '.lynbro-cc-preview__title' ).text( title ).css( 'color', c.text );
 		$preview.find( '.lynbro-cc-preview__desc' ).text( desc ).css( 'color', c.text );
 
-		$preview.find( '.lynbro-cc-preview__btn--accept' ).text( i18n.accept || 'Accept all' )
+		$preview.find( '.lynbro-cc-preview__btn--accept' ).text( own.accept || i18n.accept || 'Accept all' )
 			.css( { background: c.accept, color: c.btnText, borderColor: c.accept } );
-		$preview.find( '.lynbro-cc-preview__btn--reject' ).text( i18n.reject || 'Reject all' )
+		$preview.find( '.lynbro-cc-preview__btn--reject' ).text( own.reject || i18n.reject || 'Reject all' )
 			.css( { background: c.reject, color: c.btnText, borderColor: c.reject } );
-		$preview.find( '.lynbro-cc-preview__btn--prefs' ).text( i18n.prefs || 'Manage preferences' )
+		$preview.find( '.lynbro-cc-preview__btn--prefs' ).text( own.prefs || i18n.prefs || 'Manage preferences' )
 			.css( { background: 'transparent', color: c.text, borderColor: c.text } );
 
 		updateContrast( c );

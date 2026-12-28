@@ -569,3 +569,12 @@
 .lynbro-cc-request-language {
 	max-width: 760px;
 }
+
+/* A long button label wraps on a phone instead of sticking out of the notice. */
+.lynbro-cc-competitor .button {
+	max-width: 100%;
+	height: auto;
+	padding-block: 8px;
+	line-height: 1.4;
+	white-space: normal;
+}

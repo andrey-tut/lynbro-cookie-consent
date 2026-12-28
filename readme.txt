@@ -4,7 +4,7 @@ Tags: cookie consent, cookie banner, cookie notice, gdpr, consent mode
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.7.6
+Stable tag: 0.7.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -333,6 +333,13 @@ screen makes.
   [Privacy Policy](https://wordpress.org/about/privacy/)
 
 == Changelog ==
+
+= 0.7.7 =
+* Fix: the live preview in the settings shows the texts of the site's own language (from the Languages tab, or brought over from CookieYes or Complianz), as visitors see them. Before, it kept showing the default texts, so an import looked as if it had done nothing.
+* Bringing the settings over now ends with a confirmation, and the categories are listed by name in your language.
+* Fix: bringing the settings over from Complianz no longer copies an empty policy link ("#") when Complianz has no cookie policy page. The banner then showed a "Read more" link that led nowhere.
+* Fix: on phones the "Bring over the texts" button wraps instead of sticking out of its box.
+* Fix: no database error in the log when Complianz was activated a moment ago and has not created its tables yet.
 
 = 0.7.6 =
 * Fix: the policy link in the banner text stays readable on a dark banner. It uses the button colour, which can be too dark there; now it takes a lighter shade of the same colour when the contrast is below 4.5:1 (WCAG AA).

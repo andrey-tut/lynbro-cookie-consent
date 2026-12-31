@@ -72,6 +72,14 @@
       "wporg": false
     },
     {
+      "slug": "lynbro-calendar-booking",
+      "name": "Calendar Booking",
+      "icon": "🗓️",
+      "tagline": "Visitors pick a free time in your real calendar: Google, Apple iCloud, CalDAV or any calendar address, on a page or inside a form.",
+      "menu_position": 24,
+      "wporg": false
+    },
+    {
       "slug": "lynbro-gift-cards",
       "name": "Gift Cards",
       "icon": "🎁",

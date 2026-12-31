@@ -794,7 +794,7 @@ function lynbro_cookie_consent_render_banner() {
 
 	ob_start();
 	?>
-	<div id="lynbro-cc-root" class="<?php echo esc_attr( $wrapper_class ); ?>"<?php echo $box_from ? ' data-lynbro-cc-box-from="' . esc_attr( (string) $box_from ) . '"' : ''; ?> hidden>
+	<div id="lynbro-cc-root" class="<?php echo esc_attr( $wrapper_class ); ?>"<?php echo ' data-lynbro-cc-rev="' . esc_attr( lynbro_cookie_consent_settings_rev() ) . '"'; ?><?php echo $box_from ? ' data-lynbro-cc-box-from="' . esc_attr( (string) $box_from ) . '"' : ''; ?> hidden>
 		<div class="lynbro-cc__dialog" role="dialog" tabindex="-1" aria-modal="<?php echo $is_modal ? 'true' : 'false'; ?>"
 			aria-labelledby="lynbro-cc-title" aria-describedby="lynbro-cc-desc">
 

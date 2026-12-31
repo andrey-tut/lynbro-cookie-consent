@@ -2804,24 +2804,44 @@ msgstr ""
 "які запам’ятовують ваш вибір щодо файлів cookie та мову й встановлюються "
 "після того, як ви зробите вибір."
 
+msgid "Visitors still see the old banner."
+msgstr "Відвідувачі й далі бачать старий банер."
+
+msgid ""
+"A cache keeps an older copy of your home page. While you are signed in you "
+"get fresh pages, so you do not notice it."
+msgstr ""
+"Кеш зберігає стару копію домашньої сторінки. Коли ви ввійшли в систему, "
+"сторінки оновлюються, тому ви цього не помічаєте."
+
+msgid ""
+"Clear the cache in your cache plugin, your hosting panel or your CDN (for "
+"example Cloudflare), then reload this page."
+msgstr ""
+"Очистьте кеш у плагіні кешування, панелі керування хостингом або CDN "
+"(наприклад, Cloudflare), а потім перезавантажте цю сторінку."
+
+msgid "Clear the page cache (%s)"
+msgstr "Очистити кеш сторінок (%s)"
+
 #~ msgid "Plugin default or the site's own"
-#~ msgstr "Стандартне налаштування плагіна або власне налаштування сайту"
+#~ msgstr "За замовчуванням у плагіні або власний варіант сайту"
 
 #~ msgid "Plugin default or your own"
-#~ msgstr "Стандартне налаштування плагіна або власне налаштування"
+#~ msgstr "За замовчуванням у плагіні або власний варіант"
 
 #~ msgid ""
 #~ "Automatically show the banner in the visitor’s browser language when it is "
 #~ "one of the offered languages."
 #~ msgstr ""
 #~ "Автоматично показувати банер мовою браузера відвідувача, якщо ця мова є "
-#~ "серед доступних."
+#~ "серед запропонованих."
 
 #~ msgid "Additional CSS"
 #~ msgstr "Додатковий CSS"
 
 #~ msgid "Button icon"
-#~ msgstr "Значок кнопки"
+#~ msgstr "Іконка кнопки"
 
 #~ msgid "Custom CSS"
 #~ msgstr "Власний CSS"

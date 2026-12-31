@@ -2756,6 +2756,26 @@ msgstr ""
 "Which cookies %s uses and why: only necessary ones that remember your cookie"
 " choice and language, set when you choose."
 
+msgid "Visitors still see the old banner."
+msgstr "Visitors still see the old banner."
+
+msgid ""
+"A cache keeps an older copy of your home page. While you are signed in you "
+"get fresh pages, so you do not notice it."
+msgstr ""
+"A cache keeps an older copy of your home page. While you are signed in you "
+"get fresh pages, so you do not notice it."
+
+msgid ""
+"Clear the cache in your cache plugin, your hosting panel or your CDN (for "
+"example Cloudflare), then reload this page."
+msgstr ""
+"Clear the cache in your cache plugin, your hosting panel or your CDN (for "
+"example Cloudflare), then reload this page."
+
+msgid "Clear the page cache (%s)"
+msgstr "Clear the page cache (%s)"
+
 #~ msgid "Additional CSS"
 #~ msgstr "Additional CSS"
 

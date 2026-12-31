@@ -2797,6 +2797,27 @@ msgstr ""
 "zapamätajú vašu voľbu týkajúcu sa súborov cookie a jazyk a nastavia sa pri "
 "vašom výbere."
 
+msgid "Visitors still see the old banner."
+msgstr "Návštevníci stále vidia starý banner."
+
+msgid ""
+"A cache keeps an older copy of your home page. While you are signed in you "
+"get fresh pages, so you do not notice it."
+msgstr ""
+"Vyrovnávacia pamäť uchováva staršiu kópiu vašej domovskej stránky. Keď ste "
+"prihlásení, zobrazujú sa vám aktuálne stránky, takže si to nevšimnete."
+
+msgid ""
+"Clear the cache in your cache plugin, your hosting panel or your CDN (for "
+"example Cloudflare), then reload this page."
+msgstr ""
+"Vymažte vyrovnávaciu pamäť v plugine na ukladanie do vyrovnávacej pamäte, v "
+"ovládacom paneli hostingu alebo v CDN (napríklad Cloudflare) a potom znova "
+"načítajte túto stránku."
+
+msgid "Clear the page cache (%s)"
+msgstr "Vymazať vyrovnávaciu pamäť stránok (%s)"
+
 #~ msgid "Additional CSS"
 #~ msgstr "Dodatočné CSS"
 
@@ -2804,8 +2825,8 @@ msgstr ""
 #~ "Automatically show the banner in the visitor’s browser language when it is "
 #~ "one of the offered languages."
 #~ msgstr ""
-#~ "Automaticky zobraziť banner v jazyku prehliadača návštevníka, ak je tento "
-#~ "jazyk medzi ponúkanými."
+#~ "Automaticky zobrazovať banner v jazyku prehliadača návštevníka, ak patrí "
+#~ "medzi ponúkané jazyky."
 
 #~ msgid "Button icon"
 #~ msgstr "Ikona tlačidla"

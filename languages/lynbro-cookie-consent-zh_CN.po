@@ -2495,13 +2495,29 @@ msgid ""
 " choice and language, set when you choose."
 msgstr "%s 使用了哪些 Cookie 及其用途：仅使用在您选择时设置、用于记住您的 Cookie 选择和语言的必要 Cookie。"
 
+msgid "Visitors still see the old banner."
+msgstr "访客仍然看到旧横幅。"
+
+msgid ""
+"A cache keeps an older copy of your home page. While you are signed in you "
+"get fresh pages, so you do not notice it."
+msgstr "缓存会保留您首页的旧版本。登录后，您看到的是最新页面，因此不会察觉到这一点。"
+
+msgid ""
+"Clear the cache in your cache plugin, your hosting panel or your CDN (for "
+"example Cloudflare), then reload this page."
+msgstr "请清除缓存插件、主机控制面板或 CDN（例如 Cloudflare）中的缓存，然后重新加载此页面。"
+
+msgid "Clear the page cache (%s)"
+msgstr "清除页面缓存（%s）"
+
 #~ msgid "Additional CSS"
 #~ msgstr "附加 CSS"
 
 #~ msgid ""
 #~ "Automatically show the banner in the visitor’s browser language when it is "
 #~ "one of the offered languages."
-#~ msgstr "如果访客浏览器的语言属于提供的语言之一，则自动以该语言显示横幅。"
+#~ msgstr "如果访客浏览器使用的语言是提供的语言之一，则自动以该语言显示横幅。"
 
 #~ msgid "Button icon"
 #~ msgstr "按钮图标"
@@ -2512,4 +2528,4 @@ msgstr "%s 使用了哪些 Cookie 及其用途：仅使用在您选择时设置�
 #~ msgid ""
 #~ "Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
 #~ "selectors."
-#~ msgstr "附加到横幅样式表的可选 CSS。请使用 .lynbro-cc 选择器。"
+#~ msgstr "可选 CSS，将附加到横幅样式表中。请使用 .lynbro-cc 选择器。"

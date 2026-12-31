@@ -2567,6 +2567,22 @@ msgid ""
 " choice and language, set when you choose."
 msgstr "%s에서 사용하는 쿠키와 그 목적을 안내합니다. 쿠키 선택과 언어를 기억하는 필수 쿠키만 선택 시 설정됩니다."
 
+msgid "Visitors still see the old banner."
+msgstr "방문자에게 이전 배너가 계속 표시됩니다."
+
+msgid ""
+"A cache keeps an older copy of your home page. While you are signed in you "
+"get fresh pages, so you do not notice it."
+msgstr "캐시에 홈페이지의 이전 버전이 저장되어 있습니다. 로그인한 상태에서는 최신 페이지가 표시되므로 이 문제를 알아채지 못합니다."
+
+msgid ""
+"Clear the cache in your cache plugin, your hosting panel or your CDN (for "
+"example Cloudflare), then reload this page."
+msgstr "캐시 플러그인, 호스팅 제어판 또는 CDN(예: Cloudflare)에서 캐시를 비운 다음 이 페이지를 새로고침하세요."
+
+msgid "Clear the page cache (%s)"
+msgstr "페이지 캐시 비우기 (%s)"
+
 #~ msgid "Additional CSS"
 #~ msgstr "추가 CSS"
 
@@ -2579,7 +2595,7 @@ msgstr "%s에서 사용하는 쿠키와 그 목적을 안내합니다. 쿠키 �
 #~ msgstr "버튼 아이콘"
 
 #~ msgid "Custom CSS"
-#~ msgstr "사용자 지정 CSS"
+#~ msgstr "사용자 정의 CSS"
 
 #~ msgid ""
 #~ "Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "

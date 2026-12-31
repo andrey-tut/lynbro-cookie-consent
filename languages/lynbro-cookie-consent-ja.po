@@ -2544,21 +2544,39 @@ msgid ""
 msgstr ""
 "%sが使用するCookieとその目的について説明します。設定されるのは、選択時にCookieの選択内容と言語を記憶するための必須Cookieのみです。"
 
+msgid "Visitors still see the old banner."
+msgstr "訪問者には古いバナーが表示されます。"
+
+msgid ""
+"A cache keeps an older copy of your home page. While you are signed in you "
+"get fresh pages, so you do not notice it."
+msgstr "キャッシュにホームページの古いコピーが保存されています。ログイン中は最新のページが表示されるため、気づかないことがあります。"
+
+msgid ""
+"Clear the cache in your cache plugin, your hosting panel or your CDN (for "
+"example Cloudflare), then reload this page."
+msgstr ""
+"キャッシュプラグイン、ホスティングの管理画面、または CDN（Cloudflare "
+"など）でキャッシュを削除してから、このページを再読み込みしてください。"
+
+msgid "Clear the page cache (%s)"
+msgstr "ページキャッシュを削除（%s）"
+
 #~ msgid "Additional CSS"
-#~ msgstr "追加CSS"
+#~ msgstr "追加 CSS"
 
 #~ msgid ""
 #~ "Automatically show the banner in the visitor’s browser language when it is "
 #~ "one of the offered languages."
-#~ msgstr "訪問者のブラウザー言語が提供言語のいずれかである場合、その言語でバナーを自動表示します。"
+#~ msgstr "対応言語の中に訪問者のブラウザー言語がある場合、その言語でバナーを自動的に表示します。"
 
 #~ msgid "Button icon"
 #~ msgstr "ボタンアイコン"
 
 #~ msgid "Custom CSS"
-#~ msgstr "カスタムCSS"
+#~ msgstr "カスタム CSS"
 
 #~ msgid ""
 #~ "Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
 #~ "selectors."
-#~ msgstr "バナーのスタイルシートに追加する任意のCSSです。.lynbro-ccセレクターを指定してください。"
+#~ msgstr "バナーのスタイルシートに追加する任意の CSS です。.lynbro-cc セレクターを対象にしてください。"

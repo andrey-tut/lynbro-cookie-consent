@@ -2801,6 +2801,26 @@ msgstr ""
 "Quais cookies %s usa e por quê: apenas os necessários para lembrar sua "
 "escolha de cookies e idioma, definidos quando você escolhe."
 
+msgid "Visitors still see the old banner."
+msgstr "Os visitantes ainda veem o banner antigo."
+
+msgid ""
+"A cache keeps an older copy of your home page. While you are signed in you "
+"get fresh pages, so you do not notice it."
+msgstr ""
+"Um cache mantém uma cópia antiga da página inicial. Quando você está "
+"conectado, recebe páginas atualizadas e não percebe isso."
+
+msgid ""
+"Clear the cache in your cache plugin, your hosting panel or your CDN (for "
+"example Cloudflare), then reload this page."
+msgstr ""
+"Limpe o cache no seu plugin de cache, no painel da hospedagem ou na CDN (por"
+" exemplo, Cloudflare), então recarregue esta página."
+
+msgid "Clear the page cache (%s)"
+msgstr "Limpar o cache da página (%s)"
+
 #~ msgid "Additional CSS"
 #~ msgstr "CSS adicional"
 
@@ -2808,8 +2828,8 @@ msgstr ""
 #~ "Automatically show the banner in the visitor’s browser language when it is "
 #~ "one of the offered languages."
 #~ msgstr ""
-#~ "Exiba automaticamente o banner no idioma do navegador do visitante, se esse "
-#~ "idioma estiver entre os oferecidos."
+#~ "Mostrar automaticamente o banner no idioma do navegador do visitante, se "
+#~ "esse idioma estiver entre os oferecidos."
 
 #~ msgid "Button icon"
 #~ msgstr "Ícone do botão"

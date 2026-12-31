@@ -2799,6 +2799,26 @@ msgstr ""
 "Katere piškotke uporablja %s in zakaj: samo nujne, ki si zapomnijo vašo "
 "izbiro piškotkov in jezik ter se nastavijo, ko izberete."
 
+msgid "Visitors still see the old banner."
+msgstr "Obiskovalci še vedno vidijo staro pasico."
+
+msgid ""
+"A cache keeps an older copy of your home page. While you are signed in you "
+"get fresh pages, so you do not notice it."
+msgstr ""
+"Predpomnilnik hrani starejšo kopijo vaše domače strani. Ko ste prijavljeni, "
+"se vam prikazujejo sveže strani, zato tega ne opazite."
+
+msgid ""
+"Clear the cache in your cache plugin, your hosting panel or your CDN (for "
+"example Cloudflare), then reload this page."
+msgstr ""
+"Počistite predpomnilnik v vtičniku za predpomnjenje, plošči gostovanja ali "
+"CDN-ju (na primer Cloudflare), nato znova naložite to stran."
+
+msgid "Clear the page cache (%s)"
+msgstr "Počistite predpomnilnik strani (%s)"
+
 #~ msgid "Additional CSS"
 #~ msgstr "Dodatni CSS"
 
@@ -2806,7 +2826,7 @@ msgstr ""
 #~ "Automatically show the banner in the visitor’s browser language when it is "
 #~ "one of the offered languages."
 #~ msgstr ""
-#~ "Pasico samodejno prikaži v jeziku obiskovalčevega brskalnika, če je ta med "
+#~ "Pasico samodejno prikažite v jeziku brskalnika obiskovalca, če je ta med "
 #~ "ponujenimi jeziki."
 
 #~ msgid "Button icon"

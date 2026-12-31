@@ -2830,6 +2830,26 @@ msgstr ""
 "cookie, которые запоминают ваш выбор и язык и устанавливаются после того, "
 "как вы сделаете выбор."
 
+msgid "Visitors still see the old banner."
+msgstr "Посетители по-прежнему видят старый баннер."
+
+msgid ""
+"A cache keeps an older copy of your home page. While you are signed in you "
+"get fresh pages, so you do not notice it."
+msgstr ""
+"Кэш хранит старую копию главной страницы. После входа в систему вы видите "
+"актуальные страницы и не замечаете этого."
+
+msgid ""
+"Clear the cache in your cache plugin, your hosting panel or your CDN (for "
+"example Cloudflare), then reload this page."
+msgstr ""
+"Очистите кэш в плагине кэширования, панели управления хостингом или CDN "
+"(например, Cloudflare), а затем перезагрузите эту страницу."
+
+msgid "Clear the page cache (%s)"
+msgstr "Очистить кэш страниц (%s)"
+
 #~ msgid "Additional CSS"
 #~ msgstr "Дополнительный CSS"
 
@@ -2838,7 +2858,7 @@ msgstr ""
 #~ "one of the offered languages."
 #~ msgstr ""
 #~ "Автоматически показывать баннер на языке браузера посетителя, если этот язык"
-#~ " входит в число предлагаемых."
+#~ " доступен."
 
 #~ msgid "Button icon"
 #~ msgstr "Значок кнопки"

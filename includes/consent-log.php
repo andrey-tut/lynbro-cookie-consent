@@ -226,7 +226,9 @@ function lynbro_cookie_consent_log_rest_verdict( $request ) {
 function lynbro_cookie_consent_log_rate_ok() {
 	$ip   = isset( $_SERVER['REMOTE_ADDR'] ) ? sanitize_text_field( wp_unslash( $_SERVER['REMOTE_ADDR'] ) ) : '';
 	$salt = function_exists( 'lynbro_cookie_consent_log_salt' ) ? lynbro_cookie_consent_log_salt() : wp_salt();
-	$key  = 'lynbro_cc_lr_' . substr( hash( 'sha256', $salt . '|' . $ip ), 0, 32 );
+	// One counter per clock window: a counter that restarts its window on every hit refuses a steady visitor who never passes the limit.
+	$slot = (int) floor( time() / MINUTE_IN_SECONDS );
+	$key  = 'lynbro_cc_lr_' . substr( hash( 'sha256', $salt . '|' . $ip . '|' . $slot ), 0, 32 );
 
 	$count = (int) get_transient( $key );
 	if ( $count >= 30 ) {

@@ -18,6 +18,39 @@
 	var DEVICE_STORE = 'lynbroCcPreviewDevice';
 	var DEVICE_WIDTHS = { desktop: '100%', tablet: '768px', mobile: '375px' };
 
+	/* ---------- Page cache: does a visitor get the saved banner? ---------- */
+
+	/**
+	 * Load the home page the way a signed-out visitor gets it (no cookies) and
+	 * compare the settings fingerprint on its banner with the saved one. A page
+	 * without a banner, or one the browser may not read, says nothing.
+	 */
+	function checkStaleHome( again ) {
+		var box = document.getElementById( 'lynbro-cc-stale' );
+		if ( ! box || ! window.fetch ) {
+			return;
+		}
+		window.fetch( box.getAttribute( 'data-url' ), {
+			credentials: 'omit',
+			headers: { Accept: 'text/html' } // Some caches answer only a request that asks for a page.
+		} ).then( function ( res ) {
+			return res.ok ? res.text() : '';
+		} ).then( function ( html ) {
+			var tag = html.match( /<div[^>]*\bid=["']?lynbro-cc-root\b[^>]*>/ );
+			if ( ! tag || -1 !== tag[ 0 ].indexOf( box.getAttribute( 'data-rev' ) ) ) {
+				return;
+			}
+			// Just saved: W3 Total Cache may hand out the old page for another 30 seconds.
+			if ( ! again && -1 !== window.location.search.indexOf( 'settings-updated' ) ) {
+				window.setTimeout( function () {
+					checkStaleHome( true );
+				}, 35000 );
+				return;
+			}
+			box.hidden = false;
+		} ).catch( function () {} );
+	}
+
 	/* ---------- Contrast helpers (WCAG 2.1 relative luminance) ---------- */
 
 	function hexToRgb( hex ) {
@@ -440,5 +473,6 @@
 		initDevice();
 		initPresets();
 		updatePreview();
+		checkStaleHome();
 	} );
 } )( jQuery );

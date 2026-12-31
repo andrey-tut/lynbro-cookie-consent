@@ -412,7 +412,6 @@ class Lynbro_Cookie_Consent_CLI {
 				'post_status' => 'draft',
 			)
 		);
-		do_action( 'lynbro_purge_page_cache', 'lynbro-cookie-consent' );
 		WP_CLI::success( 'Done. declaration_aliases = ' . implode( ', ', $aliases ) );
 	}
 }

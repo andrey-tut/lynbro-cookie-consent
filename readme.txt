@@ -4,7 +4,7 @@ Tags: cookie consent, cookie banner, cookie notice, gdpr, consent mode
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.7.7
+Stable tag: 0.7.9
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -248,6 +248,16 @@ page caches and CDNs, so a cached copy can never reach a European visitor; opt-i
 pages stay cacheable. As a second safeguard the banner always uses opt-in for a
 visitor whose time zone is in Europe.
 
+= Visitors still see the old banner after I changed it. Why? =
+A cache keeps an older copy of the page, and you do not notice it because WordPress
+gives fresh pages to people who are signed in. When you save the settings, the plugin
+clears the page cache of WP Rocket, LiteSpeed Cache, W3 Total Cache, WP Super Cache,
+WP Fastest Cache, WP-Optimize, Cache Enabler, Speed Optimizer (SiteGround), Breeze,
+Hummingbird, Nginx Helper, Lynbro Cache and the Cloudflare plugin. If your hosting or
+a CDN has a cache of its own, the settings screen checks your home page as a visitor
+gets it and tells you when it is still the old one: clear that cache in the hosting
+panel or the CDN.
+
 = Does consent carry over between sites of a multisite network? =
 Sites on their own domain or sub-domain each have their own choice. Sites in
 sub-folders of one domain (example.com/news/) get their own consent cookie,
@@ -333,6 +343,13 @@ screen makes.
   [Privacy Policy](https://wordpress.org/about/privacy/)
 
 == Changelog ==
+
+= 0.7.9 =
+* Fix: after you save the settings, visitors see the changed banner right away on sites with a page cache. Before, signed-out visitors kept getting the old position, colours and texts until the cached pages expired, while you saw the new ones. The plugin now clears WP Rocket, LiteSpeed Cache, W3 Total Cache, WP Super Cache, WP Fastest Cache, WP-Optimize, Cache Enabler, Speed Optimizer (SiteGround), Breeze, Hummingbird, Nginx Helper, Lynbro Cache and the Cloudflare plugin when the banner changes, and once after this update.
+* New: the settings screen checks the home page as a visitor gets it and tells you when a hosting cache or a CDN still shows the old banner.
+
+= 0.7.8 =
+* Fix: the consent log and the statistics no longer lose records on busy sites where many visitors share one address (an office, a mobile network, a proxy). The limit of 30 a minute was counted over a much longer time than a minute.
 
 = 0.7.7 =
 * Fix: the live preview in the settings shows the texts of the site's own language (from the Languages tab, or brought over from CookieYes or Complianz), as visitors see them. Before, it kept showing the default texts, so an import looked as if it had done nothing.
@@ -617,6 +634,9 @@ screen makes.
   Mode v2, geo-aware consent modes, shortcode, accessibility, English + Danish.
 
 == Upgrade Notice ==
+
+= 0.7.9 =
+Visitors see a changed banner right away on sites with a page cache. The page cache is cleared once after this update.
 
 = 0.6.3 =
 Short texts that name only what the site uses become the default and also cover sites with statistics or ad tags.

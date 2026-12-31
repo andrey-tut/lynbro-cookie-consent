@@ -22,6 +22,7 @@ delete_option( 'lynbro_cookie_consent_benchmark' );
 delete_option( 'lynbro_cookie_consent_telemetry_last' );
 delete_option( 'lynbro_cookie_consent_activated_at' );
 delete_option( 'lynbro_cookie_consent_i18n_pending' );
+delete_option( 'lynbro_cookie_consent_cache_healed' );
 delete_transient( 'lynbro_cookie_consent_i18n_done' );
 
 // Per-user "review notice dismissed" meta.

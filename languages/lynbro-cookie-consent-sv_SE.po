@@ -33,7 +33,7 @@ msgid ""
 "Free, multilingual, fully configurable cookie consent banner — GDPR/ePrivacy"
 " and Google Consent Mode v2 ready, with no pageview limits."
 msgstr ""
-"Gratis, flerspråkig och helt anpassningsbar cookie-banner — GDPR/ePrivacy "
+"Gratis, flerspråkig och helt anpassningsbar cookie-banner – GDPR/ePrivacy "
 "och Google Consent Mode v2 redo, utan sidvisningsbegränsningar."
 
 #. Author of the plugin
@@ -59,7 +59,7 @@ msgid ""
 msgstr ""
 "Lynbro Cookie Consent är en gratis cookie-banner med integritet i fokus, "
 "utvecklad av Lynbro. Vårt mål är en snygg, genuint flerspråkig och "
-"GDPR/ePrivacy-anpassad banner med en likvärdig Avvisa-knapp — och utan "
+"GDPR/ePrivacy-anpassad banner med en likvärdig Avvisa-knapp – och utan "
 "gränser för sidvisningar, utan betalvägg för det viktigaste och utan "
 "spårning på front-end."
 
@@ -96,7 +96,7 @@ msgid ""
 "Updates are delivered automatically through WordPress.org — there is no "
 "custom updater and the free version never phones home."
 msgstr ""
-"Uppdateringar levereras automatiskt via WordPress.org — det finns ingen egen"
+"Uppdateringar levereras automatiskt via WordPress.org – det finns ingen egen"
 " uppdaterare och gratisversionen skickar aldrig hem data."
 
 #: admin/about-tab.php:62
@@ -485,7 +485,7 @@ msgstr "Inställt för den här webbplatsen"
 
 #: admin/network-page.php:222
 msgid "Cookie Consent — network"
-msgstr "Cookie Consent — nätverk"
+msgstr "Cookie Consent – nätverk"
 
 #. translators: %d: number of sites
 #: admin/network-page.php:225
@@ -627,7 +627,7 @@ msgstr "Låg kontrast (%s:1). Sikta på minst 4,5:1 för att uppfylla WCAG AA."
 #: admin/settings.php:110
 #, php-format
 msgid "Good contrast (%s:1) — meets WCAG AA."
-msgstr "Bra kontrast (%s:1) — uppfyller WCAG AA."
+msgstr "Bra kontrast (%s:1) – uppfyller WCAG AA."
 
 #: admin/settings.php:111
 msgid "Banner text on background"
@@ -649,7 +649,7 @@ msgstr "Färgerna uppfyller WCAG AA-kraven för tillgänglighet"
 #: admin/settings.php:116
 #, php-format
 msgid "Some colours have low contrast (%s) — see details."
-msgstr "Vissa färger har låg kontrast (%s) — se detaljer."
+msgstr "Vissa färger har låg kontrast (%s) – se detaljer."
 
 #: admin/settings.php:117
 msgid "Details"
@@ -783,7 +783,7 @@ msgstr ""
 
 #: admin/settings.php:350
 msgid "Opt-in everywhere (GDPR — safest)"
-msgstr "Kräv samtycke överallt (GDPR — säkrast)"
+msgstr "Kräv samtycke överallt (GDPR – säkrast)"
 
 #: admin/settings.php:351
 msgid "Opt-out everywhere (CCPA style)"
@@ -861,7 +861,7 @@ msgid ""
 "data is stored. Shown in the Statistics tab."
 msgstr ""
 "Samla in anonym statistik (hur många besökare som accepterar, avvisar eller "
-"öppnar inställningar). Fullt aggregerat och utan cookies — ingen IP-adress "
+"öppnar inställningar). Fullt aggregerat och utan cookies – ingen IP-adress "
 "eller några personuppgifter lagras. Visas på fliken Statistik."
 
 #: admin/settings.php:425
@@ -875,7 +875,7 @@ msgid ""
 "numbers and your site domain (never visitor IPs) to the Lynbro portal, once "
 "a week."
 msgstr ""
-"Dela anonym statistik för att hjälpa till att förbättra tillägget — och se "
+"Dela anonym statistik för att hjälpa till att förbättra tillägget – och se "
 "hur din acceptansgrad ligger i förhållande till genomsnittet. Avstängt som "
 "standard. Skickar endast aggregerade siffror och din webbplatsdomän (aldrig "
 "besökarens IP-adresser) till Lynbro-portalen, en gång i veckan."
@@ -890,7 +890,7 @@ msgid ""
 "and updates the live preview — review it, then Save Changes to keep it."
 msgstr ""
 "Startpunkter med ett klick. När du använder en förinställning fylls "
-"designfälten nedan i och förhandsgranskningen uppdateras i realtid — granska"
+"designfälten nedan i och förhandsgranskningen uppdateras i realtid – granska"
 " den och klicka sedan på Spara ändringar för att behålla den."
 
 #: admin/settings.php:462
@@ -1066,7 +1066,7 @@ msgid ""
 " a way to reopen their cookie settings (unless you add the "
 "[lynbro_cookie_settings] shortcode somewhere)."
 msgstr ""
-"Om du avmarkerar detta döljs den flytande knappen helt — besökare kommer "
+"Om du avmarkerar detta döljs den flytande knappen helt – besökare kommer "
 "inte att se något sätt att öppna sina cookieinställningar igen (om du inte "
 "lägger till kortkoden [lynbro_cookie_settings] någonstans)."
 
@@ -1401,7 +1401,7 @@ msgid ""
 "address is stored — only a salted, anonymised hash for de-duplication."
 msgstr ""
 "Lagra ett integritetsvänligt bevis på samtycke i din egen databas. Ingen rå "
-"IP-adress lagras — endast ett saltat, anonymiserat hashvärde för att undvika"
+"IP-adress lagras – endast ett saltat, anonymiserat hashvärde för att undvika"
 " dubbletter."
 
 #: admin/settings.php:956
@@ -1459,7 +1459,7 @@ msgid ""
 "It works out of the box with GDPR-ready defaults — an equal Reject button "
 "and non-essential cookies blocked until consent."
 msgstr ""
-"Det fungerar direkt med GDPR-anpassade standardinställningar — en likvärdig "
+"Det fungerar direkt med GDPR-anpassade standardinställningar – en likvärdig "
 "Avvisa-knapp och icke-nödvändiga cookies blockerade tills samtycke ges."
 
 #: admin/settings.php:1063
@@ -1580,7 +1580,7 @@ msgid ""
 "require consent."
 msgstr ""
 "Privat, cookiefri statistik lagras endast i din egen databas. Den är helt "
-"aggregerad — ingen IP-adress, ingen besökaridentifierare och inga "
+"aggregerad – ingen IP-adress, ingen besökaridentifierare och inga "
 "personuppgifter registreras någonsin. Därför kräver denna statistik i sig "
 "inget samtycke."
 
@@ -1821,7 +1821,7 @@ msgid ""
 "will be added automatically — you can keep working."
 msgstr ""
 "Förbereder ditt språk… Det kan ta ungefär en minut första gången. Det läggs "
-"till automatiskt — du kan fortsätta arbeta."
+"till automatiskt – du kan fortsätta arbeta."
 
 #: includes/i18n-ondemand.php:372
 msgid ""
@@ -1905,13 +1905,13 @@ msgstr "\"Alltid på\"-märke på nödvändiga cookies"
 #: includes/languages.php:328
 #, php-format
 msgid "Category “%s” — name"
-msgstr "Kategori “%s” — namn"
+msgstr "Kategori “%s” – namn"
 
 #. translators: %s: consent category slug.
 #: includes/languages.php:333
 #, php-format
 msgid "Category “%s” — description"
-msgstr "Kategori “%s” — beskrivning"
+msgstr "Kategori “%s” – beskrivning"
 
 #: includes/languages.php:585
 msgid "Language settings saved."
@@ -1932,7 +1932,7 @@ msgid ""
 "all on your own server."
 msgstr ""
 "Konvertera till WebP och AVIF, anpassa för stora bilder och ladda in dem vid"
-" behov — allt på din egen server."
+" behov – allt på din egen server."
 
 #: includes/lynbro-core/lynbro-core.php:471
 msgid "AI Studio"
@@ -1943,7 +1943,7 @@ msgid ""
 "Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
 " credits in between."
 msgstr ""
-"Skriv och illustrera inlägg med AI via din egen OpenAI-nyckel — till "
+"Skriv och illustrera inlägg med AI via din egen OpenAI-nyckel – till "
 "självkostnadspris, utan mellanhänder."
 
 #: includes/lynbro-core/lynbro-core.php:475
@@ -1967,7 +1967,7 @@ msgid ""
 "GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
 "waits for consent."
 msgstr ""
-"GA4, Tag Manager, Google Ads, Meta Pixel och fler utan kod — varje tagg "
+"GA4, Tag Manager, Google Ads, Meta Pixel och fler utan kod – varje tagg "
 "väntar på samtycke."
 
 #: includes/lynbro-core/lynbro-core.php:483
@@ -2028,7 +2028,7 @@ msgid ""
 "OpenAI key — nothing metered, nothing sold by the word."
 msgstr ""
 "Kör din webbplats på flera språk, med maskinöversättning via din egen "
-"OpenAI-nyckel — inget mätas, inget säljs per ord."
+"OpenAI-nyckel – inget mätas, inget säljs per ord."
 
 #: includes/lynbro-core/lynbro-core.php:503
 msgid "Contact Buttons"
@@ -2064,7 +2064,7 @@ msgid ""
 "block says why — and a held message is never lost."
 msgstr ""
 "Spamkontroller som körs på din egen server. Inget konto, ingen "
-"prenumeration, varje blockering förklaras — och inget meddelande försvinner."
+"prenumeration, varje blockering förklaras – och inget meddelande försvinner."
 
 #: includes/lynbro-core/lynbro-core.php:515
 msgid "Login Guard"
@@ -2076,7 +2076,7 @@ msgid ""
 " three ways back in."
 msgstr ""
 "Flytta wp-login.php, begränsa misslyckade inloggningar och lägg till "
-"appbaserad tvåfaktorsautentisering — med tre sätt att återställa åtkomst."
+"appbaserad tvåfaktorsautentisering – med tre sätt att återställa åtkomst."
 
 #: includes/lynbro-core/lynbro-core.php:520
 msgid ""
@@ -2095,7 +2095,7 @@ msgid ""
 "Who did what, when and from where — written down on your own server, "
 "searchable, exportable, and deleted on your schedule."
 msgstr ""
-"Vem gjorde vad, när och varifrån — loggat på din egen server, sökbart, "
+"Vem gjorde vad, när och varifrån – loggat på din egen server, sökbart, "
 "exportbart och raderas enligt ditt schema."
 
 #: includes/lynbro-core/lynbro-core.php:527
@@ -2108,7 +2108,7 @@ msgid ""
 " schedule — with a dry run before every deletion."
 msgstr ""
 "Hitta var personuppgifter faktiskt finns i din databas, och radera dem "
-"enligt schema — med testkörning före varje radering."
+"enligt schema – med testkörning före varje radering."
 
 #: includes/lynbro-core/lynbro-core.php:532
 msgid ""
@@ -2151,7 +2151,7 @@ msgid ""
 "WordPress email through your own SMTP server — with an email log, resend, a "
 "backup connection and failure alerts."
 msgstr ""
-"WordPress-e-post via din egen SMTP-server — med e-postlogg, återutsändning, "
+"WordPress-e-post via din egen SMTP-server – med e-postlogg, återutsändning, "
 "reservanslutning och felvarningar."
 
 #: includes/lynbro-core/lynbro-core.php:547
@@ -2275,7 +2275,7 @@ msgid ""
 "Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
 " credits, your data stays on your site."
 msgstr ""
-"Generösa, integritetsfokuserade WordPress-tillägg — utvecklade i Danmark. "
+"Generösa, integritetsfokuserade WordPress-tillägg – utvecklade i Danmark. "
 "Gratis kärna, inga krediter, dina data stannar på din webbplats."
 
 #: includes/lynbro-core/lynbro-core.php:799
@@ -2336,7 +2336,7 @@ msgid ""
 "own site. Made in Denmark."
 msgstr ""
 "Lynbro utvecklar genuint gratis, integritetsfokuserade WordPress-tillägg med"
-" generös gratis kärna — inga krediter, inga betalväggar på det viktigaste, "
+" generös gratis kärna – inga krediter, inga betalväggar på det viktigaste, "
 "dina data på din egen webbplats. Skapat i Danmark."
 
 #: includes/lynbro-core/lynbro-core.php:857
@@ -2348,7 +2348,7 @@ msgid ""
 "Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
 "nothing is sent from your site."
 msgstr ""
-"Feedback öppnar vår offentliga roadmap på plugins.lynbro.dk i en ny flik — "
+"Feedback öppnar vår offentliga roadmap på plugins.lynbro.dk i en ny flik – "
 "inget skickas från din webbplats."
 
 #. translators: 1: version number, 2: plugin folder name, 3: number of
@@ -2375,7 +2375,7 @@ msgid ""
 "critical ones included."
 msgstr ""
 "Du har använt det i ett par veckor nu. Om det fungerar för dig hjälper en "
-"kort recension på WordPress.org andra webbplatsägare att hitta det — ärliga,"
+"kort recension på WordPress.org andra webbplatsägare att hitta det – ärliga,"
 " även kritiska, uppskattas."
 
 #: includes/lynbro-core/lynbro-core.php:1356
@@ -2384,8 +2384,8 @@ msgid ""
 "something is missing — tell us on our public roadmap. That is how we decide "
 "what to build next."
 msgstr ""
-"Du har använt det i ett par veckor nu. Om det fungerar för dig — eller om "
-"något saknas — berätta för oss på vår offentliga roadmap. Det är så vi "
+"Du har använt det i ett par veckor nu. Om det fungerar för dig – eller om "
+"något saknas – berätta för oss på vår offentliga roadmap. Det är så vi "
 "bestämmer vad vi bygger härnäst."
 
 #: includes/lynbro-core/lynbro-core.php:1361 includes/onboarding.php:114
@@ -2472,7 +2472,7 @@ msgid ""
 "Picked from what this site already uses — read on this site, nothing is sent"
 " anywhere."
 msgstr ""
-"Valda utifrån vad denna webbplats redan använder — läses på denna webbplats,"
+"Valda utifrån vad denna webbplats redan använder – läses på denna webbplats,"
 " inget skickas någonstans."
 
 #: includes/lynbro-core/lynbro-core.php:1643
@@ -2481,7 +2481,7 @@ msgid ""
 "defaults. 100% local — nothing leaves your site."
 msgstr ""
 "Exportera inställningarna för detta plugin som en JSON-säkerhetskopia eller "
-"återställ till standardvärden. 100 % lokalt — inget lämnar din webbplats."
+"återställ till standardvärden. 100 % lokalt – inget lämnar din webbplats."
 
 #: includes/lynbro-core/lynbro-core.php:1651
 msgid "Reset all settings to defaults?"
@@ -2501,7 +2501,7 @@ msgid ""
 "owners find it. No pressure — only if you have a minute."
 msgstr ""
 "Gillar du Lynbro Cookie Consent? En kort, ärlig recension hjälper andra "
-"webbplatsägare att hitta tillägget. Ingen press — bara om du har en minut "
+"webbplatsägare att hitta tillägget. Ingen press – bara om du har en minut "
 "över."
 
 #: includes/onboarding.php:117
@@ -2732,7 +2732,7 @@ msgstr ""
 "godkänner det."
 
 msgid "Content from others (video, maps) — %s"
-msgstr "Innehåll från andra (video, kartor) — %s"
+msgstr "Innehåll från andra (video, kartor) – %s"
 
 msgid "The site works without cookies beyond the necessary ones."
 msgstr "Webbplatsen fungerar utan andra cookies än de nödvändiga."
@@ -2781,14 +2781,34 @@ msgstr ""
 "Vilka cookies %s använder och varför: endast nödvändiga cookies som kommer "
 "ihåg ditt val av cookies och språk och som sätts när du väljer."
 
+msgid "Visitors still see the old banner."
+msgstr "Besökarna ser fortfarande den gamla bannern."
+
+msgid ""
+"A cache keeps an older copy of your home page. While you are signed in you "
+"get fresh pages, so you do not notice it."
+msgstr ""
+"En cache sparar en äldre kopia av din startsida. När du är inloggad visas "
+"uppdaterade sidor, så du märker inte att cachen visar en äldre version."
+
+msgid ""
+"Clear the cache in your cache plugin, your hosting panel or your CDN (for "
+"example Cloudflare), then reload this page."
+msgstr ""
+"Rensa cachen i ditt cachetillägg, i kontrollpanelen på ditt webbhotell eller"
+" i ditt CDN (till exempel Cloudflare) och ladda sedan om sidan."
+
+msgid "Clear the page cache (%s)"
+msgstr "Rensa sidcachen (%s)"
+
 #~ msgid "Additional CSS"
-#~ msgstr "Ytterligare CSS"
+#~ msgstr "Extra CSS"
 
 #~ msgid ""
 #~ "Automatically show the banner in the visitor’s browser language when it is "
 #~ "one of the offered languages."
 #~ msgstr ""
-#~ "Visa automatiskt bannern på besökarens språk om det är ett av de "
+#~ "Visa automatiskt bannern på besökarens webbläsarspråk om det är ett av de "
 #~ "tillgängliga språken."
 
 #~ msgid "Button icon"
@@ -2801,5 +2821,5 @@ msgstr ""
 #~ "Optional CSS appended to the banner stylesheet. Target the .lynbro-cc "
 #~ "selectors."
 #~ msgstr ""
-#~ "Valfri CSS som läggs till i bannerformatmallen. Använd .lynbro-cc-"
-#~ "selektorerna."
+#~ "Valfri CSS som läggs till i bannerns formatmall. Använd selektorerna "
+#~ ".lynbro-cc."
